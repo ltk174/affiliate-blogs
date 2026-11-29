@@ -9,7 +9,7 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isUnifiedProcessor, unified } from '@astrojs/markdown-remark';
-import { ladeProdukte, ladeSiteConfig } from './config.js';
+import { findeBetreiberDatei, ladeProdukte, ladeSiteConfig } from './config.js';
 import remarkProduktLinks from './remark-produkt-links.js';
 
 /** Deutsche Anführungszeichen für SmartyPants: „doppelt“ und ‚einfach‘. */
@@ -17,6 +17,9 @@ export const DEUTSCHE_ANFUEHRUNGSZEICHEN = {
 	openingQuotes: { double: '„', single: '‚' },
 	closingQuotes: { double: '“', single: '‘' },
 };
+
+/** Virtuelles Modul mit der geprüften Konfiguration (site.config.json + betreiber.json). */
+export const CONFIG_MODUL = 'virtual:blog-config';
 
 /** @returns {import('astro').AstroIntegration} */
 export default function affiliate() {
@@ -29,6 +32,21 @@ export default function affiliate() {
 				const produkte = ladeProdukte(wurzel);
 				addWatchFile(path.join(wurzel, 'site.config.json'));
 				addWatchFile(path.join(wurzel, 'affiliate', 'produkte.json'));
+				const betreiberDatei = findeBetreiberDatei(wurzel);
+				if (betreiberDatei) addWatchFile(betreiberDatei);
+
+				const aufgeloest = `\0${CONFIG_MODUL}`;
+				updateConfig({
+					vite: {
+						plugins: [
+							{
+								name: 'blogs-affiliate-config',
+								resolveId: (id) => (id === CONFIG_MODUL ? aufgeloest : undefined),
+								load: (id) => (id === aufgeloest ? `export default ${JSON.stringify(site)};` : undefined),
+							},
+						],
+					},
+				});
 
 				/** @type {[typeof remarkProduktLinks, import('./remark-produkt-links.js').Optionen]} */
 				const plugin = [remarkProduktLinks, { produkte, tag: site.amazonTag }];

@@ -18,7 +18,7 @@ interface Props {
 const { artikel, headings, verwandte } = Astro.props;
 const { title, description, pubDate, updatedDate, category, tags, affiliate, heroImage, heroAlt } = artikel.data;
 const url = new URL(artikelUrl(artikel), siteUrl).href;
-const autor = site.betreiber.name?.trim() || site.name;
+const autor = site.betreiber?.name?.trim() || site.name;
 
 const jsonLd = {
 	'@context': 'https://schema.org',

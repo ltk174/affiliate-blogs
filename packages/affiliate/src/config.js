@@ -14,17 +14,27 @@ import path from 'node:path';
  */
 
 /**
+ * Betreiberangaben für Impressum und Datenschutz. Stehen zentral in betreiber.json im
+ * Repository-Wurzelverzeichnis; ein Blog kann einzelne Felder in site.config.json ("betreiber")
+ * überschreiben.
  * @typedef {object} Betreiber
  * @property {string} name
- * @property {string} strasse
+ * @property {string} [strasse]
  * @property {string} plz
  * @property {string} ort
  * @property {string} land
- * @property {string} email
+ * @property {'AT' | 'DE'} sitzland     bestimmt das Impressumsrecht (AT: ECG/MedienG, DE: DDG/MStV)
+ * @property {string} email             wie angezeigt; mit „@“ wird ein mailto-Link daraus
  * @property {string} [telefon]
+ * @property {string} [emailAnbieter]   Anbieter des Postfachs (Datenschutzerklärung)
  * @property {string} [unternehmensgegenstand]
- * @property {string[]} [zusatzangaben]  z. B. UID, Firmenbuch, Gewerbebehörde, Kammer
- * @property {string} [blattlinie]       Grundlegende Richtung (Offenlegung § 25 MedienG, nur AT)
+ * @property {string} [uid]
+ * @property {string} [firmenbuch]      z. B. "FN 123456a, Landesgericht Leoben"
+ * @property {string} [gewerbe]         Wortlaut der Gewerbeberechtigung
+ * @property {string} [gewerbebehoerde]
+ * @property {string} [kammer]
+ * @property {string} [blattlinie]      Grundlegende Richtung (Offenlegung § 25 MedienG, nur AT)
+ * @property {string[]} [zusatzangaben]
  */
 
 /**
@@ -60,7 +70,7 @@ export const DATUM_MUSTER = /^\d{4}-\d{2}-\d{2}$/;
 export const FARB_FELDER = /** @type {const} */ (['primaer', 'akzent', 'hintergrund', 'text', 'flaeche']);
 
 /** Pflichtsatz aus den Amazon-Programmrichtlinien (Footer und Transparenz-Seite). */
-export const AMAZON_PFLICHTSATZ = 'Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.';
+export const AMAZON_PFLICHTSATZ = 'Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.';
 
 /** Kennzeichnung für unvollständige Pflichtangaben. Das Prüfskript warnt, solange sie vorkommt. */
 export const ERGAENZEN = 'ERGÄNZEN';
@@ -110,9 +120,14 @@ export function pruefeSiteConfig(c) {
 	}
 
 	if (!istObjekt(c.betreiber)) {
-		fehler.push('Feld "betreiber" (Angaben für Impressum) fehlt.');
-	} else if (c.betreiber.zusatzangaben !== undefined && !Array.isArray(c.betreiber.zusatzangaben)) {
-		fehler.push('Feld "betreiber.zusatzangaben" muss eine Liste von Texten sein.');
+		fehler.push('Betreiberangaben fehlen (betreiber.json im Repository oder "betreiber" in site.config.json).');
+	} else {
+		if (c.betreiber.sitzland !== 'AT' && c.betreiber.sitzland !== 'DE') {
+			fehler.push(`"betreiber.sitzland" muss "AT" oder "DE" sein (ist: ${JSON.stringify(c.betreiber.sitzland)}).`);
+		}
+		if (c.betreiber.zusatzangaben !== undefined && !Array.isArray(c.betreiber.zusatzangaben)) {
+			fehler.push('Feld "betreiber.zusatzangaben" muss eine Liste von Texten sein.');
+		}
 	}
 	if (!istObjekt(c.hosting) || !istText(c.hosting.anbieter)) {
 		fehler.push('Feld "hosting.anbieter" (für die Datenschutzerklärung) fehlt.');
@@ -169,14 +184,50 @@ function leseJson(datei) {
 }
 
 /**
- * Lädt site.config.json aus dem Blog-Verzeichnis und bricht bei Fehlern ab.
+ * Sucht betreiber.json im Blog-Verzeichnis und darüber (Repository-Wurzel).
+ * @param {string} blogVerzeichnis
+ * @returns {string | undefined}
+ */
+export function findeBetreiberDatei(blogVerzeichnis) {
+	let dir = path.resolve(blogVerzeichnis);
+	for (;;) {
+		const datei = path.join(dir, 'betreiber.json');
+		if (existsSync(datei)) return datei;
+		const hoeher = path.dirname(dir);
+		if (hoeher === dir) return undefined;
+		dir = hoeher;
+	}
+}
+
+/**
+ * Ergänzt eine rohe site.config.json um die zentralen Betreiberangaben.
+ * Nicht leere Felder aus site.config.json ("betreiber") haben Vorrang.
+ * @param {Record<string, any>} roh
+ * @param {string} blogVerzeichnis
+ */
+export function mitBetreiber(roh, blogVerzeichnis) {
+	const datei = findeBetreiberDatei(blogVerzeichnis);
+	const zentral = datei ? leseJson(datei) : undefined;
+	const eigen = istObjekt(roh?.betreiber) ? roh.betreiber : {};
+	if (!zentral && !istObjekt(roh?.betreiber)) return roh;
+	/** @type {Record<string, unknown>} */
+	const betreiber = { ...(zentral ?? {}) };
+	for (const [k, v] of Object.entries(eigen)) {
+		const leer = v === undefined || v === null || v === '' || (Array.isArray(v) && v.length === 0);
+		if (!leer) betreiber[k] = v;
+	}
+	return { ...roh, betreiber };
+}
+
+/**
+ * Lädt site.config.json (mit zentralen Betreiberangaben) und bricht bei Fehlern ab.
  * @param {string} blogVerzeichnis
  * @returns {SiteConfig}
  */
 export function ladeSiteConfig(blogVerzeichnis) {
 	const datei = path.join(blogVerzeichnis, 'site.config.json');
 	if (!existsSync(datei)) throw new Error(`site.config.json fehlt in ${blogVerzeichnis}`);
-	const config = leseJson(datei);
+	const config = mitBetreiber(leseJson(datei), blogVerzeichnis);
 	const fehler = pruefeSiteConfig(config);
 	if (fehler.length) throw new Error(`Fehler in ${datei}:\n- ${fehler.join('\n- ')}`);
 	return config;

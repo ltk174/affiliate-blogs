@@ -1,21 +1,21 @@
 ---
 import { AMAZON_PFLICHTSATZ } from '@blogs/affiliate/config';
+import EmailAdresse from '../components/EmailAdresse.astro';
 import Seite from '../layouts/Seite.astro';
-import { betreiber } from '../lib/betreiber';
 import { site } from '../site';
 
 const du = site.anrede === 'du';
 ---
 
-<Seite title="Transparenz" description={`Wie sich ${site.name} finanziert und wie die Artikel entstehen.`}>
+<Seite title="Transparenz" description={`Wie sich ${site.name} finanziert und wie Produkte ausgewählt werden.`}>
 	<div class="prose eng">
 		<h1>Transparenz</h1>
 
 		<h2>Wie sich {site.name} finanziert</h2>
 		<p>
 			Links mit einem Sternchen (*) sind Affiliate-Links. {du ? 'Kaufst du' : 'Kaufen Sie'} über einen solchen Link
-			ein, erhalte ich vom Händler eine Provision. Für {du ? 'dich' : 'Sie'} ändert sich der Preis dadurch nicht.
-			Mit den Provisionen finanziere ich diese Website.
+			ein, erhalten wir vom Händler eine Provision. Für {du ? 'dich' : 'Sie'} ändert sich der Preis dadurch nicht.
+			Mit den Provisionen finanzieren wir diese Website.
 		</p>
 		<p><strong>{AMAZON_PFLICHTSATZ}</strong></p>
 		<p>
@@ -26,27 +26,24 @@ const du = site.anrede === 'du';
 		<h2>Wie Produkte ausgewählt werden</h2>
 		<ul>
 			<li>Grundlage sind Herstellerangaben und unabhängige Tests Dritter, die im Artikel verlinkt sind.</li>
-			<li>Produkte werden nicht selbst getestet, außer ein Artikel sagt es ausdrücklich und beschreibt, wie.</li>
-			<li>Jedes empfohlene Produkt wird vor der Veröffentlichung von Hand geprüft: gibt es das Produkt, ist es lieferbar, passt es zur Empfehlung.</li>
-			<li>Hersteller und Händler können keine Platzierung kaufen. Die Provision hängt nicht davon ab, welches Produkt empfohlen wird.</li>
+			<li>Wir testen Produkte nicht selbst, außer ein Artikel sagt es ausdrücklich und beschreibt, wie.</li>
+			<li>Jedes empfohlene Produkt wird vor der Veröffentlichung geprüft: Gibt es das Produkt, ist es lieferbar, passt es zur Empfehlung?</li>
+			<li>Hersteller und Händler können keine Platzierung kaufen. Die Provision hängt nicht davon ab, welches Produkt wir empfehlen.</li>
 		</ul>
 
 		<h2>Warum hier keine Preise stehen</h2>
 		<p>
-			Preise ändern sich oft mehrmals am Tag. Damit {du ? 'du' : 'Sie'} keinen veralteten Preis
-			{du ? 'siehst' : 'sehen'}, nenne ich keine Preise. Den aktuellen Preis zeigt der Händler.
+			Preise ändern sich oft mehrmals am Tag. Damit {du ? 'du keinen veralteten Preis siehst' : 'Sie keinen veralteten Preis sehen'},
+			nennen wir keine Preise. Den aktuellen Preis zeigt der Händler.
 		</p>
 
-		<h2>Wie die Artikel entstehen</h2>
+		<h2>Quellen und Aktualität</h2>
 		<p>
-			Recherche und Texte entstehen mit Unterstützung von KI-Werkzeugen. Jeder Artikel wird vor der Veröffentlichung
-			von einem Menschen gelesen und auf Fakten geprüft; die Quellen stehen am Ende jedes Artikels. Wird ein Artikel
-			überarbeitet, ändert sich das Datum „Zuletzt aktualisiert“.
+			Die Quellen stehen am Ende jedes Artikels. Wird ein Artikel überarbeitet, ändert sich das Datum
+			„Zuletzt aktualisiert“.
 		</p>
 
 		<h2>Fehler gefunden?</h2>
-		<p>
-			Hinweise auf Fehler oder veraltete Angaben bitte an {betreiber.email.includes('@') ? <a href={`mailto:${betreiber.email}`}>{betreiber.email}</a> : betreiber.email}.
-		</p>
+		<p>Hinweise auf Fehler oder veraltete Angaben bitte an <EmailAdresse />.</p>
 	</div>
 </Seite>

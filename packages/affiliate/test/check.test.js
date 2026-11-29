@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { after, describe, test } from 'node:test';
 import { pruefeBlog } from '../src/check.js';
-import { amazonLink, kontrast, pruefeProdukte, pruefeSiteConfig, slugify } from '../src/config.js';
+import { AMAZON_PFLICHTSATZ, amazonLink, kontrast, mitBetreiber, pruefeProdukte, pruefeSiteConfig, slugify } from '../src/config.js';
 
 const temp = [];
 after(() => temp.forEach((d) => rmSync(d, { recursive: true, force: true })));
@@ -24,7 +24,9 @@ const SITE = {
 		plz: '1010',
 		ort: 'Wien',
 		land: 'Österreich',
+		sitzland: 'AT',
 		email: 'mail@camping-test.at',
+		unternehmensgegenstand: 'Ratgeber',
 		blattlinie: 'Ratgeber rund ums Camping.',
 	},
 	hosting: { anbieter: 'Vercel Inc.', sitz: 'USA' },
@@ -218,7 +220,7 @@ describe('pruefeBlog', () => {
 });
 
 describe('pruefeBlog --dist', () => {
-	const seite = (rumpf) => `<!doctype html><html><head></head><body>${rumpf}<footer>Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.</footer></body></html>`;
+	const seite = (rumpf) => `<!doctype html><html><head></head><body>${rumpf}<footer>${AMAZON_PFLICHTSATZ}</footer></body></html>`;
 	function distBlog(dateien) {
 		const dir = blog({ 'haupt.md': artikel({ daten: { affiliate: true }, text: '[Gaskocher](produkt:gaskocher)' }) });
 		for (const [rel, inhalt] of Object.entries(dateien)) {
@@ -285,6 +287,18 @@ describe('config', () => {
 		const fehler = pruefeSiteConfig({ ...SITE, sprache: 'de-CH', domain: 'https://www.x.at' }).join('\n');
 		assert.match(fehler, /"sprache"/);
 		assert.match(fehler, /"domain"/);
+	});
+	test('sitzland ist Pflicht', () => {
+		assert.match(pruefeSiteConfig({ ...SITE, betreiber: { ...SITE.betreiber, sitzland: 'CH' } }).join(), /sitzland/);
+	});
+	test('zentrale betreiber.json, nicht leere Felder aus site.config.json haben Vorrang', () => {
+		const wurzel = mkdtempSync(path.join(tmpdir(), 'betreiber-'));
+		temp.push(wurzel);
+		writeFileSync(path.join(wurzel, 'betreiber.json'), JSON.stringify({ name: 'Zentral', ort: 'Kobenz', email: 'a@b.at' }));
+		const blogDir = path.join(wurzel, 'sites', 'x.at');
+		mkdirSync(blogDir, { recursive: true });
+		const { betreiber } = mitBetreiber({ betreiber: { name: '', email: 'blog@x.at' } }, blogDir);
+		assert.deepEqual(betreiber, { name: 'Zentral', ort: 'Kobenz', email: 'blog@x.at' });
 	});
 	test('Platzhalter-ASIN', () => {
 		assert.match(pruefeProdukte({ x: { name: 'X', asin: 'B0XXXXXXXX' } }).join(), /Platzhalter/);

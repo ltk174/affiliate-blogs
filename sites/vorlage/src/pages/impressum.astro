@@ -1,21 +1,21 @@
 ---
+import EmailAdresse from '../components/EmailAdresse.astro';
 import Seite from '../layouts/Seite.astro';
 import { angabe, betreiber } from '../lib/betreiber';
-import { site } from '../site';
 
-// Angaben kommen aus site.config.json (Feld "betreiber").
-// Österreich: § 5 ECG, § 25 MedienG (je nach Rechtsform § 14 UGB, § 63 GewO).
-// Deutschland: § 5 DDG, § 18 Abs. 2 MStV.
-// Keine Rechtsberatung: Wortlaut einmal prüfen lassen.
-const oesterreich = site.sprache === 'de-AT';
+// Angaben aus betreiber.json (Repository-Wurzel), einzelne Felder überschreibbar in site.config.json.
+// Maßgeblich ist der Sitz des Betreibers:
+//   AT: § 5 ECG, Offenlegung nach § 25 MedienG
+//   DE: § 5 DDG, § 18 Abs. 2 MStV
+const at = betreiber.oesterreich;
 ---
 
 <Seite title="Impressum" noindex>
 	<div class="prose eng">
 		<h1>Impressum</h1>
-		<p>{oesterreich ? 'Informationen und Offenlegung gemäß § 5 ECG und § 25 MedienG' : 'Angaben gemäß § 5 DDG'}</p>
+		<p>{at ? 'Informationen nach § 5 ECG und Offenlegung nach § 25 MedienG' : 'Angaben nach § 5 DDG'}</p>
 
-		<h2>{oesterreich ? 'Medieninhaber und Herausgeber' : 'Anbieter'}</h2>
+		<h2>{at ? 'Medieninhaber und Herausgeber' : 'Anbieter'}</h2>
 		<p>
 			{betreiber.name}<br />
 			{betreiber.anschrift.map((zeile) => <>{zeile}<br /></>)}
@@ -23,30 +23,33 @@ const oesterreich = site.sprache === 'de-AT';
 
 		<h2>Kontakt</h2>
 		<p>
-			E-Mail: {betreiber.email.includes('@') ? <a href={`mailto:${betreiber.email}`}>{betreiber.email}</a> : betreiber.email}
+			E-Mail: <EmailAdresse />
 			{betreiber.telefon && <><br />Telefon: {betreiber.telefon}</>}
 		</p>
 
-		{
-			betreiber.unternehmensgegenstand && (
-				<>
-					<h2>Unternehmensgegenstand</h2>
-					<p>{betreiber.unternehmensgegenstand}</p>
-				</>
-			)
-		}
+		<h2>Unternehmensangaben</h2>
+		<dl>
+			{betreiber.unternehmensgegenstand && <><dt>Unternehmensgegenstand</dt><dd>{betreiber.unternehmensgegenstand}</dd></>}
+			{betreiber.uid && <><dt>{at ? 'UID-Nummer' : 'Umsatzsteuer-Identifikationsnummer'}</dt><dd>{betreiber.uid}</dd></>}
+			{betreiber.firmenbuch && <><dt>{at ? 'Firmenbuch' : 'Handelsregister'}</dt><dd>{betreiber.firmenbuch}</dd></>}
+			{betreiber.gewerbe && <><dt>Gewerbeberechtigung</dt><dd>{betreiber.gewerbe}</dd></>}
+			{betreiber.gewerbebehoerde && <><dt>Gewerbebehörde</dt><dd>{betreiber.gewerbebehoerde}</dd></>}
+			{betreiber.kammer && <><dt>Kammerzugehörigkeit</dt><dd>{betreiber.kammer}</dd></>}
+			{
+				at && betreiber.gewerbe && (
+					<>
+						<dt>Anwendbare Rechtsvorschriften</dt>
+						<dd>
+							Gewerbeordnung, abrufbar unter <a href="https://www.ris.bka.gv.at">www.ris.bka.gv.at</a>
+						</dd>
+					</>
+				)
+			}
+		</dl>
+		{betreiber.zusatzangaben.length > 0 && <ul>{betreiber.zusatzangaben.map((z) => <li>{z}</li>)}</ul>}
 
 		{
-			betreiber.zusatzangaben.length > 0 && (
-				<>
-					<h2>Weitere Angaben</h2>
-					<ul>{betreiber.zusatzangaben.map((z) => <li>{z}</li>)}</ul>
-				</>
-			)
-		}
-
-		{
-			oesterreich ? (
+			at ? (
 				<>
 					<h2>Grundlegende Richtung</h2>
 					<p>{angabe(betreiber.blattlinie)}</p>
@@ -63,7 +66,19 @@ const oesterreich = site.sprache === 'de-AT';
 
 		<h2>Affiliate-Links</h2>
 		<p>
-			Diese Website enthält Affiliate-Links. Details auf der Seite <a href="/transparenz/">Transparenz</a>.
+			Diese Website enthält Affiliate-Links. Einzelheiten stehen auf der Seite <a href="/transparenz/">Transparenz</a>.
 		</p>
 	</div>
 </Seite>
+
+<style>
+	dl {
+		margin: 0 0 1rem;
+	}
+	dt {
+		font-weight: 600;
+	}
+	dd {
+		margin: 0 0 0.5rem;
+	}
+</style>

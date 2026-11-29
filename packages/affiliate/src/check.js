@@ -20,6 +20,7 @@ import {
 	SCHLUESSEL_MUSTER,
 	istGueltigesDatum,
 	kontrast,
+	mitBetreiber,
 	pruefeProdukte,
 	pruefeSiteConfig,
 } from './config.js';
@@ -89,7 +90,7 @@ export function pruefeBlog(blogVerzeichnis, optionen = {}) {
 		fehler('site.config.json', 'Datei fehlt.');
 	} else {
 		try {
-			const roh = JSON.parse(lies('site.config.json'));
+			const roh = mitBetreiber(JSON.parse(lies('site.config.json')), blogVerzeichnis);
 			const meldungen = pruefeSiteConfig(roh);
 			meldungen.forEach((m) => fehler('site.config.json', m));
 			if (!meldungen.length) site = roh;
@@ -189,15 +190,14 @@ export function pruefeBlog(blogVerzeichnis, optionen = {}) {
  * @param {(datei: string, meldung: string) => void} warnung
  */
 function pruefeBetreiberUndFarben(site, warnung) {
-	const b = site.betreiber;
-	const fehlend = ['name', 'strasse', 'plz', 'ort', 'land', 'email'].filter(
-		(f) => typeof b[/** @type {keyof typeof b} */ (f)] !== 'string' || !String(b[/** @type {keyof typeof b} */ (f)]).trim() || String(b[/** @type {keyof typeof b} */ (f)]).includes(ERGAENZEN),
-	);
+	/** @type {Record<string, unknown>} */
+	const b = /** @type {any} */ (site.betreiber);
+	/** @param {string} f */
+	const leer = (f) => typeof b[f] !== 'string' || !String(b[f]).trim() || String(b[f]).includes(ERGAENZEN);
+	const pflicht = ['name', 'plz', 'ort', 'land', 'email', ...(b.sitzland === 'AT' ? ['unternehmensgegenstand', 'blattlinie'] : [])];
+	const fehlend = pflicht.filter(leer);
 	if (fehlend.length) {
-		warnung('site.config.json', `Impressum unvollständig, bitte ausfüllen: betreiber.${fehlend.join(', betreiber.')}.`);
-	}
-	if (site.sprache === 'de-AT' && !String(b.blattlinie ?? '').trim()) {
-		warnung('site.config.json', 'betreiber.blattlinie fehlt (grundlegende Richtung, Offenlegung nach § 25 MedienG).');
+		warnung('betreiber.json', `Impressum unvollständig, bitte ausfüllen: ${fehlend.join(', ')}.`);
 	}
 	const f = site.farben;
 	/** @type {[string, string, string, string][]} */

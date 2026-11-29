@@ -6,11 +6,13 @@ einmal in `packages/affiliate/`. Grundlage: „Leitfaden v2: Affiliate-Blogs mit
 
 ```
 CLAUDE.md                         diese Regeln
+betreiber.json                    Betreiberangaben für Impressum/Datenschutz aller Blogs (zentral)
 .claude/skills/                   /keywords, /naechste-artikel, /freigeben, /artikel-aktualisieren
 packages/affiliate/               Remark-Plugin produkt:-Links, HinweisBox, Prüfskript (affiliate-check)
 sites/vorlage/                    Ausgangspunkt für neue Blogs (nicht veröffentlichen)
 sites/<domain>/
-  site.config.json                blogId, Name, Domain, Sprache, Anrede, Farben, amazonTag, Betreiber
+  site.config.json                blogId, Name, Domain, Sprache, Anrede, Farben, amazonTag, Hosting
+                                  (optional "betreiber": einzelne Felder aus betreiber.json überschreiben)
   STIL.md                         Ton, Zielgruppe, Themengrenzen dieses Blogs
   affiliate/produkte.json         geprüfte Produkte (aus dem Content-Plan übernommen)
   src/content/blog/<slug>.md      die Artikel (Dateiname = Slug, URL https://<domain>/blog/<slug>/)
@@ -24,7 +26,7 @@ Befehle (im Repository-Wurzelverzeichnis):
 - `npm run build -w sites/<domain>`: Prüfung + Astro-Build + Prüfung der gebauten Seite
 - `npm run dev -w sites/<domain>`: Dev-Server (zeigt auch Entwürfe mit `draft: true`)
 - `npm test`: Tests des Affiliate-Pakets (inkl. Ende-zu-Ende-Build der Vorlage)
-- `npm run neuer-blog -- --domain … --blog-id … --name … --sprache de-AT --tag …-21 [--farben …] [--betreiber-von …]`
+- `npm run neuer-blog -- --domain … --blog-id … --name … --sprache de-AT --tag …-21 [--farben …]`
 
 ## Content-Plan
 
@@ -173,13 +175,13 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
 ## Neuen Blog anlegen („Lege den Blog aus Zeile <Blog-ID> an“)
 
 1. Zeile im Tab Blogs lesen. Domain, Land und Tracking-ID müssen ausgefüllt sein, sonst nachfragen.
-2. `npm run neuer-blog -- --domain <Domain> --blog-id <Blog-ID> --name "<Name>" --sprache <de-AT|de-DE> --tag <Tracking-ID> --farben "<primaer>,<akzent>,<hintergrund>,<text>,<flaeche>" [--betreiber-von <bestehende-domain>]`
+2. `npm run neuer-blog -- --domain <Domain> --blog-id <Blog-ID> --name "<Name>" --sprache <de-AT|de-DE> --tag <Tracking-ID> --farben "<primaer>,<akzent>,<hintergrund>,<text>,<flaeche>"`
    - Land `at` → `de-AT`, sonst `de-DE`.
    - Eigenes Farbschema je Blog, passend zur Nische, Kontrast Text/Hintergrund und Primär/Hintergrund mindestens 4,5:1.
 3. `STIL.md` aus Nische und Ausschlüssen ausfüllen, `src/inhalte/ueber-uns.md` mit dem Nutzer klären.
 4. `npm install`, dann `npm run build -w sites/<domain>`.
 5. Dem Nutzer die Go-live-Schritte nennen (Leitfaden Abschnitt 3 und 15): Vercel-Projekt (Root Directory), DNS bei IONOS,
-   Search Console (Sitemap `/sitemap-index.xml`), Domain in PartnerNet, Impressum ausfüllen.
+   Search Console (Sitemap `/sitemap-index.xml`), Domain in PartnerNet. Das Impressum füllt sich aus `betreiber.json`.
 
 ## Technik
 
@@ -188,8 +190,16 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
   Nicht entfernen und `affiliate()` vor `mdx()` lassen.
 - **Keine Fremdinhalte:** keine externen Skripte, Schriften, Tracker, Embeds (Prüfskript `--dist` bricht ab).
   Systemschriften, Favicon wird aus Farbe und Name erzeugt.
-- **Rechtstexte:** Impressum, Datenschutz und Transparenz lesen ihre Angaben aus `site.config.json`.
-  Fehlende Angaben erscheinen als „ERGÄNZEN“. Rechtliche Texte ändert nur der Nutzer bzw. nach seiner Freigabe.
+- **Rechtstexte:** Impressum, Datenschutz und Transparenz lesen ihre Angaben aus `betreiber.json` (Repository-Wurzel)
+  und `site.config.json`. Die Texte gelten für alle Blogs; einzelne Felder überschreibt ein Blog in `site.config.json`
+  unter `"betreiber"`. Fehlende Angaben erscheinen als „ERGÄNZEN“. Rechtliche Texte und `betreiber.json` ändert
+  nur der Nutzer bzw. nach seiner Freigabe.
+  - Das Impressumsrecht richtet sich nach `betreiber.sitzland` (AT: § 5 ECG, § 25 MedienG; DE: § 5 DDG, § 18 MStV),
+    nicht nach der Sprache des Blogs.
+  - Entscheidungen des Nutzers, nicht ändern: Name abgekürzt, Anschrift ohne Straße, E-Mail in `[at]`-Schreibweise
+    ohne Link, keine Telefonnummer, kein KI-Hinweis, kein Stand-Datum.
+- **Wir-Form:** Die Blogs sprechen als „wir“ (HinweisBox, Transparenz, Datenschutz). Amazon-Pflichtsatz:
+  „Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.“ (Konstante `AMAZON_PFLICHTSATZ`).
 - **Entwürfe:** `draft: true` erscheinen nur in `npm run dev`; das Prüfskript überspringt sie.
 - **Vorlage:** Änderungen an der Vorlage gelten nicht automatisch für bestehende Blogs (Kopien). Gewünschte Änderungen in
   alle `sites/*` übertragen.

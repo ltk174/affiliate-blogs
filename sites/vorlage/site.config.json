@@ -13,18 +13,6 @@
     "text": "#1f2937",
     "flaeche": "#f3f4f6"
   },
-  "betreiber": {
-    "name": "",
-    "strasse": "",
-    "plz": "",
-    "ort": "",
-    "land": "",
-    "email": "",
-    "telefon": "",
-    "unternehmensgegenstand": "",
-    "zusatzangaben": [],
-    "blattlinie": ""
-  },
   "hosting": {
     "anbieter": "Vercel Inc.",
     "sitz": "USA"

@@ -3,16 +3,17 @@
 //
 //   npm run neuer-blog -- --domain blog-a.at --blog-id camping --name "Camping mit Kindern" \
 //     --sprache de-AT --tag campingblog-21 [--anrede du] [--beschreibung "…"] \
-//     [--farben "#2f6b3a,#c2410c,#fbfaf7,#1c2420,#eef2ea"] [--betreiber-von andere-domain.de]
+//     [--farben "#2f6b3a,#c2410c,#fbfaf7,#1c2420,#eef2ea"]
 //
 // Farben in der Reihenfolge: primaer, akzent, hintergrund, text, flaeche.
+// Betreiberangaben (Impressum) kommen zentral aus betreiber.json im Repository.
 // Danach: npm install (verlinkt den neuen Workspace), STIL.md und Über-uns ausfüllen.
 
 import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
-import { FARB_FELDER, kontrast, pruefeSiteConfig } from '../packages/affiliate/src/config.js';
+import { FARB_FELDER, kontrast, mitBetreiber, pruefeSiteConfig } from '../packages/affiliate/src/config.js';
 
 const wurzel = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const sites = path.join(wurzel, 'sites');
@@ -27,7 +28,6 @@ const { values: a } = parseArgs({
 		anrede: { type: 'string', default: 'du' },
 		beschreibung: { type: 'string' },
 		farben: { type: 'string' },
-		'betreiber-von': { type: 'string' },
 	},
 });
 
@@ -53,13 +53,6 @@ if (a.farben) {
 	farben = Object.fromEntries(FARB_FELDER.map((f, i) => [f, werte[i]]));
 }
 
-let betreiber = vorlageConfig.betreiber;
-if (a['betreiber-von']) {
-	const quelle = path.join(sites, a['betreiber-von'], 'site.config.json');
-	if (!existsSync(quelle)) abbruch(`${quelle} nicht gefunden.`);
-	betreiber = JSON.parse(readFileSync(quelle, 'utf8')).betreiber;
-}
-
 const config = {
 	...vorlageConfig,
 	blogId: a['blog-id'],
@@ -70,9 +63,8 @@ const config = {
 	anrede: a.anrede,
 	amazonTag: a.tag,
 	farben,
-	betreiber,
 };
-const fehler = pruefeSiteConfig(config);
+const fehler = pruefeSiteConfig(mitBetreiber(config, vorlage));
 if (fehler.length) abbruch(`Ungültige Angaben:\n- ${fehler.join('\n- ')}`);
 
 // Kopieren ohne Build-Ausgaben, Abhängigkeiten und Artikel der Vorlage.
@@ -102,6 +94,6 @@ for (const [x, y] of [
 console.log(`Nächste Schritte:
   1. npm install                      (verlinkt den neuen Workspace)
   2. sites/${domain}/STIL.md und src/inhalte/ueber-uns.md ausfüllen (ERGÄNZEN-Stellen)
-  3. betreiber in site.config.json prüfen (Impressum)
+  3. Impressum: Angaben kommen aus betreiber.json (bei Bedarf einzelne Felder in site.config.json unter "betreiber" überschreiben)
   4. npm run build -w sites/${domain}
   5. Vercel: neues Projekt, Root Directory sites/${domain}; DNS, Search Console, PartnerNet (Leitfaden Abschnitt 3)`);

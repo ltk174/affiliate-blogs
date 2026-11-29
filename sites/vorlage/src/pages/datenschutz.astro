@@ -1,12 +1,11 @@
 ---
+import EmailAdresse from '../components/EmailAdresse.astro';
 import Seite from '../layouts/Seite.astro';
 import { betreiber } from '../lib/betreiber';
 import { site } from '../site';
 
-// Vorlage für eine statische Website ohne Cookies, Tracking und externe Ressourcen.
-// Keine Rechtsberatung: vor dem Go-live prüfen lassen und bei jeder Änderung
-// (z. B. Newsletter, Analyse-Tool, eingebettete Inhalte) anpassen.
-const oesterreich = site.sprache === 'de-AT';
+// Für eine statische Website ohne Cookies, Tracking und externe Ressourcen.
+// Bei jeder Änderung (z. B. Newsletter, Analyse-Tool, eingebettete Inhalte) anpassen.
 ---
 
 <Seite title="Datenschutzerklärung" noindex>
@@ -17,7 +16,7 @@ const oesterreich = site.sprache === 'de-AT';
 		<p>
 			{betreiber.name}<br />
 			{betreiber.anschrift.map((zeile) => <>{zeile}<br /></>)}
-			E-Mail: {betreiber.email}
+			E-Mail: <EmailAdresse />
 		</p>
 
 		<h2>Grundsatz</h2>
@@ -48,7 +47,7 @@ const oesterreich = site.sprache === 'de-AT';
 			Luxemburg). Beim Aufruf dieser Website werden keine Daten an Amazon übertragen. Erst wenn ein solcher Link
 			angeklickt wird, öffnet sich die Seite von Amazon; Amazon erfährt dabei, von welcher Website der Besuch kommt,
 			und kann Cookies setzen, um eine Bestellung diesem Partnerlink zuzuordnen. Für diese Verarbeitung ist Amazon
-			verantwortlich; Einzelheiten stehen in der Datenschutzerklärung auf amazon.de. Ich erhalte von Amazon keine
+			verantwortlich; Einzelheiten stehen in der Datenschutzerklärung auf amazon.de. Wir erhalten von Amazon keine
 			personenbezogenen Daten, sondern nur zusammengefasste Berichte über Klicks und Verkäufe.
 		</p>
 
@@ -57,6 +56,7 @@ const oesterreich = site.sprache === 'de-AT';
 			Wer per E-Mail Kontakt aufnimmt, übermittelt die E-Mail-Adresse und den Inhalt der Nachricht. Diese Daten
 			werden nur zur Beantwortung verwendet (Art. 6 Abs. 1 lit. b bzw. f DSGVO) und gelöscht, sobald sie dafür nicht
 			mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.
+			{betreiber.emailAnbieter && <> Das E-Mail-Postfach wird bei {betreiber.emailAnbieter} betrieben, mit dem ein Vertrag zur Auftragsverarbeitung besteht.</>}
 		</p>
 
 		<h2>Rechte der betroffenen Personen</h2>
@@ -67,7 +67,7 @@ const oesterreich = site.sprache === 'de-AT';
 		</p>
 		<p>
 			Außerdem besteht das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde,
-			{oesterreich ? ' in Österreich bei der Datenschutzbehörde (dsb.gv.at).' : ' etwa bei der Behörde des Bundeslandes, in dem man wohnt.'}
+			{betreiber.oesterreich ? ' in Österreich bei der Datenschutzbehörde (dsb.gv.at).' : ' etwa bei der Behörde des Bundeslandes, in dem man wohnt.'}
 		</p>
 	</div>
 </Seite>
