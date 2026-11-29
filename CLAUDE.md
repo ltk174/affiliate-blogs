@@ -1,0 +1,195 @@
+# Affiliate-Blogs: Arbeitsregeln
+
+Ein Repository für alle Blogs (npm workspaces). Jeder Blog ist ein Astro-Projekt unter `sites/<domain>/`
+mit eigenem Vercel-Projekt (Root Directory `sites/<domain>`). Affiliate-System und Prüfskript gibt es nur
+einmal in `packages/affiliate/`. Grundlage: „Leitfaden v2: Affiliate-Blogs mit Claude in der Cloud“.
+
+```
+CLAUDE.md                         diese Regeln
+.claude/skills/                   /keywords, /naechste-artikel, /freigeben, /artikel-aktualisieren
+packages/affiliate/               Remark-Plugin produkt:-Links, HinweisBox, Prüfskript (affiliate-check)
+sites/vorlage/                    Ausgangspunkt für neue Blogs (nicht veröffentlichen)
+sites/<domain>/
+  site.config.json                blogId, Name, Domain, Sprache, Anrede, Farben, amazonTag, Betreiber
+  STIL.md                         Ton, Zielgruppe, Themengrenzen dieses Blogs
+  affiliate/produkte.json         geprüfte Produkte (aus dem Content-Plan übernommen)
+  src/content/blog/<slug>.md      die Artikel (Dateiname = Slug, URL https://<domain>/blog/<slug>/)
+  src/inhalte/ueber-uns.md        Text der Über-uns-Seite
+```
+
+Befehle (im Repository-Wurzelverzeichnis):
+
+- `npm install`: einmal pro Sitzung bzw. nach neuem Blog
+- `npm run check -w sites/<domain>`: Prüfskript (Exit-Code 1 bei Fehlern)
+- `npm run build -w sites/<domain>`: Prüfung + Astro-Build + Prüfung der gebauten Seite
+- `npm run dev -w sites/<domain>`: Dev-Server (zeigt auch Entwürfe mit `draft: true`)
+- `npm test`: Tests des Affiliate-Pakets (inkl. Ende-zu-Ende-Build der Vorlage)
+- `npm run neuer-blog -- --domain … --blog-id … --name … --sprache de-AT --tag …-21 [--farben …] [--betreiber-von …]`
+
+## Content-Plan
+
+- Google Sheet „Content-Plan Affiliate-Blogs“:
+  https://docs.google.com/spreadsheets/d/1ab-B7oRgRgc6Wcnx6ra-u3tNqgBVT5o5KocX48_7jRM/edit
+  (Spreadsheet-ID `1ab-B7oRgRgc6Wcnx6ra-u3tNqgBVT5o5KocX48_7jRM`, Zugriff über den Google-Drive-/Sheets-Connector).
+- Arbeits-Tabs: **Blogs**, **Keywords**, **Produkte**. Dazu „Listen“ (erlaubte Werte) und „Anleitung“.
+- Farbe der Spaltenköpfe: blau = Nutzer, grün = Claude, braun = beide, grau = Formel.
+- **Formelspalten nie beschreiben, auch nicht mit leeren Werten** (ARRAYFORMULA in Zeile 1, sonst #REF!):
+  Keywords **I „Score“** und **N „Geprüfte Produkte“**, Produkte **E „Amazon-Link (ohne Tracking)“**.
+  Neue Zeilen deshalb abschnittsweise schreiben (Keywords A:H, J:M, O:T; Produkte A:D, F:M).
+- Zeilen nie löschen (Schutz vor doppelten Themen); Verworfenes bekommt Status „Verworfen“ + Grund in „Notiz“.
+- In Zeilen, die der Nutzer bearbeitet hat, nur Status, Slug, URL, Veröffentlicht am, PR / Vorschau und Notiz ändern.
+- Datumswerte als `TT.MM.JJJJ` mit `USER_ENTERED` schreiben.
+- Zeilen mit „BEISPIEL“ in der Notiz ignorieren.
+
+Spalten:
+
+- **Blogs:** Blog-ID | Domain | Nische / Themen | Land (Sistrix-Index `de`/`at`) | Amazon-Tracking-ID | Wettbewerber (Domains) | Ausschlüsse | Max. Artikel/Woche | Auto-Freigabe ab Score | Aktiv | Produkte automatisch freigeben
+- **Keywords:** ID (K-0001 fortlaufend) | Blog-ID | Haupt-Keyword | Neben-Keywords | Suchvolumen | Konkurrenz (0–100) | Suchintention | SERP-Chance | *Score* | Saison (Gipfel) | Artikeltyp | Priorität (1–3) | Status | *Geprüfte Produkte* | Slug | URL | Veröffentlicht am | PR / Vorschau | Notiz | Recherchiert am
+- **Produkte:** Keyword-ID | Blog-ID | Produktname | ASIN | *Amazon-Link* | Quelle | Geprüft (ja/nein/ersetzt) | Produkt-Schlüssel | Notiz | Geprüft am | API-Check | Titel laut Amazon | API-Check am
+
+Erlaubte Werte (Tab „Listen“):
+
+- Status: Idee, Freigegeben, Wartet auf ASINs, In Arbeit, Review, Veröffentlicht, Verworfen, Fehler
+- SERP-Chance: hoch, mittel, niedrig
+- Artikeltyp: Kaufberatung, Vergleich, Ratgeber, Produktvorstellung
+- Suchintention: kaufen, informieren, Marke/Website, Ort
+- Quelle: Claude-Vorschlag, manuell
+- API-Check: ok, nicht lieferbar, nicht gefunden, API nicht verfügbar
+
+Status-Ablauf:
+
+- Idee (Claude) → Freigegeben (Nutzer oder Auto-Freigabe)
+- → Wartet auf ASINs, wenn Kaufberatung/Vergleich weniger als 3 freigegebene Produkte hat (Claude)
+- → In Arbeit → Review (`--review`) → Veröffentlicht
+- Verworfen oder Fehler immer mit Grund in „Notiz“.
+
+Regeln aus dem Sheet und dem Leitfaden:
+
+- **Tracking-ID:** Tab Blogs ist maßgeblich. Weicht `amazonTag` in `sites/<domain>/site.config.json` ab, stoppen und nachfragen.
+- **Freigegebenes Produkt:** Geprüft = „ja“, oder API-Check = „ok“, wenn im Tab Blogs „Produkte automatisch freigeben“ = ja.
+  Nur freigegebene Produkte kommen in Artikel.
+- **Mindestzahl Produkte:** Kaufberatung und Vergleich starten erst ab 3 freigegebenen Produkten, Ratgeber brauchen keine.
+- **ASINs:** nur eintragen, wenn sie in einer gefundenen Quelle als `amazon.de/dp/…`-Link stehen, sonst leer lassen und den Suchbegriff in die Notiz.
+- **Score** = Suchvolumen × (100 − Konkurrenz) / 100 × Faktor (hoch 1,0 · mittel 0,5 · niedrig 0,1). Das Sheet rechnet selbst.
+- **Übernahme in `affiliate/produkte.json`:**
+  - Schlüssel = Produkt-Schlüssel, `name` = Produktname, `asin` = ASIN, `keywordId` = Keyword-ID.
+  - `geprueft` = „Geprüft am“ (bzw. „API-Check am“ bei Auto-Freigabe) als `JJJJ-MM-TT`; ist beides leer, das heutige Datum.
+  - Produkte mit Geprüft = „nein“ oder „ersetzt“ nie übernehmen.
+
+## Keyword-Kriterien
+
+- Suchvolumen >= 100 (Index `at`: >= 50), Konkurrenz <= 50, SERP-Chance nicht „niedrig“.
+- SERP-Chance:
+  - hoch: mindestens 3 kleinere Blogs oder Ratgeber in den Top 10
+  - mittel: vor allem große Medien und Händler-Ratgeber, einzelne kleine Seiten ranken
+  - niedrig: fast nur Shops und Marktplätze
+- Thema passt zur Nische und steht nicht in den Ausschlüssen.
+- Ein Artikel je Suchintention; Varianten als Neben-Keywords. Keine Überschneidung mit bestehenden Zeilen oder Artikeln.
+- Saisonale Themen so priorisieren, dass der Artikel 6–8 Wochen vor dem Nachfrage-Gipfel online ist.
+
+## Schreiben
+
+- Sprache laut `site.config.json` (`de-AT`: österreichische Begriffe wie „Jänner“, „heuer“), Anrede laut `anrede`, Ton laut `STIL.md`. Keine Floskeln.
+- 1.200 bis 2.000 Wörter. Die Einleitung beantwortet die Suchfrage in 3 Sätzen.
+- Aufbau: Empfehlung früh, Auswahlkriterien, Vergleichstabelle, Pro/Contra, für wen geeignet,
+  FAQ (3–5 Fragen, aus Sistrix-Fragen), Quellenliste mit Links.
+- Eigener Mehrwert: konkrete Kriterien, Rechenbeispiele, Entscheidungshilfe.
+- VERBOTEN: erfundene Tests oder Erfahrungen („wir haben getestet“, „unser Test“, „ich habe ausprobiert“).
+  Stattdessen „laut Hersteller“ oder „laut Test von <Quelle>“ mit Link.
+- Produkteigenschaften nur aus Quellen, nie aus dem Gedächtnis.
+- VERBOTEN: Preise (auch „ab 20 €“), Amazon-Bilder, kopierte Bewertungen, Gesundheits-, Sicherheits- oder
+  Rechtsversprechen ohne Quelle.
+- Affiliate:
+  - nur `[Name](produkt:schluessel)`, nur Produkte mit Geprüft = ja
+  - höchstens ein Link je Produkt und Abschnitt (Abschnitt = Text bis zur nächsten Überschrift), nie in Überschriften
+  - nie handgeschriebene amazon.de- oder amzn.to-Links
+- Mindestens 2 interne Links auf passende Artikel desselben Blogs, Format `/blog/<slug>/`.
+  Ratgeber verlinken auf die passende Kaufberatung und umgekehrt.
+- Praxis-Notiz: Beginnt in der Spalte „Notiz“ ein Absatz mit „Praxis:“, ist das eigene Erfahrung des Nutzers.
+  Wörtlich als Zitat-Kasten (`>`) mit Einleitung „Aus der Praxis:“ einbauen; nichts dazuerfinden.
+- Frontmatter:
+
+  ```yaml
+  ---
+  title: 'Campingkocher Test: Welcher passt zu Familien?'
+  description: 'Höchstens 155 Zeichen, mit Haupt-Keyword.'
+  pubDate: 2026-11-29
+  updatedDate: 2026-11-29
+  category: 'Kochen'            # eine Kategorie, bestehende wiederverwenden
+  tags: ['Campingkocher', 'Gas']
+  affiliate: true               # true, sobald ein produkt:-Link vorkommt
+  keyword: 'campingkocher test' # Haupt-Keyword aus dem Content-Plan
+  # optional: heroImage: './bilder/titel.jpg' mit heroAlt: '…' (eigene Bilder, z. B. aus Canva)
+  ---
+  ```
+
+- Keine Überschrift erster Ebene im Text (der Titel ist die h1); Gliederung mit `##` und `###`.
+
+## Veröffentlichen
+
+- Vor jedem Commit für jeden betroffenen Blog `npm run check -w sites/<domain>` und `npm run build -w sites/<domain>`.
+  Fehler beheben, nichts mit Fehlern committen.
+- Taktgrenze aus Tab Blogs einhalten (veröffentlichte Artikel der letzten 7 Tage).
+- Arbeiten auf einem Branch `claude/…`; ein Pull Request je Runde, darin je Artikel eine FAKTENCHECK-LISTE
+  (Behauptung + Quelle-Link).
+- URL eines Artikels: `https://<domain>/blog/<slug>/`.
+- Nur Dateien des betroffenen Blogs ändern. Änderungen in `packages/` lösen Builds aller Blogs aus.
+
+## Prüfskript (`npm run check`, Leitfaden Abschnitt 9)
+
+Fehler (Abbruch, Exit-Code 1):
+
+- **Produkte und Tracking**
+  - Jeder `produkt:`-Schlüssel existiert in `produkte.json` und hat ein Prüfdatum.
+  - ASIN-Format: 10 Zeichen, nur Großbuchstaben und Ziffern.
+  - Tracking-ID endet auf `-21`.
+  - Keine handgeschriebenen Amazon-Links.
+- **Werbehinweis:** `affiliate: true`, sobald Produkt-Links vorkommen, und das Layout bindet die HinweisBox ein.
+- **Inhalt**
+  - Keine Preise.
+  - Keine vorgetäuschten Tests.
+  - Keine Platzhalter (TODO, Lorem, ERGÄNZEN).
+  - Mindestens 1.000 Wörter.
+- **Frontmatter und Links**
+  - Frontmatter vollständig, `description` höchstens 155 Zeichen, Slug eindeutig.
+  - Mindestens 2 interne Links (nur Warnung, solange der Blog weniger als 3 Artikel hat), keine toten internen Links.
+  - Kein Affiliate-Link in Überschriften und kein Produkt doppelt im selben Abschnitt.
+- **Seiten:** Pflichtseiten vorhanden (Impressum, Datenschutz, Über uns, Transparenz).
+- **Nach dem Build** (`--dist`):
+  - keine externen Skripte, Schriften, Bilder oder iframes
+  - Amazon-Links mit richtigem Tag und `rel="sponsored nofollow"`
+  - Amazon-Pflichtsatz auf jeder Seite
+  - HinweisBox in jedem Affiliate-Artikel
+
+Warnungen (kein Abbruch):
+
+- Impressum-Angaben fehlen.
+- ERGÄNZEN in `STIL.md` oder `src/inhalte/`.
+- Farbkontrast unter 4,5:1.
+- Entwürfe.
+
+Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als Test nach `packages/affiliate/test/`.
+
+## Neuen Blog anlegen („Lege den Blog aus Zeile <Blog-ID> an“)
+
+1. Zeile im Tab Blogs lesen. Domain, Land und Tracking-ID müssen ausgefüllt sein, sonst nachfragen.
+2. `npm run neuer-blog -- --domain <Domain> --blog-id <Blog-ID> --name "<Name>" --sprache <de-AT|de-DE> --tag <Tracking-ID> --farben "<primaer>,<akzent>,<hintergrund>,<text>,<flaeche>" [--betreiber-von <bestehende-domain>]`
+   - Land `at` → `de-AT`, sonst `de-DE`.
+   - Eigenes Farbschema je Blog, passend zur Nische, Kontrast Text/Hintergrund und Primär/Hintergrund mindestens 4,5:1.
+3. `STIL.md` aus Nische und Ausschlüssen ausfüllen, `src/inhalte/ueber-uns.md` mit dem Nutzer klären.
+4. `npm install`, dann `npm run build -w sites/<domain>`.
+5. Dem Nutzer die Go-live-Schritte nennen (Leitfaden Abschnitt 3 und 15): Vercel-Projekt (Root Directory), DNS bei IONOS,
+   Search Console (Sitemap `/sitemap-index.xml`), Domain in PartnerNet, Impressum ausfüllen.
+
+## Technik
+
+- **Markdown-Prozessor:** Astro 7. Seit Astro 7 ist Sätteri der Standard-Prozessor; die Integration `affiliate()` setzt den
+  unified-Prozessor aus `@astrojs/markdown-remark`, damit das Remark-Plugin läuft.
+  Nicht entfernen und `affiliate()` vor `mdx()` lassen.
+- **Keine Fremdinhalte:** keine externen Skripte, Schriften, Tracker, Embeds (Prüfskript `--dist` bricht ab).
+  Systemschriften, Favicon wird aus Farbe und Name erzeugt.
+- **Rechtstexte:** Impressum, Datenschutz und Transparenz lesen ihre Angaben aus `site.config.json`.
+  Fehlende Angaben erscheinen als „ERGÄNZEN“. Rechtliche Texte ändert nur der Nutzer bzw. nach seiner Freigabe.
+- **Entwürfe:** `draft: true` erscheinen nur in `npm run dev`; das Prüfskript überspringt sie.
+- **Vorlage:** Änderungen an der Vorlage gelten nicht automatisch für bestehende Blogs (Kopien). Gewünschte Änderungen in
+  alle `sites/*` übertragen.

@@ -1,0 +1,144 @@
+---
+import HinweisBox from '@blogs/affiliate/HinweisBox.astro';
+import type { MarkdownHeading } from 'astro';
+import { Image } from 'astro:assets';
+import FormattedDate from '../components/FormattedDate.astro';
+import Inhaltsverzeichnis from '../components/Inhaltsverzeichnis.astro';
+import ArtikelListe from '../components/ArtikelListe.astro';
+import { type Artikel, artikelUrl, kategorieUrl, tagUrl } from '../lib/artikel';
+import { site, siteUrl } from '../site';
+import Seite from './Seite.astro';
+
+interface Props {
+	artikel: Artikel;
+	headings: MarkdownHeading[];
+	verwandte: Artikel[];
+}
+
+const { artikel, headings, verwandte } = Astro.props;
+const { title, description, pubDate, updatedDate, category, tags, affiliate, heroImage, heroAlt } = artikel.data;
+const url = new URL(artikelUrl(artikel), siteUrl).href;
+const autor = site.betreiber.name?.trim() || site.name;
+
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'BlogPosting',
+	headline: title,
+	description,
+	datePublished: pubDate.toISOString(),
+	dateModified: updatedDate.toISOString(),
+	inLanguage: site.sprache,
+	mainEntityOfPage: url,
+	url,
+	author: { '@type': 'Person', name: autor },
+	publisher: { '@type': 'Organization', name: site.name, url: siteUrl },
+	articleSection: category,
+	keywords: tags.join(', '),
+	...(heroImage ? { image: new URL(heroImage.src, siteUrl).href } : {}),
+};
+---
+
+<Seite title={title} description={description} image={heroImage} typ="article" jsonLd={jsonLd}>
+	<article class="artikel">
+		<nav class="brotkrumen" aria-label="Brotkrumen">
+			<a href="/">Start</a> › <a href={kategorieUrl(category)}>{category}</a>
+		</nav>
+		<header>
+			<h1>{title}</h1>
+			<p class="meta">
+				Zuletzt aktualisiert am <FormattedDate date={updatedDate} />
+				{updatedDate.valueOf() !== pubDate.valueOf() && (
+					<span> · veröffentlicht am <FormattedDate date={pubDate} /></span>
+				)}
+			</p>
+		</header>
+
+		{affiliate && <HinweisBox anrede={site.anrede} />}
+
+		{
+			heroImage && (
+				<Image class="titelbild" src={heroImage} alt={heroAlt ?? ''} width={1024} height={512} loading="eager" />
+			)
+		}
+
+		<Inhaltsverzeichnis headings={headings} />
+
+		<div class="prose">
+			<slot />
+		</div>
+
+		<footer class="artikel-fuss">
+			<p>
+				Kategorie: <a href={kategorieUrl(category)}>{category}</a>
+			</p>
+			<ul class="tags" aria-label="Tags">
+				{tags.map((t) => <li><a href={tagUrl(t)}>#{t}</a></li>)}
+			</ul>
+		</footer>
+	</article>
+
+	{
+		verwandte.length > 0 && (
+			<section class="verwandte" aria-labelledby="verwandte-titel">
+				<h2 id="verwandte-titel">Passende Artikel</h2>
+				<ArtikelListe artikel={verwandte} ueberschrift="h3" />
+			</section>
+		)
+	}
+</Seite>
+
+<style>
+	.artikel,
+	.verwandte {
+		max-width: var(--breite-text);
+		margin: 0 auto;
+	}
+	.brotkrumen {
+		margin-bottom: 0.75rem;
+		font-size: 0.875rem;
+	}
+	.brotkrumen a {
+		color: var(--farbe-text);
+	}
+	h1 {
+		margin: 0 0 0.5rem;
+	}
+	.meta {
+		margin: 0 0 1.25rem;
+		font-size: 0.9rem;
+	}
+	.titelbild {
+		width: 100%;
+		height: auto;
+		margin-bottom: 1.5rem;
+		border-radius: 6px;
+	}
+	.artikel-fuss {
+		margin-top: 2.5rem;
+		padding-top: 1rem;
+		border-top: 1px solid color-mix(in srgb, var(--farbe-text) 15%, transparent);
+	}
+	.artikel-fuss p {
+		margin: 0 0 0.5rem;
+	}
+	.tags {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	.tags a {
+		display: inline-block;
+		padding: 0.15rem 0.6rem;
+		border-radius: 999px;
+		background: var(--farbe-flaeche);
+		color: var(--farbe-text);
+		font-size: 0.875rem;
+		text-decoration: none;
+	}
+	.verwandte {
+		margin-top: 3rem;
+	}
+</style>

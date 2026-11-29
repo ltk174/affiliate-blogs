@@ -1,0 +1,24 @@
+{
+  "name": "vorlage",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "check": "affiliate-check",
+    "build": "affiliate-check && astro build && affiliate-check --dist",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/rss": "^4.0.19",
+    "@astrojs/sitemap": "^3.7.6",
+    "@blogs/affiliate": "*",
+    "astro": "^7.4.13",
+    "sharp": "^0.35.0"
+  }
+}

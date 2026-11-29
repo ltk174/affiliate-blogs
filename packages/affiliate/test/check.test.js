@@ -1,0 +1,299 @@
+import assert from 'node:assert/strict';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { after, describe, test } from 'node:test';
+import { pruefeBlog } from '../src/check.js';
+import { amazonLink, kontrast, pruefeProdukte, pruefeSiteConfig, slugify } from '../src/config.js';
+
+const temp = [];
+after(() => temp.forEach((d) => rmSync(d, { recursive: true, force: true })));
+
+const SITE = {
+	blogId: 'camping',
+	name: 'Camping-Test',
+	domain: 'camping-test.at',
+	sprache: 'de-AT',
+	beschreibung: 'Testblog',
+	anrede: 'du',
+	amazonTag: 'campingtest-21',
+	farben: { primaer: '#1d4ed8', akzent: '#d97706', hintergrund: '#ffffff', text: '#1f2937', flaeche: '#f3f4f6' },
+	betreiber: {
+		name: 'Max Muster',
+		strasse: 'Hauptstraße 1',
+		plz: '1010',
+		ort: 'Wien',
+		land: 'Österreich',
+		email: 'mail@camping-test.at',
+		blattlinie: 'Ratgeber rund ums Camping.',
+	},
+	hosting: { anbieter: 'Vercel Inc.', sitz: 'USA' },
+};
+
+const PRODUKTE = {
+	gaskocher: { name: 'Gaskocher', asin: 'B0ABCDEF12', geprueft: '2026-11-20' },
+	ungeprueft: { name: 'Kocher ohne Datum', asin: 'B0ABCDEF13' },
+};
+
+const FUELLSATZ =
+	'Ein Campingkocher sollte zur Gruppengröße passen, denn zwei Flammen sparen beim Kochen für vier Personen viel Zeit und Gas. ';
+const fuelltext = (woerter = 1050) => FUELLSATZ.repeat(Math.ceil(woerter / FUELLSATZ.split(' ').length));
+
+/** Frontmatter + Text für einen gültigen Artikel. */
+function artikel({ daten = {}, text = '' } = {}) {
+	const fm = {
+		title: 'Campingkocher Test',
+		description: 'Welcher Campingkocher passt? Kriterien, Vergleich und Empfehlung.',
+		pubDate: '2026-11-01',
+		updatedDate: '2026-11-20',
+		category: 'Kochen',
+		tags: ['Kocher', 'Gas'],
+		affiliate: false,
+		keyword: 'campingkocher test',
+		...daten,
+	};
+	const yaml = Object.entries(fm)
+		.filter(([, v]) => v !== undefined)
+		.map(([k, v]) => `${k}: ${JSON.stringify(v)}`)
+		.join('\n');
+	return `---\n${yaml}\n---\n\n${text}\n\n## Hintergrund\n\n${fuelltext()}\n`;
+}
+
+/**
+ * Baut einen Test-Blog. artikelDateien: { 'slug.md': inhalt }
+ */
+function blog(artikelDateien, { site = SITE, produkte = PRODUKTE, layout = '<HinweisBox anrede="du" />' } = {}) {
+	const dir = mkdtempSync(path.join(tmpdir(), 'affiliate-check-'));
+	temp.push(dir);
+	const schreibe = (rel, inhalt) => {
+		mkdirSync(path.dirname(path.join(dir, rel)), { recursive: true });
+		writeFileSync(path.join(dir, rel), inhalt);
+	};
+	schreibe('site.config.json', JSON.stringify(site));
+	schreibe('affiliate/produkte.json', JSON.stringify(produkte));
+	schreibe('STIL.md', '# Stil\n');
+	for (const seite of ['impressum', 'datenschutz', 'ueber-uns', 'transparenz']) schreibe(`src/pages/${seite}.astro`, '<p>x</p>');
+	schreibe('src/layouts/BlogPost.astro', layout);
+	for (const [name, inhalt] of Object.entries(artikelDateien)) schreibe(`src/content/blog/${name}`, inhalt);
+	return dir;
+}
+
+const LINKS_AB = '[Ratgeber A](/blog/a/) und [Ratgeber B](/blog/b/).';
+/** Drei Artikel, die sich gegenseitig verlinken; der erste mit eigenem Text/Frontmatter. */
+function dreiArtikel(erster) {
+	return {
+		'haupt.md': artikel({ text: LINKS_AB, ...erster }),
+		'a.md': artikel({ text: '[Haupt](/blog/haupt/) und [B](/blog/b/).' }),
+		'b.md': artikel({ text: '[Haupt](/blog/haupt/) und [A](https://camping-test.at/blog/a/).' }),
+	};
+}
+
+const meldungen = (ergebnis) => ergebnis.fehler.map((f) => `${f.datei}: ${f.meldung}`).join('\n');
+
+describe('pruefeBlog', () => {
+	test('gültiger Blog ohne Fehler', () => {
+		const ergebnis = pruefeBlog(
+			blog(dreiArtikel({ daten: { affiliate: true }, text: `${LINKS_AB}\n\nEmpfehlung: [Gaskocher](produkt:gaskocher).` })),
+		);
+		assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+		assert.equal(ergebnis.artikel, 3);
+	});
+
+	test('leerer Blog ist gültig', () => {
+		const ergebnis = pruefeBlog(blog({}));
+		assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+	});
+
+	/** Erwartet genau einen Fehler im Hauptartikel, der zum Muster passt. */
+	function erwarteFehler(erster, muster, optionen) {
+		const ergebnis = pruefeBlog(blog(dreiArtikel(erster), optionen));
+		assert.ok(
+			ergebnis.fehler.some((f) => muster.test(f.meldung)),
+			`erwartet ${muster}, bekommen:\n${meldungen(ergebnis) || '(keine Fehler)'}`,
+		);
+		return ergebnis;
+	}
+
+	test('unbekannter produkt:-Schlüssel', () =>
+		erwarteFehler({ daten: { affiliate: true }, text: `${LINKS_AB} [X](produkt:fehlt)` }, /„fehlt“ fehlt in affiliate\/produkte\.json/));
+
+	test('Produkt ohne Prüfdatum', () =>
+		erwarteFehler({ daten: { affiliate: true }, text: `${LINKS_AB} [X](produkt:ungeprueft)` }, /kein Prüfdatum/));
+
+	test('ungültige ASIN', () => {
+		const ergebnis = pruefeBlog(blog({}, { produkte: { x: { name: 'X', asin: 'b0abc', geprueft: '2026-11-01' } } }));
+		assert.match(meldungen(ergebnis), /ASIN "b0abc" ist ungültig/);
+	});
+
+	test('Tracking-ID ohne -21', () => {
+		const ergebnis = pruefeBlog(blog({}, { site: { ...SITE, amazonTag: 'campingtest-22' } }));
+		assert.match(meldungen(ergebnis), /Tracking-ID "campingtest-22" ist ungültig/);
+	});
+
+	test('handgeschriebener Amazon-Link', () =>
+		erwarteFehler({ text: `${LINKS_AB} [Kocher](https://www.amazon.de/dp/B0ABCDEF12?tag=x-21)` }, /Handgeschriebener Amazon-Link/));
+
+	test('Amazon-Kurzlink als nackte URL', () =>
+		erwarteFehler({ text: `${LINKS_AB} Siehe https://amzn.to/abc123` }, /Handgeschriebener Amazon-Link/));
+
+	test('Affiliate-Links ohne affiliate: true', () =>
+		erwarteFehler({ text: `${LINKS_AB} [Gaskocher](produkt:gaskocher)` }, /nicht „affiliate: true“/));
+
+	test('Layout ohne HinweisBox', () => erwarteFehler({}, /bindet die HinweisBox nicht ein/, { layout: '<slot />' }));
+
+	test('Preise', () => {
+		erwarteFehler({ text: `${LINKS_AB} Er kostet 19,99 €.` }, /Preisangabe „19,99 €“/);
+		erwarteFehler({ text: `${LINKS_AB} Ab **€ 25** zu haben.` }, /Preisangabe „€ 25“/);
+		erwarteFehler({ text: `${LINKS_AB}\n\n| Kocher | Preis |\n| --- | --- |\n| A | 1.299,- EUR |` }, /Preisangabe/);
+	});
+
+	test('Frontmatter unvollständig und description zu lang', () => {
+		erwarteFehler({ daten: { keyword: undefined } }, /„keyword“ fehlt/);
+		erwarteFehler({ daten: { description: 'x'.repeat(156) } }, /156 Zeichen/);
+		erwarteFehler({ daten: { updatedDate: '2026-10-01' } }, /updatedDate liegt vor pubDate/);
+	});
+
+	test('Slug nicht eindeutig', () => {
+		const dateien = dreiArtikel({});
+		dateien['zweit.md'] = artikel({ daten: { slug: 'haupt' }, text: LINKS_AB });
+		const ergebnis = pruefeBlog(blog(dateien));
+		assert.match(meldungen(ergebnis), /Slug „haupt“ ist nicht eindeutig/);
+	});
+
+	test('Platzhalter', () => erwarteFehler({ text: `${LINKS_AB} TODO: Quelle ergänzen.` }, /Platzhalter „TODO“/));
+
+	test('zu wenige Wörter', () => {
+		const dateien = dreiArtikel({});
+		dateien['haupt.md'] = `---\ntitle: "Kurz"\ndescription: "Kurz"\npubDate: 2026-11-01\nupdatedDate: 2026-11-01\ncategory: "K"\ntags: ["t"]\naffiliate: false\nkeyword: "k"\n---\n\n${LINKS_AB} Nur wenige Wörter.\n`;
+		assert.match(meldungen(pruefeBlog(blog(dateien))), /Nur \d+ Wörter \(mindestens 1000\)/);
+	});
+
+	test('zu wenige interne Links', () => erwarteFehler({ text: '[Nur A](/blog/a/).' }, /Nur 1 interne\(r\) Link/));
+
+	test('interner Link ins Leere', () => erwarteFehler({ text: `${LINKS_AB} [Weg](/blog/gibt-es-nicht/)` }, /führt ins Leere/));
+
+	test('erster Artikel eines Blogs: fehlende interne Links nur Warnung', () => {
+		const ergebnis = pruefeBlog(blog({ 'erster.md': artikel() }));
+		assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+		assert.ok(ergebnis.warnungen.some((w) => /zu wenige Artikel/.test(w.meldung)));
+	});
+
+	test('vorgetäuschte Tests', () => {
+		erwarteFehler({ text: `${LINKS_AB} Wir haben den Kocher getestet.` }, /täuscht einen eigenen Test vor/);
+		erwarteFehler({ text: `${LINKS_AB} In unserem Test überzeugte er.` }, /täuscht einen eigenen Test vor/);
+		erwarteFehler({ text: `${LINKS_AB} Unser Praxistest zeigt es.` }, /täuscht einen eigenen Test vor/);
+	});
+
+	test('„laut Test von …“ ist erlaubt', () => {
+		const ergebnis = pruefeBlog(blog(dreiArtikel({ text: `${LINKS_AB} Laut Test von [Quelle](https://example.org) ist er gut.` })));
+		assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+	});
+
+	test('Affiliate-Link in Überschrift und doppelt im Abschnitt', () => {
+		erwarteFehler({ daten: { affiliate: true }, text: `${LINKS_AB}\n\n## Tipp: [Gaskocher](produkt:gaskocher)` }, /in einer Überschrift/);
+		erwarteFehler(
+			{ daten: { affiliate: true }, text: `${LINKS_AB}\n\n## Empfehlung\n\n[Gaskocher](produkt:gaskocher) oder [nochmal](produkt:gaskocher).` },
+			/mehrfach verlinkt/,
+		);
+	});
+
+	test('gleiches Produkt in zwei Abschnitten ist erlaubt', () => {
+		const ergebnis = pruefeBlog(
+			blog(dreiArtikel({ daten: { affiliate: true }, text: `${LINKS_AB}\n\n## Eins\n\n[Gaskocher](produkt:gaskocher)\n\n## Zwei\n\n[Gaskocher](produkt:gaskocher)` })),
+		);
+		assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+	});
+
+	test('Entwürfe werden übersprungen', () => {
+		const ergebnis = pruefeBlog(blog({ 'entwurf.md': '---\ntitle: x\ndraft: true\n---\nTODO' }));
+		assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+		assert.equal(ergebnis.entwuerfe, 1);
+	});
+
+	test('Pflichtseite fehlt', () => {
+		const dir = blog({});
+		rmSync(path.join(dir, 'src/pages/transparenz.astro'));
+		assert.match(meldungen(pruefeBlog(dir)), /Pflichtseite „transparenz“ fehlt/);
+	});
+});
+
+describe('pruefeBlog --dist', () => {
+	const seite = (rumpf) => `<!doctype html><html><head></head><body>${rumpf}<footer>Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.</footer></body></html>`;
+	function distBlog(dateien) {
+		const dir = blog({ 'haupt.md': artikel({ daten: { affiliate: true }, text: '[Gaskocher](produkt:gaskocher)' }) });
+		for (const [rel, inhalt] of Object.entries(dateien)) {
+			mkdirSync(path.dirname(path.join(dir, 'dist', rel)), { recursive: true });
+			writeFileSync(path.join(dir, 'dist', rel), inhalt);
+		}
+		return dir;
+	}
+	const gut = `<aside data-affiliate-hinweis></aside><a href="${amazonLink('B0ABCDEF12', 'campingtest-21')}" rel="sponsored nofollow noopener">Gaskocher*</a>`;
+
+	test('saubere Ausgabe', () => {
+		const ergebnis = pruefeBlog(distBlog({ 'blog/haupt/index.html': seite(gut), 'index.html': seite('') }), { dist: true });
+		assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+	});
+
+	test('externe Skripte, Schriften und Bilder', () => {
+		const ergebnis = pruefeBlog(
+			distBlog({
+				'blog/haupt/index.html': seite(gut),
+				'index.html': seite(
+					'<script src="https://www.googletagmanager.com/gtag.js"></script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter"><img src="//cdn.example.org/a.png">',
+				),
+				'_astro/a.css': '@font-face{src:url(https://fonts.gstatic.com/x.woff2)}',
+			}),
+			{ dist: true },
+		);
+		const text = meldungen(ergebnis);
+		assert.match(text, /googletagmanager/);
+		assert.match(text, /fonts\.googleapis/);
+		assert.match(text, /cdn\.example\.org/);
+		assert.match(text, /fonts\.gstatic/);
+	});
+
+	test('eigene Domain und Canonical sind erlaubt', () => {
+		const ergebnis = pruefeBlog(
+			distBlog({
+				'blog/haupt/index.html': seite(gut),
+				'index.html': seite('<link rel="canonical" href="https://camping-test.at/"><img src="https://camping-test.at/bild.png">'),
+			}),
+			{ dist: true },
+		);
+		assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+	});
+
+	test('fehlender Werbehinweis, falscher Tag, fehlender Pflichtsatz', () => {
+		const ergebnis = pruefeBlog(
+			distBlog({
+				'blog/haupt/index.html': seite('<a href="https://www.amazon.de/dp/B0ABCDEF12?tag=fremd-21" rel="nofollow">x</a>'),
+				'index.html': '<html><body>ohne Footer</body></html>',
+			}),
+			{ dist: true },
+		);
+		const text = meldungen(ergebnis);
+		assert.match(text, /Werbehinweis \(HinweisBox\) fehlt/);
+		assert.match(text, /ohne richtige Tracking-ID/);
+		assert.match(text, /ohne rel="sponsored nofollow"/);
+		assert.match(text, /index\.html: Amazon-Pflichtsatz fehlt/);
+	});
+});
+
+describe('config', () => {
+	test('gültige Konfiguration', () => assert.deepEqual(pruefeSiteConfig(SITE), []));
+	test('Sprache und Domain', () => {
+		const fehler = pruefeSiteConfig({ ...SITE, sprache: 'de-CH', domain: 'https://www.x.at' }).join('\n');
+		assert.match(fehler, /"sprache"/);
+		assert.match(fehler, /"domain"/);
+	});
+	test('Platzhalter-ASIN', () => {
+		assert.match(pruefeProdukte({ x: { name: 'X', asin: 'B0XXXXXXXX' } }).join(), /Platzhalter/);
+	});
+	test('slugify', () => {
+		assert.equal(slugify('Schlafen & Zelte'), 'schlafen-zelte');
+		assert.equal(slugify('Kühlboxen für Größere'), 'kuehlboxen-fuer-groessere');
+	});
+	test('kontrast', () => {
+		assert.equal(Math.round(kontrast('#000000', '#ffffff')), 21);
+	});
+});

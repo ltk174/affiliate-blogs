@@ -1,0 +1,42 @@
+---
+// Werbehinweis über jedem Artikel mit affiliate: true.
+// Wortlaut einmal juristisch prüfen lassen (Leitfaden, Abschnitt 14).
+import { AMAZON_PFLICHTSATZ } from './config.js';
+
+interface Props {
+	anrede: 'du' | 'Sie';
+	/** Pfad zur Transparenz-Seite */
+	transparenzUrl?: string;
+}
+
+const { anrede, transparenzUrl = '/transparenz/' } = Astro.props;
+const du = anrede === 'du';
+---
+
+<aside class="hinweisbox" data-affiliate-hinweis role="note" aria-label="Werbehinweis">
+	<p>
+		<strong>Werbehinweis:</strong>{' '}
+		{
+			du
+				? 'Links mit Sternchen (*) sind Affiliate-Links. Kaufst du über einen solchen Link ein, erhalte ich eine Provision. Für dich ändert sich der Preis nicht.'
+				: 'Links mit Sternchen (*) sind Affiliate-Links. Kaufen Sie über einen solchen Link ein, erhalte ich eine Provision. Für Sie ändert sich der Preis nicht.'
+		}
+		{' '}{AMAZON_PFLICHTSATZ}
+		{' '}<a href={transparenzUrl}>Mehr zur Transparenz</a>
+	</p>
+</aside>
+
+<style>
+	.hinweisbox {
+		margin: 0 0 1.5rem;
+		padding: 0.75rem 1rem;
+		border-left: 4px solid var(--farbe-akzent, #b45309);
+		border-radius: 6px;
+		background: var(--farbe-flaeche, #f5f5f4);
+		font-size: 0.875rem;
+		line-height: 1.5;
+	}
+	.hinweisbox p {
+		margin: 0;
+	}
+</style>

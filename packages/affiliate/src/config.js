@@ -1,0 +1,239 @@
+// @ts-check
+// Laden und Prüfen von site.config.json und affiliate/produkte.json eines Blogs.
+
+import { existsSync, readFileSync } from 'node:fs';
+import path from 'node:path';
+
+/**
+ * @typedef {object} Farben
+ * @property {string} primaer      Links, Buttons, Akzentlinien
+ * @property {string} akzent       Hervorhebungen (z. B. Rand der HinweisBox)
+ * @property {string} hintergrund  Seitenhintergrund
+ * @property {string} text         Fließtext
+ * @property {string} flaeche      Hintergrund von Kästen (HinweisBox, Inhaltsverzeichnis)
+ */
+
+/**
+ * @typedef {object} Betreiber
+ * @property {string} name
+ * @property {string} strasse
+ * @property {string} plz
+ * @property {string} ort
+ * @property {string} land
+ * @property {string} email
+ * @property {string} [telefon]
+ * @property {string} [unternehmensgegenstand]
+ * @property {string[]} [zusatzangaben]  z. B. UID, Firmenbuch, Gewerbebehörde, Kammer
+ * @property {string} [blattlinie]       Grundlegende Richtung (Offenlegung § 25 MedienG, nur AT)
+ */
+
+/**
+ * @typedef {object} SiteConfig
+ * @property {string} blogId        Blog-ID aus dem Content-Plan (Tab „Blogs“)
+ * @property {string} name          Name des Blogs
+ * @property {string} domain        z. B. "camping-blog.at" (ohne https://, ohne www)
+ * @property {'de-AT' | 'de-DE'} sprache
+ * @property {string} beschreibung  Kurzbeschreibung für Startseite, Meta-Description und RSS
+ * @property {'du' | 'Sie'} anrede
+ * @property {string} amazonTag     Amazon-Tracking-ID, endet auf -21
+ * @property {Farben} farben
+ * @property {Betreiber} betreiber
+ * @property {{ anbieter: string, sitz: string }} hosting
+ */
+
+/**
+ * @typedef {object} Produkt
+ * @property {string} name
+ * @property {string} asin
+ * @property {string} [geprueft]   Prüfdatum JJJJ-MM-TT (Spalte „Geprüft am“ bzw. Übernahme aus dem Content-Plan)
+ * @property {string} [keywordId]  z. B. "K-0001"
+ */
+
+/** @typedef {Record<string, Produkt>} Produkte */
+
+export const SPRACHEN = /** @type {const} */ (['de-AT', 'de-DE']);
+export const ASIN_MUSTER = /^[A-Z0-9]{10}$/;
+export const TAG_MUSTER = /^[a-z0-9][a-z0-9-]*-21$/;
+export const SCHLUESSEL_MUSTER = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+export const FARBE_MUSTER = /^#[0-9a-fA-F]{6}$/;
+export const DATUM_MUSTER = /^\d{4}-\d{2}-\d{2}$/;
+export const FARB_FELDER = /** @type {const} */ (['primaer', 'akzent', 'hintergrund', 'text', 'flaeche']);
+
+/** Pflichtsatz aus den Amazon-Programmrichtlinien (Footer und Transparenz-Seite). */
+export const AMAZON_PFLICHTSATZ = 'Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.';
+
+/** Kennzeichnung für unvollständige Pflichtangaben. Das Prüfskript warnt, solange sie vorkommt. */
+export const ERGAENZEN = 'ERGÄNZEN';
+
+/** @param {unknown} v */
+const istText = (v) => typeof v === 'string' && v.trim().length > 0;
+/** @param {unknown} v @returns {v is Record<string, unknown>} */
+const istObjekt = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
+
+/**
+ * Prüft ein site.config.json-Objekt. Liefert eine Liste von Fehlermeldungen (leer = gültig).
+ * @param {unknown} c
+ * @returns {string[]}
+ */
+export function pruefeSiteConfig(c) {
+	/** @type {string[]} */
+	const fehler = [];
+	if (!istObjekt(c)) return ['site.config.json muss ein JSON-Objekt sein.'];
+
+	for (const feld of ['blogId', 'name', 'domain', 'beschreibung']) {
+		if (!istText(c[feld])) fehler.push(`Feld "${feld}" fehlt oder ist leer.`);
+	}
+	if (istText(c.domain) && !/^(?!www\.)[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(/** @type {string} */ (c.domain))) {
+		fehler.push(`Feld "domain" ("${c.domain}") muss eine Domain ohne https:// und ohne www sein, z. B. "blog-a.at".`);
+	}
+	if (!SPRACHEN.includes(/** @type {any} */ (c.sprache))) {
+		fehler.push(`Feld "sprache" muss "de-AT" oder "de-DE" sein (ist: ${JSON.stringify(c.sprache)}).`);
+	}
+	if (c.anrede !== 'du' && c.anrede !== 'Sie') {
+		fehler.push(`Feld "anrede" muss "du" oder "Sie" sein (ist: ${JSON.stringify(c.anrede)}).`);
+	}
+	if (!istText(c.amazonTag)) {
+		fehler.push('Feld "amazonTag" (Amazon-Tracking-ID) fehlt.');
+	} else if (!TAG_MUSTER.test(/** @type {string} */ (c.amazonTag))) {
+		fehler.push(`Tracking-ID "${c.amazonTag}" ist ungültig: nur Kleinbuchstaben, Ziffern und Bindestriche, Ende auf "-21".`);
+	}
+
+	if (!istObjekt(c.farben)) {
+		fehler.push('Feld "farben" fehlt.');
+	} else {
+		for (const f of FARB_FELDER) {
+			const wert = c.farben[f];
+			if (typeof wert !== 'string' || !FARBE_MUSTER.test(wert)) {
+				fehler.push(`Farbe "farben.${f}" fehlt oder ist kein Hex-Wert wie "#1a2b3c".`);
+			}
+		}
+	}
+
+	if (!istObjekt(c.betreiber)) {
+		fehler.push('Feld "betreiber" (Angaben für Impressum) fehlt.');
+	} else if (c.betreiber.zusatzangaben !== undefined && !Array.isArray(c.betreiber.zusatzangaben)) {
+		fehler.push('Feld "betreiber.zusatzangaben" muss eine Liste von Texten sein.');
+	}
+	if (!istObjekt(c.hosting) || !istText(c.hosting.anbieter)) {
+		fehler.push('Feld "hosting.anbieter" (für die Datenschutzerklärung) fehlt.');
+	}
+	return fehler;
+}
+
+/**
+ * Prüft den Inhalt von produkte.json. Liefert Fehler je Schlüssel.
+ * @param {unknown} p
+ * @returns {string[]}
+ */
+export function pruefeProdukte(p) {
+	/** @type {string[]} */
+	const fehler = [];
+	if (!istObjekt(p)) return ['produkte.json muss ein JSON-Objekt { "schluessel": { ... } } sein.'];
+	for (const [schluessel, produkt] of Object.entries(p)) {
+		if (!SCHLUESSEL_MUSTER.test(schluessel)) {
+			fehler.push(`Produkt-Schlüssel "${schluessel}": nur Kleinbuchstaben, Ziffern und Bindestriche.`);
+		}
+		if (!istObjekt(produkt)) {
+			fehler.push(`Produkt "${schluessel}" muss ein Objekt mit name, asin und geprueft sein.`);
+			continue;
+		}
+		if (!istText(produkt.name)) fehler.push(`Produkt "${schluessel}": "name" fehlt.`);
+		if (typeof produkt.asin !== 'string' || !ASIN_MUSTER.test(produkt.asin)) {
+			fehler.push(
+				`Produkt "${schluessel}": ASIN ${JSON.stringify(produkt.asin)} ist ungültig (10 Zeichen, nur Großbuchstaben und Ziffern).`,
+			);
+		} else if (/^B0X+$/.test(produkt.asin)) {
+			fehler.push(`Produkt "${schluessel}": ASIN "${produkt.asin}" ist ein Platzhalter.`);
+		}
+		if (produkt.geprueft !== undefined && !istGueltigesDatum(produkt.geprueft)) {
+			fehler.push(`Produkt "${schluessel}": Prüfdatum ${JSON.stringify(produkt.geprueft)} ist kein Datum JJJJ-MM-TT.`);
+		}
+	}
+	return fehler;
+}
+
+/** @param {unknown} wert */
+export function istGueltigesDatum(wert) {
+	if (typeof wert !== 'string' || !DATUM_MUSTER.test(wert)) return false;
+	const d = new Date(`${wert}T00:00:00Z`);
+	return !Number.isNaN(d.valueOf()) && d.toISOString().startsWith(wert);
+}
+
+/** @param {string} datei */
+function leseJson(datei) {
+	try {
+		return JSON.parse(readFileSync(datei, 'utf8'));
+	} catch (e) {
+		throw new Error(`${datei} ist kein gültiges JSON: ${/** @type {Error} */ (e).message}`);
+	}
+}
+
+/**
+ * Lädt site.config.json aus dem Blog-Verzeichnis und bricht bei Fehlern ab.
+ * @param {string} blogVerzeichnis
+ * @returns {SiteConfig}
+ */
+export function ladeSiteConfig(blogVerzeichnis) {
+	const datei = path.join(blogVerzeichnis, 'site.config.json');
+	if (!existsSync(datei)) throw new Error(`site.config.json fehlt in ${blogVerzeichnis}`);
+	const config = leseJson(datei);
+	const fehler = pruefeSiteConfig(config);
+	if (fehler.length) throw new Error(`Fehler in ${datei}:\n- ${fehler.join('\n- ')}`);
+	return config;
+}
+
+/**
+ * Lädt affiliate/produkte.json (fehlt die Datei, gibt es keine Produkte).
+ * @param {string} blogVerzeichnis
+ * @returns {Produkte}
+ */
+export function ladeProdukte(blogVerzeichnis) {
+	const datei = path.join(blogVerzeichnis, 'affiliate', 'produkte.json');
+	if (!existsSync(datei)) return {};
+	const produkte = leseJson(datei);
+	const fehler = pruefeProdukte(produkte);
+	if (fehler.length) throw new Error(`Fehler in ${datei}:\n- ${fehler.join('\n- ')}`);
+	return produkte;
+}
+
+/**
+ * Amazon-Partnerlink.
+ * @param {string} asin
+ * @param {string} tag
+ */
+export function amazonLink(asin, tag) {
+	return `https://www.amazon.de/dp/${asin}?tag=${encodeURIComponent(tag)}`;
+}
+
+/**
+ * URL-Slug aus deutschem Text (Kategorien, Tags).
+ * @param {string} text
+ */
+export function slugify(text) {
+	return text
+		.toLowerCase()
+		.replace(/ä/g, 'ae')
+		.replace(/ö/g, 'oe')
+		.replace(/ü/g, 'ue')
+		.replace(/ß/g, 'ss')
+		.normalize('NFKD')
+		.replace(/[̀-ͯ]/g, '')
+		.replace(/[^a-z0-9]+/g, '-')
+		.replace(/^-+|-+$/g, '');
+}
+
+/**
+ * Kontrastverhältnis zweier Hex-Farben nach WCAG 2.x.
+ * @param {string} a
+ * @param {string} b
+ */
+export function kontrast(a, b) {
+	/** @param {string} hex */
+	const luminanz = (hex) => {
+		const kanaele = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+		const [r, g, bl] = kanaele.map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+		return 0.2126 * r + 0.7152 * g + 0.0722 * bl;
+	};
+	const [hell, dunkel] = [luminanz(a), luminanz(b)].sort((x, y) => y - x);
+	return (hell + 0.05) / (dunkel + 0.05);
+}

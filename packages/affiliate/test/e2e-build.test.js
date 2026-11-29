@@ -1,0 +1,125 @@
+// Ende-zu-Ende: baut eine Kopie von sites/vorlage mit drei Artikeln (Markdown und MDX)
+// und prüft die gebaute Seite. Fängt Brüche bei Astro-Updates (z. B. Markdown-Prozessor).
+
+import assert from 'node:assert/strict';
+import { cpSync, existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { after, before, test } from 'node:test';
+import { pruefeBlog } from '../src/check.js';
+
+const hier = path.dirname(fileURLToPath(import.meta.url));
+const vorlage = path.resolve(hier, '../../../sites/vorlage');
+// Innerhalb des Repositorys, damit astro und @blogs/affiliate aufgelöst werden.
+const blog = path.join(hier, '.e2e-blog');
+
+const FUELLTEXT = 'Ein Campingkocher sollte zur Gruppengröße passen, denn zwei Flammen sparen beim Kochen für vier Personen Zeit. '.repeat(70);
+
+function artikel(titel, { affiliate = false, text = '' } = {}) {
+	return `---
+title: "${titel}"
+description: "Kriterien, Vergleich und Empfehlung für Familien beim Camping."
+pubDate: 2026-11-01
+updatedDate: 2026-11-20
+category: "Kochen"
+tags: ["Kocher"]
+affiliate: ${affiliate}
+keyword: "${titel.toLowerCase()}"
+---
+
+Die kurze Antwort: Für Familien reicht ein "zweiflammiger" Kocher. ${text}
+
+## Worauf es ankommt
+
+${FUELLTEXT}
+
+## Häufige Fragen
+
+Antworten mit Quellen.
+`;
+}
+
+before(async () => {
+	rmSync(blog, { recursive: true, force: true });
+	cpSync(vorlage, blog, {
+		recursive: true,
+		filter: (q) => !/[/\\](node_modules|dist|\.astro)([/\\]|$)/.test(q) && !q.includes(`${path.sep}content${path.sep}blog${path.sep}`),
+	});
+	const config = JSON.parse(readFileSync(path.join(blog, 'site.config.json'), 'utf8'));
+	writeFileSync(
+		path.join(blog, 'site.config.json'),
+		JSON.stringify({ ...config, domain: 'e2e-test.at', sprache: 'de-AT', amazonTag: 'etest-21' }),
+	);
+	writeFileSync(
+		path.join(blog, 'affiliate', 'produkte.json'),
+		JSON.stringify({ gaskocher: { name: 'Gaskocher', asin: 'B0ABCDEF12', geprueft: '2026-11-20' } }),
+	);
+	const ordner = path.join(blog, 'src', 'content', 'blog');
+	writeFileSync(
+		path.join(ordner, 'kocher.md'),
+		artikel('Kocher', { affiliate: true, text: 'Empfehlung: [Gaskocher](produkt:gaskocher). Siehe [Kartusche](/blog/kartusche/) und [Topf](/blog/topf/).' }),
+	);
+	writeFileSync(
+		path.join(ordner, 'kartusche.mdx'),
+		artikel('Kartusche', { affiliate: true, text: 'Passend: [Gaskocher](produkt:gaskocher). Siehe [Kocher](/blog/kocher/) und [Topf](/blog/topf/).' }),
+	);
+	writeFileSync(path.join(ordner, 'topf.md'), artikel('Topf', { text: 'Siehe [Kocher](/blog/kocher/) und [Kartusche](/blog/kartusche/).' }));
+
+	process.env.ASTRO_TELEMETRY_DISABLED = '1';
+	const { build } = await import('astro');
+	await build({ root: blog, logLevel: 'error' });
+});
+
+after(() => rmSync(blog, { recursive: true, force: true }));
+
+const lies = (rel) => readFileSync(path.join(blog, 'dist', rel), 'utf8');
+
+test('Prüfskript: Quellen und gebaute Seite ohne Fehler', () => {
+	const ergebnis = pruefeBlog(blog, { dist: true });
+	assert.deepEqual(ergebnis.fehler, []);
+	assert.equal(ergebnis.artikel, 3);
+});
+
+test('Affiliate-Link in Markdown und MDX', () => {
+	for (const seite of ['blog/kocher/index.html', 'blog/kartusche/index.html']) {
+		const html = lies(seite);
+		assert.match(
+			html,
+			/<a href="https:\/\/www\.amazon\.de\/dp\/B0ABCDEF12\?tag=etest-21" rel="sponsored nofollow noopener" target="_blank" data-affiliate="amazon">Gaskocher\*<\/a>/,
+			seite,
+		);
+		assert.match(html, /data-affiliate-hinweis/, seite);
+	}
+});
+
+test('Artikelseite: Sprache, Inhaltsverzeichnis, Zuletzt aktualisiert, deutsche Anführungszeichen', () => {
+	const html = lies('blog/kocher/index.html');
+	assert.match(html, /<html lang="de-AT"/);
+	assert.match(html, /aria-label="Inhaltsverzeichnis"/);
+	assert.match(html, /Zuletzt aktualisiert am <time datetime="2026-11-20">20\. November 2026<\/time>/);
+	assert.match(html, /„zweiflammiger“/);
+	assert.match(html, /"@type":"BlogPosting"/);
+});
+
+test('Artikel ohne Affiliate-Links hat keinen Werbehinweis', () => {
+	assert.doesNotMatch(lies('blog/topf/index.html'), /data-affiliate-hinweis/);
+});
+
+test('Kategorie, Tag, Sitemap, RSS, Pflichtseiten', () => {
+	for (const datei of [
+		'kategorie/kochen/index.html',
+		'tag/kocher/index.html',
+		'sitemap-index.xml',
+		'rss.xml',
+		'impressum/index.html',
+		'datenschutz/index.html',
+		'ueber-uns/index.html',
+		'transparenz/index.html',
+		'favicon.svg',
+	]) {
+		assert.ok(existsSync(path.join(blog, 'dist', datei)), datei);
+	}
+	assert.match(lies('rss.xml'), /<language>de-AT<\/language>/);
+	assert.match(lies('sitemap-0.xml'), /https:\/\/e2e-test\.at\/blog\/kocher\//);
+	assert.doesNotMatch(lies('sitemap-0.xml'), /\/tag\//);
+});

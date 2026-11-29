@@ -1,0 +1,69 @@
+---
+import Seite from '../layouts/Seite.astro';
+import { angabe, betreiber } from '../lib/betreiber';
+import { site } from '../site';
+
+// Angaben kommen aus site.config.json (Feld "betreiber").
+// Österreich: § 5 ECG, § 25 MedienG (je nach Rechtsform § 14 UGB, § 63 GewO).
+// Deutschland: § 5 DDG, § 18 Abs. 2 MStV.
+// Keine Rechtsberatung: Wortlaut einmal prüfen lassen.
+const oesterreich = site.sprache === 'de-AT';
+---
+
+<Seite title="Impressum" noindex>
+	<div class="prose eng">
+		<h1>Impressum</h1>
+		<p>{oesterreich ? 'Informationen und Offenlegung gemäß § 5 ECG und § 25 MedienG' : 'Angaben gemäß § 5 DDG'}</p>
+
+		<h2>{oesterreich ? 'Medieninhaber und Herausgeber' : 'Anbieter'}</h2>
+		<p>
+			{betreiber.name}<br />
+			{betreiber.anschrift.map((zeile) => <>{zeile}<br /></>)}
+		</p>
+
+		<h2>Kontakt</h2>
+		<p>
+			E-Mail: {betreiber.email.includes('@') ? <a href={`mailto:${betreiber.email}`}>{betreiber.email}</a> : betreiber.email}
+			{betreiber.telefon && <><br />Telefon: {betreiber.telefon}</>}
+		</p>
+
+		{
+			betreiber.unternehmensgegenstand && (
+				<>
+					<h2>Unternehmensgegenstand</h2>
+					<p>{betreiber.unternehmensgegenstand}</p>
+				</>
+			)
+		}
+
+		{
+			betreiber.zusatzangaben.length > 0 && (
+				<>
+					<h2>Weitere Angaben</h2>
+					<ul>{betreiber.zusatzangaben.map((z) => <li>{z}</li>)}</ul>
+				</>
+			)
+		}
+
+		{
+			oesterreich ? (
+				<>
+					<h2>Grundlegende Richtung</h2>
+					<p>{angabe(betreiber.blattlinie)}</p>
+				</>
+			) : (
+				<>
+					<h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+					<p>
+						{betreiber.name}, {betreiber.anschrift.join(', ')}
+					</p>
+				</>
+			)
+		}
+
+		<h2>Affiliate-Links</h2>
+		<p>
+			Diese Website enthält Affiliate-Links. Details auf der Seite <a href="/transparenz/">Transparenz</a>.
+		</p>
+	</div>
+</Seite>

@@ -1,0 +1,19 @@
+# Abhängigkeiten
+node_modules/
+
+# Build-Ausgaben und generierte Typen
+dist/
+.astro/
+.vercel/
+
+# Logs
+npm-debug.log*
+
+# Umgebungsvariablen und Geheimnisse
+.env
+.env.*
+
+# Systemdateien
+.DS_Store
+.idea/
+packages/affiliate/test/.e2e-blog/
