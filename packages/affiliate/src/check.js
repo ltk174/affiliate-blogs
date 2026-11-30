@@ -480,9 +480,11 @@ function pruefeTitelbild(a, k) {
 		k.warnung(`heroAlt hat ${heroAlt.length} Zeichen (empfohlen höchstens ${MAX_ALT}).`, 1);
 	}
 
-	// Bilder im Text: lokal und mit Alt-Text (z. B. Vergleichsgrafiken aus Canva)
+	// Bilder im Text: lokal und mit Alt-Text (Vergleichsgrafik, Schaubild oder Steckbrief aus Canva)
+	let grafiken = 0;
 	visit(a.baum, 'image', (bild) => {
 		const z = bild.position?.start.line;
+		if (bild.url !== heroImage) grafiken++;
 		if (/^(?:[a-z]+:)?\/\//i.test(bild.url)) {
 			k.fehler(`Externes Bild ${bild.url}: nur eigene Bilder unter ./${BILDER_ORDNER}/ (keine Amazon- oder Herstellerbilder).`, z);
 		} else if (!existsSync(path.join(artikelOrdner, bild.url))) {
@@ -490,6 +492,12 @@ function pruefeTitelbild(a, k) {
 		}
 		if (!bild.alt?.trim()) k.fehler(`Bild ${bild.url} ohne Alt-Text (![Beschreibung](…)).`, z);
 	});
+	if (!grafiken) {
+		k.fehler(
+			`Keine Grafik im Text: mindestens ein eigenes Bild außer dem Titelbild, z. B. ![Beschreibung](./${BILDER_ORDNER}/${a.id}-schaubild.jpg) ` +
+				'(Vergleichsgrafik bei Kaufberatung/Vergleich, Schaubild bei Ratgebern, Steckbrief bei Produktvorstellungen; Skill /titelbild).',
+		);
+	}
 }
 
 /**
