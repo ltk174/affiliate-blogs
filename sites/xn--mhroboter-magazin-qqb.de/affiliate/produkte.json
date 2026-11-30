@@ -1,1 +1,18 @@
-{}
+{
+  "segway-navimow-i205-awd": { "name": "Segway Navimow i205 AWD (mit Garage S)", "asin": "B0GDZ3W3PZ", "geprueft": "2026-11-30", "keywordId": "K-0001" },
+  "ecovacs-goat-o600-rtk": { "name": "Ecovacs GOAT O600 RTK", "asin": "B0G5WQ1N37", "geprueft": "2026-11-30", "keywordId": "K-0001" },
+  "worx-vision-cloud-wr304e": { "name": "Worx Vision Cloud WR304E", "asin": "B0FVG277K8", "geprueft": "2026-11-30", "keywordId": "K-0001" },
+  "mammotion-yuka-mini-2-500": { "name": "Mammotion Yuka mini 2 500", "asin": "B0GCCLW2PL", "geprueft": "2026-11-30", "keywordId": "K-0001" },
+  "eufy-c15-garage": { "name": "Anker eufy C15 Set mit Garage", "asin": "B0GNF21ZM2", "geprueft": "2026-11-30", "keywordId": "K-0001" },
+  "dreame-a2-1200": { "name": "Dreame A2 1200", "asin": "B0GH7HVQV4", "geprueft": "2026-11-30", "keywordId": "K-0001" },
+  "mova-lidax-ultra-1200": { "name": "MOVA LiDAX Ultra 1200", "asin": "B0GD23KKHC", "geprueft": "2026-11-30", "keywordId": "K-0001" },
+  "husqvarna-aspire-r6v": { "name": "Husqvarna Automower Aspire R6V", "asin": "B0GMGZT5Q4", "geprueft": "2026-11-30", "keywordId": "K-0001" },
+  "worx-landroid-vision-wr206e": { "name": "Worx Landroid Vision WR206E.1", "asin": "B0CTTWN7QG", "geprueft": "2026-11-30", "keywordId": "K-0002" },
+  "mammotion-luba-mini-2-awd-1000": { "name": "Mammotion Luba mini 2 AWD 1000", "asin": "B0GJ5T8DRC", "geprueft": "2026-11-30", "keywordId": "K-0002" },
+  "gardena-sileno-city-600": { "name": "Gardena smart SILENO City 600 Set", "asin": "B09J97PQFK", "geprueft": "2026-11-30", "keywordId": "K-0002" },
+  "bosch-indego-s-plus-500": { "name": "Bosch Indego S+ 500", "asin": "B08VJJKFBX", "geprueft": "2026-11-30", "keywordId": "K-0002" },
+  "gardebruk-garage-klappbar": { "name": "GARDEBRUK Mährobotergarage klappbar", "asin": "B0B1QLPD85", "geprueft": "2026-11-30", "keywordId": "K-0008" },
+  "juskys-garage-satteldach": { "name": "Juskys Mähroboter-Garage Satteldach", "asin": "B0847KQRL7", "geprueft": "2026-11-30", "keywordId": "K-0008" },
+  "vounot-garage-pultdach": { "name": "VOUNOT Mähroboter-Garage Pultdach", "asin": "B0H1LV7LKG", "geprueft": "2026-11-30", "keywordId": "K-0008" },
+  "dobar-garage-holz": { "name": "dobar Mähroboter-Garage Holz", "asin": "B086Q989F2", "geprueft": "2026-11-30", "keywordId": "K-0008" }
+}
