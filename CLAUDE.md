@@ -121,8 +121,19 @@ Regeln aus dem Sheet und dem Leitfaden:
   - nie handgeschriebene amazon.de- oder amzn.to-Links
 - Mindestens 2 interne Links auf passende Artikel desselben Blogs, Format `/blog/<slug>/`.
   Ratgeber verlinken auf die passende Kaufberatung und umgekehrt.
-- Praxis-Notiz: Beginnt in der Spalte „Notiz“ ein Absatz mit „Praxis:“, ist das eigene Erfahrung des Nutzers.
-  Wörtlich als Zitat-Kasten (`>`) mit Einleitung „Aus der Praxis:“ einbauen; nichts dazuerfinden.
+- **Praxis-Notiz** (eigene Erfahrung, je Artikel eine; Leitfaden Abschnitt 13):
+  - Quelle: In der Spalte „Notiz“ (Tab Keywords) ein Absatz, der mit „Praxis:“ beginnt. Nur dieser Text ist eigene Erfahrung.
+  - Einbauen wörtlich (ohne das Wort „Praxis:“) nach der Empfehlung bzw. dort, wo sie inhaltlich passt:
+
+    ```markdown
+    > **Aus der Praxis:** Wir haben den Kocher drei Sommer lang am Campingplatz benutzt …
+    ```
+
+    Daraus wird automatisch ein gekennzeichneter Kasten.
+  - Nichts dazuerfinden, nicht umformulieren außer Tippfehlern. Nie eine Praxis-Notiz ohne Vorlage im Content-Plan schreiben.
+  - Fehlt sie, den Artikel trotzdem schreiben. Im Bericht und in der „Notiz“ vermerken: „Praxis-Notiz fehlt“.
+    Liefert der Nutzer sie nach, beim nächsten Lauf (`/naechste-artikel` oder `/artikel-aktualisieren`) einbauen.
+  - Nur innerhalb dieses Kastens sind Ich- oder Wir-Erfahrungen erlaubt; das Prüfskript nimmt ihn vom Test-Wortfilter aus.
 - Frontmatter:
 
   ```yaml
@@ -167,6 +178,7 @@ Fehler (Abbruch, Exit-Code 1):
   - Keine Platzhalter (TODO, Lorem, ERGÄNZEN).
   - Mindestens 1.000 Wörter.
 - **FAQ:** Abschnitt „Häufige Fragen“ mit 3–5 Fragen (`###`, mit „?“), jede mit Antwort.
+- **Praxis-Notiz:** höchstens eine je Artikel, nicht leer.
 - **Frontmatter und Links**
   - Frontmatter vollständig, `description` höchstens 155 Zeichen, Slug eindeutig.
   - Mindestens 2 interne Links (nur Warnung, solange der Blog weniger als 3 Artikel hat), keine toten internen Links.
@@ -177,6 +189,7 @@ Fehler (Abbruch, Exit-Code 1):
   - Amazon-Links mit richtigem Tag und `rel="sponsored nofollow"`
   - Amazon-Pflichtsatz auf jeder Seite
   - HinweisBox in jedem Affiliate-Artikel
+  - Praxis-Notiz als Kasten gekennzeichnet
   - Strukturierte Daten in jedem Artikel: gültiges JSON-LD mit BlogPosting, BreadcrumbList und FAQPage
     (gleiche Anzahl Fragen wie im Text)
 
@@ -184,6 +197,7 @@ Warnungen (kein Abbruch):
 
 - Impressum-Angaben fehlen.
 - ERGÄNZEN in `STIL.md` oder `src/inhalte/`.
+- Praxis-Notiz fehlt.
 - Farbkontrast unter 4,5:1.
 - Entwürfe.
 

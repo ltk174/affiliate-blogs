@@ -18,6 +18,9 @@ nie im Build. Neue Blogs bekommen ihn nicht mit.
 Die Einleitung beantwortet die Suchfrage in drei Sätzen. Danach folgt früh die Empfehlung, zum Beispiel
 [Beispielprodukt](produkt:beispiel-produkt). Das Sternchen und der Werbehinweis oben kommen automatisch.
 
+> **Aus der Praxis:** Zwei, drei Sätze eigener Erfahrung, wörtlich aus der Spalte „Notiz“ im Content-Plan
+> (Absatz mit „Praxis:“). Daraus wird automatisch dieser gekennzeichnete Kasten.
+
 ## Worauf es bei der Auswahl ankommt
 
 ### Kriterium eins

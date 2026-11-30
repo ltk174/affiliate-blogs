@@ -145,6 +145,27 @@ th {
 	background: var(--farbe-flaeche);
 }
 
+/* Praxis-Notiz: eigene Erfahrung des Betreibers, gekennzeichneter Kasten (Remark-Plugin remarkPraxisNotiz). */
+.praxis-notiz {
+	margin: 1.75rem 0;
+	padding: 0.9rem 1rem 0.9rem 1.1rem;
+	border: 1px solid color-mix(in srgb, var(--farbe-primaer) 35%, transparent);
+	border-left: 6px solid var(--farbe-primaer);
+	border-radius: 6px;
+	background: var(--farbe-flaeche);
+}
+.praxis-notiz > p:first-child > strong:first-child {
+	display: block;
+	margin-bottom: 0.25rem;
+	color: var(--farbe-primaer);
+	font-size: 0.85rem;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+.praxis-notiz > :last-child {
+	margin-bottom: 0;
+}
+
 /* Affiliate-Links: Sternchen hängt das Remark-Plugin an den Linktext. */
 a[data-affiliate] {
 	font-weight: 600;

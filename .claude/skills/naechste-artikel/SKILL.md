@@ -25,6 +25,9 @@ veröffentlichen, nur vorbereiten. Sagt der Nutzer "veröffentliche", ohne --rev
    e. Artikel schreiben nach CLAUDE.md und STIL.md, Datei
       sites/<domain>/src/content/blog/<slug>.md. Slug aus dem Haupt-Keyword
       (Kleinbuchstaben, Bindestriche, Umlaute ausgeschrieben).
+      Praxis-Notiz: Absatz mit "Praxis:" aus der Spalte Notiz wörtlich als
+      "> **Aus der Praxis:** …" einbauen (Regeln in CLAUDE.md). Fehlt er: Artikel
+      trotzdem schreiben, in der Notiz "Praxis-Notiz fehlt" ergänzen.
       FAQ-Abschnitt "## Häufige Fragen" mit 3-5 "###"-Fragen (aus den Sistrix-Fragen
       in der Notiz) immer einbauen; daraus entstehen die strukturierten Daten.
       Mindestens 2 interne Links auf bestehende Artikel; passende ältere Artikel
@@ -37,4 +40,8 @@ veröffentlichen, nur vorbereiten. Sagt der Nutzer "veröffentliche", ohne --rev
    Status "Review", PR-Link in Spalte PR / Vorschau (bei Vercel-Vorschau deren Link).
 6. Nach dem Merge je Artikel eintragen: Status "Veröffentlicht", Slug,
    URL (https://<domain>/blog/<slug>/), Veröffentlicht am = heute, PR-Link.
-7. Bericht als Tabelle: Titel, Blog, Wortzahl, URL, offene Punkte.
+7. Bericht als Tabelle: Titel, Blog, Wortzahl, URL, Praxis-Notiz (ja/fehlt),
+   offene Punkte. Fehlende Praxis-Notizen am Ende gesammelt nennen.
+8. Bei jedem Lauf zusätzlich: veröffentlichte Artikel ohne Praxis-Kasten, für
+   die inzwischen ein "Praxis:"-Absatz in der Notiz steht, nachrüsten
+   (updatedDate = heute) und "Praxis-Notiz fehlt" aus der Notiz entfernen.

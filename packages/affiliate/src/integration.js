@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { isUnifiedProcessor, unified } from '@astrojs/markdown-remark';
 import { findeBetreiberDatei, ladeProdukte, ladeSiteConfig } from './config.js';
 import remarkFaq from './faq.js';
+import remarkPraxisNotiz from './praxis.js';
 import remarkProduktLinks from './remark-produkt-links.js';
 
 /** Deutsche Anführungszeichen für SmartyPants: „doppelt“ und ‚einfach‘. */
@@ -51,7 +52,7 @@ export default function affiliate() {
 
 				// FAQ zuerst auslesen (strukturierte Daten), dann produkt:-Links umschreiben.
 				/** @type {any[]} */
-				const plugins = [remarkFaq, [remarkProduktLinks, { produkte, tag: site.amazonTag }]];
+				const plugins = [remarkFaq, remarkPraxisNotiz, [remarkProduktLinks, { produkte, tag: site.amazonTag }]];
 				const vorhanden = config.markdown.processor;
 				if (isUnifiedProcessor(vorhanden)) {
 					vorhanden.options.remarkPlugins.push(...plugins);

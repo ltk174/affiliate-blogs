@@ -187,6 +187,27 @@ describe('pruefeBlog', () => {
 		assert.match(meldungen(pruefeBlog(blog(dateien))), /Nur \d+ Wörter \(mindestens 1000\)/);
 	});
 
+	test('Praxis-Notiz: eigene Erfahrung erlaubt, Fehlen nur Warnung', () => {
+		const mit = pruefeBlog(
+			blog(dreiArtikel({ text: `${LINKS_AB}\n\n> **Aus der Praxis:** Wir haben den Kocher drei Sommer lang benutzt und selbst getestet.` })),
+		);
+		assert.equal(mit.fehler.length, 0, meldungen(mit));
+		assert.ok(!mit.warnungen.some((w) => w.datei.endsWith('haupt.md') && /Praxis-Notiz fehlt/.test(w.meldung)));
+		const ohne = pruefeBlog(blog(dreiArtikel({})));
+		assert.equal(ohne.fehler.length, 0, meldungen(ohne));
+		assert.ok(ohne.warnungen.some((w) => /Praxis-Notiz fehlt/.test(w.meldung)));
+	});
+
+	test('Praxis-Notiz: Test-Wortfilter gilt außerhalb des Kastens weiter, Preise auch im Kasten', () => {
+		erwarteFehler({ text: `${LINKS_AB}\n\n> Wir haben den Kocher getestet.` }, /täuscht einen eigenen Test vor/);
+		erwarteFehler({ text: `${LINKS_AB}\n\n> **Aus der Praxis:** Gekauft für 49,99 €.` }, /Preisangabe/);
+	});
+
+	test('Praxis-Notiz: leer oder doppelt', () => {
+		erwarteFehler({ text: `${LINKS_AB}\n\n> **Aus der Praxis:**` }, /Praxis-Notiz ist leer/);
+		erwarteFehler({ text: `${LINKS_AB}\n\n> **Aus der Praxis:** Eins.\n\nText.\n\n> **Aus der Praxis:** Zwei.` }, /2 Praxis-Notizen/);
+	});
+
 	test('FAQ-Abschnitt fehlt', () => {
 		const ergebnis = pruefeBlog(blog({ 'erster.md': artikel({ faq: '' }) }));
 		assert.match(meldungen(ergebnis), /FAQ-Abschnitt fehlt/);

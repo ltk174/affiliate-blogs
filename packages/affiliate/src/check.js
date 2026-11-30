@@ -25,6 +25,7 @@ import {
 	pruefeSiteConfig,
 } from './config.js';
 import { FAQ_MAX, FAQ_MIN, findeFaq } from './faq.js';
+import { istPraxisNotiz, praxisText } from './praxis.js';
 import { PRODUKT_PRAEFIX } from './remark-produkt-links.js';
 
 export const ARTIKEL_ORDNER = path.join('src', 'content', 'blog');
@@ -370,19 +371,29 @@ function pruefeArtikel(a, k) {
 
 	// Textprüfungen: Preise, vorgetäuschte Tests (je Block, damit **19,99** € erkannt wird)
 	/** @type {{ text: string, zeile?: number }[]} */
+	// Praxis-Notizen sind echte Erfahrung des Betreibers: dort ist „wir haben … benutzt“ erlaubt.
+	/** @type {{ text: string, zeile?: number, praxis?: boolean }[]} */
 	const bloecke = [
 		{ text: String(daten.title ?? ''), zeile: 1 },
 		{ text: String(daten.description ?? ''), zeile: 1 },
 	];
+	/** @type {import('mdast').Blockquote[]} */
+	const praxisNotizen = [];
 	visit(baum, (knoten) => {
+		if (istPraxisNotiz(knoten)) {
+			praxisNotizen.push(knoten);
+			bloecke.push({ text: toString(knoten), zeile: zeile(knoten), praxis: true });
+			return 'skip';
+		}
 		if (knoten.type === 'paragraph' || knoten.type === 'heading' || knoten.type === 'tableCell') {
 			bloecke.push({ text: toString(knoten), zeile: zeile(knoten) });
 			return 'skip';
 		}
 	});
-	for (const { text, zeile: z } of bloecke) {
+	for (const { text, zeile: z, praxis } of bloecke) {
 		const preis = text.match(PREIS_MUSTER);
 		if (preis) k.fehler(`Preisangabe „${preis[0].trim()}“ (keine Preise im Text, sie veralten).`, z);
+		if (praxis) continue;
 		for (const muster of TEST_MUSTER) {
 			const treffer = text.match(muster);
 			if (treffer) {
@@ -397,6 +408,15 @@ function pruefeArtikel(a, k) {
 		const treffer = text.match(PLATZHALTER_MUSTER);
 		if (treffer) k.fehler(`Platzhalter „${treffer[0]}“ im Text.`, i + 1);
 	});
+
+	// Praxis-Notiz (eigene Erfahrung aus dem Content-Plan)
+	if (!praxisNotizen.length) {
+		k.warnung('Praxis-Notiz fehlt („> **Aus der Praxis:** …“ aus der Spalte „Notiz“, Absatz mit „Praxis:“). Nachtragen, sobald vorhanden.');
+	}
+	if (praxisNotizen.length > 1) k.fehler(`${praxisNotizen.length} Praxis-Notizen (höchstens eine je Artikel).`, zeile(praxisNotizen[1]));
+	for (const notiz of praxisNotizen) {
+		if (!praxisText(notiz)) k.fehler('Praxis-Notiz ist leer.', zeile(notiz));
+	}
 
 	// FAQ-Abschnitt (Grundlage für das FAQ-Markup)
 	const faq = findeFaq(baum);
@@ -543,6 +563,9 @@ function pruefeDist(blogVerzeichnis, site, veroeffentlicht, fehler, warnung) {
 			continue;
 		}
 		const html = readFileSync(seite, 'utf8');
+		if (a.baum.children.some(istPraxisNotiz) && !html.includes('data-praxis-notiz')) {
+			fehler(datei, 'Praxis-Notiz ist im gebauten Artikel nicht als Kasten gekennzeichnet.');
+		}
 		if (a.daten.affiliate === true && !html.includes('data-affiliate-hinweis')) {
 			fehler(datei, 'Werbehinweis (HinweisBox) fehlt im gebauten Artikel.');
 		}

@@ -32,6 +32,8 @@ mergen, Status "Review" wie bei naechste-artikel).
    e. Überarbeiten nach CLAUDE.md: fehlende Unterthemen und Nutzerfragen
       ergänzen, Einleitung schärfen, interne Links auf neuere Artikel ergänzen.
       FAQ-Abschnitt prüfen (3-5 Fragen, aktuelle Sistrix-Fragen ergänzen).
+      Praxis-Notiz: steht in der Notiz ein "Praxis:"-Absatz, der im Artikel
+      fehlt oder sich geändert hat, wörtlich als Kasten einbauen (CLAUDE.md).
       Slug und URL nie ändern. updatedDate = heute.
    f. npm run check -w sites/<domain> und npm run build -w sites/<domain>;
       Fehler beheben, max. 3 Versuche, sonst Notiz mit Grund und Artikel auslassen.

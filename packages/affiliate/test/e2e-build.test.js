@@ -67,7 +67,10 @@ before(async () => {
 	const ordner = path.join(blog, 'src', 'content', 'blog');
 	writeFileSync(
 		path.join(ordner, 'kocher.md'),
-		artikel('Kocher', { affiliate: true, text: 'Empfehlung: [Gaskocher](produkt:gaskocher). Siehe [Kartusche](/blog/kartusche/) und [Topf](/blog/topf/).' }),
+		artikel('Kocher', {
+			affiliate: true,
+			text: 'Empfehlung: [Gaskocher](produkt:gaskocher). Siehe [Kartusche](/blog/kartusche/) und [Topf](/blog/topf/).\n\n> **Aus der Praxis:** Wir haben den Kocher drei Sommer lang benutzt.',
+		}),
 	);
 	writeFileSync(
 		path.join(ordner, 'kartusche.mdx'),
@@ -126,6 +129,14 @@ test('Strukturierte Daten: BlogPosting, BreadcrumbList und FAQPage in Markdown u
 		assert.equal(faq.mainEntity[0].acceptedAnswer.text, 'Laut Hersteller reichen zwei Flammen für vier Personen.');
 	}
 	assert.match(lies('index.html'), /"@type":"WebSite"/);
+});
+
+test('Praxis-Notiz als gekennzeichneter Kasten', () => {
+	assert.match(
+		lies('blog/kocher/index.html'),
+		/<aside class="praxis-notiz" data-praxis-notiz="" aria-label="Aus der Praxis">\s*<p><strong>Aus der Praxis:<\/strong> Wir haben den Kocher drei Sommer lang benutzt\.<\/p>\s*<\/aside>/,
+	);
+	assert.doesNotMatch(lies('blog/topf/index.html'), /data-praxis-notiz/);
 });
 
 test('Artikel ohne Affiliate-Links hat keinen Werbehinweis', () => {
