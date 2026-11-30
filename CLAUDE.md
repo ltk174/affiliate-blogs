@@ -7,7 +7,8 @@ einmal in `packages/affiliate/`. Grundlage: „Leitfaden v2: Affiliate-Blogs mit
 ```
 CLAUDE.md                         diese Regeln
 betreiber.json                    Betreiberangaben für Impressum/Datenschutz aller Blogs (zentral)
-.claude/skills/                   /keywords, /naechste-artikel, /freigeben, /artikel-aktualisieren, /titelbild
+.claude/skills/                   /keywords, /naechste-artikel, /freigeben, /artikel-aktualisieren, /titelbild,
+                                  /produkte-pruefen
 packages/affiliate/               Remark-Plugin produkt:-Links, HinweisBox, Prüfskript (affiliate-check)
 sites/vorlage/                    Ausgangspunkt für neue Blogs (nicht veröffentlichen)
 sites/<domain>/
@@ -255,6 +256,12 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
   - Die FAQ liest das Remark-Plugin `remarkFaq` aus dem Abschnitt „Häufige Fragen“ (`remarkPluginFrontmatter.faq`).
   - Google zeigt FAQ-Rich-Results seit 2023 nur noch für Behörden- und Gesundheitsseiten; das Markup bleibt trotzdem für
     andere Suchmaschinen und KI-Antworten nützlich.
+- **Amazon Creators API** (Skill `/produkte-pruefen`): Die Umgebung „Default“ hat eine Proxy-Verbindung für
+  `creatorsapi.amazon`, die das OAuth-Token selbst holt (EU v3.2, Scope `creatorsapi::default`). Aufruf ohne
+  Zugangsdaten: `POST https://creatorsapi.amazon/catalog/v1/getItems` mit `x-marketplace: www.amazon.de`,
+  `marketplace`, `partnerTag` (Tracking-ID des Blogs), `itemIdType: ASIN`. Ergebnis nur für die Spalten API-Check,
+  Titel laut Amazon, API-Check am; Preise, Bewertungen und Bilder aus der API nie verwenden.
+  Greift die Verbindung nicht (502 „injection failed“), API-Check „API nicht verfügbar“ und den Nutzer informieren.
 - **Canva:** Connector im Konto verbunden. Exporte lädt Claude per `curl` von der Download-URL herunter (in der
   Cloud-Umgebung erreichbar). Für geplante Aufgaben den Canva-Connector in der Aufgabe aktiviert lassen.
 - **Entwürfe:** `draft: true` erscheinen nur in `npm run dev`; das Prüfskript überspringt sie.

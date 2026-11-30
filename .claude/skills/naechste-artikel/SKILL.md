@@ -20,7 +20,10 @@ veröffentlichen, nur vorbereiten. Sagt der Nutzer "veröffentliche", ohne --rev
       abgleichen, bei Abweichung diesen Artikel stoppen.
    b. Duplikat-Check gegen die vorhandenen Artikel des Blogs.
    c. Recherche: WebSearch/WebFetch, mind. 5 verlässliche Quellen.
-   d. Geprüfte Produkte (Geprüft = ja) in affiliate/produkte.json übernehmen
+   d. Freigegebene Produkte vorher mit .claude/skills/produkte-pruefen/SKILL.md
+      erneut prüfen; "nicht lieferbar"/"nicht gefunden" nicht verlinken und im
+      Bericht nennen (fallen dadurch weniger als 3 übrig: Status "Wartet auf ASINs").
+      Geprüfte Produkte (Geprüft = ja) in affiliate/produkte.json übernehmen
       (Schlüssel, Name, ASIN, geprüft-Datum; Regeln in CLAUDE.md).
    e. Artikel schreiben nach CLAUDE.md und STIL.md, Datei
       sites/<domain>/src/content/blog/<slug>.md. Slug aus dem Haupt-Keyword

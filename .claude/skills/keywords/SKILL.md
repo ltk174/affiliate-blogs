@@ -35,5 +35,7 @@ Argumente: $ARGUMENTS (Blog-ID; Anzahl, Standard 20; optionale Seed-Themen).
    ASIN nur eintragen, wenn sie in einer gefundenen Quelle als amazon.de/dp/-Link
    steht; sonst leer lassen und den Suchbegriff in die Notiz. Geprüft bleibt leer.
    Spalte E (Amazon-Link) nicht beschreiben: A:D und F:M getrennt schreiben.
+   Danach alle neuen ASINs mit .claude/skills/produkte-pruefen/SKILL.md prüfen
+   (API-Check, Titel laut Amazon, API-Check am).
 9. Bericht in max. 8 Zeilen: Anzahl neu, Top 5 nach Score, verworfene
    Kandidaten mit Grund, Anzahl Produkte zur Prüfung.
