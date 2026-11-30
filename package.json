@@ -13,6 +13,7 @@
     "test": "npm test -w @blogs/affiliate",
     "check": "npm run check --workspaces --if-present",
     "build": "npm run build --workspaces --if-present",
-    "neuer-blog": "node scripts/neuer-blog.js"
+    "neuer-blog": "node scripts/neuer-blog.js",
+    "farben-pruefen": "node scripts/farben-pruefen.js"
   }
 }
