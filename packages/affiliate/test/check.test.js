@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { after, describe, test } from 'node:test';
 import { pruefeBlog } from '../src/check.js';
-import { artikelSchema } from '../src/schema.js';
+import { artikelSchema, profilSchema } from '../src/schema.js';
 import { pngBild } from './hilfen.js';
 import { AMAZON_PFLICHTSATZ, amazonLink, kontrast, mitBetreiber, pruefeProdukte, pruefeSiteConfig, slugify } from '../src/config.js';
 
@@ -32,6 +32,7 @@ const SITE = {
 		blattlinie: 'Ratgeber rund ums Camping.',
 	},
 	hosting: { anbieter: 'Vercel Inc.', sitz: 'USA' },
+	autor: { name: 'Erika Beispiel', foto: 'autor.png', beschreibung: 'Campt seit 20 Jahren mit Familie.' },
 };
 
 const PRODUKTE = {
@@ -100,6 +101,7 @@ function blog(artikelDateien, { site = SITE, produkte = PRODUKTE, layout = '<Hin
 	schreibe('src/layouts/BlogPost.astro', layout);
 	schreibe('src/content/blog/bilder/titel.png', pngBild());
 	schreibe('src/content/blog/bilder/schaubild.png', pngBild(1200, 800));
+	schreibe('src/inhalte/autor.png', pngBild(400, 400));
 	for (const [name, inhalt] of Object.entries(artikelDateien)) schreibe(`src/content/blog/${name}`, inhalt);
 	return dir;
 }
@@ -303,6 +305,23 @@ describe('pruefeBlog', () => {
 		assert.equal(ergebnis.entwuerfe, 1);
 	});
 
+	test('Autor: Pflicht mit Artikeln, ohne Artikel nur Warnung', () => {
+		const { autor, ...ohneAutor } = SITE;
+		erwarteFehler({}, /Autor fehlt/, { site: ohneAutor });
+		const leer = pruefeBlog(blog({}, { site: ohneAutor }));
+		assert.equal(leer.fehler.length, 0, meldungen(leer));
+		assert.ok(leer.warnungen.some((w) => /Autor fehlt/.test(w.meldung)));
+	});
+
+	test('Autorenfoto fehlt oder ist zu klein', () => {
+		erwarteFehler({}, /Autorenfoto nicht gefunden/, { site: { ...SITE, autor: { ...SITE.autor, foto: 'gibts-nicht.jpg' } } });
+		const dir = blog(dreiArtikel({}));
+		writeFileSync(path.join(dir, 'src/inhalte/autor.png'), pngBild(100, 100));
+		const ergebnis = pruefeBlog(dir);
+		assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+		assert.ok(ergebnis.warnungen.some((w) => /Autorenfoto ist nur 100×100/.test(w.meldung)));
+	});
+
 	test('Pflichtseite fehlt', () => {
 		const dir = blog({});
 		rmSync(path.join(dir, 'src/pages/transparenz.astro'));
@@ -321,9 +340,9 @@ describe('pruefeBlog --dist', () => {
 		return dir;
 	}
 	const url = 'https://camping-test.at/blog/haupt/';
-	const schema = (faqAnzahl = 3) =>
+	const schema = (faqAnzahl = 3, site = SITE) =>
 		artikelSchema({
-			site: SITE,
+			site,
 			url,
 			titel: 'Campingkocher Test',
 			beschreibung: 'x',
@@ -336,7 +355,7 @@ describe('pruefeBlog --dist', () => {
 			faq: Array.from({ length: faqAnzahl }, (_, i) => ({ frage: `Frage ${i}?`, antwort: `Antwort ${i}` })),
 		});
 	const jsonLd = (daten) => `<script type="application/ld+json">${JSON.stringify(daten)}</script>`;
-	const gut = `<meta property="og:image" content="https://camping-test.at/_astro/titel.jpg">${jsonLd(schema())}<aside data-affiliate-hinweis></aside><a href="${amazonLink('B0ABCDEF12', 'campingtest-21')}" rel="sponsored nofollow noopener">Gaskocher*</a>`;
+	const gut = `<meta property="og:image" content="https://camping-test.at/_astro/titel.jpg">${jsonLd(schema())}<aside data-affiliate-hinweis></aside><aside data-autor></aside><a href="${amazonLink('B0ABCDEF12', 'campingtest-21')}" rel="sponsored nofollow noopener">Gaskocher*</a>`;
 
 	test('saubere Ausgabe', () => {
 		const ergebnis = pruefeBlog(distBlog({ 'blog/haupt/index.html': seite(gut), 'index.html': seite('') }), { dist: true });
@@ -358,6 +377,23 @@ describe('pruefeBlog --dist', () => {
 			pruefeBlog(distBlog({ 'blog/haupt/index.html': seite(`<script type="application/ld+json">{kaputt</script>${gut}`), 'index.html': seite('') }), { dist: true }),
 		);
 		assert.match(kaputt, /kein gültiges JSON/);
+	});
+
+	test('Autor: Person in den strukturierten Daten, Autorenkasten, Profilseite', () => {
+		const ohneKasten = meldungen(pruefeBlog(distBlog({ 'blog/haupt/index.html': seite(gut.replace('<aside data-autor></aside>', '')), 'index.html': seite('') }), { dist: true }));
+		assert.match(ohneKasten, /Autorenkasten fehlt/);
+
+		const { autor, ...ohneAutor } = SITE;
+		const orgAutor = gut.replace(JSON.stringify(schema()), JSON.stringify(schema(3, ohneAutor)));
+		assert.match(meldungen(pruefeBlog(distBlog({ 'blog/haupt/index.html': seite(orgAutor), 'index.html': seite('') }), { dist: true })), /author ist nicht die Person „Erika Beispiel“/);
+
+		const ohneProfil = meldungen(pruefeBlog(distBlog({ 'blog/haupt/index.html': seite(gut), 'index.html': seite(''), 'ueber-uns/index.html': seite('') }), { dist: true }));
+		assert.match(ohneProfil, /ProfilePage des Autors fehlt/);
+		const mitProfil = pruefeBlog(
+			distBlog({ 'blog/haupt/index.html': seite(gut), 'index.html': seite(''), 'ueber-uns/index.html': seite(jsonLd(profilSchema(SITE))) }),
+			{ dist: true },
+		);
+		assert.equal(mitProfil.fehler.length, 0, meldungen(mitProfil));
 	});
 
 	test('externe Skripte, Schriften und Bilder', () => {
@@ -407,6 +443,31 @@ describe('pruefeBlog --dist', () => {
 
 describe('config', () => {
 	test('gültige Konfiguration', () => assert.deepEqual(pruefeSiteConfig(SITE), []));
+	test('Autor: Name, Beschreibung und Foto-Dateiname', () => {
+		assert.match(pruefeSiteConfig({ ...SITE, autor: { name: 'X', foto: '../geheim/autor.jpg', beschreibung: 'Y' } }).join('\n'), /autor\.foto/);
+		assert.match(pruefeSiteConfig({ ...SITE, autor: { name: '', foto: 'autor.jpg', beschreibung: '' } }).join('\n'), /autor\.name[\s\S]*autor\.beschreibung/);
+		assert.deepEqual(pruefeSiteConfig({ ...SITE, autor: undefined }), []);
+	});
+	test('Schema: Autor als Person, ohne Autor die Organisation', () => {
+		const daten = { url: 'https://camping-test.at/blog/a/', titel: 'T', beschreibung: 'B', veroeffentlicht: new Date(), aktualisiert: new Date(), kategorie: 'K', kategorieUrl: 'https://camping-test.at/kategorie/k/', tags: [] };
+		const mit = artikelSchema({ ...daten, site: SITE, autorBild: 'https://camping-test.at/_astro/autor.jpg' })['@graph'];
+		const person = mit.find((k) => k['@type'] === 'Person');
+		assert.deepEqual(person, {
+			'@type': 'Person',
+			'@id': 'https://camping-test.at/ueber-uns/#autor',
+			name: 'Erika Beispiel',
+			description: 'Campt seit 20 Jahren mit Familie.',
+			url: 'https://camping-test.at/ueber-uns/',
+			image: 'https://camping-test.at/_astro/autor.jpg',
+		});
+		assert.deepEqual(mit.find((k) => k['@type'] === 'BlogPosting').author, { '@id': person['@id'] });
+		const { autor, ...ohneAutor } = SITE;
+		const ohne = artikelSchema({ ...daten, site: ohneAutor })['@graph'];
+		assert.equal(ohne.find((k) => k['@type'] === 'Person'), undefined);
+		assert.deepEqual(ohne.find((k) => k['@type'] === 'BlogPosting').author, { '@id': 'https://camping-test.at/#organisation' });
+		assert.equal(profilSchema(ohneAutor), undefined);
+		assert.equal(profilSchema(SITE)['@graph'].find((k) => k['@type'] === 'ProfilePage').mainEntity['@id'], person['@id']);
+	});
 	test('Sprache und Domain', () => {
 		const fehler = pruefeSiteConfig({ ...SITE, sprache: 'de-CH', domain: 'https://www.x.at' }).join('\n');
 		assert.match(fehler, /"sprache"/);

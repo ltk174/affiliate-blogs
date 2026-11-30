@@ -38,6 +38,16 @@ import path from 'node:path';
  */
 
 /**
+ * Autor des Blogs: die Person, die die Artikel fachlich verantwortet. Erscheint als Byline, als
+ * Autorenkasten unter jedem Artikel und auf der Über-uns-Seite, in den strukturierten Daten als Person.
+ * Wird beim Anlegen eines Blogs beim Nutzer erfragt (Name, Foto, Kurzbeschreibung).
+ * @typedef {object} Autor
+ * @property {string} name           wie er angezeigt werden soll
+ * @property {string} foto           Dateiname in src/inhalte/ (jpg, png oder webp), z. B. "autor.jpg"
+ * @property {string} beschreibung   2–4 Sätze: Bezug zum Thema, Erfahrung, Rolle beim Blog
+ */
+
+/**
  * @typedef {object} SiteConfig
  * @property {string} blogId        Blog-ID aus dem Content-Plan (Tab „Blogs“)
  * @property {string} name          Name des Blogs
@@ -50,6 +60,7 @@ import path from 'node:path';
  * @property {Betreiber} betreiber
  * @property {{ anbieter: string, sitz: string }} hosting
  * @property {{ ordnerId?: string, vorlageId?: string }} [canva]  Canva-Ordner und Titelbild-Vorlage des Blogs
+ * @property {Autor} [autor]        Pflicht, sobald der Blog Artikel hat (Prüfskript)
  */
 
 /**
@@ -68,6 +79,8 @@ export const TAG_MUSTER = /^[a-z0-9][a-z0-9-]*-21$/;
 export const SCHLUESSEL_MUSTER = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 export const FARBE_MUSTER = /^#[0-9a-fA-F]{6}$/;
 export const DATUM_MUSTER = /^\d{4}-\d{2}-\d{2}$/;
+/** Dateiname des Autorenfotos in src/inhalte/. */
+export const AUTOR_FOTO_MUSTER = /^[a-z0-9][a-z0-9._-]*\.(?:jpe?g|png|webp)$/i;
 export const FARB_FELDER = /** @type {const} */ (['primaer', 'akzent', 'hintergrund', 'text', 'flaeche']);
 
 /** Pflichtsatz aus den Amazon-Programmrichtlinien (Footer und Transparenz-Seite). */
@@ -128,6 +141,17 @@ export function pruefeSiteConfig(c) {
 		}
 		if (c.betreiber.zusatzangaben !== undefined && !Array.isArray(c.betreiber.zusatzangaben)) {
 			fehler.push('Feld "betreiber.zusatzangaben" muss eine Liste von Texten sein.');
+		}
+	}
+	if (c.autor !== undefined) {
+		if (!istObjekt(c.autor)) {
+			fehler.push('Feld "autor" muss ein Objekt { "name": …, "foto": …, "beschreibung": … } sein.');
+		} else {
+			if (!istText(c.autor.name)) fehler.push('Feld "autor.name" fehlt oder ist leer.');
+			if (!istText(c.autor.beschreibung)) fehler.push('Feld "autor.beschreibung" fehlt oder ist leer.');
+			if (typeof c.autor.foto !== 'string' || !AUTOR_FOTO_MUSTER.test(c.autor.foto)) {
+				fehler.push('Feld "autor.foto" muss ein Dateiname in src/inhalte/ sein (jpg, png oder webp), z. B. "autor.jpg".');
+			}
 		}
 	}
 	if (c.canva !== undefined && !istObjekt(c.canva)) {

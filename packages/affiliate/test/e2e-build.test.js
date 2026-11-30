@@ -63,12 +63,20 @@ before(async () => {
 	const config = JSON.parse(readFileSync(path.join(blog, 'site.config.json'), 'utf8'));
 	writeFileSync(
 		path.join(blog, 'site.config.json'),
-		JSON.stringify({ ...config, domain: 'e2e-test.at', sprache: 'de-AT', amazonTag: 'etest-21' }),
+		JSON.stringify({
+			...config,
+			domain: 'e2e-test.at',
+			sprache: 'de-AT',
+			amazonTag: 'etest-21',
+			autor: { name: 'Erika Beispiel', foto: 'autor.png', beschreibung: 'Campt seit 20 Jahren mit Familie.' },
+		}),
 	);
 	writeFileSync(
 		path.join(blog, 'affiliate', 'produkte.json'),
 		JSON.stringify({ gaskocher: { name: 'Gaskocher', asin: 'B0ABCDEF12', geprueft: '2026-11-20' } }),
 	);
+	// Querformat, damit sichtbar wird, dass das Foto quadratisch zugeschnitten wird.
+	writeFileSync(path.join(blog, 'src', 'inhalte', 'autor.png'), pngBild(600, 400, 30));
 	const ordner = path.join(blog, 'src', 'content', 'blog');
 	mkdirSync(path.join(ordner, 'bilder'), { recursive: true });
 	// Unterschiedliche Grautöne, sonst fasst Astro identische Bilder zu einer Datei zusammen.
@@ -128,7 +136,7 @@ test('Strukturierte Daten: BlogPosting, BreadcrumbList und FAQPage in Markdown u
 		const graph = JSON.parse(roh)['@graph'];
 		assert.deepEqual(
 			graph.map((k) => k['@type']),
-			['Organization', 'BlogPosting', 'BreadcrumbList', 'FAQPage'],
+			['Organization', 'Person', 'BlogPosting', 'BreadcrumbList', 'FAQPage'],
 			seite,
 		);
 		const faq = graph.find((k) => k['@type'] === 'FAQPage');
@@ -137,8 +145,28 @@ test('Strukturierte Daten: BlogPosting, BreadcrumbList und FAQPage in Markdown u
 		assert.equal(faq.mainEntity[0].acceptedAnswer.text, 'Laut Hersteller reichen zwei Flammen für vier Personen.');
 	}
 	assert.match(lies('index.html'), /"@type":"WebSite"/);
-	const artikel = JSON.parse(lies('blog/kocher/index.html').match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'][1];
+	const graph = JSON.parse(lies('blog/kocher/index.html').match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
+	const artikel = graph.find((k) => k['@type'] === 'BlogPosting');
 	assert.match(artikel.image, /^https:\/\/e2e-test\.at\/_astro\/kocher\..*\.png$/);
+	const person = graph.find((k) => k['@type'] === 'Person');
+	assert.equal(person.name, 'Erika Beispiel');
+	assert.match(person.image, /^https:\/\/e2e-test\.at\/_astro\/autor\./);
+	assert.deepEqual(artikel.author, { '@id': 'https://e2e-test.at/ueber-uns/#autor' });
+});
+
+test('Autor: Byline, Autorenkasten und Profilseite', () => {
+	const html = lies('blog/kocher/index.html');
+	assert.match(html, /Von <a href="\/ueber-uns\/#autor" rel="author"[^>]*>Erika Beispiel<\/a>/);
+	const kasten = html.match(/<aside[^>]*data-autor[^>]*>[\s\S]*?<\/aside>/)[0];
+	assert.match(kasten, /Campt seit 20 Jahren mit Familie\./);
+	const foto = kasten.match(/<img[^>]*>/)[0];
+	assert.match(foto, /alt="Porträtfoto von Erika Beispiel"/);
+	assert.match(foto, /src="\/_astro\/autor\./);
+	assert.match(foto, /width="160"/);
+	assert.match(foto, /height="160"/);
+	const ueberUns = lies('ueber-uns/index.html');
+	assert.match(ueberUns, /id="autor"/);
+	assert.match(ueberUns, /"@type":"ProfilePage"/);
 });
 
 test('Titelbild im Artikel, og:image und Vorschaubild in der Liste', () => {
