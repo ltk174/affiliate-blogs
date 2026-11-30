@@ -1,0 +1,13 @@
+---
+import { Content } from '../inhalte/ueber-uns.md';
+import Seite from '../layouts/Seite.astro';
+import { site } from '../site';
+---
+
+<!-- Text steht in src/inhalte/ueber-uns.md -->
+<Seite title="Über uns" description={`Wer hinter ${site.name} steht.`}>
+	<div class="prose eng">
+		<h1>Über uns</h1>
+		<Content />
+	</div>
+</Seite>
