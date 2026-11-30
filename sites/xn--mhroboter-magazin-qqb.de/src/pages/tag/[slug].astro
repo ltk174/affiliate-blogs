@@ -1,0 +1,21 @@
+---
+import ArtikelListe from '../../components/ArtikelListe.astro';
+import Seite from '../../layouts/Seite.astro';
+import { alleArtikel, type Gruppe, tags } from '../../lib/artikel';
+import { site } from '../../site';
+
+export async function getStaticPaths() {
+	return tags(await alleArtikel()).map((gruppe) => ({ params: { slug: gruppe.slug }, props: { gruppe } }));
+}
+
+const { gruppe } = Astro.props as { gruppe: Gruppe };
+---
+
+<!-- Tag-Seiten sind dünne Listen; noindex verhindert Konkurrenz zu Kategorie- und Artikelseiten. -->
+<Seite title={`#${gruppe.name}`} description={`Artikel zum Thema ${gruppe.name} auf ${site.name}.`} noindex>
+	<div class="weit">
+		<p class="vorzeile"><a href="/tag/">Tags</a></p>
+		<h1>#{gruppe.name}</h1>
+		<ArtikelListe artikel={gruppe.artikel} />
+	</div>
+</Seite>

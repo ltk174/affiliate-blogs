@@ -1,0 +1,20 @@
+---
+import ArtikelListe from '../../components/ArtikelListe.astro';
+import Seite from '../../layouts/Seite.astro';
+import { alleArtikel, type Gruppe, kategorien } from '../../lib/artikel';
+import { site } from '../../site';
+
+export async function getStaticPaths() {
+	return kategorien(await alleArtikel()).map((gruppe) => ({ params: { slug: gruppe.slug }, props: { gruppe } }));
+}
+
+const { gruppe } = Astro.props as { gruppe: Gruppe };
+---
+
+<Seite title={gruppe.name} description={`Alle Artikel in der Kategorie ${gruppe.name} auf ${site.name}.`}>
+	<div class="weit">
+		<p class="vorzeile"><a href="/kategorie/">Kategorien</a></p>
+		<h1>{gruppe.name}</h1>
+		<ArtikelListe artikel={gruppe.artikel} />
+	</div>
+</Seite>

@@ -1,0 +1,24 @@
+{
+  "blogId": "maehroboter",
+  "name": "Mähroboter-Magazin",
+  "domain": "xn--mhroboter-magazin-qqb.de",
+  "sprache": "de-DE",
+  "beschreibung": "Mähroboter-Magazin: unabhängige Kaufberatung, Vergleiche und Ratgeber zu Mährobotern – von der Auswahl über die Einrichtung bis zur Lösung typischer Probleme.",
+  "anrede": "du",
+  "amazonTag": "ltkholdings-21",
+  "farben": {
+    "primaer": "#2e6b34",
+    "akzent": "#c2621b",
+    "hintergrund": "#fbfbf7",
+    "text": "#1d2a1f",
+    "flaeche": "#ecf2e8"
+  },
+  "hosting": {
+    "anbieter": "Vercel Inc.",
+    "sitz": "USA"
+  },
+  "canva": {
+    "ordnerId": "FAHcZUKSHzQ",
+    "vorlageId": ""
+  }
+}

@@ -1,0 +1,25 @@
+---
+import Seite from '../../layouts/Seite.astro';
+import { alleArtikel, kategorien, kategorieUrl } from '../../lib/artikel';
+
+const gruppen = kategorien(await alleArtikel());
+---
+
+<Seite title="Kategorien">
+	<div class="weit">
+		<h1>Kategorien</h1>
+		{
+			gruppen.length ? (
+				<ul>
+					{gruppen.map((g) => (
+						<li>
+							<a href={kategorieUrl(g.name)}>{g.name}</a> ({g.artikel.length})
+						</li>
+					))}
+				</ul>
+			) : (
+				<p>Noch keine Kategorien.</p>
+			)
+		}
+	</div>
+</Seite>
