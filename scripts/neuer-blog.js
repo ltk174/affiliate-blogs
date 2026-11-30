@@ -93,7 +93,8 @@ for (const [x, y] of [
 }
 console.log(`Nächste Schritte:
   1. npm install                      (verlinkt den neuen Workspace)
-  2. sites/${domain}/STIL.md und src/inhalte/ueber-uns.md ausfüllen (ERGÄNZEN-Stellen)
+  2. sites/${domain}/STIL.md (inkl. Bildstil) und src/inhalte/ueber-uns.md ausfüllen (ERGÄNZEN-Stellen)
+     Canva-Vorlage für Titelbilder anlegen: Skill /titelbild --vorlage (trägt canva.vorlageId ein)
   3. Impressum: Angaben kommen aus betreiber.json (bei Bedarf einzelne Felder in site.config.json unter "betreiber" überschreiben)
   4. npm run build -w sites/${domain}
   5. Vercel: neues Projekt, Root Directory sites/${domain}; DNS, Search Console, PartnerNet (Leitfaden Abschnitt 3)`);

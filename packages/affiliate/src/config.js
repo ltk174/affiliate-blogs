@@ -49,6 +49,7 @@ import path from 'node:path';
  * @property {Farben} farben
  * @property {Betreiber} betreiber
  * @property {{ anbieter: string, sitz: string }} hosting
+ * @property {{ ordnerId?: string, vorlageId?: string }} [canva]  Canva-Ordner und Titelbild-Vorlage des Blogs
  */
 
 /**
@@ -128,6 +129,9 @@ export function pruefeSiteConfig(c) {
 		if (c.betreiber.zusatzangaben !== undefined && !Array.isArray(c.betreiber.zusatzangaben)) {
 			fehler.push('Feld "betreiber.zusatzangaben" muss eine Liste von Texten sein.');
 		}
+	}
+	if (c.canva !== undefined && !istObjekt(c.canva)) {
+		fehler.push('Feld "canva" muss ein Objekt { "ordnerId": …, "vorlageId": … } sein.');
 	}
 	if (!istObjekt(c.hosting) || !istText(c.hosting.anbieter)) {
 		fehler.push('Feld "hosting.anbieter" (für die Datenschutzerklärung) fehlt.');

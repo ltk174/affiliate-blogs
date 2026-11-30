@@ -2,11 +2,12 @@
 // und prüft die gebaute Seite. Fängt Brüche bei Astro-Updates (z. B. Markdown-Prozessor).
 
 import assert from 'node:assert/strict';
-import { cpSync, existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { after, before, test } from 'node:test';
 import { pruefeBlog } from '../src/check.js';
+import { pngBild } from './hilfen.js';
 
 const hier = path.dirname(fileURLToPath(import.meta.url));
 const vorlage = path.resolve(hier, '../../../sites/vorlage');
@@ -25,6 +26,8 @@ category: "Kochen"
 tags: ["Kocher"]
 affiliate: ${affiliate}
 keyword: "${titel.toLowerCase()}"
+heroImage: "./bilder/${titel.toLowerCase()}.png"
+heroAlt: "Testbild zum Thema ${titel}"
 ---
 
 Die kurze Antwort: Für Familien reicht ein "zweiflammiger" Kocher. ${text}
@@ -65,6 +68,9 @@ before(async () => {
 		JSON.stringify({ gaskocher: { name: 'Gaskocher', asin: 'B0ABCDEF12', geprueft: '2026-11-20' } }),
 	);
 	const ordner = path.join(blog, 'src', 'content', 'blog');
+	mkdirSync(path.join(ordner, 'bilder'), { recursive: true });
+	// Unterschiedliche Grautöne, sonst fasst Astro identische Bilder zu einer Datei zusammen.
+	['kocher', 'kartusche', 'topf'].forEach((name, i) => writeFileSync(path.join(ordner, 'bilder', `${name}.png`), pngBild(1200, 630, 60 + i * 60)));
 	writeFileSync(
 		path.join(ordner, 'kocher.md'),
 		artikel('Kocher', {
@@ -129,6 +135,19 @@ test('Strukturierte Daten: BlogPosting, BreadcrumbList und FAQPage in Markdown u
 		assert.equal(faq.mainEntity[0].acceptedAnswer.text, 'Laut Hersteller reichen zwei Flammen für vier Personen.');
 	}
 	assert.match(lies('index.html'), /"@type":"WebSite"/);
+	const artikel = JSON.parse(lies('blog/kocher/index.html').match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'][1];
+	assert.match(artikel.image, /^https:\/\/e2e-test\.at\/_astro\/kocher\..*\.png$/);
+});
+
+test('Titelbild im Artikel, og:image und Vorschaubild in der Liste', () => {
+	const html = lies('blog/kocher/index.html');
+	assert.match(html, /<img[^>]*alt="Testbild zum Thema Kocher"[^>]*class="titelbild"/);
+	const titelbild = html.match(/<img[^>]*class="titelbild"[^>]*>/)[0];
+	assert.match(titelbild, /width="1200"/);
+	assert.match(titelbild, /height="630"/);
+	assert.match(titelbild, /src="\/_astro\/kocher\./);
+	assert.match(html, /<meta property="og:image" content="https:\/\/e2e-test\.at\/_astro\/kocher\./);
+	assert.match(lies('index.html'), /<img[^>]*class="vorschau/);
 });
 
 test('Praxis-Notiz als gekennzeichneter Kasten', () => {

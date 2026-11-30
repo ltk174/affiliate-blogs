@@ -32,10 +32,14 @@ veröffentlichen, nur vorbereiten. Sagt der Nutzer "veröffentliche", ohne --rev
       in der Notiz) immer einbauen; daraus entstehen die strukturierten Daten.
       Mindestens 2 interne Links auf bestehende Artikel; passende ältere Artikel
       bei Bedarf um einen Link auf den neuen ergänzen (updatedDate nicht ändern).
-   f. npm run check -w sites/<domain> und npm run build -w sites/<domain>;
+   f. Titelbild nach .claude/skills/titelbild/SKILL.md (Teil B) erstellen und
+      einbinden; bei Kaufberatung/Vergleich zusätzlich die Vergleichsgrafik
+      (Teil C). Fehlt die Canva-Vorlage des Blogs, zuerst Teil A.
+   g. npm run check -w sites/<domain> und npm run build -w sites/<domain>;
       Fehler beheben, max. 3 Versuche, sonst Status "Fehler" mit Grund.
-4. Alle Artikel auf einem Branch committen, Pull Request erstellen. Im PR je
-   Artikel eine FAKTENCHECK-LISTE (Behauptung + Quelle-Link).
+4. Alle Artikel samt Bildern auf einem Branch committen, Pull Request erstellen.
+   Im PR je Artikel eine FAKTENCHECK-LISTE (Behauptung + Quelle-Link) und den
+   Canva-Link des Titelbilds.
 5. Ohne --review: Pull Request mergen (squash). Mit --review: nicht mergen,
    Status "Review", PR-Link in Spalte PR / Vorschau (bei Vercel-Vorschau deren Link).
 6. Nach dem Merge je Artikel eintragen: Status "Veröffentlicht", Slug,

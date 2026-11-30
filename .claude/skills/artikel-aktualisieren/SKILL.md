@@ -34,6 +34,8 @@ mergen, Status "Review" wie bei naechste-artikel).
       FAQ-Abschnitt prüfen (3-5 Fragen, aktuelle Sistrix-Fragen ergänzen).
       Praxis-Notiz: steht in der Notiz ein "Praxis:"-Absatz, der im Artikel
       fehlt oder sich geändert hat, wörtlich als Kasten einbauen (CLAUDE.md).
+      Hat der Artikel noch kein Titelbild oder passt es nicht mehr zum Inhalt:
+      neues Titelbild nach .claude/skills/titelbild/SKILL.md (Dateiname bleibt <slug>.jpg).
       Slug und URL nie ändern. updatedDate = heute.
    f. npm run check -w sites/<domain> und npm run build -w sites/<domain>;
       Fehler beheben, max. 3 Versuche, sonst Notiz mit Grund und Artikel auslassen.

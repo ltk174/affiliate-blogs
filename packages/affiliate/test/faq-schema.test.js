@@ -112,3 +112,22 @@ test('webseiteSchema und sicheres JSON-LD', () => {
 	assert.equal(webseiteSchema(SITE)['@graph'][1]['@type'], 'WebSite');
 	assert.equal(alsJsonLd({ t: '</script><b>' }), '{"t":"\\u003c/script>\\u003cb>"}');
 });
+
+test('bildGroesse: PNG, JPEG, WebP und Titelbild-Maße', async () => {
+	const { bildGroesse, pruefeTitelbildMasse } = await import('../src/bild.js');
+	const { pngBild } = await import('./hilfen.js');
+	assert.deepEqual(bildGroesse(pngBild(1200, 630)), { typ: 'png', breite: 1200, hoehe: 630 });
+	// Minimales JPEG: SOI, APP0 (Länge 16), SOF0 mit Höhe 630 und Breite 1200
+	const jpeg = Buffer.from([0xff, 0xd8, 0xff, 0xe0, 0x00, 0x10, ...Buffer.alloc(14), 0xff, 0xc0, 0x00, 0x11, 0x08, 0x02, 0x76, 0x04, 0xb0, 0x03]);
+	assert.deepEqual(bildGroesse(jpeg), { typ: 'jpeg', breite: 1200, hoehe: 630 });
+	const webp = Buffer.alloc(30);
+	webp.write('RIFF', 0, 'ascii');
+	webp.write('WEBP', 8, 'ascii');
+	webp.write('VP8X', 12, 'ascii');
+	webp.writeUIntLE(2399, 24, 3);
+	webp.writeUIntLE(1259, 27, 3);
+	assert.deepEqual(bildGroesse(webp), { typ: 'webp', breite: 2400, hoehe: 1260 });
+	assert.equal(bildGroesse(Buffer.from('kein bild')), undefined);
+	assert.deepEqual(pruefeTitelbildMasse({ breite: 2400, hoehe: 1260 }), []);
+	assert.equal(pruefeTitelbildMasse({ breite: 1200, hoehe: 900 }).length, 1);
+});

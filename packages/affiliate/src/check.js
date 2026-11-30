@@ -24,6 +24,7 @@ import {
 	pruefeProdukte,
 	pruefeSiteConfig,
 } from './config.js';
+import { BILD_ENDUNGEN, BILDER_ORDNER, MAX_ALT, bildGroesse, pruefeTitelbildMasse } from './bild.js';
 import { FAQ_MAX, FAQ_MIN, findeFaq } from './faq.js';
 import { istPraxisNotiz, praxisText } from './praxis.js';
 import { PRODUKT_PRAEFIX } from './remark-produkt-links.js';
@@ -101,6 +102,9 @@ export function pruefeBlog(blogVerzeichnis, optionen = {}) {
 		}
 	}
 	if (site) pruefeBetreiberUndFarben(site, warnung);
+	if (site && !(/** @type {any} */ (site).canva?.vorlageId)) {
+		warnung('site.config.json', 'canva.vorlageId fehlt: Titelbild-Vorlage in Canva anlegen (Skill /titelbild).');
+	}
 
 	// 2. affiliate/produkte.json ------------------------------------------------------
 	const produktDatei = path.join('affiliate', 'produkte.json');
@@ -173,6 +177,7 @@ export function pruefeBlog(blogVerzeichnis, optionen = {}) {
 
 	for (const a of veroeffentlicht) {
 		pruefeArtikel(a, {
+			blogVerzeichnis,
 			site,
 			produkte,
 			veroeffentlichteIds,
@@ -261,6 +266,7 @@ function leseArtikel(absolut, datei, relativ, fehler) {
  *   site: import('./config.js').SiteConfig | undefined,
  *   produkte: import('./config.js').Produkte,
  *   veroeffentlichteIds: Set<string>,
+ *   blogVerzeichnis: string,
  *   fehler: (meldung: string, zeile?: number) => void,
  *   warnung: (meldung: string, zeile?: number) => void,
  * }} k
@@ -269,6 +275,9 @@ function pruefeArtikel(a, k) {
 	const { daten, baum } = a;
 	/** @param {import('unist').Node} n */
 	const zeile = (n) => n.position?.start.line;
+
+	// Titelbild (Canva, 1200×630, lokal neben dem Artikel)
+	pruefeTitelbild(a, k);
 
 	// Frontmatter vollständig
 	for (const feld of PFLICHT_FRONTMATTER) {
@@ -444,6 +453,46 @@ function pruefeArtikel(a, k) {
 }
 
 /**
+ * Titelbild aus dem Frontmatter und Bilder im Text.
+ * @param {Artikel} a
+ * @param {{ blogVerzeichnis: string, fehler: (meldung: string, zeile?: number) => void, warnung: (meldung: string, zeile?: number) => void }} k
+ */
+function pruefeTitelbild(a, k) {
+	const { heroImage, heroAlt } = a.daten;
+	const artikelOrdner = path.dirname(path.join(k.blogVerzeichnis, a.datei));
+	if (!heroImage) {
+		k.fehler(`Titelbild fehlt: heroImage: './${BILDER_ORDNER}/${a.id}.jpg' (Canva, Skill /titelbild) und heroAlt setzen.`, 1);
+	} else if (typeof heroImage !== 'string' || !heroImage.startsWith(`./${BILDER_ORDNER}/`) || !BILD_ENDUNGEN.test(heroImage)) {
+		k.fehler(`heroImage „${heroImage}“: lokale Datei unter ./${BILDER_ORDNER}/ (jpg, png oder webp) erwartet.`, 1);
+	} else {
+		const datei = path.join(artikelOrdner, heroImage);
+		if (!existsSync(datei)) {
+			k.fehler(`Titelbild ${heroImage} nicht gefunden.`, 1);
+		} else {
+			const groesse = bildGroesse(readFileSync(datei));
+			if (!groesse) k.fehler(`Titelbild ${heroImage} ist kein lesbares JPEG, PNG oder WebP.`, 1);
+			else pruefeTitelbildMasse(groesse).forEach((m) => k.fehler(m, 1));
+		}
+	}
+	if (heroImage && (typeof heroAlt !== 'string' || !heroAlt.trim())) {
+		k.fehler('heroAlt (Alt-Text des Titelbilds) fehlt.', 1);
+	} else if (typeof heroAlt === 'string' && heroAlt.length > MAX_ALT) {
+		k.warnung(`heroAlt hat ${heroAlt.length} Zeichen (empfohlen höchstens ${MAX_ALT}).`, 1);
+	}
+
+	// Bilder im Text: lokal und mit Alt-Text (z. B. Vergleichsgrafiken aus Canva)
+	visit(a.baum, 'image', (bild) => {
+		const z = bild.position?.start.line;
+		if (/^(?:[a-z]+:)?\/\//i.test(bild.url)) {
+			k.fehler(`Externes Bild ${bild.url}: nur eigene Bilder unter ./${BILDER_ORDNER}/ (keine Amazon- oder Herstellerbilder).`, z);
+		} else if (!existsSync(path.join(artikelOrdner, bild.url))) {
+			k.fehler(`Bild ${bild.url} nicht gefunden.`, z);
+		}
+		if (!bild.alt?.trim()) k.fehler(`Bild ${bild.url} ohne Alt-Text (![Beschreibung](…)).`, z);
+	});
+}
+
+/**
  * Liefert den Artikel-Slug, wenn die URL auf einen Artikel dieses Blogs zeigt.
  * @param {string} url
  * @param {string} basis
@@ -566,6 +615,7 @@ function pruefeDist(blogVerzeichnis, site, veroeffentlicht, fehler, warnung) {
 		if (a.baum.children.some(istPraxisNotiz) && !html.includes('data-praxis-notiz')) {
 			fehler(datei, 'Praxis-Notiz ist im gebauten Artikel nicht als Kasten gekennzeichnet.');
 		}
+		if (!/<meta property="og:image"/.test(html)) fehler(datei, 'og:image fehlt (Titelbild für Vorschauen in sozialen Netzen).');
 		if (a.daten.affiliate === true && !html.includes('data-affiliate-hinweis')) {
 			fehler(datei, 'Werbehinweis (HinweisBox) fehlt im gebauten Artikel.');
 		}
@@ -595,7 +645,7 @@ export function pruefeStrukturierteDaten(html, faqAnzahl, fehler) {
 	const artikel = finde('BlogPosting') ?? finde('Article');
 	if (!artikel) fehler('Strukturierte Daten: BlogPosting fehlt.');
 	else {
-		for (const feld of ['headline', 'datePublished', 'dateModified', 'author']) {
+		for (const feld of ['headline', 'datePublished', 'dateModified', 'author', 'image']) {
 			if (!artikel[feld]) fehler(`Strukturierte Daten: BlogPosting ohne „${feld}“.`);
 		}
 	}

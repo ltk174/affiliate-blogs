@@ -16,5 +16,9 @@
   "hosting": {
     "anbieter": "Vercel Inc.",
     "sitz": "USA"
+  },
+  "canva": {
+    "ordnerId": "",
+    "vorlageId": ""
   }
 }

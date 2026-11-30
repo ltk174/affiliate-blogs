@@ -1,4 +1,5 @@
 ---
+import { Image } from 'astro:assets';
 import { type Artikel, artikelUrl, kategorieUrl } from '../lib/artikel';
 import FormattedDate from './FormattedDate.astro';
 
@@ -16,6 +17,11 @@ const H = ueberschrift;
 		artikel.map((a) => (
 			<li>
 				<article>
+					{a.data.heroImage && (
+						<a href={artikelUrl(a)} tabindex="-1" aria-hidden="true">
+							<Image class="vorschau" src={a.data.heroImage} alt="" width={600} height={315} />
+						</a>
+					)}
 					<H class="titel">
 						<a href={artikelUrl(a)}>{a.data.title}</a>
 					</H>
@@ -45,6 +51,13 @@ const H = ueberschrift;
 		border: 1px solid color-mix(in srgb, var(--farbe-text) 15%, transparent);
 		border-top: 4px solid var(--farbe-primaer);
 		border-radius: 6px;
+	}
+	.vorschau {
+		display: block;
+		width: 100%;
+		height: auto;
+		margin-bottom: 0.75rem;
+		border-radius: 4px;
 	}
 	.titel {
 		margin: 0 0 0.25rem;

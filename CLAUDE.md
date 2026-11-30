@@ -7,15 +7,17 @@ einmal in `packages/affiliate/`. Grundlage: „Leitfaden v2: Affiliate-Blogs mit
 ```
 CLAUDE.md                         diese Regeln
 betreiber.json                    Betreiberangaben für Impressum/Datenschutz aller Blogs (zentral)
-.claude/skills/                   /keywords, /naechste-artikel, /freigeben, /artikel-aktualisieren
+.claude/skills/                   /keywords, /naechste-artikel, /freigeben, /artikel-aktualisieren, /titelbild
 packages/affiliate/               Remark-Plugin produkt:-Links, HinweisBox, Prüfskript (affiliate-check)
 sites/vorlage/                    Ausgangspunkt für neue Blogs (nicht veröffentlichen)
 sites/<domain>/
-  site.config.json                blogId, Name, Domain, Sprache, Anrede, Farben, amazonTag, Hosting
+  site.config.json                blogId, Name, Domain, Sprache, Anrede, Farben, amazonTag, Hosting,
+                                  canva (ordnerId, vorlageId der Titelbild-Vorlage)
                                   (optional "betreiber": einzelne Felder aus betreiber.json überschreiben)
-  STIL.md                         Ton, Zielgruppe, Themengrenzen dieses Blogs
+  STIL.md                         Ton, Zielgruppe, Themengrenzen, Bildstil dieses Blogs
   affiliate/produkte.json         geprüfte Produkte (aus dem Content-Plan übernommen)
   src/content/blog/<slug>.md      die Artikel (Dateiname = Slug, URL https://<domain>/blog/<slug>/)
+  src/content/blog/bilder/        Titelbilder <slug>.jpg und Grafiken <slug>-vergleich.jpg (aus Canva)
   src/inhalte/ueber-uns.md        Text der Über-uns-Seite
 ```
 
@@ -151,6 +153,14 @@ Regeln aus dem Sheet und dem Leitfaden:
   ```
 
 - Keine Überschrift erster Ebene im Text (der Titel ist die h1); Gliederung mit `##` und `###`.
+- **Bilder** (Leitfaden Abschnitt 13, „Beitragsbilder mit Canva“):
+  - Jeder Artikel bekommt ein Titelbild aus Canva im Stil des Blogs (Skill `/titelbild`):
+    1200 × 630 px, `heroImage: './bilder/<slug>.jpg'`, dazu ein beschreibender `heroAlt`.
+  - Kaufberatung und Vergleich bekommen zusätzlich eine Vergleichsgrafik unter der Vergleichstabelle
+    (`![Alt-Text](./bilder/<slug>-vergleich.jpg)`); die Tabelle bleibt als Text stehen.
+  - Nur eigene Bilder aus Canva (Bibliothek oder Uploads des Nutzers). Nie Amazon- oder Herstellerbilder,
+    fremde Logos, Preise oder „Testsieger“-Siegel.
+  - Bilder im Text immer lokal unter `./bilder/` und mit Alt-Text.
 
 ## Veröffentlichen
 
@@ -179,6 +189,10 @@ Fehler (Abbruch, Exit-Code 1):
   - Mindestens 1.000 Wörter.
 - **FAQ:** Abschnitt „Häufige Fragen“ mit 3–5 Fragen (`###`, mit „?“), jede mit Antwort.
 - **Praxis-Notiz:** höchstens eine je Artikel, nicht leer.
+- **Bilder**
+  - Titelbild vorhanden (`heroImage` unter `./bilder/`, jpg/png/webp), mindestens 1200 × 630 px im Verhältnis 1,91:1,
+    `heroAlt` gesetzt.
+  - Bilder im Text lokal, vorhanden und mit Alt-Text.
 - **Frontmatter und Links**
   - Frontmatter vollständig, `description` höchstens 155 Zeichen, Slug eindeutig.
   - Mindestens 2 interne Links (nur Warnung, solange der Blog weniger als 3 Artikel hat), keine toten internen Links.
@@ -190,7 +204,8 @@ Fehler (Abbruch, Exit-Code 1):
   - Amazon-Pflichtsatz auf jeder Seite
   - HinweisBox in jedem Affiliate-Artikel
   - Praxis-Notiz als Kasten gekennzeichnet
-  - Strukturierte Daten in jedem Artikel: gültiges JSON-LD mit BlogPosting, BreadcrumbList und FAQPage
+  - `og:image` in jedem Artikel
+  - Strukturierte Daten in jedem Artikel: gültiges JSON-LD mit BlogPosting (mit `image`), BreadcrumbList und FAQPage
     (gleiche Anzahl Fragen wie im Text)
 
 Warnungen (kein Abbruch):
@@ -198,6 +213,8 @@ Warnungen (kein Abbruch):
 - Impressum-Angaben fehlen.
 - ERGÄNZEN in `STIL.md` oder `src/inhalte/`.
 - Praxis-Notiz fehlt.
+- Canva-Vorlage (`canva.vorlageId`) fehlt.
+- `heroAlt` länger als 125 Zeichen.
 - Farbkontrast unter 4,5:1.
 - Entwürfe.
 
@@ -209,7 +226,8 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
 2. `npm run neuer-blog -- --domain <Domain> --blog-id <Blog-ID> --name "<Name>" --sprache <de-AT|de-DE> --tag <Tracking-ID> --farben "<primaer>,<akzent>,<hintergrund>,<text>,<flaeche>"`
    - Land `at` → `de-AT`, sonst `de-DE`.
    - Eigenes Farbschema je Blog, passend zur Nische, Kontrast Text/Hintergrund und Primär/Hintergrund mindestens 4,5:1.
-3. `STIL.md` aus Nische und Ausschlüssen ausfüllen, `src/inhalte/ueber-uns.md` mit dem Nutzer klären.
+3. `STIL.md` aus Nische und Ausschlüssen ausfüllen (auch den Bildstil), `src/inhalte/ueber-uns.md` mit dem Nutzer klären.
+   Dann die Canva-Vorlage für Titelbilder anlegen (`/titelbild --vorlage`) und sie dem Nutzer zur Freigabe zeigen.
 4. `npm install`, dann `npm run build -w sites/<domain>`.
 5. Dem Nutzer die Go-live-Schritte nennen (Leitfaden Abschnitt 3 und 15): Vercel-Projekt (Root Directory), DNS bei IONOS,
    Search Console (Sitemap `/sitemap-index.xml`), Domain in PartnerNet. Das Impressum füllt sich aus `betreiber.json`.
@@ -237,6 +255,8 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
   - Die FAQ liest das Remark-Plugin `remarkFaq` aus dem Abschnitt „Häufige Fragen“ (`remarkPluginFrontmatter.faq`).
   - Google zeigt FAQ-Rich-Results seit 2023 nur noch für Behörden- und Gesundheitsseiten; das Markup bleibt trotzdem für
     andere Suchmaschinen und KI-Antworten nützlich.
+- **Canva:** Connector im Konto verbunden. Exporte lädt Claude per `curl` von der Download-URL herunter (in der
+  Cloud-Umgebung erreichbar). Für geplante Aufgaben den Canva-Connector in der Aufgabe aktiviert lassen.
 - **Entwürfe:** `draft: true` erscheinen nur in `npm run dev`; das Prüfskript überspringt sie.
 - **Vorlage:** Änderungen an der Vorlage gelten nicht automatisch für bestehende Blogs (Kopien). Gewünschte Änderungen in
   alle `sites/*` übertragen.

@@ -7,6 +7,7 @@ Monorepo für mehrere Affiliate-Blogs (Astro, npm workspaces). Arbeitsregeln und
   - `HinweisBox`
   - Prüfskript `affiliate-check`
 - `sites/vorlage/`: Ausgangspunkt für neue Blogs
+- `.claude/skills/`: keywords, naechste-artikel, freigeben, artikel-aktualisieren, titelbild (Canva)
 - `sites/<domain>/`: ein Blog je Domain, eigenes Vercel-Projekt mit Root Directory `sites/<domain>`
 
 Befehle:

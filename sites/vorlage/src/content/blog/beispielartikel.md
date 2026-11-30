@@ -8,6 +8,9 @@ tags: ['Aufbau', 'Beispiel']
 affiliate: true
 keyword: 'beispiel keyword'
 draft: true
+# Pflicht für veröffentlichte Artikel (Skill /titelbild):
+# heroImage: './bilder/beispielartikel.jpg'
+# heroAlt: 'Beschreibung des Bildinhalts'
 ---
 
 Dieser Entwurf zeigt, wie ein Artikel aufgebaut ist. Er erscheint nur im Dev-Server (`npm run dev`),

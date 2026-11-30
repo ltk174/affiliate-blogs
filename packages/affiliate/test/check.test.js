@@ -5,6 +5,7 @@ import path from 'node:path';
 import { after, describe, test } from 'node:test';
 import { pruefeBlog } from '../src/check.js';
 import { artikelSchema } from '../src/schema.js';
+import { pngBild } from './hilfen.js';
 import { AMAZON_PFLICHTSATZ, amazonLink, kontrast, mitBetreiber, pruefeProdukte, pruefeSiteConfig, slugify } from '../src/config.js';
 
 const temp = [];
@@ -69,6 +70,8 @@ function artikel({ daten = {}, text = '', faq = FAQ } = {}) {
 		tags: ['Kocher', 'Gas'],
 		affiliate: false,
 		keyword: 'campingkocher test',
+		heroImage: './bilder/titel.png',
+		heroAlt: 'Zweiflammiger Gaskocher auf einem Campingtisch',
 		...daten,
 	};
 	const yaml = Object.entries(fm)
@@ -93,6 +96,7 @@ function blog(artikelDateien, { site = SITE, produkte = PRODUKTE, layout = '<Hin
 	schreibe('STIL.md', '# Stil\n');
 	for (const seite of ['impressum', 'datenschutz', 'ueber-uns', 'transparenz']) schreibe(`src/pages/${seite}.astro`, '<p>x</p>');
 	schreibe('src/layouts/BlogPost.astro', layout);
+	schreibe('src/content/blog/bilder/titel.png', pngBild());
 	for (const [name, inhalt] of Object.entries(artikelDateien)) schreibe(`src/content/blog/${name}`, inhalt);
 	return dir;
 }
@@ -208,6 +212,29 @@ describe('pruefeBlog', () => {
 		erwarteFehler({ text: `${LINKS_AB}\n\n> **Aus der Praxis:** Eins.\n\nText.\n\n> **Aus der Praxis:** Zwei.` }, /2 Praxis-Notizen/);
 	});
 
+	test('Titelbild fehlt, falsches Format, ohne Alt-Text', () => {
+		erwarteFehler({ daten: { heroImage: undefined } }, /Titelbild fehlt/);
+		erwarteFehler({ daten: { heroImage: 'https://m.media-amazon.com/images/x.jpg' } }, /lokale Datei unter \.\/bilder\//);
+		erwarteFehler({ daten: { heroImage: './bilder/gibts-nicht.jpg' } }, /nicht gefunden/);
+		erwarteFehler({ daten: { heroAlt: undefined } }, /heroAlt .* fehlt/);
+	});
+
+	test('Titelbild mit falschen Maßen', () => {
+		const dateien = dreiArtikel({ daten: { heroImage: './bilder/quadrat.png' } });
+		const dir = blog(dateien);
+		writeFileSync(path.join(dir, 'src/content/blog/bilder/quadrat.png'), pngBild(800, 800));
+		const text = meldungen(pruefeBlog(dir));
+		assert.match(text, /800×800 px, mindestens 1200×630/);
+		assert.match(text, /Seitenverhältnis 1\.00:1/);
+	});
+
+	test('Bilder im Text: extern oder ohne Alt-Text', () => {
+		erwarteFehler({ text: `${LINKS_AB}\n\n![Kocher](https://m.media-amazon.com/images/I/kocher.jpg)` }, /Externes Bild/);
+		erwarteFehler({ text: `${LINKS_AB}\n\n![](./bilder/titel.png)` }, /ohne Alt-Text/);
+		const ok = pruefeBlog(blog(dreiArtikel({ text: `${LINKS_AB}\n\n![Vergleich der Kocher](./bilder/titel.png)` })));
+		assert.equal(ok.fehler.length, 0, meldungen(ok));
+	});
+
 	test('FAQ-Abschnitt fehlt', () => {
 		const ergebnis = pruefeBlog(blog({ 'erster.md': artikel({ faq: '' }) }));
 		assert.match(meldungen(ergebnis), /FAQ-Abschnitt fehlt/);
@@ -297,10 +324,11 @@ describe('pruefeBlog --dist', () => {
 			kategorie: 'Kochen',
 			kategorieUrl: 'https://camping-test.at/kategorie/kochen/',
 			tags: ['Kocher'],
+			bild: 'https://camping-test.at/_astro/titel.jpg',
 			faq: Array.from({ length: faqAnzahl }, (_, i) => ({ frage: `Frage ${i}?`, antwort: `Antwort ${i}` })),
 		});
 	const jsonLd = (daten) => `<script type="application/ld+json">${JSON.stringify(daten)}</script>`;
-	const gut = `${jsonLd(schema())}<aside data-affiliate-hinweis></aside><a href="${amazonLink('B0ABCDEF12', 'campingtest-21')}" rel="sponsored nofollow noopener">Gaskocher*</a>`;
+	const gut = `<meta property="og:image" content="https://camping-test.at/_astro/titel.jpg">${jsonLd(schema())}<aside data-affiliate-hinweis></aside><a href="${amazonLink('B0ABCDEF12', 'campingtest-21')}" rel="sponsored nofollow noopener">Gaskocher*</a>`;
 
 	test('saubere Ausgabe', () => {
 		const ergebnis = pruefeBlog(distBlog({ 'blog/haupt/index.html': seite(gut), 'index.html': seite('') }), { dist: true });

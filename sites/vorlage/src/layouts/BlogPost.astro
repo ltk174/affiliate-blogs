@@ -56,7 +56,17 @@ const jsonLd = artikelSchema({
 
 		{
 			heroImage && (
-				<Image class="titelbild" src={heroImage} alt={heroAlt ?? ''} width={1024} height={512} loading="eager" />
+				<Image
+					class="titelbild"
+					src={heroImage}
+					alt={heroAlt ?? ''}
+					width={1200}
+					height={630}
+					widths={[600, 900, 1200]}
+					sizes="(min-width: 48rem) 44rem, 100vw"
+					loading="eager"
+					fetchpriority="high"
+				/>
 			)
 		}
 
