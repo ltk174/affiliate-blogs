@@ -1,0 +1,24 @@
+{
+  "blogId": "vorlage",
+  "name": "Vorlage-Blog",
+  "domain": "example.com",
+  "sprache": "de-DE",
+  "beschreibung": "Ausgangspunkt für neue Affiliate-Blogs. Diese Beschreibung erscheint auf der Startseite, in der Meta-Description und im RSS-Feed.",
+  "anrede": "du",
+  "amazonTag": "vorlage-21",
+  "farben": {
+    "primaer": "#1d4ed8",
+    "akzent": "#d97706",
+    "hintergrund": "#ffffff",
+    "text": "#1f2937",
+    "flaeche": "#f3f4f6"
+  },
+  "hosting": {
+    "anbieter": "Vercel Inc.",
+    "sitz": "USA"
+  },
+  "canva": {
+    "ordnerId": "",
+    "vorlageId": ""
+  }
+}
