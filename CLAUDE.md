@@ -30,6 +30,7 @@ Befehle (im Repository-Wurzelverzeichnis):
 - `npm run dev -w sites/<domain>`: Dev-Server (zeigt auch Entwürfe mit `draft: true`)
 - `npm test`: Tests des Affiliate-Pakets (inkl. Ende-zu-Ende-Build der Vorlage)
 - `npm run neuer-blog -- --domain … --blog-id … --name … --sprache de-AT --tag …-21 [--farben …]`
+- `npm run farben-pruefen -- "<Vorschlag 1>" "<Vorschlag 2>" "<Vorschlag 3>"`: Farbschemata prüfen (Kontrast, Abstand)
 
 ## Content-Plan
 
@@ -224,13 +225,19 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
 ## Neuen Blog anlegen („Lege den Blog aus Zeile <Blog-ID> an“)
 
 1. Zeile im Tab Blogs lesen. Domain, Land und Tracking-ID müssen ausgefüllt sein, sonst nachfragen.
-2. `npm run neuer-blog -- --domain <Domain> --blog-id <Blog-ID> --name "<Name>" --sprache <de-AT|de-DE> --tag <Tracking-ID> --farben "<primaer>,<akzent>,<hintergrund>,<text>,<flaeche>"`
+2. **Farbschema immer den Nutzer wählen lassen**, nie selbst festlegen:
+   - Drei unterschiedliche Vorschläge passend zur Nische entwerfen (je primaer, akzent, hintergrund, text, flaeche)
+     und mit `npm run farben-pruefen -- "<v1>" "<v2>" "<v3>"` prüfen. Das prüft die Kontraste (mindestens 4,5:1)
+     und den Abstand zur Primärfarbe bestehender Blogs. Durchgefallene Vorschläge anpassen, bis alle drei bestehen.
+   - Mit AskUserQuestion als Auswahl vorlegen: je Option ein kurzer Name (z. B. „Waldgrün & Kupfer“), in der
+     Beschreibung die Wirkung in einem Satz, in der Vorschau die fünf Hex-Werte mit Rolle. Der Nutzer kann über
+     „Other“ eigene Farben nennen; dann diese ebenfalls mit `farben-pruefen` prüfen und bei Problemen nachfragen.
+3. `npm run neuer-blog -- --domain <Domain> --blog-id <Blog-ID> --name "<Name>" --sprache <de-AT|de-DE> --tag <Tracking-ID> --farben "<primaer>,<akzent>,<hintergrund>,<text>,<flaeche>"`
    - Land `at` → `de-AT`, sonst `de-DE`.
-   - Eigenes Farbschema je Blog, passend zur Nische, Kontrast Text/Hintergrund und Primär/Hintergrund mindestens 4,5:1.
-3. `STIL.md` aus Nische und Ausschlüssen ausfüllen (auch den Bildstil), `src/inhalte/ueber-uns.md` mit dem Nutzer klären.
+4. `STIL.md` aus Nische und Ausschlüssen ausfüllen (auch den Bildstil), `src/inhalte/ueber-uns.md` mit dem Nutzer klären.
    Dann die Canva-Vorlage für Titelbilder anlegen (`/titelbild --vorlage`) und sie dem Nutzer zur Freigabe zeigen.
-4. `npm install`, dann `npm run build -w sites/<domain>`.
-5. Dem Nutzer die Go-live-Schritte nennen (Leitfaden Abschnitt 3 und 15): Vercel-Projekt (Root Directory), DNS bei IONOS,
+5. `npm install`, dann `npm run build -w sites/<domain>`.
+6. Dem Nutzer die Go-live-Schritte nennen (Leitfaden Abschnitt 3 und 15): Vercel-Projekt (Root Directory), DNS bei IONOS,
    Search Console (Sitemap `/sitemap-index.xml`), Domain in PartnerNet. Das Impressum füllt sich aus `betreiber.json`.
 
 ## Technik
