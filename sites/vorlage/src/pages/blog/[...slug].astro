@@ -23,9 +23,11 @@ interface Props {
 }
 
 const { artikel, verwandte } = Astro.props;
-const { Content, headings } = await render(artikel);
+const { Content, headings, remarkPluginFrontmatter } = await render(artikel);
+// FAQ aus dem Abschnitt „Häufige Fragen“, ausgelesen vom Remark-Plugin der Affiliate-Integration.
+const faq = (remarkPluginFrontmatter.faq ?? []) as { frage: string; antwort: string }[];
 ---
 
-<BlogPost artikel={artikel} headings={headings} verwandte={verwandte}>
+<BlogPost artikel={artikel} headings={headings} verwandte={verwandte} faq={faq}>
 	<Content />
 </BlogPost>

@@ -1,5 +1,6 @@
 ---
 import HinweisBox from '@blogs/affiliate/HinweisBox.astro';
+import { artikelSchema } from '@blogs/affiliate/schema';
 import type { MarkdownHeading } from 'astro';
 import { Image } from 'astro:assets';
 import FormattedDate from '../components/FormattedDate.astro';
@@ -13,29 +14,27 @@ interface Props {
 	artikel: Artikel;
 	headings: MarkdownHeading[];
 	verwandte: Artikel[];
+	faq: { frage: string; antwort: string }[];
 }
 
-const { artikel, headings, verwandte } = Astro.props;
+const { artikel, headings, verwandte, faq } = Astro.props;
 const { title, description, pubDate, updatedDate, category, tags, affiliate, heroImage, heroAlt } = artikel.data;
 const url = new URL(artikelUrl(artikel), siteUrl).href;
-const autor = site.betreiber?.name?.trim() || site.name;
 
-const jsonLd = {
-	'@context': 'https://schema.org',
-	'@type': 'BlogPosting',
-	headline: title,
-	description,
-	datePublished: pubDate.toISOString(),
-	dateModified: updatedDate.toISOString(),
-	inLanguage: site.sprache,
-	mainEntityOfPage: url,
+// Strukturierte Daten: BlogPosting, BreadcrumbList und FAQPage (aus „Häufige Fragen“).
+const jsonLd = artikelSchema({
+	site,
 	url,
-	author: { '@type': 'Person', name: autor },
-	publisher: { '@type': 'Organization', name: site.name, url: siteUrl },
-	articleSection: category,
-	keywords: tags.join(', '),
-	...(heroImage ? { image: new URL(heroImage.src, siteUrl).href } : {}),
-};
+	titel: title,
+	beschreibung: description,
+	veroeffentlicht: pubDate,
+	aktualisiert: updatedDate,
+	kategorie: category,
+	kategorieUrl: new URL(kategorieUrl(category), siteUrl).href,
+	tags,
+	bild: heroImage ? new URL(heroImage.src, siteUrl).href : undefined,
+	faq,
+});
 ---
 
 <Seite title={title} description={description} image={heroImage} typ="article" jsonLd={jsonLd}>

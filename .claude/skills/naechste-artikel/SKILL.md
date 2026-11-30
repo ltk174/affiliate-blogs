@@ -25,6 +25,8 @@ veröffentlichen, nur vorbereiten. Sagt der Nutzer "veröffentliche", ohne --rev
    e. Artikel schreiben nach CLAUDE.md und STIL.md, Datei
       sites/<domain>/src/content/blog/<slug>.md. Slug aus dem Haupt-Keyword
       (Kleinbuchstaben, Bindestriche, Umlaute ausgeschrieben).
+      FAQ-Abschnitt "## Häufige Fragen" mit 3-5 "###"-Fragen (aus den Sistrix-Fragen
+      in der Notiz) immer einbauen; daraus entstehen die strukturierten Daten.
       Mindestens 2 interne Links auf bestehende Artikel; passende ältere Artikel
       bei Bedarf um einen Link auf den neuen ergänzen (updatedDate nicht ändern).
    f. npm run check -w sites/<domain> und npm run build -w sites/<domain>;

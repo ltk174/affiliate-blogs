@@ -95,6 +95,20 @@ Regeln aus dem Sheet und dem Leitfaden:
 - 1.200 bis 2.000 Wörter. Die Einleitung beantwortet die Suchfrage in 3 Sätzen.
 - Aufbau: Empfehlung früh, Auswahlkriterien, Vergleichstabelle, Pro/Contra, für wen geeignet,
   FAQ (3–5 Fragen, aus Sistrix-Fragen), Quellenliste mit Links.
+- FAQ immer in diesem Format (daraus entsteht automatisch das FAQ-Markup):
+
+  ```markdown
+  ## Häufige Fragen
+
+  ### Wie lange hält eine Gaskartusche?
+
+  Antwort als Absatz oder Liste, vollständig ohne den übrigen Artikel verständlich.
+  ```
+
+  - Gilt für jeden Artikeltyp, auch Ratgeber.
+  - 3–5 Fragen, jede als `###` mit Fragezeichen, darunter die Antwort.
+  - Keine Tabellen in Antworten (sie fehlen im Markup).
+  - Danach folgt `## Quellen`.
 - Eigener Mehrwert: konkrete Kriterien, Rechenbeispiele, Entscheidungshilfe.
 - VERBOTEN: erfundene Tests oder Erfahrungen („wir haben getestet“, „unser Test“, „ich habe ausprobiert“).
   Stattdessen „laut Hersteller“ oder „laut Test von <Quelle>“ mit Link.
@@ -152,6 +166,7 @@ Fehler (Abbruch, Exit-Code 1):
   - Keine vorgetäuschten Tests.
   - Keine Platzhalter (TODO, Lorem, ERGÄNZEN).
   - Mindestens 1.000 Wörter.
+- **FAQ:** Abschnitt „Häufige Fragen“ mit 3–5 Fragen (`###`, mit „?“), jede mit Antwort.
 - **Frontmatter und Links**
   - Frontmatter vollständig, `description` höchstens 155 Zeichen, Slug eindeutig.
   - Mindestens 2 interne Links (nur Warnung, solange der Blog weniger als 3 Artikel hat), keine toten internen Links.
@@ -162,6 +177,8 @@ Fehler (Abbruch, Exit-Code 1):
   - Amazon-Links mit richtigem Tag und `rel="sponsored nofollow"`
   - Amazon-Pflichtsatz auf jeder Seite
   - HinweisBox in jedem Affiliate-Artikel
+  - Strukturierte Daten in jedem Artikel: gültiges JSON-LD mit BlogPosting, BreadcrumbList und FAQPage
+    (gleiche Anzahl Fragen wie im Text)
 
 Warnungen (kein Abbruch):
 
@@ -200,6 +217,12 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
     ohne Link, keine Telefonnummer, kein KI-Hinweis, kein Stand-Datum.
 - **Wir-Form:** Die Blogs sprechen als „wir“ (HinweisBox, Transparenz, Datenschutz). Amazon-Pflichtsatz:
   „Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.“ (Konstante `AMAZON_PFLICHTSATZ`).
+- **Strukturierte Daten (JSON-LD):** kommen aus `packages/affiliate/src/schema.js`, nicht von Hand in Artikel schreiben.
+  - Artikelseiten: Organization, BlogPosting, BreadcrumbList (Start › Kategorie › Artikel), FAQPage.
+  - Startseite: WebSite.
+  - Die FAQ liest das Remark-Plugin `remarkFaq` aus dem Abschnitt „Häufige Fragen“ (`remarkPluginFrontmatter.faq`).
+  - Google zeigt FAQ-Rich-Results seit 2023 nur noch für Behörden- und Gesundheitsseiten; das Markup bleibt trotzdem für
+    andere Suchmaschinen und KI-Antworten nützlich.
 - **Entwürfe:** `draft: true` erscheinen nur in `npm run dev`; das Prüfskript überspringt sie.
 - **Vorlage:** Änderungen an der Vorlage gelten nicht automatisch für bestehende Blogs (Kopien). Gewünschte Änderungen in
   alle `sites/*` übertragen.

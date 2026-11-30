@@ -10,6 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isUnifiedProcessor, unified } from '@astrojs/markdown-remark';
 import { findeBetreiberDatei, ladeProdukte, ladeSiteConfig } from './config.js';
+import remarkFaq from './faq.js';
 import remarkProduktLinks from './remark-produkt-links.js';
 
 /** Deutsche Anführungszeichen für SmartyPants: „doppelt“ und ‚einfach‘. */
@@ -48,15 +49,16 @@ export default function affiliate() {
 					},
 				});
 
-				/** @type {[typeof remarkProduktLinks, import('./remark-produkt-links.js').Optionen]} */
-				const plugin = [remarkProduktLinks, { produkte, tag: site.amazonTag }];
+				// FAQ zuerst auslesen (strukturierte Daten), dann produkt:-Links umschreiben.
+				/** @type {any[]} */
+				const plugins = [remarkFaq, [remarkProduktLinks, { produkte, tag: site.amazonTag }]];
 				const vorhanden = config.markdown.processor;
 				if (isUnifiedProcessor(vorhanden)) {
-					vorhanden.options.remarkPlugins.push(plugin);
+					vorhanden.options.remarkPlugins.push(...plugins);
 				} else {
 					updateConfig({
 						markdown: {
-							processor: unified({ remarkPlugins: [plugin], smartypants: DEUTSCHE_ANFUEHRUNGSZEICHEN }),
+							processor: unified({ remarkPlugins: plugins, smartypants: DEUTSCHE_ANFUEHRUNGSZEICHEN }),
 						},
 					});
 				}

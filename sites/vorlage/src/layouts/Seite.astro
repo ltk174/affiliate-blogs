@@ -1,5 +1,6 @@
 ---
 import type { ImageMetadata } from 'astro';
+import { alsJsonLd } from '@blogs/affiliate/schema';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -22,7 +23,7 @@ const { title, description = site.beschreibung, image, typ, noindex, jsonLd } = 
 <html lang={site.sprache}>
 	<head>
 		<BaseHead title={title} description={description} image={image} typ={typ} noindex={noindex} />
-		{jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+		{jsonLd && <script type="application/ld+json" set:html={alsJsonLd(jsonLd)} />}
 	</head>
 	<body>
 		<a class="sr-only sprung" href="#inhalt">Zum Inhalt springen</a>

@@ -7,6 +7,7 @@
   "exports": {
     ".": "./src/index.js",
     "./config": "./src/config.js",
+    "./schema": "./src/schema.js",
     "./HinweisBox.astro": "./src/HinweisBox.astro"
   },
   "bin": {

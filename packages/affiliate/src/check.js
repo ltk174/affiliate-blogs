@@ -24,6 +24,7 @@ import {
 	pruefeProdukte,
 	pruefeSiteConfig,
 } from './config.js';
+import { FAQ_MAX, FAQ_MIN, findeFaq } from './faq.js';
 import { PRODUKT_PRAEFIX } from './remark-produkt-links.js';
 
 export const ARTIKEL_ORDNER = path.join('src', 'content', 'blog');
@@ -397,6 +398,21 @@ function pruefeArtikel(a, k) {
 		if (treffer) k.fehler(`Platzhalter „${treffer[0]}“ im Text.`, i + 1);
 	});
 
+	// FAQ-Abschnitt (Grundlage für das FAQ-Markup)
+	const faq = findeFaq(baum);
+	if (!faq) {
+		k.fehler(`FAQ-Abschnitt fehlt: „## Häufige Fragen“ mit ${FAQ_MIN}–${FAQ_MAX} Fragen als „###“-Überschriften.`);
+	} else {
+		const anzahl = faq.eintraege.length;
+		if (anzahl < FAQ_MIN || anzahl > FAQ_MAX) {
+			k.fehler(`FAQ hat ${anzahl} Fragen (${FAQ_MIN}–${FAQ_MAX}, je Frage eine „###“-Überschrift).`, faq.zeile);
+		}
+		for (const e of faq.eintraege) {
+			if (!e.frage.endsWith('?')) k.fehler(`FAQ-Frage „${e.frage}“ endet nicht mit „?“.`, e.zeile);
+			if (!e.antwort) k.fehler(`FAQ-Frage „${e.frage}“ hat keine Antwort (Absatz oder Liste darunter).`, e.zeile);
+		}
+	}
+
 	// Wortzahl
 	/** @type {string[]} */
 	const texte = [];
@@ -519,13 +535,56 @@ function pruefeDist(blogVerzeichnis, site, veroeffentlicht, fehler, warnung) {
 		if (html.includes(ERGAENZEN)) warnung(datei, `Seite enthält noch „${ERGAENZEN}“-Stellen (z. B. Impressum).`);
 	}
 
-	for (const a of veroeffentlicht.filter((x) => x.daten.affiliate === true)) {
+	for (const a of veroeffentlicht) {
 		const seite = path.join(dist, 'blog', ...a.id.split('/'), 'index.html');
+		const datei = path.relative(blogVerzeichnis, seite);
 		if (!existsSync(seite)) {
-			fehler(path.relative(blogVerzeichnis, seite), `Gebaute Seite für „${a.id}“ fehlt.`);
-		} else if (!readFileSync(seite, 'utf8').includes('data-affiliate-hinweis')) {
-			fehler(path.relative(blogVerzeichnis, seite), 'Werbehinweis (HinweisBox) fehlt im gebauten Artikel.');
+			fehler(datei, `Gebaute Seite für „${a.id}“ fehlt.`);
+			continue;
 		}
+		const html = readFileSync(seite, 'utf8');
+		if (a.daten.affiliate === true && !html.includes('data-affiliate-hinweis')) {
+			fehler(datei, 'Werbehinweis (HinweisBox) fehlt im gebauten Artikel.');
+		}
+		pruefeStrukturierteDaten(html, findeFaq(a.baum)?.eintraege.length ?? 0, (m) => fehler(datei, m));
+	}
+}
+
+/**
+ * Strukturierte Daten eines gebauten Artikels: BlogPosting, BreadcrumbList und FAQPage.
+ * @param {string} html
+ * @param {number} faqAnzahl  Anzahl der Fragen im Quelltext
+ * @param {(meldung: string) => void} fehler
+ */
+export function pruefeStrukturierteDaten(html, faqAnzahl, fehler) {
+	/** @type {Record<string, any>[]} */
+	const knoten = [];
+	for (const m of html.matchAll(/<script\b[^>]*type=["']?application\/ld\+json["']?[^>]*>([\s\S]*?)<\/script>/gi)) {
+		try {
+			const daten = JSON.parse(m[1]);
+			for (const eintrag of [daten].flat()) knoten.push(...(Array.isArray(eintrag['@graph']) ? eintrag['@graph'] : [eintrag]));
+		} catch (e) {
+			fehler(`Strukturierte Daten (JSON-LD) sind kein gültiges JSON: ${/** @type {Error} */ (e).message}`);
+		}
+	}
+	/** @param {string} typ */
+	const finde = (typ) => knoten.find((k) => k['@type'] === typ);
+	const artikel = finde('BlogPosting') ?? finde('Article');
+	if (!artikel) fehler('Strukturierte Daten: BlogPosting fehlt.');
+	else {
+		for (const feld of ['headline', 'datePublished', 'dateModified', 'author']) {
+			if (!artikel[feld]) fehler(`Strukturierte Daten: BlogPosting ohne „${feld}“.`);
+		}
+	}
+	if (!finde('BreadcrumbList')) fehler('Strukturierte Daten: BreadcrumbList fehlt.');
+	const faq = finde('FAQPage');
+	const fragen = Array.isArray(faq?.mainEntity) ? faq.mainEntity : [];
+	if (faqAnzahl > 0 && !faq) fehler('Strukturierte Daten: FAQPage fehlt, obwohl der Artikel einen FAQ-Abschnitt hat.');
+	else if (faq && fragen.length !== faqAnzahl) {
+		fehler(`Strukturierte Daten: FAQPage hat ${fragen.length} Fragen, der Artikel ${faqAnzahl}.`);
+	}
+	for (const frage of fragen) {
+		if (!frage?.name || !frage?.acceptedAnswer?.text) fehler('Strukturierte Daten: FAQ-Frage ohne Text oder Antwort.');
 	}
 }
 

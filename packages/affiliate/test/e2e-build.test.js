@@ -35,7 +35,17 @@ ${FUELLTEXT}
 
 ## Häufige Fragen
 
-Antworten mit Quellen.
+### Wie viele Flammen braucht eine Familie?
+
+Laut Hersteller reichen zwei Flammen für vier Personen.
+
+### Welche Kartusche passt?
+
+Schraubkartuschen nach EN 417.
+
+### Darf man im Zelt kochen?
+
+Nein, wegen Kohlenmonoxid.
 `;
 }
 
@@ -99,6 +109,23 @@ test('Artikelseite: Sprache, Inhaltsverzeichnis, Zuletzt aktualisiert, deutsche 
 	assert.match(html, /Zuletzt aktualisiert am <time datetime="2026-11-20">20\. November 2026<\/time>/);
 	assert.match(html, /„zweiflammiger“/);
 	assert.match(html, /"@type":"BlogPosting"/);
+});
+
+test('Strukturierte Daten: BlogPosting, BreadcrumbList und FAQPage in Markdown und MDX', () => {
+	for (const seite of ['blog/kocher/index.html', 'blog/kartusche/index.html']) {
+		const roh = lies(seite).match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1];
+		const graph = JSON.parse(roh)['@graph'];
+		assert.deepEqual(
+			graph.map((k) => k['@type']),
+			['Organization', 'BlogPosting', 'BreadcrumbList', 'FAQPage'],
+			seite,
+		);
+		const faq = graph.find((k) => k['@type'] === 'FAQPage');
+		assert.equal(faq.mainEntity.length, 3, seite);
+		assert.equal(faq.mainEntity[0].name, 'Wie viele Flammen braucht eine Familie?');
+		assert.equal(faq.mainEntity[0].acceptedAnswer.text, 'Laut Hersteller reichen zwei Flammen für vier Personen.');
+	}
+	assert.match(lies('index.html'), /"@type":"WebSite"/);
 });
 
 test('Artikel ohne Affiliate-Links hat keinen Werbehinweis', () => {

@@ -1,20 +1,14 @@
 ---
+import { webseiteSchema } from '@blogs/affiliate/schema';
 import ArtikelListe from '../components/ArtikelListe.astro';
 import Seite from '../layouts/Seite.astro';
 import { alleArtikel, kategorien, kategorieUrl } from '../lib/artikel';
-import { site, siteUrl } from '../site';
+import { site } from '../site';
 
 const artikel = await alleArtikel();
 const neueste = artikel.slice(0, 10);
 const gruppen = kategorien(artikel);
-const jsonLd = {
-	'@context': 'https://schema.org',
-	'@type': 'WebSite',
-	name: site.name,
-	url: siteUrl,
-	inLanguage: site.sprache,
-	description: site.beschreibung,
-};
+const jsonLd = webseiteSchema(site);
 ---
 
 <Seite title={site.name} jsonLd={jsonLd}>

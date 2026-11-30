@@ -4,6 +4,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { after, describe, test } from 'node:test';
 import { pruefeBlog } from '../src/check.js';
+import { artikelSchema } from '../src/schema.js';
 import { AMAZON_PFLICHTSATZ, amazonLink, kontrast, mitBetreiber, pruefeProdukte, pruefeSiteConfig, slugify } from '../src/config.js';
 
 const temp = [];
@@ -41,8 +42,24 @@ const FUELLSATZ =
 	'Ein Campingkocher sollte zur Gruppengröße passen, denn zwei Flammen sparen beim Kochen für vier Personen viel Zeit und Gas. ';
 const fuelltext = (woerter = 1050) => FUELLSATZ.repeat(Math.ceil(woerter / FUELLSATZ.split(' ').length));
 
+const FAQ = `## Häufige Fragen
+
+### Wie viele Flammen braucht eine Familie?
+
+Laut Hersteller reichen zwei Flammen für vier Personen.
+
+### Welche Kartusche passt?
+
+- Schraubkartuschen nach EN 417
+- Stechkartuschen nur bei passenden Kochern
+
+### Darf man im Zelt kochen?
+
+Nein, wegen Kohlenmonoxid laut Bundesanstalt.
+`;
+
 /** Frontmatter + Text für einen gültigen Artikel. */
-function artikel({ daten = {}, text = '' } = {}) {
+function artikel({ daten = {}, text = '', faq = FAQ } = {}) {
 	const fm = {
 		title: 'Campingkocher Test',
 		description: 'Welcher Campingkocher passt? Kriterien, Vergleich und Empfehlung.',
@@ -58,7 +75,7 @@ function artikel({ daten = {}, text = '' } = {}) {
 		.filter(([, v]) => v !== undefined)
 		.map(([k, v]) => `${k}: ${JSON.stringify(v)}`)
 		.join('\n');
-	return `---\n${yaml}\n---\n\n${text}\n\n## Hintergrund\n\n${fuelltext()}\n`;
+	return `---\n${yaml}\n---\n\n${text}\n\n## Hintergrund\n\n${fuelltext()}\n\n${faq}`;
 }
 
 /**
@@ -170,6 +187,24 @@ describe('pruefeBlog', () => {
 		assert.match(meldungen(pruefeBlog(blog(dateien))), /Nur \d+ Wörter \(mindestens 1000\)/);
 	});
 
+	test('FAQ-Abschnitt fehlt', () => {
+		const ergebnis = pruefeBlog(blog({ 'erster.md': artikel({ faq: '' }) }));
+		assert.match(meldungen(ergebnis), /FAQ-Abschnitt fehlt/);
+	});
+
+	test('FAQ mit zu wenigen Fragen, ohne Fragezeichen, ohne Antwort', () => {
+		const faq = '## FAQ\n\n### Frage ohne Zeichen\n\nAntwort.\n\n### Ohne Antwort?\n';
+		const text = meldungen(pruefeBlog(blog({ 'erster.md': artikel({ faq }) })));
+		assert.match(text, /FAQ hat 2 Fragen/);
+		assert.match(text, /„Frage ohne Zeichen“ endet nicht mit „\?“/);
+		assert.match(text, /„Ohne Antwort\?“ hat keine Antwort/);
+	});
+
+	test('FAQ mit sechs Fragen ist zu viel', () => {
+		const faq = `## Häufig gestellte Fragen\n\n${[1, 2, 3, 4, 5, 6].map((i) => `### Frage ${i}?\n\nAntwort ${i}.\n`).join('\n')}`;
+		assert.match(meldungen(pruefeBlog(blog({ 'erster.md': artikel({ faq }) }))), /FAQ hat 6 Fragen/);
+	});
+
 	test('zu wenige interne Links', () => erwarteFehler({ text: '[Nur A](/blog/a/).' }, /Nur 1 interne\(r\) Link/));
 
 	test('interner Link ins Leere', () => erwarteFehler({ text: `${LINKS_AB} [Weg](/blog/gibt-es-nicht/)` }, /führt ins Leere/));
@@ -229,11 +264,43 @@ describe('pruefeBlog --dist', () => {
 		}
 		return dir;
 	}
-	const gut = `<aside data-affiliate-hinweis></aside><a href="${amazonLink('B0ABCDEF12', 'campingtest-21')}" rel="sponsored nofollow noopener">Gaskocher*</a>`;
+	const url = 'https://camping-test.at/blog/haupt/';
+	const schema = (faqAnzahl = 3) =>
+		artikelSchema({
+			site: SITE,
+			url,
+			titel: 'Campingkocher Test',
+			beschreibung: 'x',
+			veroeffentlicht: new Date('2026-11-01'),
+			aktualisiert: new Date('2026-11-20'),
+			kategorie: 'Kochen',
+			kategorieUrl: 'https://camping-test.at/kategorie/kochen/',
+			tags: ['Kocher'],
+			faq: Array.from({ length: faqAnzahl }, (_, i) => ({ frage: `Frage ${i}?`, antwort: `Antwort ${i}` })),
+		});
+	const jsonLd = (daten) => `<script type="application/ld+json">${JSON.stringify(daten)}</script>`;
+	const gut = `${jsonLd(schema())}<aside data-affiliate-hinweis></aside><a href="${amazonLink('B0ABCDEF12', 'campingtest-21')}" rel="sponsored nofollow noopener">Gaskocher*</a>`;
 
 	test('saubere Ausgabe', () => {
 		const ergebnis = pruefeBlog(distBlog({ 'blog/haupt/index.html': seite(gut), 'index.html': seite('') }), { dist: true });
 		assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+	});
+
+	test('strukturierte Daten fehlen oder passen nicht zur FAQ', () => {
+		const ohne = meldungen(pruefeBlog(distBlog({ 'blog/haupt/index.html': seite(gut.replace(/<script[\s\S]*?<\/script>/, '')), 'index.html': seite('') }), { dist: true }));
+		assert.match(ohne, /BlogPosting fehlt/);
+		assert.match(ohne, /BreadcrumbList fehlt/);
+		assert.match(ohne, /FAQPage fehlt/);
+
+		const falsch = meldungen(
+			pruefeBlog(distBlog({ 'blog/haupt/index.html': seite(gut.replace(JSON.stringify(schema()), JSON.stringify(schema(2)))), 'index.html': seite('') }), { dist: true }),
+		);
+		assert.match(falsch, /FAQPage hat 2 Fragen, der Artikel 3/);
+
+		const kaputt = meldungen(
+			pruefeBlog(distBlog({ 'blog/haupt/index.html': seite(`<script type="application/ld+json">{kaputt</script>${gut}`), 'index.html': seite('') }), { dist: true }),
+		);
+		assert.match(kaputt, /kein gültiges JSON/);
 	});
 
 	test('externe Skripte, Schriften und Bilder', () => {

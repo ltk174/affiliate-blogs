@@ -45,9 +45,20 @@ Rechenbeispiele und Entscheidungshilfen sind eigener Mehrwert.
 
 ## Häufige Fragen
 
+Drei bis fünf Fragen als `###`-Überschrift mit Fragezeichen, darunter die Antwort. Daraus entsteht automatisch
+das FAQ-Markup (strukturierte Daten).
+
 ### Frage eins?
 
-Antwort.
+Antwort eins.
+
+### Frage zwei?
+
+Antwort zwei.
+
+### Frage drei?
+
+Antwort drei.
 
 ## Quellen
 
