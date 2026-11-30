@@ -13,7 +13,8 @@ packages/affiliate/               Remark-Plugin produkt:-Links, HinweisBox, Prü
 sites/vorlage/                    Ausgangspunkt für neue Blogs (nicht veröffentlichen)
 sites/<domain>/
   site.config.json                blogId, Name, Domain, Sprache, Anrede, Farben, amazonTag, Hosting,
-                                  canva (ordnerId, vorlageId der Titelbild-Vorlage)
+                                  canva (ordnerId, vorlageId der Titelbild-Vorlage),
+                                  autor (name, foto, beschreibung)
                                   (optional "betreiber": einzelne Felder aus betreiber.json überschreiben)
   STIL.md                         Ton, Zielgruppe, Themengrenzen, Bildstil dieses Blogs
   affiliate/produkte.json         geprüfte Produkte (aus dem Content-Plan übernommen)
@@ -21,6 +22,7 @@ sites/<domain>/
   src/content/blog/bilder/        Titelbilder <slug>.jpg und Grafiken im Text (aus Canva):
                                   <slug>-vergleich.jpg, <slug>-schaubild.jpg, <slug>-steckbrief.jpg
   src/inhalte/ueber-uns.md        Text der Über-uns-Seite
+  src/inhalte/<autor.foto>        Foto des Autors (vom Nutzer hochgeladen)
 ```
 
 Befehle (im Repository-Wurzelverzeichnis):
@@ -211,6 +213,7 @@ Fehler (Abbruch, Exit-Code 1):
   - Mindestens 2 interne Links (nur Warnung, solange der Blog weniger als 3 Artikel hat), keine toten internen Links.
   - Kein Affiliate-Link in Überschriften und kein Produkt doppelt im selben Abschnitt.
 - **Seiten:** Pflichtseiten vorhanden (Impressum, Datenschutz, Über uns, Transparenz).
+- **Autor:** `autor` in `site.config.json` mit Name, Foto und Beschreibung, sobald der Blog Artikel hat; Foto vorhanden.
 - **Nach dem Build** (`--dist`):
   - keine externen Skripte, Schriften, Bilder oder iframes
   - Amazon-Links mit richtigem Tag und `rel="sponsored nofollow"`
@@ -218,12 +221,15 @@ Fehler (Abbruch, Exit-Code 1):
   - HinweisBox in jedem Affiliate-Artikel
   - Praxis-Notiz als Kasten gekennzeichnet
   - `og:image` in jedem Artikel
+  - Autorenkasten in jedem Artikel, `author` im BlogPosting ist die Person aus `site.config.json`,
+    ProfilePage auf der Über-uns-Seite
   - Strukturierte Daten in jedem Artikel: gültiges JSON-LD mit BlogPosting (mit `image`), BreadcrumbList und FAQPage
     (gleiche Anzahl Fragen wie im Text)
 
 Warnungen (kein Abbruch):
 
 - Impressum-Angaben fehlen.
+- Autor fehlt (solange der Blog keine Artikel hat); Autorenfoto kleiner als 400 × 400 px.
 - ERGÄNZEN in `STIL.md` oder `src/inhalte/`.
 - Praxis-Notiz fehlt.
 - Canva-Vorlage (`canva.vorlageId`) fehlt.
@@ -245,10 +251,18 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
      „Other“ eigene Farben nennen; dann diese ebenfalls mit `farben-pruefen` prüfen und bei Problemen nachfragen.
 3. `npm run neuer-blog -- --domain <Domain> --blog-id <Blog-ID> --name "<Name>" --sprache <de-AT|de-DE> --tag <Tracking-ID> --farben "<primaer>,<akzent>,<hintergrund>,<text>,<flaeche>"`
    - Land `at` → `de-AT`, sonst `de-DE`.
-4. `STIL.md` aus Nische und Ausschlüssen ausfüllen (auch den Bildstil), `src/inhalte/ueber-uns.md` mit dem Nutzer klären.
+4. **Autor beim Nutzer erfragen**, nie selbst festlegen oder erfinden: Der Nutzer hat je Blog eine Beraterin bzw. einen
+   Berater, der die Artikel fachlich Korrektur liest. Er nennt den Namen (so wie er erscheinen soll), lädt ein Foto hoch
+   und gibt eine kurze Beschreibung. Daraus:
+   - Foto nach `src/inhalte/autor.jpg` (bzw. `.png`/`.webp`), quadratisch oder mit Gesicht in der Mitte, mindestens 400 px.
+   - `site.config.json`: `"autor": { "name": "…", "foto": "autor.jpg", "beschreibung": "…" }`. Die Beschreibung
+     nur sprachlich glätten (2–4 Sätze), nichts dazuerfinden.
+   - Erscheint als Byline („Von …“), als Autorenkasten unter jedem Artikel und auf der Über-uns-Seite (`/ueber-uns/#autor`),
+     in den strukturierten Daten als Person (BlogPosting `author`) und ProfilePage.
+5. `STIL.md` aus Nische und Ausschlüssen ausfüllen (auch den Bildstil), `src/inhalte/ueber-uns.md` mit dem Nutzer klären.
    Dann die Canva-Vorlage für Titelbilder anlegen (`/titelbild --vorlage`) und sie dem Nutzer zur Freigabe zeigen.
-5. `npm install`, dann `npm run build -w sites/<domain>`.
-6. Dem Nutzer die Go-live-Schritte nennen (Leitfaden Abschnitt 3 und 15): Vercel-Projekt (Root Directory), DNS bei IONOS,
+6. `npm install`, dann `npm run build -w sites/<domain>`.
+7. Dem Nutzer die Go-live-Schritte nennen (Leitfaden Abschnitt 3 und 15): Vercel-Projekt (Root Directory), DNS bei IONOS,
    Search Console (Sitemap `/sitemap-index.xml`), Domain in PartnerNet. Das Impressum füllt sich aus `betreiber.json`.
 
 ## Technik
@@ -266,10 +280,13 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
     nicht nach der Sprache des Blogs.
   - Entscheidungen des Nutzers, nicht ändern: Name abgekürzt, Anschrift ohne Straße, E-Mail in `[at]`-Schreibweise
     ohne Link, keine Telefonnummer, kein KI-Hinweis, kein Stand-Datum.
-- **Wir-Form:** Die Blogs sprechen als „wir“ (HinweisBox, Transparenz, Datenschutz). Amazon-Pflichtsatz:
+- **Wir-Form:** Die Blogs sprechen als „wir“ (HinweisBox, Transparenz, Datenschutz). Der Autor erscheint zusätzlich
+  namentlich (Byline, Autorenkasten); Artikeltexte bleiben in der Wir-Form, Ich-Erfahrungen nur in der Praxis-Notiz. Amazon-Pflichtsatz:
   „Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.“ (Konstante `AMAZON_PFLICHTSATZ`).
 - **Strukturierte Daten (JSON-LD):** kommen aus `packages/affiliate/src/schema.js`, nicht von Hand in Artikel schreiben.
-  - Artikelseiten: Organization, BlogPosting, BreadcrumbList (Start › Kategorie › Artikel), FAQPage.
+  - Artikelseiten: Organization, Person (Autor), BlogPosting (`author` = Person), BreadcrumbList
+    (Start › Kategorie › Artikel), FAQPage.
+  - Über-uns-Seite: ProfilePage mit der Person (Profilseite des Autors).
   - Startseite: WebSite.
   - Die FAQ liest das Remark-Plugin `remarkFaq` aus dem Abschnitt „Häufige Fragen“ (`remarkPluginFrontmatter.faq`).
   - Google zeigt FAQ-Rich-Results seit 2023 nur noch für Behörden- und Gesundheitsseiten; das Markup bleibt trotzdem für

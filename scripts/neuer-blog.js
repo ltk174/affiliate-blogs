@@ -7,7 +7,7 @@
 //
 // Farben in der Reihenfolge: primaer, akzent, hintergrund, text, flaeche.
 // Betreiberangaben (Impressum) kommen zentral aus betreiber.json im Repository.
-// Danach: npm install (verlinkt den neuen Workspace), STIL.md und Über-uns ausfüllen.
+// Danach: npm install (verlinkt den neuen Workspace), Autor eintragen, STIL.md und Über-uns ausfüllen.
 
 import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -93,7 +93,9 @@ for (const [x, y] of [
 }
 console.log(`Nächste Schritte:
   1. npm install                      (verlinkt den neuen Workspace)
-  2. sites/${domain}/STIL.md (inkl. Bildstil) und src/inhalte/ueber-uns.md ausfüllen (ERGÄNZEN-Stellen)
+  2. Autor beim Nutzer erfragen (Name, Foto, Kurzbeschreibung): Foto nach src/inhalte/autor.jpg,
+     "autor": { "name", "foto", "beschreibung" } in site.config.json
+     sites/${domain}/STIL.md (inkl. Bildstil) und src/inhalte/ueber-uns.md ausfüllen (ERGÄNZEN-Stellen)
      Canva-Vorlage für Titelbilder anlegen: Skill /titelbild --vorlage (trägt canva.vorlageId ein)
   3. Impressum: Angaben kommen aus betreiber.json (bei Bedarf einzelne Felder in site.config.json unter "betreiber" überschreiben)
   4. npm run build -w sites/${domain}

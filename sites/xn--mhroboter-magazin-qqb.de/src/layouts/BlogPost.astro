@@ -6,7 +6,9 @@ import { Image } from 'astro:assets';
 import FormattedDate from '../components/FormattedDate.astro';
 import Inhaltsverzeichnis from '../components/Inhaltsverzeichnis.astro';
 import ArtikelListe from '../components/ArtikelListe.astro';
+import AutorBox from '../components/AutorBox.astro';
 import { type Artikel, artikelUrl, kategorieUrl, tagUrl } from '../lib/artikel';
+import { autor, autorBildUrl } from '../lib/autor';
 import { site, siteUrl } from '../site';
 import Seite from './Seite.astro';
 
@@ -21,7 +23,7 @@ const { artikel, headings, verwandte, faq } = Astro.props;
 const { title, description, pubDate, updatedDate, category, tags, affiliate, heroImage, heroAlt } = artikel.data;
 const url = new URL(artikelUrl(artikel), siteUrl).href;
 
-// Strukturierte Daten: BlogPosting, BreadcrumbList und FAQPage (aus „Häufige Fragen“).
+// Strukturierte Daten: BlogPosting (Autor als Person), BreadcrumbList und FAQPage (aus „Häufige Fragen“).
 const jsonLd = artikelSchema({
 	site,
 	url,
@@ -34,6 +36,7 @@ const jsonLd = artikelSchema({
 	tags,
 	bild: heroImage ? new URL(heroImage.src, siteUrl).href : undefined,
 	faq,
+	autorBild: await autorBildUrl(),
 });
 ---
 
@@ -45,6 +48,11 @@ const jsonLd = artikelSchema({
 		<header>
 			<h1>{title}</h1>
 			<p class="meta">
+				{autor && (
+					<span>
+						Von <a href="/ueber-uns/#autor" rel="author">{autor.name}</a> ·{' '}
+					</span>
+				)}
 				Zuletzt aktualisiert am <FormattedDate date={updatedDate} />
 				{updatedDate.valueOf() !== pubDate.valueOf() && (
 					<span> · veröffentlicht am <FormattedDate date={pubDate} /></span>
@@ -75,6 +83,8 @@ const jsonLd = artikelSchema({
 		<div class="prose">
 			<slot />
 		</div>
+
+		<AutorBox />
 
 		<footer class="artikel-fuss">
 			<p>

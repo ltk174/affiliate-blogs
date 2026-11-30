@@ -34,6 +34,8 @@ export const ARTIKEL_PFAD = '/blog/';
 export const PFLICHTSEITEN = ['impressum', 'datenschutz', 'ueber-uns', 'transparenz'];
 export const MIN_WOERTER = 1000;
 export const MIN_INTERNE_LINKS = 2;
+/** Empfohlene Mindestkante des Autorenfotos in Pixeln. */
+export const MIN_AUTORENFOTO = 400;
 export const MAX_DESCRIPTION = 155;
 export const PFLICHT_FRONTMATTER = ['title', 'description', 'pubDate', 'updatedDate', 'category', 'tags', 'affiliate', 'keyword'];
 
@@ -174,6 +176,9 @@ export function pruefeBlog(blogVerzeichnis, optionen = {}) {
 		else slugs.set(a.id, a.datei);
 	}
 	const veroeffentlichteIds = new Set(veroeffentlicht.map((a) => a.id));
+
+	// Autor (Byline, Autorenkasten, Person in den strukturierten Daten)
+	if (site) pruefeAutor(blogVerzeichnis, site, veroeffentlicht.length, fehler, warnung);
 
 	for (const a of veroeffentlicht) {
 		pruefeArtikel(a, {
@@ -529,6 +534,36 @@ function alsDatum(wert) {
 }
 
 /**
+ * Autor aus site.config.json: Pflicht, sobald der Blog Artikel hat; Foto in src/inhalte/.
+ * @param {string} blogVerzeichnis
+ * @param {import('./config.js').SiteConfig} site
+ * @param {number} artikelAnzahl
+ * @param {(datei: string, meldung: string) => void} fehler
+ * @param {(datei: string, meldung: string) => void} warnung
+ */
+function pruefeAutor(blogVerzeichnis, site, artikelAnzahl, fehler, warnung) {
+	if (!site.autor) {
+		const meldung =
+			'Autor fehlt: "autor": { "name", "foto", "beschreibung" } in site.config.json und Foto in src/inhalte/ ' +
+			'(beim Nutzer erfragen, wer als Autor erscheint).';
+		if (artikelAnzahl > 0) fehler('site.config.json', meldung);
+		else warnung('site.config.json', meldung);
+		return;
+	}
+	const foto = path.join('src', 'inhalte', site.autor.foto);
+	const absolut = path.join(blogVerzeichnis, foto);
+	if (!existsSync(absolut)) {
+		fehler(foto, 'Autorenfoto nicht gefunden (Dateiname aus autor.foto in site.config.json).');
+		return;
+	}
+	const groesse = bildGroesse(readFileSync(absolut));
+	if (!groesse) fehler(foto, 'Autorenfoto ist kein lesbares JPEG, PNG oder WebP.');
+	else if (Math.min(groesse.breite, groesse.hoehe) < MIN_AUTORENFOTO) {
+		warnung(foto, `Autorenfoto ist nur ${groesse.breite}×${groesse.hoehe} px (empfohlen mindestens ${MIN_AUTORENFOTO}×${MIN_AUTORENFOTO}).`);
+	}
+}
+
+/**
  * Prüft die gebaute Seite: keine externen Ressourcen, Amazon-Links mit Tag und rel,
  * Pflichtsatz auf jeder Seite, HinweisBox in jedem Affiliate-Artikel.
  * @param {string} blogVerzeichnis
@@ -627,7 +662,14 @@ function pruefeDist(blogVerzeichnis, site, veroeffentlicht, fehler, warnung) {
 		if (a.daten.affiliate === true && !html.includes('data-affiliate-hinweis')) {
 			fehler(datei, 'Werbehinweis (HinweisBox) fehlt im gebauten Artikel.');
 		}
-		pruefeStrukturierteDaten(html, findeFaq(a.baum)?.eintraege.length ?? 0, (m) => fehler(datei, m));
+		pruefeStrukturierteDaten(html, findeFaq(a.baum)?.eintraege.length ?? 0, (m) => fehler(datei, m), site?.autor?.name);
+		if (site?.autor && !html.includes('data-autor')) fehler(datei, 'Autorenkasten fehlt im gebauten Artikel.');
+	}
+	if (site?.autor) {
+		const ueberUns = path.join(dist, 'ueber-uns', 'index.html');
+		if (existsSync(ueberUns) && !/"@type":"ProfilePage"/.test(readFileSync(ueberUns, 'utf8'))) {
+			fehler(path.relative(blogVerzeichnis, ueberUns), 'Strukturierte Daten: ProfilePage des Autors fehlt auf der Über-uns-Seite.');
+		}
 	}
 }
 
@@ -636,8 +678,9 @@ function pruefeDist(blogVerzeichnis, site, veroeffentlicht, fehler, warnung) {
  * @param {string} html
  * @param {number} faqAnzahl  Anzahl der Fragen im Quelltext
  * @param {(meldung: string) => void} fehler
+ * @param {string} [autorName]  Name aus site.config.json; dann muss author auf diese Person zeigen
  */
-export function pruefeStrukturierteDaten(html, faqAnzahl, fehler) {
+export function pruefeStrukturierteDaten(html, faqAnzahl, fehler, autorName) {
 	/** @type {Record<string, any>[]} */
 	const knoten = [];
 	for (const m of html.matchAll(/<script\b[^>]*type=["']?application\/ld\+json["']?[^>]*>([\s\S]*?)<\/script>/gi)) {
@@ -655,6 +698,13 @@ export function pruefeStrukturierteDaten(html, faqAnzahl, fehler) {
 	else {
 		for (const feld of ['headline', 'datePublished', 'dateModified', 'author', 'image']) {
 			if (!artikel[feld]) fehler(`Strukturierte Daten: BlogPosting ohne „${feld}“.`);
+		}
+		if (autorName && artikel.author) {
+			const ref = artikel.author;
+			const autor = ref['@id'] ? (knoten.find((k) => k['@id'] === ref['@id']) ?? ref) : ref;
+			if (autor['@type'] !== 'Person' || autor.name !== autorName) {
+				fehler(`Strukturierte Daten: author ist nicht die Person „${autorName}“ aus site.config.json.`);
+			}
 		}
 	}
 	if (!finde('BreadcrumbList')) fehler('Strukturierte Daten: BreadcrumbList fehlt.');

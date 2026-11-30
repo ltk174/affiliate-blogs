@@ -7,7 +7,7 @@ Wir gehören zu keinem Hersteller und keinem Händler. Wer für den Inhalt veran
 ## Worum es hier geht
 
 Hier findest du Kaufberatungen und Vergleiche, die dir helfen, den passenden Mähroboter für deinen Garten
-zu finden: nach Rasenfläche, Steigung, Zahl der Zonen und danach, ob du einen Begrenzungsdraht verlegen
+zu finden: nach Rasenfläche, Steigung, Zahl der Zonen und danach, ob du ein Begrenzungskabel verlegen
 möchtest oder nicht. Dazu kommen Ratgeber zur Einrichtung, zur Wartung und zu typischen Problemen im Alltag.
 
 Nicht zu finden sind hier Benzin-Rasenmäher sowie Profi- und Kommunaltechnik.

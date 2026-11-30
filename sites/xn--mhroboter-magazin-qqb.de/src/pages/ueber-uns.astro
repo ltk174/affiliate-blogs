@@ -1,13 +1,20 @@
 ---
+import { profilSchema } from '@blogs/affiliate/schema';
+import AutorBox from '../components/AutorBox.astro';
 import { Content } from '../inhalte/ueber-uns.md';
 import Seite from '../layouts/Seite.astro';
+import { autorBildUrl } from '../lib/autor';
 import { site } from '../site';
+
+// Strukturierte Daten: Profilseite des Autors (ProfilePage mit Person), wenn ein Autor eingetragen ist.
+const jsonLd = profilSchema(site, await autorBildUrl());
 ---
 
 <!-- Text steht in src/inhalte/ueber-uns.md -->
-<Seite title="Über uns" description={`Wer hinter ${site.name} steht.`}>
+<Seite title="Über uns" description={`Wer hinter ${site.name} steht.`} jsonLd={jsonLd}>
 	<div class="prose eng">
 		<h1>Über uns</h1>
+		<AutorBox profil />
 		<Content />
 	</div>
 </Seite>

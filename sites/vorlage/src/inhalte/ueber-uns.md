@@ -1,7 +1,7 @@
 ## Wer hinter diesem Blog steht
 
-ERGÄNZEN: Name, Foto und dein Bezug zum Thema. Eine erkennbare Person hinter dem Blog stärkt die
-Glaubwürdigkeit bei Lesern und bei Google.
+ERGÄNZEN: Wer hinter dem Blog steht und warum. Name, Foto und Kurzbeschreibung des Autors kommen aus
+site.config.json ("autor") und erscheinen oben auf dieser Seite automatisch.
 
 ## Worum es hier geht
 

@@ -13,6 +13,7 @@
  * @property {string} kategorieUrl     absolute URL der Kategorie-Seite
  * @property {string[]} tags
  * @property {string} [bild]           absolute URL des Titelbilds
+ * @property {string} [autorBild]      absolute URL des Autorenfotos
  * @property {{ frage: string, antwort: string }[]} [faq]
  */
 
@@ -22,6 +23,48 @@ const startUrl = (site) => `https://${site.domain}/`;
 /** @param {import('./config.js').SiteConfig} site */
 function organisation(site) {
 	return { '@type': 'Organization', '@id': `${startUrl(site)}#organisation`, name: site.name, url: startUrl(site) };
+}
+
+/**
+ * Autor des Blogs als Person (nur wenn site.autor gesetzt ist). Profilseite ist /ueber-uns/.
+ * @param {import('./config.js').SiteConfig} site
+ * @param {string} [bild]  absolute URL des Autorenfotos
+ */
+function person(site, bild) {
+	if (!site.autor) return undefined;
+	return {
+		'@type': 'Person',
+		'@id': `${startUrl(site)}ueber-uns/#autor`,
+		name: site.autor.name,
+		description: site.autor.beschreibung,
+		url: `${startUrl(site)}ueber-uns/`,
+		...(bild ? { image: bild } : {}),
+	};
+}
+
+/**
+ * Über-uns-Seite als Profilseite des Autors (ProfilePage mit Person). Ohne Autor: undefined.
+ * @param {import('./config.js').SiteConfig} site
+ * @param {string} [bild]  absolute URL des Autorenfotos
+ */
+export function profilSchema(site, bild) {
+	const p = person(site, bild);
+	if (!p) return undefined;
+	return {
+		'@context': 'https://schema.org',
+		'@graph': [
+			organisation(site),
+			p,
+			{
+				'@type': 'ProfilePage',
+				'@id': `${startUrl(site)}ueber-uns/#seite`,
+				url: `${startUrl(site)}ueber-uns/`,
+				inLanguage: site.sprache,
+				mainEntity: { '@id': p['@id'] },
+				isPartOf: { '@id': `${startUrl(site)}#website` },
+			},
+		],
+	};
 }
 
 /**
@@ -52,9 +95,11 @@ export function webseiteSchema(site) {
  */
 export function artikelSchema(a) {
 	const org = organisation(a.site);
+	const autor = person(a.site, a.autorBild);
 	/** @type {Record<string, unknown>[]} */
 	const graph = [
 		org,
+		...(autor ? [autor] : []),
 		{
 			'@type': 'BlogPosting',
 			'@id': `${a.url}#artikel`,
@@ -65,7 +110,7 @@ export function artikelSchema(a) {
 			inLanguage: a.site.sprache,
 			url: a.url,
 			mainEntityOfPage: a.url,
-			author: { '@id': org['@id'] },
+			author: { '@id': (autor ?? org)['@id'] },
 			publisher: { '@id': org['@id'] },
 			articleSection: a.kategorie,
 			keywords: a.tags.join(', '),
