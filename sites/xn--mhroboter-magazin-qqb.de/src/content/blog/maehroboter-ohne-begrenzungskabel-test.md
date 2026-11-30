@@ -19,6 +19,8 @@ Ein Mähroboter ohne Begrenzungskabel lohnt sich, wenn du dir das Verlegen des D
 - **Viele Bäume, große Fläche bis 1.200 m²:** [Dreame A2 1200](produkt:dreame-a2-1200) mit 3D-LiDAR und Kamera. Er braucht laut Notebookcheck weder RTK-Antenne noch Satellitensignal und ist mit 50 % Steigung angegeben.
 - **Kleiner, eher ebener Garten:** [Worx Landroid Vision WR206E.1](produkt:worx-landroid-vision-wr206e). Er orientiert sich nur per Kamera, ist laut Worx für bis zu 600 m² und 30 % Steigung ausgelegt.
 
+> **Aus der Praxis:** Prüfe bei einem kabellosen Mähroboter zuerst die schwierigsten zehn Meter deines Gartens: den Streifen zwischen Haus und Hecke, die Passage unter Bäumen und die Zufahrt zur Ladestation. Mein Tipp für beispielsweise 500 m² Rasen: Begleite die ersten drei vollständigen Mährunden zu unterschiedlichen Tageszeiten und notiere jeden nötigen Eingriff. Eine sauber gemähte freie Fläche allein zeigt noch nicht, ob das Gerät mit deinem gesamten Garten zurechtkommt.
+
 Wer zwischen Mähroboter mit und ohne Draht schwankt, findet in unserer [Übersicht über aktuelle Mähroboter-Tests](/blog/maehroboter-test/) auch die klassischen Modelle mit Begrenzungskabel.
 
 ## Was die Stiftung Warentest herausgefunden hat

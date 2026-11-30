@@ -77,6 +77,8 @@ Diese Variante folgt der Anleitung von Netzwelt. Sie ist ein offenes Dach auf vi
 
 Prüfe vor dem ersten Einsatz die Höhe: Lege eine Wasserwaage auf den Roboter und schiebe ihn unter das Dach. Bleibt an der niedrigsten Stelle weniger als eine Handbreit Luft, verlängere die Beine. Passt die Bodenplatte nicht zu deiner Ladestation, baue den Unterstand ohne Boden und verankere ihn mit Bodenankern, wie Anker es empfiehlt.
 
+> **Aus der Praxis:** Baue eine Mährobotergarage zunächst als einfachen Prototyp und prüfe zehn beaufsichtigte Ein- und Ausfahrten, bevor du Dach und Seiten endgültig befestigst. Entscheidend sind die vorgeschriebenen Freiräume für dein Modell und ein gut erreichbarer Stopptaster. Bei einem Navimow i mit GNSS-Navigation empfiehlt der Hersteller für Eigenbauten metallfreies Material. Mein Tipp: Ein aufklappbares Dach erleichtert später die Reinigung und das Entnehmen des Roboters.
+
 ## Variante: geschlossene Garage mit Seitenwänden
 
 Wer mehr Schutz will, baut zusätzlich zwei Seitenwände und eine Rückwand. Der eBay-Ratgeber gibt dafür zwei praktische Tipps:

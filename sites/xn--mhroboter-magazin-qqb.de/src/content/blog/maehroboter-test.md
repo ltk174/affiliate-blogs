@@ -20,6 +20,8 @@ Den einen besten Mähroboter gibt es nicht, aber unabhängige Tests zeigen klar,
 - **Viele Bäume, bis 1.200 m²:** [Dreame A2 1200](produkt:dreame-a2-1200) mit 3D-LiDAR und Kamera, unabhängig vom Satellitensignal.
 - **Kleiner, ebener Garten:** [Worx Landroid Vision WR206E.1](produkt:worx-landroid-vision-wr206e), der sich nur per Kamera orientiert.
 
+> **Aus der Praxis:** Führe für deinen Vergleich sieben Tage lang eine einfache Strichliste: Wie oft musst du den Roboter befreien, Spielzeug wegräumen, die Kamera reinigen oder Rasenkanten nacharbeiten? Notiere jeweils die Minuten und die tatsächliche Rasenfläche. Mein Tipp: Vergleiche zusätzlich ein Foto derselben Rasenecke vor und nach der Woche. So beurteilst du neben dem Schnittbild auch, wie viel Arbeit dir das Gerät tatsächlich abnimmt.
+
 Alle vier kommen ohne Begrenzungskabel aus. Einen ausführlichen [Vergleich von acht Mährobotern ohne Begrenzungskabel](/blog/maehroboter-ohne-begrenzungskabel-test/) mit Daten zu jedem Modell findest du in einem eigenen Artikel.
 
 ## So testet die Stiftung Warentest Mähroboter
