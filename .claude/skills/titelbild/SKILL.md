@@ -2,14 +2,15 @@
 name: titelbild
 description: Erstellt mit Canva ein Titelbild (1200x630) im Stil des Blogs für einen
   oder mehrere Artikel und bindet es ein; legt bei Bedarf die Canva-Vorlage des Blogs
-  an; optional Vergleichsgrafiken. Nutzen bei "Titelbild", "Beitragsbild",
-  "Erstelle zu jedem neuen Artikel ein Titelbild im Stil von <blog>", "Vergleichsgrafik".
+  an; dazu die Grafik im Text (Vergleichsgrafik, Schaubild, Steckbrief). Nutzen bei
+  "Titelbild", "Beitragsbild", "Erstelle zu jedem neuen Artikel ein Titelbild im Stil
+  von <blog>", "Vergleichsgrafik", "Schaubild", "Grafik im Artikel".
   Wird von naechste-artikel für jeden neuen Artikel ausgeführt.
-argument-hint: [blog-id oder domain] [slug ... | --alle-ohne-bild] [--vorlage] [--vergleichsgrafik]
+argument-hint: [blog-id oder domain] [slug ... | --alle-ohne-bild] [--vorlage] [--grafik]
 ---
 Argumente: $ARGUMENTS (Blog; Slugs oder --alle-ohne-bild; --vorlage = nur die
-Canva-Vorlage des Blogs anlegen/erneuern; --vergleichsgrafik = zusätzlich Grafik
-für Kaufberatung/Vergleich).
+Canva-Vorlage des Blogs anlegen/erneuern; --grafik = zusätzlich die Grafik im Text
+nach Artikeltyp, Teil C; --vergleichsgrafik gilt als --grafik).
 
 Grundregeln
 - Nur eigene Bilder aus Canva (Canva-Bibliothek, eigene Uploads des Nutzers). NIE
@@ -57,13 +58,34 @@ B. Titelbild je Artikel
    (Alt-Text beschreibt das Bild, keine Keyword-Liste, nicht nur der Titel.)
 6. npm run check -w sites/<domain> (prüft Datei, Format 1200 x 630 und Alt-Text).
 
-C. Vergleichsgrafik (optional, --vergleichsgrafik, nur Kaufberatung/Vergleich)
-1. create-design (z. B. Format "Infographic" quer oder 1200 x 630) mit references
-   = [canva.vorlageId]: Vergleich der Produkte nach den Kriterien aus der
-   Vergleichstabelle des Artikels. Nur Angaben, die mit Quelle im Artikel stehen;
-   keine Preise, keine Produktfotos, Produktnamen als Text.
-2. Export JPG (Breite 1200), ablegen als bilder/<slug>-vergleich.jpg, mit Read prüfen.
-3. Im Artikel direkt unter der Vergleichstabelle einbinden (die Tabelle bleibt als Text):
-   ![Vergleich von <Produkte> nach <Kriterien>](./bilder/<slug>-vergleich.jpg)
+C. Grafik im Text (--grafik; Pflicht für jeden Artikel, das Prüfskript bricht sonst ab)
+Artikeltyp aus dem Content-Plan (Tab Keywords, Spalte Artikeltyp):
+- Kaufberatung/Vergleich -> Vergleichsgrafik, Datei bilder/<slug>-vergleich.jpg,
+  direkt unter der Vergleichstabelle (die Tabelle bleibt als Text).
+  Inhalt: Vergleich der Produkte nach den Kriterien der Vergleichstabelle,
+  Produktnamen als Text.
+- Ratgeber -> Schaubild, Datei bilder/<slug>-schaubild.jpg, in dem Abschnitt,
+  den es erklärt. Inhalt: der Kern des Artikels als Bild, z. B. Ablauf in
+  nummerierten Schritten, Skizze mit Maßen und Abständen, Entscheidungsbaum
+  ("Welche Lösung passt?"), Vorher/Nachher, Checkliste. Ein Schaubild, das
+  der Leser auch ohne den Text versteht.
+- Produktvorstellung -> Steckbrief, Datei bilder/<slug>-steckbrief.jpg, nach der
+  Empfehlung. Inhalt: 4-6 Eckdaten laut Hersteller (z. B. Fläche, Steigung,
+  Navigation, Schnittbreite), Produktname als Text.
+1. create-design (Querformat, Breite 1200 px, z. B. 1200 x 630 oder 1200 x 800)
+   mit references = [canva.vorlageId], Farben und Schrift wie die Vorlage.
+   Brief: Art der Grafik, alle Texte und Zahlen wörtlich vorgeben. Nur Angaben,
+   die mit Quelle im Artikel stehen; keine Preise, keine Produktfotos, keine
+   Logos, keine Siegel. Wenige, große Texte (am Handy lesbar).
+   Job abwarten, Design in den Blog-Ordner verschieben, Titel "<slug> – <Art>".
+2. Export JPG (Breite 1200, quality 85), ablegen unter dem Dateinamen oben,
+   mit Read prüfen: alle Texte richtig geschrieben und lesbar, Zahlen wie im
+   Artikel, keine fremden Logos. Sonst Schritt 1 mit präziserem Brief
+   (höchstens 3 Versuche, dann Status "Fehler" mit Grund).
+3. Im Artikel einbinden: ![<was die Grafik zeigt, max. 125 Zeichen>](./bilder/<datei>)
+   Der Alt-Text beschreibt den Inhalt (z. B. "Schaubild: Begrenzungskabel mit
+   30 cm Abstand zur Rasenkante"), keine Keyword-Liste. Alles Wichtige aus der
+   Grafik steht zusätzlich im Text.
+4. npm run check -w sites/<domain>.
 
-D. Bericht: je Artikel Bildtitel, Canva-Link, Datei, offene Punkte.
+D. Bericht: je Artikel Bildtitel, Canva-Links (Titelbild und Grafik), Dateien, offene Punkte.

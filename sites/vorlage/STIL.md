@@ -20,13 +20,16 @@ ERGÄNZEN: Wer liest hier? (z. B. Familien mit kleinen Kindern, die zum ersten M
 
 ## Bildstil (Titelbilder und Grafiken aus Canva)
 
-Gilt für jedes Titelbild (1200 × 630 px) und jede Vergleichsgrafik dieses Blogs. Die Canva-Vorlage steht in
-site.config.json unter `canva.vorlageId`; neue Bilder entstehen „im Stil“ dieser Vorlage (Skill /titelbild).
+Gilt für jedes Titelbild (1200 × 630 px) und jede Grafik im Text (Vergleichsgrafik, Schaubild, Steckbrief)
+dieses Blogs. Die Canva-Vorlage steht in site.config.json unter `canva.vorlageId`; neue Bilder entstehen
+„im Stil“ dieser Vorlage (Skill /titelbild).
 
 - Farben: wie `farben` in site.config.json (Fläche `primaer`, Hervorhebung `akzent`, Text `text`/`hintergrund`)
 - Bildsprache: ERGÄNZEN (z. B. helle Fotos aus der Canva-Bibliothek, Familien beim Camping, natürliche Farben;
   oder flache Illustrationen)
 - Aufbau: ERGÄNZEN (z. B. Motiv rechts, Titel links auf farbiger Fläche, kleine Kategorie-Zeile darüber)
+- Grafiken im Text (Schaubild, Vergleich, Steckbrief): ERGÄNZEN (z. B. helle Fläche, Linien in `primaer`,
+  Hervorhebungen in `akzent`, flache Symbole statt Fotos, große Schrift)
 - Titeltext im Bild: kurz (höchstens 6 Wörter), sinngleich mit dem Artikeltitel, ohne Jahreszahl
 - Nie: Amazon- oder Herstellerfotos, fremde Logos und Marken, Preise, Siegel oder „Testsieger“-Plaketten
 

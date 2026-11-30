@@ -18,7 +18,8 @@ sites/<domain>/
   STIL.md                         Ton, Zielgruppe, Themengrenzen, Bildstil dieses Blogs
   affiliate/produkte.json         geprüfte Produkte (aus dem Content-Plan übernommen)
   src/content/blog/<slug>.md      die Artikel (Dateiname = Slug, URL https://<domain>/blog/<slug>/)
-  src/content/blog/bilder/        Titelbilder <slug>.jpg und Grafiken <slug>-vergleich.jpg (aus Canva)
+  src/content/blog/bilder/        Titelbilder <slug>.jpg und Grafiken im Text (aus Canva):
+                                  <slug>-vergleich.jpg, <slug>-schaubild.jpg, <slug>-steckbrief.jpg
   src/inhalte/ueber-uns.md        Text der Über-uns-Seite
 ```
 
@@ -158,8 +159,17 @@ Regeln aus dem Sheet und dem Leitfaden:
 - **Bilder** (Leitfaden Abschnitt 13, „Beitragsbilder mit Canva“):
   - Jeder Artikel bekommt ein Titelbild aus Canva im Stil des Blogs (Skill `/titelbild`):
     1200 × 630 px, `heroImage: './bilder/<slug>.jpg'`, dazu ein beschreibender `heroAlt`.
-  - Kaufberatung und Vergleich bekommen zusätzlich eine Vergleichsgrafik unter der Vergleichstabelle
-    (`![Alt-Text](./bilder/<slug>-vergleich.jpg)`); die Tabelle bleibt als Text stehen.
+  - Jeder Artikel bekommt zusätzlich mindestens eine Grafik im Text (Skill `/titelbild --grafik`), je nach Artikeltyp:
+    - Kaufberatung und Vergleich: Vergleichsgrafik unter der Vergleichstabelle
+      (`![Alt-Text](./bilder/<slug>-vergleich.jpg)`); die Tabelle bleibt als Text stehen.
+    - Ratgeber: Schaubild, das den Kern des Artikels erklärt (z. B. Ablauf in Schritten, Maße, Abstände,
+      Entscheidungsbaum), im passenden Abschnitt (`![Alt-Text](./bilder/<slug>-schaubild.jpg)`).
+    - Produktvorstellung: Steckbrief mit den wichtigsten Eckdaten laut Hersteller
+      (`![Alt-Text](./bilder/<slug>-steckbrief.jpg)`).
+    - Inhalte der Grafik nur aus Angaben, die mit Quelle im Artikel stehen; der Text muss auch ohne die Grafik
+      vollständig sein (alles Wichtige steht zusätzlich als Text oder Liste).
+    - Alt-Text beschreibt, was die Grafik zeigt (z. B. „Schaubild: Begrenzungskabel mit 30 cm Abstand zur
+      Rasenkante“), keine Keyword-Liste.
   - Nur eigene Bilder aus Canva (Bibliothek oder Uploads des Nutzers). Nie Amazon- oder Herstellerbilder,
     fremde Logos, Preise oder „Testsieger“-Siegel.
   - Bilder im Text immer lokal unter `./bilder/` und mit Alt-Text.
@@ -195,6 +205,7 @@ Fehler (Abbruch, Exit-Code 1):
   - Titelbild vorhanden (`heroImage` unter `./bilder/`, jpg/png/webp), mindestens 1200 × 630 px im Verhältnis 1,91:1,
     `heroAlt` gesetzt.
   - Bilder im Text lokal, vorhanden und mit Alt-Text.
+  - Mindestens eine Grafik im Text außer dem Titelbild.
 - **Frontmatter und Links**
   - Frontmatter vollständig, `description` höchstens 155 Zeichen, Slug eindeutig.
   - Mindestens 2 interne Links (nur Warnung, solange der Blog weniger als 3 Artikel hat), keine toten internen Links.

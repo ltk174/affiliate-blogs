@@ -36,6 +36,8 @@ Die kurze Antwort: Für Familien reicht ein "zweiflammiger" Kocher. ${text}
 
 ${FUELLTEXT}
 
+![Schaubild zum Thema ${titel}](./bilder/schaubild.png)
+
 ## Häufige Fragen
 
 ### Wie viele Flammen braucht eine Familie?
@@ -70,7 +72,7 @@ before(async () => {
 	const ordner = path.join(blog, 'src', 'content', 'blog');
 	mkdirSync(path.join(ordner, 'bilder'), { recursive: true });
 	// Unterschiedliche Grautöne, sonst fasst Astro identische Bilder zu einer Datei zusammen.
-	['kocher', 'kartusche', 'topf'].forEach((name, i) => writeFileSync(path.join(ordner, 'bilder', `${name}.png`), pngBild(1200, 630, 60 + i * 60)));
+	['kocher', 'kartusche', 'topf', 'schaubild'].forEach((name, i) => writeFileSync(path.join(ordner, 'bilder', `${name}.png`), pngBild(1200, 630, 60 + i * 60)));
 	writeFileSync(
 		path.join(ordner, 'kocher.md'),
 		artikel('Kocher', {

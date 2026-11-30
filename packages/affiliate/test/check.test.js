@@ -59,8 +59,10 @@ Laut Hersteller reichen zwei Flammen für vier Personen.
 Nein, wegen Kohlenmonoxid laut Bundesanstalt.
 `;
 
+const GRAFIK = '![Schaubild: Flammenzahl nach Gruppengröße](./bilder/schaubild.png)';
+
 /** Frontmatter + Text für einen gültigen Artikel. */
-function artikel({ daten = {}, text = '', faq = FAQ } = {}) {
+function artikel({ daten = {}, text = '', faq = FAQ, grafik = GRAFIK } = {}) {
 	const fm = {
 		title: 'Campingkocher Test',
 		description: 'Welcher Campingkocher passt? Kriterien, Vergleich und Empfehlung.',
@@ -78,7 +80,7 @@ function artikel({ daten = {}, text = '', faq = FAQ } = {}) {
 		.filter(([, v]) => v !== undefined)
 		.map(([k, v]) => `${k}: ${JSON.stringify(v)}`)
 		.join('\n');
-	return `---\n${yaml}\n---\n\n${text}\n\n## Hintergrund\n\n${fuelltext()}\n\n${faq}`;
+	return `---\n${yaml}\n---\n\n${text}\n\n## Hintergrund\n\n${fuelltext()}\n\n${grafik}\n\n${faq}`;
 }
 
 /**
@@ -97,6 +99,7 @@ function blog(artikelDateien, { site = SITE, produkte = PRODUKTE, layout = '<Hin
 	for (const seite of ['impressum', 'datenschutz', 'ueber-uns', 'transparenz']) schreibe(`src/pages/${seite}.astro`, '<p>x</p>');
 	schreibe('src/layouts/BlogPost.astro', layout);
 	schreibe('src/content/blog/bilder/titel.png', pngBild());
+	schreibe('src/content/blog/bilder/schaubild.png', pngBild(1200, 800));
 	for (const [name, inhalt] of Object.entries(artikelDateien)) schreibe(`src/content/blog/${name}`, inhalt);
 	return dir;
 }
@@ -233,6 +236,11 @@ describe('pruefeBlog', () => {
 		erwarteFehler({ text: `${LINKS_AB}\n\n![](./bilder/titel.png)` }, /ohne Alt-Text/);
 		const ok = pruefeBlog(blog(dreiArtikel({ text: `${LINKS_AB}\n\n![Vergleich der Kocher](./bilder/titel.png)` })));
 		assert.equal(ok.fehler.length, 0, meldungen(ok));
+	});
+
+	test('Grafik im Text fehlt (Titelbild zählt nicht)', () => {
+		erwarteFehler({ grafik: '' }, /Keine Grafik im Text/);
+		erwarteFehler({ grafik: '![Kocher auf dem Tisch](./bilder/titel.png)' }, /Keine Grafik im Text/);
 	});
 
 	test('FAQ-Abschnitt fehlt', () => {
