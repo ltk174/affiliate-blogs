@@ -162,8 +162,8 @@ test('Autor: Byline, Autorenkasten und Profilseite', () => {
 	const foto = kasten.match(/<img[^>]*>/)[0];
 	assert.match(foto, /alt="Porträtfoto von Erika Beispiel"/);
 	assert.match(foto, /src="\/_astro\/autor\./);
-	assert.match(foto, /width="160"/);
-	assert.match(foto, /height="160"/);
+	assert.match(foto, /width="128"/);
+	assert.match(foto, /height="128"/);
 	const ueberUns = lies('ueber-uns/index.html');
 	assert.match(ueberUns, /id="autor"/);
 	assert.match(ueberUns, /"@type":"ProfilePage"/);

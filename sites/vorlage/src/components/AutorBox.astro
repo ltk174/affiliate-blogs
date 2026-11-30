@@ -15,7 +15,7 @@ const { profil = false } = Astro.props;
 	autor && (
 		<aside class="autor" id={profil ? 'autor' : undefined} data-autor aria-label={`Über ${autor.name}`}>
 			{autor.bild && (
-				<Image class="foto" src={autor.bild} alt={`Porträtfoto von ${autor.name}`} width={160} height={160} fit="cover" />
+				<Image class="foto" src={autor.bild} alt={`Porträtfoto von ${autor.name}`} width={128} height={128} fit="cover" />
 			)}
 			<div>
 				<p class="name">
@@ -39,8 +39,8 @@ const { profil = false } = Astro.props;
 	}
 	.foto {
 		flex: none;
-		width: 5rem;
-		height: 5rem;
+		width: 4rem;
+		height: 4rem;
 		border-radius: 50%;
 		object-fit: cover;
 	}
