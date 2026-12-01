@@ -183,6 +183,10 @@ Regeln aus dem Sheet und dem Leitfaden:
 - Taktgrenze aus Tab Blogs einhalten (veröffentlichte Artikel der letzten 7 Tage).
 - Arbeiten auf einem Branch `claude/…`; ein Pull Request je Runde, darin je Artikel eine FAKTENCHECK-LISTE
   (Behauptung + Quelle-Link).
+- **Automatisch veröffentlichen (Entscheidung des Nutzers, gilt für alle Blogs):** Neue Artikel nach bestandener
+  Prüfung (`check` und `build` ohne Fehler) gleich veröffentlichen: Pull Request erstellen, sofort mergen (squash)
+  und im Content-Plan als „Veröffentlicht“ eintragen. Keinen Zwischenschritt „Review“, außer der Nutzer verlangt
+  ausdrücklich `--review` bzw. „nur zur Prüfung“.
 - URL eines Artikels: `https://<domain>/blog/<slug>/`.
 - Nur Dateien des betroffenen Blogs ändern. Änderungen in `packages/` lösen Builds aller Blogs aus.
 
