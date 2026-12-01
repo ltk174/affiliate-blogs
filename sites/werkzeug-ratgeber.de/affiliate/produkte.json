@@ -1,0 +1,13 @@
+{
+  "bosch-gts-10-xc": {"name": "Bosch Professional GTS 10 XC", "asin": "B00531AQK0", "geprueft": "2026-12-01", "keywordId": "K-0024"},
+  "bosch-gts-635-216": {"name": "Bosch Professional GTS 635-216", "asin": "B07R3X3MQM", "geprueft": "2026-12-01", "keywordId": "K-0024"},
+  "scheppach-hs100s": {"name": "Scheppach HS100S", "asin": "B07GVG1J9R", "geprueft": "2026-12-01", "keywordId": "K-0024"},
+  "bosch-gcm-8-sjl": {"name": "Bosch Professional GCM 8 SJL", "asin": "B00D1UL2I0", "geprueft": "2026-12-01", "keywordId": "K-0025"},
+  "metabo-kgs-305-m": {"name": "Metabo KGS 305 M", "asin": "B0CBSH8KPC", "geprueft": "2026-12-01", "keywordId": "K-0025"},
+  "scheppach-hm305sl": {"name": "Scheppach HM305SL", "asin": "B0B34PTZ7T", "geprueft": "2026-12-01", "keywordId": "K-0025"},
+  "dewalt-dws774": {"name": "DeWalt DWS774", "asin": "B01EO45SDG", "geprueft": "2026-12-01", "keywordId": "K-0025"},
+  "metabo-kgs-254-m": {"name": "Metabo KGS 254 M", "asin": "B0CBSJ3X2B", "geprueft": "2026-12-01", "keywordId": "K-0025"},
+  "bosch-gst-150-ce": {"name": "Bosch Professional GST 150 CE", "asin": "B0035PVUAG", "geprueft": "2026-12-01", "keywordId": "K-0026"},
+  "bosch-pst-900-pel": {"name": "Bosch PST 900 PEL", "asin": "B003DZ13JG", "geprueft": "2026-12-01", "keywordId": "K-0026"},
+  "festool-ps-300-eq": {"name": "Festool Trion PS 300 EQ-Plus", "asin": "B0049NQ77O", "geprueft": "2026-12-01", "keywordId": "K-0026"}
+}

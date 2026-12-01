@@ -1,0 +1,33 @@
+---
+import { render } from 'astro:content';
+import BlogPost from '../../layouts/BlogPost.astro';
+import { type Artikel, alleArtikel } from '../../lib/artikel';
+
+export async function getStaticPaths() {
+	const artikel = await alleArtikel();
+	return artikel.map((a) => {
+		// Verwandte Artikel: gleiche Kategorie zuerst, dann gemeinsame Tags.
+		const punkte = (b: Artikel) =>
+			(b.data.category === a.data.category ? 10 : 0) + b.data.tags.filter((t) => a.data.tags.includes(t)).length;
+		const verwandte = artikel
+			.filter((b) => b.id !== a.id && punkte(b) > 0)
+			.sort((x, y) => punkte(y) - punkte(x))
+			.slice(0, 4);
+		return { params: { slug: a.id }, props: { artikel: a, verwandte } };
+	});
+}
+
+interface Props {
+	artikel: Artikel;
+	verwandte: Artikel[];
+}
+
+const { artikel, verwandte } = Astro.props;
+const { Content, headings, remarkPluginFrontmatter } = await render(artikel);
+// FAQ aus dem Abschnitt „Häufige Fragen“, ausgelesen vom Remark-Plugin der Affiliate-Integration.
+const faq = (remarkPluginFrontmatter.faq ?? []) as { frage: string; antwort: string }[];
+---
+
+<BlogPost artikel={artikel} headings={headings} verwandte={verwandte} faq={faq}>
+	<Content />
+</BlogPost>

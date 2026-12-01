@@ -1,0 +1,52 @@
+---
+import { AMAZON_PFLICHTSATZ } from '@blogs/affiliate/config';
+import { site } from '../site';
+
+const jahr = new Date().getFullYear();
+const links = [
+	{ href: '/impressum/', text: 'Impressum' },
+	{ href: '/datenschutz/', text: 'Datenschutz' },
+	{ href: '/transparenz/', text: 'Transparenz' },
+	{ href: '/ueber-uns/', text: 'Über uns' },
+	{ href: '/rss.xml', text: 'RSS' },
+];
+---
+
+<footer class="fuss">
+	<div class="fuss-innen">
+		<nav aria-label="Rechtliches">
+			<ul>{links.map((l) => <li><a href={l.href}>{l.text}</a></li>)}</ul>
+		</nav>
+		<p>
+			Mit * gekennzeichnete Links sind Affiliate-Links. {AMAZON_PFLICHTSATZ}
+		</p>
+		<p>&copy; {jahr} {site.name}</p>
+	</div>
+</footer>
+
+<style>
+	.fuss {
+		margin-top: 3rem;
+		background: var(--farbe-flaeche);
+		font-size: 0.875rem;
+	}
+	.fuss-innen {
+		max-width: var(--breite-weit);
+		margin: 0 auto;
+		padding: 1.5rem var(--rand) 2.5rem;
+	}
+	ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 1.25rem;
+		margin: 0 0 1rem;
+		padding: 0;
+		list-style: none;
+	}
+	a {
+		color: var(--farbe-text);
+	}
+	p {
+		margin: 0 0 0.5rem;
+	}
+</style>
