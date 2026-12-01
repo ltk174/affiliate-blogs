@@ -20,6 +20,8 @@ Welche Kappsäge passt, entscheiden zwei Maße: wie breit deine Bretter sind und
 - **Dicke Kanthölzer und Balken:** [Metabo KGS 305 M](produkt:metabo-kgs-305-m) mit 305-mm-Blatt und Zugfunktion, ebenfalls Vergleichssieger bei heimwerker.de.
 - **Mittelweg mit LED-Schnittlinie:** [Metabo KGS 254 M](produkt:metabo-kgs-254-m). Laut Metabo 305 mm Schnittbreite und 92 mm Schnitthöhe bei 16,1 kg.
 
+> **Aus der Praxis:** Prüfe die Schnittbreite einer Kappsäge immer auch auf Gehrung. Die Bosch GCM 8 SJL schafft bei 0° beispielsweise 312 mm Breite, bei 45° Gehrung aber nur noch 225 mm. Eine 280 mm breite Diele liegt damit bei geradem Zuschnitt innerhalb, beim 45°-Zuschnitt außerhalb der angegebenen Kapazität. Mein Tipp: Nimm Breite und Dicke deiner Dielen zum Kaufvergleich mit und prüfe zusätzlich den Platzbedarf der Zugführung hinter der Maschine.
+
 Für Längsschnitte an Platten ist eine Kappsäge nicht gedacht. Dafür brauchst du eine [Tischkreissäge](/blog/tischkreissaege-test/), für Kurven und Ausschnitte eine [Stichsäge](/blog/stichsaege-test/).
 
 ## Worauf es bei einer Kappsäge ankommt

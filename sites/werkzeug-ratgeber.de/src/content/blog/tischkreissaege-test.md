@@ -19,6 +19,8 @@ Die beste Tischkreissäge für Heimwerker ist die, deren Schnitthöhe zu deinem 
 - **Wenig Platz, Möbel- und Innenausbau:** [Bosch Professional GTS 635-216](produkt:bosch-gts-635-216). Laut Bosch 22 kg leicht, mit integriertem Schiebeschlitten und 635 mm Schnittkapazität rechts vom Blatt.
 - **Hohe Schnitthöhe, Untergestell inklusive:** [Scheppach HS100S](produkt:scheppach-hs100s). Laut Scheppach 85 mm Schnitthöhe, mit Untergestell, Tischverbreiterungen und zweitem Sägeblatt.
 
+> **Aus der Praxis:** Notiere vor dem Kauf die größte benötigte Schnittbreite und Materialstärke, jeweils für 90° und 45°. Bei der Bosch GTS 635-216 sinkt die Schnitthöhe beispielsweise von 70 auf 50 mm, wenn das Blatt auf 45° geneigt wird. Ein 60 mm starkes Werkstück passt dann nicht mehr in einem Durchgang. Mein Tipp: Prüfe diese Maße an deinem nächsten Projekt, bevor du Wattzahlen oder Zubehörpakete vergleichst.
+
 Wer noch überlegt, ob es überhaupt eine Tischkreissäge sein muss: Für Querschnitte an Leisten und Latten ist eine [Kappsäge](/blog/kappsaege-test/) oft die bessere Wahl, für Kurven und Ausschnitte eine [Stichsäge](/blog/stichsaege-test/).
 
 ## Worauf es bei einer Tischkreissäge ankommt
@@ -115,7 +117,7 @@ Die HS100S ist laut tischkreissaege-tests.de „einen Blick wert“. Scheppach n
 - **Du baust Regale und Schränke aus Platten:** Achte auf Schnittkapazität rechts und auf Tischverbreiterungen. Die GTS 635-216 reicht für 19-mm-Platten und halbiert breite Platten noch am Anschlag.
 - **Du trennst Kanthölzer und Bohlen auf:** Wähle ein Blatt ab 250 mm und mindestens 80 mm Schnitthöhe, also GTS 10 XC oder HS100S.
 - **Du arbeitest in Garage oder Keller ohne feste Werkstatt:** Gewicht und Untergestell zählen mehr als die letzte Millimeter-Schnitthöhe.
-- **Du schneidest vor allem quer:** Dann ist eine [Kappsäge](/blog/kappsaege-test/) oft die bessere und sicherere Wahl.
+- **Du schneidest vor allem quer:** Dann ist eine [Kappsäge](/blog/kappsaege-test/) oft die bessere Wahl. Eine Entscheidungshilfe gibt unser Ratgeber [Kappsäge oder Tischkreissäge](/blog/kappsaege-oder-tischkreissaege/).
 
 Wichtig für alle Modelle: Die BGHM empfiehlt Gehörschutz, eng anliegende Kleidung und eine Absaugung für Holzstaub. Abschnitte nimmst du nie mit den Händen aus dem Bereich des laufenden Sägeblatts.
 
