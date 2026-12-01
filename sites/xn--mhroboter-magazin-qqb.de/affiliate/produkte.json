@@ -1,7 +1,7 @@
 {
   "segway-navimow-i205-awd": { "name": "Segway Navimow i205 AWD (mit Garage S)", "asin": "B0GDZ3W3PZ", "geprueft": "2026-11-30", "keywordId": "K-0001" },
   "ecovacs-goat-o600-rtk": { "name": "Ecovacs GOAT O600 RTK", "asin": "B0G5WQ1N37", "geprueft": "2026-11-30", "keywordId": "K-0001" },
-  "worx-vision-cloud-wr304e": { "name": "Worx Vision Cloud WR304E", "asin": "B0FVG277K8", "geprueft": "2026-11-30", "keywordId": "K-0001" },
+  "worx-vision-cloud-wr304e": { "name": "Worx Vision Cloud WR304E", "asin": "B0FVG277K8", "geprueft": "2026-11-30", "keywordId": "K-0004" },
   "mammotion-yuka-mini-2-500": { "name": "Mammotion Yuka mini 2 500", "asin": "B0GCCLW2PL", "geprueft": "2026-11-30", "keywordId": "K-0001" },
   "eufy-c15-garage": { "name": "Anker eufy C15 Set mit Garage", "asin": "B0GNF21ZM2", "geprueft": "2026-11-30", "keywordId": "K-0001" },
   "dreame-a2-1200": { "name": "Dreame A2 1200", "asin": "B0GH7HVQV4", "geprueft": "2026-11-30", "keywordId": "K-0001" },
@@ -14,5 +14,14 @@
   "gardebruk-garage-klappbar": { "name": "GARDEBRUK Mährobotergarage klappbar", "asin": "B0B1QLPD85", "geprueft": "2026-11-30", "keywordId": "K-0008" },
   "juskys-garage-satteldach": { "name": "Juskys Mähroboter-Garage Satteldach", "asin": "B0847KQRL7", "geprueft": "2026-11-30", "keywordId": "K-0008" },
   "vounot-garage-pultdach": { "name": "VOUNOT Mähroboter-Garage Pultdach", "asin": "B0H1LV7LKG", "geprueft": "2026-11-30", "keywordId": "K-0008" },
-  "dobar-garage-holz": { "name": "dobar Mähroboter-Garage Holz", "asin": "B086Q989F2", "geprueft": "2026-11-30", "keywordId": "K-0008" }
+  "dobar-garage-holz": { "name": "dobar Mähroboter-Garage Holz", "asin": "B086Q989F2", "geprueft": "2026-11-30", "keywordId": "K-0008" },
+  "mammotion-luba-mini-2-awd-1500": { "name": "Mammotion Luba mini 2 AWD 1500", "asin": "B0GVDYTFLP", "geprueft": "2026-11-30", "keywordId": "K-0003" },
+  "mammotion-luba-3-awd-3000": { "name": "Mammotion Luba 3 AWD 3000", "asin": "B0GWMVQC72", "geprueft": "2026-11-30", "keywordId": "K-0003" },
+  "hookii-neomow-x-se": { "name": "Hookii Neomow X SE", "asin": "B0FJF84MXV", "geprueft": "2026-11-30", "keywordId": "K-0003" },
+  "segway-navimow-i220-lidar-pro": { "name": "Segway Navimow i220 LiDAR Pro (mit Garage M)", "asin": "B0GQFNTN9S", "geprueft": "2026-11-30", "keywordId": "K-0003" },
+  "bosch-visimow-18v-100": { "name": "Bosch VISIMOW18V-100 (inkl. Akku)", "asin": "B0G4RDLH3R", "geprueft": "2026-11-30", "keywordId": "K-0004" },
+  "mova-viax-250": { "name": "MOVA ViAX 250", "asin": "B0G5B2W2MD", "geprueft": "2026-11-30", "keywordId": "K-0004" },
+  "einhell-freelexo-cam-500": { "name": "Einhell FREELEXO CAM 500", "asin": "B0B4JVJMH4", "geprueft": "2026-11-30", "keywordId": "K-0004" },
+  "segway-navimow-i105": { "name": "Segway Navimow i105 (mit Garage)", "asin": "B0FJL5RFPQ", "geprueft": "2026-11-30", "keywordId": "K-0004" },
+  "terramow-mini-500": { "name": "TerraMow Mini 500 (mit Garage)", "asin": "B0HF57X4LH", "geprueft": "2026-11-30", "keywordId": "K-0005" }
 }
