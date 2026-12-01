@@ -9,5 +9,15 @@
   "metabo-kgs-254-m": {"name": "Metabo KGS 254 M", "asin": "B0CBSJ3X2B", "geprueft": "2026-12-01", "keywordId": "K-0025"},
   "bosch-gst-150-ce": {"name": "Bosch Professional GST 150 CE", "asin": "B0035PVUAG", "geprueft": "2026-12-01", "keywordId": "K-0026"},
   "bosch-pst-900-pel": {"name": "Bosch PST 900 PEL", "asin": "B003DZ13JG", "geprueft": "2026-12-01", "keywordId": "K-0026"},
-  "festool-ps-300-eq": {"name": "Festool Trion PS 300 EQ-Plus", "asin": "B0049NQ77O", "geprueft": "2026-12-01", "keywordId": "K-0026"}
+  "festool-ps-300-eq": {"name": "Festool Trion PS 300 EQ-Plus", "asin": "B0049NQ77O", "geprueft": "2026-12-01", "keywordId": "K-0026"},
+  "bosch-gks-190": {"name": "Bosch Professional GKS 190", "asin": "B002L4596I", "geprueft": "2026-12-01", "keywordId": "K-0027"},
+  "makita-dhs680": {"name": "Makita DHS680ZJ", "asin": "B075M5Y3S1", "geprueft": "2026-12-01", "keywordId": "K-0027"},
+  "bosch-gks-18v-68-c": {"name": "Bosch Professional GKS 18V-68 C", "asin": "B088P3M1L2", "geprueft": "2026-12-01", "keywordId": "K-0027"},
+  "bosch-pks-66-af": {"name": "Bosch PKS 66 AF", "asin": "B002EX4VB0", "geprueft": "2026-12-01", "keywordId": "K-0027"},
+  "einhell-te-cs-18-165-1": {"name": "Einhell TE-CS 18/165-1 Li-Solo", "asin": "B0853SS8N3", "geprueft": "2026-12-01", "keywordId": "K-0027"},
+  "bosch-gst-18v-125-s": {"name": "Bosch Professional GST 18V-125 S (Solo)", "asin": "B0C3VLYJQJ", "geprueft": "2026-12-01", "keywordId": "K-0028"},
+  "dewalt-dcs335nt": {"name": "DeWalt DCS335NT", "asin": "B07P57P7KZ", "geprueft": "2026-12-01", "keywordId": "K-0028"},
+  "festool-psc-420": {"name": "Festool Carvex PSC 420 Li EB-Basic", "asin": "B01MEE75M7", "geprueft": "2026-12-01", "keywordId": "K-0028"},
+  "makita-djv181z": {"name": "Makita DJV181Z", "asin": "B00OBCTSBU", "geprueft": "2026-12-01", "keywordId": "K-0028"},
+  "einhell-te-js-18-80-li": {"name": "Einhell TE-JS 18/80 Li-Solo", "asin": "B00T6CBE3U", "geprueft": "2026-12-01", "keywordId": "K-0028"}
 }
