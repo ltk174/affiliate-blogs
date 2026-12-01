@@ -6,7 +6,9 @@ description: Schreibt die nächsten N freigegebenen Artikel aus dem Content-Plan
 argument-hint: [anzahl] [blog-id optional] [--review]
 ---
 Argumente: $ARGUMENTS (Anzahl, Standard 5; optional Blog-ID; --review = nicht
-veröffentlichen, nur vorbereiten. Sagt der Nutzer "veröffentliche", ohne --review.)
+veröffentlichen, nur vorbereiten. Standard ist Veröffentlichen ohne Review, für alle
+Blogs (Entscheidung des Nutzers, siehe CLAUDE.md „Veröffentlichen“): --review nur,
+wenn der Nutzer es ausdrücklich verlangt; "schreibe die Artikel" heißt veröffentlichen.)
 
 1. Auswahl im Tab Keywords: Status "Freigegeben", Blog aktiv, sortiert nach
    Priorität, dann Score. Überspringen: Kaufberatung/Vergleich mit weniger als
