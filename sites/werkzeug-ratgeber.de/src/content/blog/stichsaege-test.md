@@ -19,6 +19,8 @@ Für die meisten Heimwerker reicht eine Netz-Stichsäge mit Pendelhub, regelbare
 - **Dicke Hölzer und häufiger Einsatz:** [Bosch Professional GST 150 CE](produkt:bosch-gst-150-ce). Laut Bosch 150 mm Schnitttiefe und 780 W. Bei heimwerker.de Preis-Leistungs-Sieger.
 - **Präzise, winkelgenaue Schnitte:** [Festool Trion PS 300 EQ-Plus](produkt:festool-ps-300-eq). Bei der Stiftung Warentest 2016 „sehr gut“ (1,5), im Prüfpunkt Sägen „sehr gut“ (1,3).
 
+> **Aus der Praxis:** Beurteile eine Stichsäge an Reststücken deines tatsächlichen Materials, beispielsweise 18 mm Spanplatte und einer stärkeren Arbeitsplatte, jeweils mit passendem Blatt und sicher fixierter Auflage. Prüfe nach Stillstand nicht nur die angezeichnete Oberseite, sondern auch die Unterseite und die Rechtwinkligkeit der Schnittfläche. Mein Tipp: Ein gerader Strich oben beweist noch keinen senkrechten Schnitt. Für lange, maßhaltige Möbelzuschnitte würde ich eine geeignete Kreissäge mit Führung einplanen.
+
 Die Stichsäge ist laut Bosch die erste Wahl für Einsteiger, weil sie viele Arbeiten abdeckt und wenig Zubehör braucht. Für lange gerade Längsschnitte in Platten ist eine [Tischkreissäge](/blog/tischkreissaege-test/) schneller und genauer. Für Querschnitte an Leisten passt eine [Kappsäge](/blog/kappsaege-test/).
 
 ## Worauf es bei einer Stichsäge ankommt
@@ -90,6 +92,7 @@ Die blaue Profi-Säge hat laut Bosch 780 W, 150 mm Schnitttiefe, 26 mm Hublänge
 - **Balken und dicke Bohlen:** Die GST 150 CE bietet laut Bosch 150 mm Schnitttiefe.
 - **Möbelbau mit hohen Ansprüchen an rechte Winkel:** Die Festool erhielt bei der Stiftung Warentest für die Winkelgenauigkeit „sehr gut“.
 - **Viele lange, gerade Schnitte in Platten:** Hier ist eine [Tischkreissäge](/blog/tischkreissaege-test/) die bessere Wahl.
+- **Ohne Kabel arbeiten:** Fünf Modelle mit Akku vergleichen wir im [Akku-Stichsäge-Vergleich](/blog/akku-stichsaege-test/).
 
 ## Häufige Fragen
 
