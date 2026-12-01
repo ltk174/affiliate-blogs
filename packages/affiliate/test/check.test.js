@@ -331,9 +331,10 @@ describe('pruefeBlog', () => {
 
 describe('pruefeBlog --dist', () => {
 	const seite = (rumpf) => `<!doctype html><html><head></head><body>${rumpf}<footer>${AMAZON_PFLICHTSATZ}</footer></body></html>`;
+	const ROBOTS = 'User-agent: *\nAllow: /\n\nSitemap: https://camping-test.at/sitemap-index.xml\n';
 	function distBlog(dateien) {
 		const dir = blog({ 'haupt.md': artikel({ daten: { affiliate: true }, text: '[Gaskocher](produkt:gaskocher)' }) });
-		for (const [rel, inhalt] of Object.entries(dateien)) {
+		for (const [rel, inhalt] of Object.entries({ 'robots.txt': ROBOTS, ...dateien })) {
 			mkdirSync(path.dirname(path.join(dir, 'dist', rel)), { recursive: true });
 			writeFileSync(path.join(dir, 'dist', rel), inhalt);
 		}
@@ -394,6 +395,20 @@ describe('pruefeBlog --dist', () => {
 			{ dist: true },
 		);
 		assert.equal(mitProfil.fehler.length, 0, meldungen(mitProfil));
+	});
+
+	test('robots.txt fehlt, ohne Sitemap oder sperrt alles', () => {
+		const pruefe = (robots) => {
+			const dir = distBlog({ 'blog/haupt/index.html': seite(gut), 'index.html': seite('') });
+			if (robots === undefined) rmSync(path.join(dir, 'dist', 'robots.txt'));
+			else writeFileSync(path.join(dir, 'dist', 'robots.txt'), robots);
+			return meldungen(pruefeBlog(dir, { dist: true }));
+		};
+		assert.match(pruefe(undefined), /robots\.txt fehlt/);
+		assert.match(pruefe('User-agent: *\nAllow: /\n'), /verweist nicht auf die Sitemap/);
+		assert.match(pruefe('User-agent: *\nAllow: /\nSitemap: https://example.com/sitemap-index.xml\n'), /verweist nicht auf die Sitemap/);
+		assert.match(pruefe(`User-agent: *\nDisallow: /\n\nSitemap: https://camping-test.at/sitemap-index.xml\n`), /sperrt die ganze Seite/);
+		assert.equal(pruefe(ROBOTS), '');
 	});
 
 	test('externe Skripte, Schriften und Bilder', () => {

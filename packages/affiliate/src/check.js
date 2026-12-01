@@ -671,6 +671,26 @@ function pruefeDist(blogVerzeichnis, site, veroeffentlicht, fehler, warnung) {
 			fehler(path.relative(blogVerzeichnis, ueberUns), 'Strukturierte Daten: ProfilePage des Autors fehlt auf der Über-uns-Seite.');
 		}
 	}
+	if (site) pruefeRobots(path.join(dist, 'robots.txt'), site, (m) => fehler(path.join('dist', 'robots.txt'), m));
+}
+
+/**
+ * robots.txt der gebauten Seite: vorhanden, verweist auf die Sitemap, sperrt die Seite nicht.
+ * @param {string} datei
+ * @param {import('./config.js').SiteConfig} site
+ * @param {(meldung: string) => void} fehler
+ */
+export function pruefeRobots(datei, site, fehler) {
+	if (!existsSync(datei)) {
+		fehler('robots.txt fehlt (src/pages/robots.txt.ts aus der Vorlage übernehmen).');
+		return;
+	}
+	const zeilen = readFileSync(datei, 'utf8').split(/\r?\n/).map((z) => z.trim());
+	const sitemap = `https://${site.domain}/sitemap-index.xml`;
+	if (!zeilen.some((z) => /^sitemap:/i.test(z) && z.slice(8).trim() === sitemap)) {
+		fehler(`robots.txt verweist nicht auf die Sitemap („Sitemap: ${sitemap}“).`);
+	}
+	if (zeilen.some((z) => /^disallow:\s*\/\s*$/i.test(z))) fehler('robots.txt sperrt die ganze Seite („Disallow: /“).');
 }
 
 /**

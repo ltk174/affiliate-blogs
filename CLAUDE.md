@@ -225,6 +225,7 @@ Fehler (Abbruch, Exit-Code 1):
   - HinweisBox in jedem Affiliate-Artikel
   - Praxis-Notiz als Kasten gekennzeichnet
   - `og:image` in jedem Artikel
+  - `robots.txt` vorhanden, mit `Sitemap: https://<domain>/sitemap-index.xml`, ohne `Disallow: /`
   - Autorenkasten in jedem Artikel, `author` im BlogPosting ist die Person aus `site.config.json`,
     ProfilePage auf der Über-uns-Seite
   - Strukturierte Daten in jedem Artikel: gültiges JSON-LD mit BlogPosting (mit `image`), BreadcrumbList und FAQPage
@@ -303,6 +304,9 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
   Greift die Verbindung nicht (502 „injection failed“), API-Check „API nicht verfügbar“ und den Nutzer informieren.
 - **Canva:** Connector im Konto verbunden. Exporte lädt Claude per `curl` von der Download-URL herunter (in der
   Cloud-Umgebung erreichbar). Für geplante Aufgaben den Canva-Connector in der Aufgabe aktiviert lassen.
+- **Sitemap und robots.txt:** `@astrojs/sitemap` erzeugt `/sitemap-index.xml` bei jedem Build (ohne Tag-Seiten,
+  Impressum, Datenschutz), `src/pages/robots.txt.ts` verweist darauf. In der Search Console reicht der Nutzer die
+  Sitemap einmal je Blog ein (Domain-Property per DNS-TXT bei IONOS); das kann Claude nicht übernehmen.
 - **Entwürfe:** `draft: true` erscheinen nur in `npm run dev`; das Prüfskript überspringt sie.
 - **Vorlage:** Änderungen an der Vorlage gelten nicht automatisch für bestehende Blogs (Kopien). Gewünschte Änderungen in
   alle `sites/*` übertragen.
