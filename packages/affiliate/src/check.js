@@ -179,6 +179,8 @@ export function pruefeBlog(blogVerzeichnis, optionen = {}) {
 
 	// Autor (Byline, Autorenkasten, Person in den strukturierten Daten)
 	if (site) pruefeAutor(blogVerzeichnis, site, veroeffentlicht.length, fehler, warnung);
+	// Logo (Kopfzeile, Favicon, Organization-Logo)
+	if (site) pruefeLogo(blogVerzeichnis, site, veroeffentlicht.length, fehler, warnung);
 
 	for (const a of veroeffentlicht) {
 		pruefeArtikel(a, {
@@ -564,6 +566,64 @@ function pruefeAutor(blogVerzeichnis, site, artikelAnzahl, fehler, warnung) {
 }
 
 /**
+ * Logo aus site.config.json: Pflicht, sobald der Blog Artikel hat. Zwei SVG-Dateien in src/inhalte/,
+ * eigenständig (Schrift als Pfade, keine externen oder eingebetteten Ressourcen, keine Skripte).
+ * @param {string} blogVerzeichnis
+ * @param {import('./config.js').SiteConfig} site
+ * @param {number} artikelAnzahl
+ * @param {(datei: string, meldung: string) => void} fehler
+ * @param {(datei: string, meldung: string) => void} warnung
+ */
+function pruefeLogo(blogVerzeichnis, site, artikelAnzahl, fehler, warnung) {
+	if (!site.logo) {
+		const meldung =
+			'Logo fehlt: "logo": { "datei": "logo.svg", "zeichen": "logo-zeichen.svg" } in site.config.json und die SVGs in ' +
+			'src/inhalte/ (Skill /logo: zwei Vorschläge, der Nutzer wählt).';
+		if (artikelAnzahl > 0) fehler('site.config.json', meldung);
+		else warnung('site.config.json', meldung);
+		return;
+	}
+	for (const [feld, name] of /** @type {const} */ ([
+		['datei', 'Logo'],
+		['zeichen', 'Logo-Zeichen'],
+	])) {
+		const datei = path.join('src', 'inhalte', site.logo[feld]);
+		const absolut = path.join(blogVerzeichnis, datei);
+		if (!existsSync(absolut)) {
+			fehler(datei, `${name} nicht gefunden (Dateiname aus logo.${feld} in site.config.json).`);
+			continue;
+		}
+		pruefeLogoSvg(readFileSync(absolut, 'utf8'), feld === 'zeichen').forEach((m) => fehler(datei, `${name}: ${m}`));
+	}
+}
+
+/**
+ * Prüft den Inhalt einer Logo-SVG. Liefert Fehlermeldungen (leer = gültig).
+ * @param {string} svg
+ * @param {boolean} [quadratisch]  Bildmarke: viewBox muss quadratisch sein
+ * @returns {string[]}
+ */
+export function pruefeLogoSvg(svg, quadratisch = false) {
+	/** @type {string[]} */
+	const fehler = [];
+	const kopf = svg.match(/<svg\b[^>]*>/i);
+	if (!kopf) return ['Keine SVG-Datei.'];
+	const vb = attr(kopf[0], 'viewBox')?.trim().split(/[\s,]+/).map(Number);
+	if (!vb || vb.length !== 4 || vb.some((n) => !Number.isFinite(n)) || vb[2] <= 0 || vb[3] <= 0) {
+		fehler.push('viewBox fehlt oder ist ungültig (nötig zum Skalieren).');
+	} else if (quadratisch && Math.abs(vb[2] - vb[3]) > 0.5) {
+		fehler.push(`Bildmarke ist nicht quadratisch (viewBox ${vb[2]}×${vb[3]}).`);
+	}
+	if (/<script\b|\son[a-z]+\s*=/i.test(svg)) fehler.push('Enthält Skripte oder Event-Attribute.');
+	if (/<(?:image|foreignObject|use)\b/i.test(svg)) fehler.push('Enthält <image>, <foreignObject> oder <use> (nur Pfade und Formen).');
+	if (/<text\b/i.test(svg)) fehler.push('Enthält <text>: Schriftzug in Pfade umwandeln (scripts/logo.js), sonst hängt er von installierten Schriften ab.');
+	if (/(?:href|src)\s*=\s*["'](?!#)/i.test(svg) || /url\(\s*['"]?(?!#)/i.test(svg) || /@import|@font-face/i.test(svg)) {
+		fehler.push('Verweist auf externe oder eingebettete Ressourcen (nur interne Verweise wie url(#id) erlaubt).');
+	}
+	return fehler;
+}
+
+/**
  * Prüft die gebaute Seite: keine externen Ressourcen, Amazon-Links mit Tag und rel,
  * Pflichtsatz auf jeder Seite, HinweisBox in jedem Affiliate-Artikel.
  * @param {string} blogVerzeichnis
@@ -644,6 +704,7 @@ function pruefeDist(blogVerzeichnis, site, veroeffentlicht, fehler, warnung) {
 		}
 
 		if (!html.includes(AMAZON_PFLICHTSATZ)) fehler(datei, `Amazon-Pflichtsatz fehlt („${AMAZON_PFLICHTSATZ}“).`);
+		if (site?.logo && !html.includes('data-logo')) fehler(datei, 'Logo fehlt in der Kopfzeile.');
 		if (html.includes(ERGAENZEN)) warnung(datei, `Seite enthält noch „${ERGAENZEN}“-Stellen (z. B. Impressum).`);
 	}
 
@@ -665,6 +726,7 @@ function pruefeDist(blogVerzeichnis, site, veroeffentlicht, fehler, warnung) {
 		pruefeStrukturierteDaten(html, findeFaq(a.baum)?.eintraege.length ?? 0, (m) => fehler(datei, m), site?.autor?.name);
 		if (site?.autor && !html.includes('data-autor')) fehler(datei, 'Autorenkasten fehlt im gebauten Artikel.');
 	}
+	if (site?.logo && !existsSync(path.join(dist, 'logo.png'))) fehler('dist/logo.png', 'Gerastertes Logo fehlt (src/pages/logo.png.ts).');
 	if (site?.autor) {
 		const ueberUns = path.join(dist, 'ueber-uns', 'index.html');
 		if (existsSync(ueberUns) && !/"@type":"ProfilePage"/.test(readFileSync(ueberUns, 'utf8'))) {

@@ -1,0 +1,72 @@
+---
+import type { MarkdownHeading } from 'astro';
+
+interface Props {
+	headings: MarkdownHeading[];
+}
+
+interface Eintrag {
+	ueberschrift: MarkdownHeading;
+	unterpunkte: MarkdownHeading[];
+}
+
+// h2 als Hauptpunkte, h3 eingerückt darunter.
+const eintraege: Eintrag[] = [];
+for (const h of Astro.props.headings) {
+	if (h.depth === 2) eintraege.push({ ueberschrift: h, unterpunkte: [] });
+	else if (h.depth === 3 && eintraege.length) eintraege[eintraege.length - 1].unterpunkte.push(h);
+}
+---
+
+{
+	eintraege.length >= 2 && (
+		<nav class="toc" aria-label="Inhaltsverzeichnis">
+			<details open>
+				<summary>Inhalt</summary>
+				<ol>
+					{eintraege.map((e) => (
+						<li>
+							<a href={`#${e.ueberschrift.slug}`}>{e.ueberschrift.text}</a>
+							{e.unterpunkte.length > 0 && (
+								<ol>
+									{e.unterpunkte.map((u) => (
+										<li>
+											<a href={`#${u.slug}`}>{u.text}</a>
+										</li>
+									))}
+								</ol>
+							)}
+						</li>
+					))}
+				</ol>
+			</details>
+		</nav>
+	)
+}
+
+<style>
+	.toc {
+		margin: 0 0 2rem;
+		padding: 0.75rem 1rem;
+		border-radius: 6px;
+		background: var(--farbe-flaeche);
+	}
+	summary {
+		cursor: pointer;
+		font-weight: 700;
+	}
+	ol {
+		margin: 0.5rem 0 0;
+		padding-left: 1.25rem;
+	}
+	ol ol {
+		margin: 0.25rem 0;
+		list-style: lower-alpha;
+	}
+	li {
+		margin: 0.25rem 0;
+	}
+	a {
+		color: var(--farbe-text);
+	}
+</style>

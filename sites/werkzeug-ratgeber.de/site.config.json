@@ -5,7 +5,7 @@
   "sprache": "de-DE",
   "beschreibung": "Werkzeug-Ratgeber: unabhängige Kaufberatung, Vergleiche und Ratgeber zu Elektrowerkzeug für Heimwerker – von Tischkreissäge, Kappsäge und Stichsäge bis Akkuschrauber und Bohrhammer.",
   "anrede": "du",
-  "amazonTag": "ltkholdings-21",
+  "amazonTag": "werkzeugratgeber0d-21",
   "farben": {
     "primaer": "#8a2f1d",
     "akzent": "#2f6f8f",
@@ -25,5 +25,9 @@
     "name": "Andreas Beyer",
     "foto": "autor.jpg",
     "beschreibung": "Andreas beschäftigt sich mit Elektrowerkzeugen, Werkstattausstattung und praktischen Lösungen für Heimwerker. Im Werkzeug-Ratgeber bereitet er technische Details, Produktvergleiche und Anwendungstipps verständlich auf. Sein Fokus liegt darauf, welches Werkzeug zum jeweiligen Projekt passt, welche Funktionen wirklich helfen und wann sich eine höhere Investition lohnt."
+  },
+  "logo": {
+    "datei": "logo.svg",
+    "zeichen": "logo-zeichen.svg"
   }
 }

@@ -1,0 +1,33 @@
+{
+  "name": "H aus Hantelscheiben",
+  "zeichen": "<rect x=\"6\" y=\"8\" width=\"13\" height=\"48\" rx=\"4.5\" fill=\"{primaer}\"/><rect x=\"45\" y=\"8\" width=\"13\" height=\"48\" rx=\"4.5\" fill=\"{primaer}\"/><rect x=\"21\" y=\"17\" width=\"5\" height=\"30\" rx=\"2\" fill=\"{primaer}\"/><rect x=\"38\" y=\"17\" width=\"5\" height=\"30\" rx=\"2\" fill=\"{primaer}\"/><rect x=\"18\" y=\"28\" width=\"28\" height=\"8\" rx=\"2\" fill=\"{akzent}\"/>",
+  "zeilenabstand": 7,
+  "zeilen": [
+    {
+      "groesse": 29,
+      "gross": true,
+      "sperrung": 0.01,
+      "teile": [
+        {
+          "text": "Homegym",
+          "schrift": "space-grotesk",
+          "schnitt": 700,
+          "farbe": "text"
+        }
+      ]
+    },
+    {
+      "groesse": 15.5,
+      "gross": true,
+      "sperrung": "bündig",
+      "teile": [
+        {
+          "text": "Magazin",
+          "schrift": "space-grotesk",
+          "schnitt": 500,
+          "farbe": "akzent"
+        }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { after, describe, test } from 'node:test';
-import { pruefeBlog } from '../src/check.js';
+import { pruefeBlog, pruefeLogoSvg } from '../src/check.js';
 import { artikelSchema, profilSchema } from '../src/schema.js';
 import { pngBild } from './hilfen.js';
 import { AMAZON_PFLICHTSATZ, amazonLink, kontrast, mitBetreiber, pruefeProdukte, pruefeSiteConfig, slugify } from '../src/config.js';
@@ -33,7 +33,11 @@ const SITE = {
 	},
 	hosting: { anbieter: 'Vercel Inc.', sitz: 'USA' },
 	autor: { name: 'Erika Beispiel', foto: 'autor.png', beschreibung: 'Campt seit 20 Jahren mit Familie.' },
+	logo: { datei: 'logo.svg', zeichen: 'logo-zeichen.svg' },
 };
+
+const ZEICHEN = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1d4ed8"/></svg>';
+const LOGO = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -2 300 68"><rect width="64" height="64" fill="#1d4ed8"/><path d="M80 10h40v40h-40z"/></svg>';
 
 const PRODUKTE = {
 	gaskocher: { name: 'Gaskocher', asin: 'B0ABCDEF12', geprueft: '2026-11-20' },
@@ -102,6 +106,8 @@ function blog(artikelDateien, { site = SITE, produkte = PRODUKTE, layout = '<Hin
 	schreibe('src/content/blog/bilder/titel.png', pngBild());
 	schreibe('src/content/blog/bilder/schaubild.png', pngBild(1200, 800));
 	schreibe('src/inhalte/autor.png', pngBild(400, 400));
+	schreibe('src/inhalte/logo.svg', LOGO);
+	schreibe('src/inhalte/logo-zeichen.svg', ZEICHEN);
 	for (const [name, inhalt] of Object.entries(artikelDateien)) schreibe(`src/content/blog/${name}`, inhalt);
 	return dir;
 }
@@ -322,6 +328,32 @@ describe('pruefeBlog', () => {
 		assert.ok(ergebnis.warnungen.some((w) => /Autorenfoto ist nur 100×100/.test(w.meldung)));
 	});
 
+	test('Logo: Pflicht mit Artikeln, ohne Artikel nur Warnung', () => {
+		const { logo, ...ohneLogo } = SITE;
+		erwarteFehler({}, /Logo fehlt/, { site: ohneLogo });
+		const leer = pruefeBlog(blog({}, { site: ohneLogo }));
+		assert.equal(leer.fehler.length, 0, meldungen(leer));
+		assert.ok(leer.warnungen.some((w) => /Logo fehlt/.test(w.meldung)));
+		erwarteFehler({}, /Logo-Zeichen nicht gefunden/, { site: { ...SITE, logo: { ...SITE.logo, zeichen: 'gibts-nicht.svg' } } });
+	});
+
+	test('Logo-SVG: eigenständig, ohne Schrift, Bildmarke quadratisch', () => {
+		assert.deepEqual(pruefeLogoSvg(LOGO), []);
+		assert.deepEqual(pruefeLogoSvg(ZEICHEN, true), []);
+		assert.deepEqual(pruefeLogoSvg('<svg viewBox="0 0 64 64"><defs><clipPath id="k"/></defs><g clip-path="url(#k)"/></svg>', true), []);
+		assert.match(pruefeLogoSvg(LOGO, true).join(), /nicht quadratisch/);
+		assert.match(pruefeLogoSvg('<svg><path d="M0 0"/></svg>').join(), /viewBox/);
+		assert.match(pruefeLogoSvg('<svg viewBox="0 0 9 9"><text>Blog</text></svg>').join(), /<text>/);
+		assert.match(pruefeLogoSvg('<svg viewBox="0 0 9 9"><image href="https://x.org/a.png"/></svg>').join(), /<image>[\s\S]*externe/);
+		assert.match(pruefeLogoSvg('<svg viewBox="0 0 9 9"><style>@import url(https://fonts.x/a.css)</style></svg>').join(), /externe/);
+		assert.match(pruefeLogoSvg('<svg viewBox="0 0 9 9" onload="alert(1)"></svg>').join(), /Skripte/);
+		assert.match(pruefeLogoSvg('kein svg').join(), /Keine SVG/);
+
+		const dir = blog(dreiArtikel({}));
+		writeFileSync(path.join(dir, 'src/inhalte/logo.svg'), '<svg viewBox="0 0 9 9"><text>Blog</text></svg>');
+		assert.match(meldungen(pruefeBlog(dir)), /logo\.svg: Logo: Enthält <text>/);
+	});
+
 	test('Pflichtseite fehlt', () => {
 		const dir = blog({});
 		rmSync(path.join(dir, 'src/pages/transparenz.astro'));
@@ -330,11 +362,13 @@ describe('pruefeBlog', () => {
 });
 
 describe('pruefeBlog --dist', () => {
-	const seite = (rumpf) => `<!doctype html><html><head></head><body>${rumpf}<footer>${AMAZON_PFLICHTSATZ}</footer></body></html>`;
+	const seite = (rumpf) =>
+		`<!doctype html><html><head></head><body><header><a href="/" data-logo>${ZEICHEN}</a></header>${rumpf}<footer>${AMAZON_PFLICHTSATZ}</footer></body></html>`;
 	const ROBOTS = 'User-agent: *\nAllow: /\n\nSitemap: https://camping-test.at/sitemap-index.xml\n';
 	function distBlog(dateien) {
 		const dir = blog({ 'haupt.md': artikel({ daten: { affiliate: true }, text: '[Gaskocher](produkt:gaskocher)' }) });
-		for (const [rel, inhalt] of Object.entries({ 'robots.txt': ROBOTS, ...dateien })) {
+		dateien = { 'logo.png': pngBild(512, 512), 'robots.txt': ROBOTS, ...dateien };
+		for (const [rel, inhalt] of Object.entries(dateien)) {
 			mkdirSync(path.dirname(path.join(dir, 'dist', rel)), { recursive: true });
 			writeFileSync(path.join(dir, 'dist', rel), inhalt);
 		}
@@ -411,6 +445,15 @@ describe('pruefeBlog --dist', () => {
 		assert.equal(pruefe(ROBOTS), '');
 	});
 
+	test('Logo fehlt in der Kopfzeile oder als PNG', () => {
+		const ohneKopf = '<!doctype html><html><body><footer>' + AMAZON_PFLICHTSATZ + '</footer></body></html>';
+		const text = meldungen(pruefeBlog(distBlog({ 'blog/haupt/index.html': seite(gut), 'index.html': ohneKopf }), { dist: true }));
+		assert.match(text, /index\.html: Logo fehlt in der Kopfzeile/);
+		const dir = distBlog({ 'blog/haupt/index.html': seite(gut), 'index.html': seite('') });
+		rmSync(path.join(dir, 'dist', 'logo.png'));
+		assert.match(meldungen(pruefeBlog(dir, { dist: true })), /Gerastertes Logo fehlt/);
+	});
+
 	test('externe Skripte, Schriften und Bilder', () => {
 		const ergebnis = pruefeBlog(
 			distBlog({
@@ -462,6 +505,17 @@ describe('config', () => {
 		assert.match(pruefeSiteConfig({ ...SITE, autor: { name: 'X', foto: '../geheim/autor.jpg', beschreibung: 'Y' } }).join('\n'), /autor\.foto/);
 		assert.match(pruefeSiteConfig({ ...SITE, autor: { name: '', foto: 'autor.jpg', beschreibung: '' } }).join('\n'), /autor\.name[\s\S]*autor\.beschreibung/);
 		assert.deepEqual(pruefeSiteConfig({ ...SITE, autor: undefined }), []);
+	});
+	test('Logo: SVG-Dateinamen in src/inhalte/', () => {
+		assert.match(pruefeSiteConfig({ ...SITE, logo: { datei: 'logo.png', zeichen: '../x.svg' } }).join('\n'), /logo\.datei[\s\S]*logo\.zeichen/);
+		assert.match(pruefeSiteConfig({ ...SITE, logo: 'logo.svg' }).join('\n'), /Feld "logo" muss ein Objekt/);
+	});
+	test('Schema: Organisation mit Logo nur, wenn der Blog eines hat', () => {
+		const daten = { url: 'https://camping-test.at/blog/a/', titel: 'T', beschreibung: 'B', veroeffentlicht: new Date(), aktualisiert: new Date(), kategorie: 'K', kategorieUrl: 'https://camping-test.at/kategorie/k/', tags: [] };
+		const org = (site) => artikelSchema({ ...daten, site })['@graph'].find((k) => k['@type'] === 'Organization');
+		assert.deepEqual(org(SITE).logo, { '@type': 'ImageObject', url: 'https://camping-test.at/logo.png', width: 512, height: 512 });
+		const { logo, ...ohneLogo } = SITE;
+		assert.equal(org(ohneLogo).logo, undefined);
 	});
 	test('Schema: Autor als Person, ohne Autor die Organisation', () => {
 		const daten = { url: 'https://camping-test.at/blog/a/', titel: 'T', beschreibung: 'B', veroeffentlicht: new Date(), aktualisiert: new Date(), kategorie: 'K', kategorieUrl: 'https://camping-test.at/kategorie/k/', tags: [] };

@@ -1,0 +1,33 @@
+{
+  "name": "Sägeblatt",
+  "zeichen": "<path fill=\"{primaer}\" d=\"M32.00 2.00L33.28 7.53L42.26 3.81L41.57 9.45L51.28 9.02L48.71 14.08L57.98 17.00L53.83 20.88L61.54 26.79L56.32 29.01L61.54 37.21L55.87 37.51L57.98 47.00L52.55 45.34L51.28 54.98L46.74 51.57L42.26 60.19L39.16 55.43L32.00 62.00L30.72 56.47L21.74 60.19L22.43 54.55L12.72 54.98L15.29 49.92L6.02 47.00L10.17 43.12L2.46 37.21L7.68 34.99L2.46 26.79L8.13 26.49L6.02 17.00L11.45 18.66L12.72 9.02L17.26 12.43L21.74 3.81L24.84 8.57Z\"/><rect x=\"30.4\" y=\"12\" width=\"3.2\" height=\"9\" rx=\"1.6\" fill=\"#ffffff\" transform=\"rotate(20 32 32)\"/><rect x=\"30.4\" y=\"12\" width=\"3.2\" height=\"9\" rx=\"1.6\" fill=\"#ffffff\" transform=\"rotate(140 32 32)\"/><rect x=\"30.4\" y=\"12\" width=\"3.2\" height=\"9\" rx=\"1.6\" fill=\"#ffffff\" transform=\"rotate(260 32 32)\"/><circle cx=\"32\" cy=\"32\" r=\"9\" fill=\"{akzent}\"/><circle cx=\"32\" cy=\"32\" r=\"4.2\" fill=\"#ffffff\"/>",
+  "zeilenabstand": 7,
+  "zeilen": [
+    {
+      "groesse": 30,
+      "gross": true,
+      "sperrung": 0.03,
+      "teile": [
+        {
+          "text": "Werkzeug",
+          "schrift": "oswald",
+          "schnitt": 700,
+          "farbe": "text"
+        }
+      ]
+    },
+    {
+      "groesse": 15.5,
+      "gross": true,
+      "sperrung": "bündig",
+      "teile": [
+        {
+          "text": "Ratgeber",
+          "schrift": "oswald",
+          "schnitt": 500,
+          "farbe": "akzent"
+        }
+      ]
+    }
+  ]
+}

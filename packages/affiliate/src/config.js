@@ -61,6 +61,15 @@ import path from 'node:path';
  * @property {{ anbieter: string, sitz: string }} hosting
  * @property {{ ordnerId?: string, vorlageId?: string }} [canva]  Canva-Ordner und Titelbild-Vorlage des Blogs
  * @property {Autor} [autor]        Pflicht, sobald der Blog Artikel hat (Prüfskript)
+ * @property {Logo} [logo]          Pflicht, sobald der Blog Artikel hat (Prüfskript)
+ */
+
+/**
+ * Logo des Blogs: zwei SVG-Dateien in src/inhalte/, erzeugt mit scripts/logo.js (Skill /logo).
+ * Der Nutzer wählt aus zwei Vorschlägen.
+ * @typedef {object} Logo
+ * @property {string} datei    Bildmarke + Schriftzug für die Kopfzeile, z. B. "logo.svg"
+ * @property {string} zeichen  nur die quadratische Bildmarke (Favicon, Organization-Logo), z. B. "logo-zeichen.svg"
  */
 
 /**
@@ -81,6 +90,10 @@ export const FARBE_MUSTER = /^#[0-9a-fA-F]{6}$/;
 export const DATUM_MUSTER = /^\d{4}-\d{2}-\d{2}$/;
 /** Dateiname des Autorenfotos in src/inhalte/. */
 export const AUTOR_FOTO_MUSTER = /^[a-z0-9][a-z0-9._-]*\.(?:jpe?g|png|webp)$/i;
+/** Dateiname einer Logo-Datei in src/inhalte/. */
+export const LOGO_MUSTER = /^[a-z0-9][a-z0-9._-]*\.svg$/i;
+/** Kantenlänge des gerasterten Logos (/logo.png, Organization-Logo in den strukturierten Daten). */
+export const LOGO_PNG_GROESSE = 512;
 export const FARB_FELDER = /** @type {const} */ (['primaer', 'akzent', 'hintergrund', 'text', 'flaeche']);
 
 /** Pflichtsatz aus den Amazon-Programmrichtlinien (Footer und Transparenz-Seite). */
@@ -151,6 +164,18 @@ export function pruefeSiteConfig(c) {
 			if (!istText(c.autor.beschreibung)) fehler.push('Feld "autor.beschreibung" fehlt oder ist leer.');
 			if (typeof c.autor.foto !== 'string' || !AUTOR_FOTO_MUSTER.test(c.autor.foto)) {
 				fehler.push('Feld "autor.foto" muss ein Dateiname in src/inhalte/ sein (jpg, png oder webp), z. B. "autor.jpg".');
+			}
+		}
+	}
+	if (c.logo !== undefined) {
+		if (!istObjekt(c.logo)) {
+			fehler.push('Feld "logo" muss ein Objekt { "datei": "logo.svg", "zeichen": "logo-zeichen.svg" } sein.');
+		} else {
+			for (const feld of ['datei', 'zeichen']) {
+				const wert = c.logo[feld];
+				if (typeof wert !== 'string' || !LOGO_MUSTER.test(wert)) {
+					fehler.push(`Feld "logo.${feld}" muss ein SVG-Dateiname in src/inhalte/ sein, z. B. "logo.svg".`);
+				}
 			}
 		}
 	}

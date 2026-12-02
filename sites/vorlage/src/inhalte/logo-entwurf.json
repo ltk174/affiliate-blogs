@@ -1,0 +1,24 @@
+{
+  "name": "Platzhalter der Vorlage",
+  "zeichen": "<rect width=\"64\" height=\"64\" rx=\"15\" fill=\"{primaer}\"/><rect x=\"15\" y=\"17\" width=\"34\" height=\"6\" rx=\"3\" fill=\"#ffffff\"/><rect x=\"15\" y=\"29\" width=\"26\" height=\"6\" rx=\"3\" fill=\"#ffffff\"/><rect x=\"15\" y=\"41\" width=\"18\" height=\"6\" rx=\"3\" fill=\"{akzent}\"/>",
+  "zeilen": [
+    {
+      "groesse": 31,
+      "teile": [
+        {
+          "text": "Vorlage",
+          "schrift": "outfit",
+          "schnitt": 700,
+          "farbe": "text",
+          "luecke": 0.18
+        },
+        {
+          "text": "Blog",
+          "schrift": "outfit",
+          "schnitt": 400,
+          "farbe": "primaer"
+        }
+      ]
+    }
+  ]
+}
