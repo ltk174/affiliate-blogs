@@ -20,5 +20,10 @@
   "canva": {
     "ordnerId": "FAHckP3RcL8",
     "vorlageId": "DAHckI9zjvg"
+  },
+  "autor": {
+    "name": "Alexander Meissner",
+    "foto": "autor.jpg",
+    "beschreibung": "Alexander Meissner beschäftigt sich mit Kraft- und Ausdauertraining für zu Hause. Im Homegym-Magazin recherchiert und vergleicht er Fitnessgeräte und erklärt verständlich, worauf es bei Ausstattung, Platzbedarf und Bedienung ankommt. Sein Fokus liegt auf Lösungen, die zum persönlichen Trainingsziel, zum verfügbaren Raum und zum Budget passen."
   }
 }
