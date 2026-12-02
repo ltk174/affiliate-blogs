@@ -19,6 +19,10 @@ Für die meisten Menschen, die am Schreibtisch oder vor dem Fernseher gehen woll
 - **Viel Steigung per Knopfdruck:** [UREVO CyberPad](produkt:urevo-cyberpad). Laut UREVO automatische Steigung von 0 bis 14 %, bis 181 kg belastbar und eine Lauffläche von 100 × 42 cm. Nicht klappbar.
 - **Elektrische Steigung, kompakte Bauweise:** [Merach T14](produkt:merach-t14). Laut Test von ddows.org elektrische Steigung bis 9 %, 120 kg Belastbarkeit und eine Lauffläche von 102 × 40 cm, Gesamtnote 82 von 100.
 
+> **Aus der Praxis:** Kläre vor dem Kauf, ob du beim Arbeiten gehen oder gezielt laufen möchtest. Das WalkingPad C2 ist beispielsweise laut Hersteller mit maximal 6 km/h für Gehen und zügiges Gehen vorgesehen. Mein Tipp: Prüfe am geplanten Arbeitsplatz zusätzlich Lauffläche, Gerätehöhe und die Erreichbarkeit der Fernbedienung. Richte das Gerät zunächst bei niedriger Geschwindigkeit ein und halte die Sicherheitsabstände aus der Anleitung frei; die Höchstgeschwindigkeit allein sagt wenig über die Eignung am Schreibtisch aus.
+
+Welche Modelle eine besonders hohe oder elektrisch verstellbare Steigung haben, zeigt unsere Kaufberatung [Walking Pad mit Steigung](/blog/walking-pad-mit-steigung/). Wer lieber im Sitzen trainiert, findet im [Heimtrainer-Vergleich](/blog/heimtrainer-test/) passende Geräte.
+
 ## Walking Pad oder Laufband: der Unterschied
 
 Ein Walking Pad ähnelt einem Laufband, ist aber deutlich kompakter und flacher. So beschreibt es Runner's World. Die meisten Walking Pads erreichen bis zu 6 km/h und haben weder Handlauf noch Konsole. Für langsames Gehen am Schreibtisch braucht es laut Runner's World auch keinen Handlauf. Spätestens ab etwa 7 km/h solltest du dich aber festhalten können. Ein Walking Pad ersetzt deshalb kein Laufband für Ausdauertraining im Laufschritt.
