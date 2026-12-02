@@ -79,7 +79,14 @@ Status-Ablauf:
 
 Regeln aus dem Sheet und dem Leitfaden:
 
-- **Tracking-ID:** Tab Blogs ist maßgeblich. Weicht `amazonTag` in `sites/<domain>/site.config.json` ab, stoppen und nachfragen.
+- **Tracking-ID:** Jeder Blog hat eine eigene Amazon-Tracking-ID (Entscheidung des Nutzers, kein gemeinsames Tag).
+  Tab Blogs ist maßgeblich. Weicht `amazonTag` in `sites/<domain>/site.config.json` ab, stoppen und nachfragen.
+  - Die ID legt immer der Nutzer fest: bei jedem neuen Blog fragen (siehe „Neuen Blog anlegen“), nie selbst erfinden
+    und nie die ID eines anderen Blogs übernehmen.
+  - Neue oder geänderte IDs vor dem Eintragen mit der Creators API prüfen (`getItems` mit der ID als `partnerTag`):
+    Antwort „Partner tag … is invalid or is not mapped“ = ID existiert im PartnerNet nicht, dann nachfragen.
+  - Ändern: `amazonTag` in `site.config.json` und Spalte „Amazon-Tracking-ID“ im Tab Blogs. Die Links entstehen beim Build
+    aus `amazonTag`, damit gilt die neue ID für alle bestehenden und künftigen Artikel; Artikeltexte bleiben unverändert.
 - **Freigegebenes Produkt:** Geprüft = „ja“, oder API-Check = „ok“, wenn im Tab Blogs „Produkte automatisch freigeben“ = ja.
   Nur freigegebene Produkte kommen in Artikel.
 - **Mindestzahl Produkte:** Kaufberatung und Vergleich starten erst ab 3 freigegebenen Produkten, Ratgeber brauchen keine.
@@ -254,7 +261,10 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
 
 ## Neuen Blog anlegen („Lege den Blog aus Zeile <Blog-ID> an“)
 
-1. Zeile im Tab Blogs lesen. Domain, Land und Tracking-ID müssen ausgefüllt sein, sonst nachfragen.
+1. Zeile im Tab Blogs lesen. Domain und Land müssen ausgefüllt sein, sonst nachfragen.
+   - **Tracking-ID immer beim Nutzer erfragen** (AskUserQuestion, Eingabe über „Other“), auch wenn im Tab Blogs schon eine
+     steht: jeder Blog bekommt eine eigene ID aus dem PartnerNet, Endung `-21`. Die ID mit der Creators API prüfen
+     (siehe „Tracking-ID“ oben), dann in die Spalte „Amazon-Tracking-ID“ im Tab Blogs schreiben und für `--tag` verwenden.
 2. **Farbschema immer den Nutzer wählen lassen**, nie selbst festlegen:
    - Drei unterschiedliche Vorschläge passend zur Nische entwerfen (je primaer, akzent, hintergrund, text, flaeche)
      und mit `npm run farben-pruefen -- "<v1>" "<v2>" "<v3>"` prüfen. Das prüft die Kontraste (mindestens 4,5:1)
