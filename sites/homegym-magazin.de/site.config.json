@@ -1,0 +1,24 @@
+{
+  "blogId": "fitness",
+  "name": "Homegym-Magazin",
+  "domain": "homegym-magazin.de",
+  "sprache": "de-DE",
+  "beschreibung": "Homegym-Magazin: unabhängige Kaufberatung, Vergleiche und Ratgeber zu Fitnessgeräten für zu Hause – von Rudergerät und Ergometer über Walking Pad bis Hantelbank.",
+  "anrede": "du",
+  "amazonTag": "ltkholdings-21",
+  "farben": {
+    "primaer": "#08566e",
+    "akzent": "#b23a48",
+    "hintergrund": "#fafcfc",
+    "text": "#1a2427",
+    "flaeche": "#e5eff2"
+  },
+  "hosting": {
+    "anbieter": "Vercel Inc.",
+    "sitz": "USA"
+  },
+  "canva": {
+    "ordnerId": "FAHckP3RcL8",
+    "vorlageId": ""
+  }
+}

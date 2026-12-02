@@ -1,0 +1,86 @@
+---
+import { Image } from 'astro:assets';
+import { type Artikel, artikelUrl, kategorieUrl } from '../lib/artikel';
+import FormattedDate from './FormattedDate.astro';
+
+interface Props {
+	artikel: Artikel[];
+	ueberschrift?: 'h2' | 'h3';
+}
+
+const { artikel, ueberschrift = 'h2' } = Astro.props;
+const H = ueberschrift;
+---
+
+<ul class="artikel-liste">
+	{
+		artikel.map((a) => (
+			<li>
+				<article>
+					{a.data.heroImage && (
+						<a href={artikelUrl(a)} tabindex="-1" aria-hidden="true">
+							<Image class="vorschau" src={a.data.heroImage} alt="" width={600} height={315} />
+						</a>
+					)}
+					<H class="titel">
+						<a href={artikelUrl(a)}>{a.data.title}</a>
+					</H>
+					<p class="meta">
+						<a href={kategorieUrl(a.data.category)}>{a.data.category}</a> · aktualisiert am{' '}
+						<FormattedDate date={a.data.updatedDate} />
+						{a.data.draft && <strong> · Entwurf</strong>}
+					</p>
+					<p>{a.data.description}</p>
+				</article>
+			</li>
+		))
+	}
+</ul>
+
+<style>
+	.artikel-liste {
+		display: grid;
+		gap: 1rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	article {
+		height: 100%;
+		padding: 1rem;
+		border: 1px solid color-mix(in srgb, var(--farbe-text) 15%, transparent);
+		border-top: 4px solid var(--farbe-primaer);
+		border-radius: 6px;
+	}
+	.vorschau {
+		display: block;
+		width: 100%;
+		height: auto;
+		margin-bottom: 0.75rem;
+		border-radius: 4px;
+	}
+	.titel {
+		margin: 0 0 0.25rem;
+		font-size: 1.2rem;
+	}
+	.titel a {
+		color: var(--farbe-text);
+		text-decoration: none;
+	}
+	.titel a:hover {
+		color: var(--farbe-primaer);
+		text-decoration: underline;
+	}
+	.meta {
+		margin: 0 0 0.5rem;
+		font-size: 0.875rem;
+	}
+	p {
+		margin: 0;
+	}
+	@media (min-width: 48rem) {
+		.artikel-liste {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+</style>
