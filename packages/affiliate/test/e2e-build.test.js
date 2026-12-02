@@ -203,11 +203,13 @@ test('Kategorie, Tag, Sitemap, RSS, Pflichtseiten', () => {
 		'ueber-uns/index.html',
 		'transparenz/index.html',
 		'favicon.svg',
+		'robots.txt',
 		'logo.png',
 	]) {
 		assert.ok(existsSync(path.join(blog, 'dist', datei)), datei);
 	}
 	assert.match(lies('rss.xml'), /<language>de-AT<\/language>/);
+	assert.equal(lies('robots.txt'), 'User-agent: *\nAllow: /\n\nSitemap: https://e2e-test.at/sitemap-index.xml\n');
 	// Logo: eingebettet in der Kopfzeile, Bildmarke als Favicon, Organization-Logo als PNG
 	assert.match(lies('index.html'), /<a[^>]*data-logo[^>]*>\s*<svg aria-hidden="true"/);
 	assert.doesNotMatch(lies('favicon.svg'), /<text/);
