@@ -1,0 +1,24 @@
+{
+  "name": "Mähroboter am Rasen",
+  "zeichen": "<rect width=\"64\" height=\"64\" rx=\"15\" fill=\"{primaer}\"/><path d=\"M7 57 L10 51 L13 57 L16 51 L19 57 L22 51 L25 57 L28 51 L31 57 L34 51 L37 57 L40 51 L43 57 L46 51 L49 57 L52 51 L55 57 L57 52.5 L57 57 Z\" fill=\"#7fb784\"/><path d=\"M10 44c0-13.3 9.8-23 22-23s22 9.7 22 23z\" fill=\"#ffffff\"/><path d=\"M24.5 31.5a10.5 10.5 0 0 1 15 0\" fill=\"none\" stroke=\"{primaer}\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"20.5\" cy=\"45\" r=\"5.4\" fill=\"{akzent}\" stroke=\"{primaer}\" stroke-width=\"2.6\"/><circle cx=\"43.5\" cy=\"45\" r=\"5.4\" fill=\"{akzent}\" stroke=\"{primaer}\" stroke-width=\"2.6\"/>",
+  "zeilen": [
+    {
+      "groesse": 31,
+      "teile": [
+        {
+          "text": "Mähroboter",
+          "schrift": "outfit",
+          "schnitt": 700,
+          "farbe": "text",
+          "luecke": 0.18
+        },
+        {
+          "text": "Magazin",
+          "schrift": "outfit",
+          "schnitt": 400,
+          "farbe": "primaer"
+        }
+      ]
+    }
+  ]
+}

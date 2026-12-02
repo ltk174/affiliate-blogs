@@ -1,4 +1,5 @@
 ---
+import { logoInline } from '../lib/logo';
 import { site } from '../site';
 
 const links = [
@@ -7,11 +8,22 @@ const links = [
 	{ href: '/ueber-uns/', text: 'Über uns' },
 ];
 const pfad = Astro.url.pathname;
+const logo = logoInline();
 ---
 
 <header class="kopf">
 	<div class="kopf-innen">
-		<a class="marke" href="/">{site.name}</a>
+		{
+			logo ? (
+				<a class="marke" href="/" aria-label={site.name} data-logo>
+					<Fragment set:html={logo} />
+				</a>
+			) : (
+				<a class="marke" href="/">
+					{site.name}
+				</a>
+			)
+		}
 		<nav aria-label="Hauptnavigation">
 			<ul>
 				{
@@ -45,6 +57,11 @@ const pfad = Astro.url.pathname;
 		font-size: 1.25rem;
 		text-decoration: none;
 	}
+	.marke :global(svg.logo) {
+		display: block;
+		width: auto;
+		height: 2.25rem;
+	}
 	ul {
 		display: flex;
 		flex-wrap: wrap;
@@ -73,6 +90,9 @@ const pfad = Astro.url.pathname;
 		}
 		ul {
 			margin: 0;
+		}
+		.marke :global(svg.logo) {
+			height: 2.75rem;
 		}
 	}
 </style>

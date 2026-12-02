@@ -64,15 +64,19 @@ const config = {
 	amazonTag: a.tag,
 	farben,
 };
+// Das Logo der Vorlage ist nur ein Platzhalter: Der neue Blog bekommt eigene Vorschläge (Skill /logo).
+delete config.logo;
 const fehler = pruefeSiteConfig(mitBetreiber(config, vorlage));
 if (fehler.length) abbruch(`Ungültige Angaben:\n- ${fehler.join('\n- ')}`);
 
 // Kopieren ohne Build-Ausgaben, Abhängigkeiten und Artikel der Vorlage.
 const auslassen = /[/\\](node_modules|dist|\.astro)([/\\]|$)/;
 const artikelOrdner = path.join(vorlage, 'src', 'content', 'blog');
+const logoDatei = /^src[/\\]inhalte[/\\]logo[^/\\]*$/;
 cpSync(vorlage, ziel, {
 	recursive: true,
-	filter: (quelle) => !auslassen.test(quelle) && !quelle.startsWith(artikelOrdner + path.sep),
+	filter: (quelle) =>
+		!auslassen.test(quelle) && !quelle.startsWith(artikelOrdner + path.sep) && !logoDatei.test(path.relative(vorlage, quelle)),
 });
 mkdirSync(path.join(ziel, 'src', 'content', 'blog'), { recursive: true });
 writeFileSync(path.join(ziel, 'src', 'content', 'blog', '.gitkeep'), '');
@@ -97,6 +101,7 @@ console.log(`Nächste Schritte:
      "autor": { "name", "foto", "beschreibung" } in site.config.json
      sites/${domain}/STIL.md (inkl. Bildstil) und src/inhalte/ueber-uns.md ausfüllen (ERGÄNZEN-Stellen)
      Canva-Vorlage für Titelbilder anlegen: Skill /titelbild --vorlage (trägt canva.vorlageId ein)
+     Logo: Skill /logo (zwei Vorschläge, der Nutzer wählt; trägt "logo" in site.config.json ein)
   3. Impressum: Angaben kommen aus betreiber.json (bei Bedarf einzelne Felder in site.config.json unter "betreiber" überschreiben)
   4. npm run build -w sites/${domain}
   5. Vercel: neues Projekt, Root Directory sites/${domain}; DNS, Search Console, PartnerNet (Leitfaden Abschnitt 3)`);
