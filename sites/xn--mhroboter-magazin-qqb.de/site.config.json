@@ -25,5 +25,9 @@
     "name": "Timon Berger",
     "foto": "autor.jpg",
     "beschreibung": "Timon begeistert sich für smarte Gartentechnik und hat bereits mehrere Mähroboter selbst getestet. Im Mähroboter-Magazin verbindet er seine praktischen Erfahrungen mit gründlicher Recherche und verständlichen Vergleichen. Sein Augenmerk liegt darauf, welche Geräte zum jeweiligen Garten passen, zuverlässig arbeiten und im Alltag wenig Aufwand machen."
+  },
+  "logo": {
+    "datei": "logo.svg",
+    "zeichen": "logo-zeichen.svg"
   }
 }

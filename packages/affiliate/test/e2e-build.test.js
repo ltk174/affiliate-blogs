@@ -203,10 +203,16 @@ test('Kategorie, Tag, Sitemap, RSS, Pflichtseiten', () => {
 		'ueber-uns/index.html',
 		'transparenz/index.html',
 		'favicon.svg',
+		'logo.png',
 	]) {
 		assert.ok(existsSync(path.join(blog, 'dist', datei)), datei);
 	}
 	assert.match(lies('rss.xml'), /<language>de-AT<\/language>/);
+	// Logo: eingebettet in der Kopfzeile, Bildmarke als Favicon, Organization-Logo als PNG
+	assert.match(lies('index.html'), /<a[^>]*data-logo[^>]*>\s*<svg aria-hidden="true"/);
+	assert.doesNotMatch(lies('favicon.svg'), /<text/);
+	assert.equal(readFileSync(path.join(blog, 'dist', 'logo.png')).subarray(1, 4).toString(), 'PNG');
+	assert.match(lies('blog/kocher/index.html'), /"logo":\{"@type":"ImageObject","url":"https:\/\/e2e-test\.at\/logo\.png"/);
 	assert.match(lies('sitemap-0.xml'), /https:\/\/e2e-test\.at\/blog\/kocher\//);
 	assert.doesNotMatch(lies('sitemap-0.xml'), /\/tag\//);
 });

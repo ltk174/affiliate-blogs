@@ -8,13 +8,13 @@ einmal in `packages/affiliate/`. Grundlage: „Leitfaden v2: Affiliate-Blogs mit
 CLAUDE.md                         diese Regeln
 betreiber.json                    Betreiberangaben für Impressum/Datenschutz aller Blogs (zentral)
 .claude/skills/                   /keywords, /naechste-artikel, /freigeben, /artikel-aktualisieren, /titelbild,
-                                  /produkte-pruefen
+                                  /produkte-pruefen, /logo
 packages/affiliate/               Remark-Plugin produkt:-Links, HinweisBox, Prüfskript (affiliate-check)
 sites/vorlage/                    Ausgangspunkt für neue Blogs (nicht veröffentlichen)
 sites/<domain>/
   site.config.json                blogId, Name, Domain, Sprache, Anrede, Farben, amazonTag, Hosting,
                                   canva (ordnerId, vorlageId der Titelbild-Vorlage),
-                                  autor (name, foto, beschreibung)
+                                  autor (name, foto, beschreibung), logo (datei, zeichen)
                                   (optional "betreiber": einzelne Felder aus betreiber.json überschreiben)
   STIL.md                         Ton, Zielgruppe, Themengrenzen, Bildstil dieses Blogs
   affiliate/produkte.json         geprüfte Produkte (aus dem Content-Plan übernommen)
@@ -23,6 +23,9 @@ sites/<domain>/
                                   <slug>-vergleich.jpg, <slug>-schaubild.jpg, <slug>-steckbrief.jpg
   src/inhalte/ueber-uns.md        Text der Über-uns-Seite
   src/inhalte/<autor.foto>        Foto des Autors (vom Nutzer hochgeladen)
+  src/inhalte/logo.svg            Logo (Bildmarke + Schriftzug) für die Kopfzeile, vom Nutzer gewählt (/logo)
+  src/inhalte/logo-zeichen.svg    nur die quadratische Bildmarke: Favicon, /logo.png (Organization-Logo)
+  src/inhalte/logo-entwurf.json   Entwurf, aus dem scripts/logo.js das Logo erzeugt (für spätere Änderungen)
 ```
 
 Befehle (im Repository-Wurzelverzeichnis):
@@ -34,6 +37,8 @@ Befehle (im Repository-Wurzelverzeichnis):
 - `npm test`: Tests des Affiliate-Pakets (inkl. Ende-zu-Ende-Build der Vorlage)
 - `npm run neuer-blog -- --domain … --blog-id … --name … --sprache de-AT --tag …-21 [--farben …]`
 - `npm run farben-pruefen -- "<Vorschlag 1>" "<Vorschlag 2>" "<Vorschlag 3>"`: Farbschemata prüfen (Kontrast, Abstand)
+- `LOGO_WERKZEUG=/tmp/logo-werkzeug npm run logo -- --site sites/<domain> <a.json> <b.json> --aus <ordner>`:
+  Logo-Vorschläge als SVG erzeugen und Vorschau rendern (Skill `/logo`; opentype.js liegt bewusst außerhalb des Repos)
 
 ## Content-Plan
 
@@ -218,6 +223,8 @@ Fehler (Abbruch, Exit-Code 1):
   - Kein Affiliate-Link in Überschriften und kein Produkt doppelt im selben Abschnitt.
 - **Seiten:** Pflichtseiten vorhanden (Impressum, Datenschutz, Über uns, Transparenz).
 - **Autor:** `autor` in `site.config.json` mit Name, Foto und Beschreibung, sobald der Blog Artikel hat; Foto vorhanden.
+- **Logo:** `logo` in `site.config.json`, sobald der Blog Artikel hat; beide SVGs vorhanden, mit viewBox, Bildmarke
+  quadratisch, kein `<text>` (Schrift als Pfade), keine Skripte, keine externen oder eingebetteten Ressourcen.
 - **Nach dem Build** (`--dist`):
   - keine externen Skripte, Schriften, Bilder oder iframes
   - Amazon-Links mit richtigem Tag und `rel="sponsored nofollow"`
@@ -225,6 +232,7 @@ Fehler (Abbruch, Exit-Code 1):
   - HinweisBox in jedem Affiliate-Artikel
   - Praxis-Notiz als Kasten gekennzeichnet
   - `og:image` in jedem Artikel
+  - Logo in der Kopfzeile jeder Seite (`data-logo`) und `logo.png` vorhanden
   - Autorenkasten in jedem Artikel, `author` im BlogPosting ist die Person aus `site.config.json`,
     ProfilePage auf der Über-uns-Seite
   - Strukturierte Daten in jedem Artikel: gültiges JSON-LD mit BlogPosting (mit `image`), BreadcrumbList und FAQPage
@@ -234,6 +242,7 @@ Warnungen (kein Abbruch):
 
 - Impressum-Angaben fehlen.
 - Autor fehlt (solange der Blog keine Artikel hat); Autorenfoto kleiner als 400 × 400 px.
+- Logo fehlt (solange der Blog keine Artikel hat).
 - ERGÄNZEN in `STIL.md` oder `src/inhalte/`.
 - Praxis-Notiz fehlt.
 - Canva-Vorlage (`canva.vorlageId`) fehlt.
@@ -263,10 +272,14 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
      nur sprachlich glätten (2–4 Sätze), nichts dazuerfinden.
    - Erscheint als Byline („Von …“), als Autorenkasten unter jedem Artikel und auf der Über-uns-Seite (`/ueber-uns/#autor`),
      in den strukturierten Daten als Person (BlogPosting `author`) und ProfilePage.
-5. `STIL.md` aus Nische und Ausschlüssen ausfüllen (auch den Bildstil), `src/inhalte/ueber-uns.md` mit dem Nutzer klären.
+5. **Logo immer den Nutzer wählen lassen** (Skill `/logo`): immer genau zwei deutlich verschiedene Vorschläge
+   (Bildmarke + Schriftzug in den Blogfarben, Schrift anders als bei den übrigen Blogs), Vorschau als Bild schicken,
+   Auswahl mit AskUserQuestion. Das gewählte Logo kommt nach `src/inhalte/` und als `"logo"` in `site.config.json`.
+   `neuer-blog` übernimmt das Platzhalter-Logo der Vorlage bewusst nicht.
+6. `STIL.md` aus Nische und Ausschlüssen ausfüllen (auch den Bildstil), `src/inhalte/ueber-uns.md` mit dem Nutzer klären.
    Dann die Canva-Vorlage für Titelbilder anlegen (`/titelbild --vorlage`) und sie dem Nutzer zur Freigabe zeigen.
-6. `npm install`, dann `npm run build -w sites/<domain>`.
-7. Dem Nutzer die Go-live-Schritte nennen (Leitfaden Abschnitt 3 und 15): Vercel-Projekt (Root Directory), DNS bei IONOS,
+7. `npm install`, dann `npm run build -w sites/<domain>`.
+8. Dem Nutzer die Go-live-Schritte nennen (Leitfaden Abschnitt 3 und 15): Vercel-Projekt (Root Directory), DNS bei IONOS,
    Search Console (Sitemap `/sitemap-index.xml`), Domain in PartnerNet. Das Impressum füllt sich aus `betreiber.json`.
 
 ## Technik
@@ -275,7 +288,10 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
   unified-Prozessor aus `@astrojs/markdown-remark`, damit das Remark-Plugin läuft.
   Nicht entfernen und `affiliate()` vor `mdx()` lassen.
 - **Keine Fremdinhalte:** keine externen Skripte, Schriften, Tracker, Embeds (Prüfskript `--dist` bricht ab).
-  Systemschriften, Favicon wird aus Farbe und Name erzeugt.
+  Systemschriften; Schrift im Logo nur als Pfade.
+- **Logo** (`src/lib/logo.ts`): `logo.svg` wird in die Kopfzeile eingebettet, `logo-zeichen.svg` ist das Favicon,
+  `/logo.png` (512 × 512, aus der Bildmarke mit sharp gerastert) ist Organization-Logo im JSON-LD und Apple-Touch-Icon.
+  Ohne Logo: Name als Text und Favicon aus Farbe und Anfangsbuchstabe.
 - **Rechtstexte:** Impressum, Datenschutz und Transparenz lesen ihre Angaben aus `betreiber.json` (Repository-Wurzel)
   und `site.config.json`. Die Texte gelten für alle Blogs; einzelne Felder überschreibt ein Blog in `site.config.json`
   unter `"betreiber"`. Fehlende Angaben erscheinen als „ERGÄNZEN“. Rechtliche Texte und `betreiber.json` ändert

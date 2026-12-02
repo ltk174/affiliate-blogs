@@ -1,6 +1,8 @@
 // @ts-check
 // Strukturierte Daten (schema.org, JSON-LD) für alle Blogs.
 
+import { LOGO_PNG_GROESSE } from './config.js';
+
 /**
  * @typedef {object} ArtikelDaten
  * @property {import('./config.js').SiteConfig} site
@@ -22,7 +24,16 @@ const startUrl = (site) => `https://${site.domain}/`;
 
 /** @param {import('./config.js').SiteConfig} site */
 function organisation(site) {
-	return { '@type': 'Organization', '@id': `${startUrl(site)}#organisation`, name: site.name, url: startUrl(site) };
+	return {
+		'@type': 'Organization',
+		'@id': `${startUrl(site)}#organisation`,
+		name: site.name,
+		url: startUrl(site),
+		// Logo gerastert unter /logo.png (src/pages/logo.png.ts), nur wenn der Blog ein Logo hat
+		...(site.logo
+			? { logo: { '@type': 'ImageObject', url: `${startUrl(site)}logo.png`, width: LOGO_PNG_GROESSE, height: LOGO_PNG_GROESSE } }
+			: {}),
+	};
 }
 
 /**
