@@ -14,8 +14,8 @@ Zugang (getestet am 30.11.2026)
   OAuth-Token selbst holt (EU-Zugangsdaten v3.2, Token-URL
   https://api.amazon.co.uk/auth/o2/token, Scope creatorsapi::default).
   Deshalb KEIN Authorization-Header und keine Zugangsdaten im Befehl.
-- Partner-Tag: die Amazon-Tracking-ID des Blogs aus Tab Blogs
-  (Standard, wenn kein Blog bekannt: ltkholdings-21).
+- Partner-Tag: die Amazon-Tracking-ID des Blogs aus Tab Blogs (jeder Blog hat eine eigene;
+  ist kein Blog bekannt, die ID eines bestehenden Blogs aus Tab Blogs).
 - Aufruf (bis zu 10 ASINs je Anfrage, höchstens 1 Anfrage pro Sekunde):
 
   curl -sS -X POST https://creatorsapi.amazon/catalog/v1/getItems \
