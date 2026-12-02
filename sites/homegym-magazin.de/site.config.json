@@ -1,0 +1,29 @@
+{
+  "blogId": "fitness",
+  "name": "Homegym-Magazin",
+  "domain": "homegym-magazin.de",
+  "sprache": "de-DE",
+  "beschreibung": "Homegym-Magazin: unabhängige Kaufberatung, Vergleiche und Ratgeber zu Fitnessgeräten für zu Hause – von Rudergerät und Ergometer über Walking Pad bis Hantelbank.",
+  "anrede": "du",
+  "amazonTag": "ltkholdings-21",
+  "farben": {
+    "primaer": "#08566e",
+    "akzent": "#b23a48",
+    "hintergrund": "#fafcfc",
+    "text": "#1a2427",
+    "flaeche": "#e5eff2"
+  },
+  "hosting": {
+    "anbieter": "Vercel Inc.",
+    "sitz": "USA"
+  },
+  "canva": {
+    "ordnerId": "FAHckP3RcL8",
+    "vorlageId": "DAHckI9zjvg"
+  },
+  "autor": {
+    "name": "Alexander Meissner",
+    "foto": "autor.jpg",
+    "beschreibung": "Alexander Meissner beschäftigt sich mit Kraft- und Ausdauertraining für zu Hause. Im Homegym-Magazin recherchiert und vergleicht er Fitnessgeräte und erklärt verständlich, worauf es bei Ausstattung, Platzbedarf und Bedienung ankommt. Sein Fokus liegt auf Lösungen, die zum persönlichen Trainingsziel, zum verfügbaren Raum und zum Budget passen."
+  }
+}
