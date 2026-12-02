@@ -46,6 +46,10 @@ Befehle (im Repository-Wurzelverzeichnis):
   https://docs.google.com/spreadsheets/d/1ab-B7oRgRgc6Wcnx6ra-u3tNqgBVT5o5KocX48_7jRM/edit
   (Spreadsheet-ID `1ab-B7oRgRgc6Wcnx6ra-u3tNqgBVT5o5KocX48_7jRM`, Zugriff über den Google-Drive-/Sheets-Connector).
 - Arbeits-Tabs: **Blogs**, **Keywords**, **Produkte**. Dazu „Listen“ (erlaubte Werte) und „Anleitung“.
+- Tab **Status**: Übersicht je Blog (veröffentlicht, letzter Artikel, Tage seit dem letzten Artikel, Artikel der
+  letzten 7 Tage, noch nicht geschriebene Keywords nach Status). Besteht nur aus Formeln über Blogs und Keywords und
+  aktualisiert sich selbst: **nie beschreiben**. Neue Blogs (Tab Blogs) erscheinen automatisch. Formeln im Sheet mit
+  `;` als Trennzeichen schreiben (Gebietsschema de_DE).
 - Farbe der Spaltenköpfe: blau = Nutzer, grün = Claude, braun = beide, grau = Formel.
 - **Formelspalten nie beschreiben, auch nicht mit leeren Werten** (ARRAYFORMULA in Zeile 1, sonst #REF!):
   Keywords **I „Score“** und **N „Geprüfte Produkte“**, Produkte **E „Amazon-Link (ohne Tracking)“**.
