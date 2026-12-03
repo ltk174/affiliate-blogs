@@ -18,8 +18,13 @@
     "sitz": "USA"
   },
   "canva": {
-    "ordnerId": "",
-    "vorlageId": ""
+    "ordnerId": "FAHcsA9CafQ",
+    "vorlageId": "DAHcsET6ZPo"
+  },
+  "autor": {
+    "name": "Christian Tietze",
+    "foto": "autor.jpg",
+    "beschreibung": "Christian Tietze erklärt, wie sich Strom zu Hause sinnvoll erzeugen, speichern und nutzen lässt. Im Heimenergie-Ratgeber schreibt er über Balkonkraftwerke, Photovoltaik, Stromspeicher und E-Mobilität. Sein Fokus liegt auf verständlichen Erklärungen, nachvollziehbaren Kostenvergleichen und praktischen Entscheidungshilfen."
   },
   "logo": {
     "datei": "logo.svg",
