@@ -32,10 +32,11 @@ A. Vorlage des Blogs (einmalig; wenn canva.vorlageId leer ist oder --vorlage)
    diesem Seitenverhältnis. Job mit get-create-design-async-job abwarten (nur
    wenn kein Widget gezeigt wird). Design in den Blog-Ordner verschieben
    (move-item-to-folder), Titel "<Name> – Titelbild-Vorlage".
-3. Dem Nutzer den Link zeigen. Erst nach seiner Zustimmung (oder wenn er den Stil
-   vorab freigegeben hat) die Design-ID in site.config.json canva.vorlageId
-   eintragen. In einer geplanten Aufgabe ohne Nutzer: eintragen und im Bericht
-   "Canva-Vorlage bitte prüfen: <Link>" melden.
+3. Vorlage exportieren und mit Read selbst prüfen (Stil laut STIL.md, keine fremden
+   Logos/Marken, Texte richtig). Dann ohne Rückfrage die Design-ID in
+   site.config.json canva.vorlageId eintragen (Entscheidung des Nutzers: Canva-Designs
+   nicht zur Freigabe vorlegen). Im Bericht Vorschau und Link nennen; ändert der
+   Nutzer danach etwas, die Vorlage neu anlegen.
 
 B. Titelbild je Artikel
 1. Artikel lesen: title, category, keyword, Inhalt. Bildtitel festlegen: höchstens
