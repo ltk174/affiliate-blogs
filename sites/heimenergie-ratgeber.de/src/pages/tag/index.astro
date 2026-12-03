@@ -1,0 +1,25 @@
+---
+import Seite from '../../layouts/Seite.astro';
+import { alleArtikel, tags, tagUrl } from '../../lib/artikel';
+
+const gruppen = tags(await alleArtikel());
+---
+
+<Seite title="Tags" noindex>
+	<div class="weit">
+		<h1>Tags</h1>
+		{
+			gruppen.length ? (
+				<ul class="tag-wolke">
+					{gruppen.map((g) => (
+						<li>
+							<a href={tagUrl(g.name)}>#{g.name}</a> ({g.artikel.length})
+						</li>
+					))}
+				</ul>
+			) : (
+				<p>Noch keine Tags.</p>
+			)
+		}
+	</div>
+</Seite>

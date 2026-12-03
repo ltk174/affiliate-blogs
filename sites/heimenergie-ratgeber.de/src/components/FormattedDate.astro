@@ -1,0 +1,13 @@
+---
+import { site } from '../site';
+
+interface Props {
+	date: Date;
+}
+
+const { date } = Astro.props;
+---
+
+<time datetime={date.toISOString().slice(0, 10)}>
+	{date.toLocaleDateString(site.sprache, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}
+</time>

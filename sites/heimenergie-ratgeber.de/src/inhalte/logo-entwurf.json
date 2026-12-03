@@ -1,0 +1,25 @@
+{
+  "name": "Haus mit Blitz",
+  "zeichen": "<rect width=\"64\" height=\"64\" rx=\"15\" fill=\"{primaer}\"/><path d=\"M32 10 L55 30.5 L49.5 30.5 L49.5 54 L14.5 54 L14.5 30.5 L9 30.5 Z\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M36.5 24 L23.5 40 L31 40 L28 52 L41 34.5 L33.5 34.5 L38 24 Z\" fill=\"{akzent}\"/>",
+  "abstand": 12,
+  "zeilen": [
+    {
+      "groesse": 29,
+      "teile": [
+        {
+          "text": "Heimenergie",
+          "schrift": "manrope",
+          "schnitt": 800,
+          "farbe": "text",
+          "luecke": 0.12
+        },
+        {
+          "text": "Ratgeber",
+          "schrift": "manrope",
+          "schnitt": 500,
+          "farbe": "akzent"
+        }
+      ]
+    }
+  ]
+}
