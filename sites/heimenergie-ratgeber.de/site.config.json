@@ -1,0 +1,28 @@
+{
+  "blogId": "emobil",
+  "name": "Heimenergie-Ratgeber",
+  "domain": "heimenergie-ratgeber.de",
+  "sprache": "de-DE",
+  "beschreibung": "Heimenergie-Ratgeber: unabhängige Kaufberatung, Vergleiche und Ratgeber zum Laden des E-Autos zu Hause und zu Balkonstrom – von Wallbox und Ladekabel bis Balkonkraftwerk mit Speicher und Powerstation.",
+  "anrede": "du",
+  "amazonTag": "heimenergie-ratgeber-21",
+  "farben": {
+    "primaer": "#252a3a",
+    "akzent": "#4d7c0f",
+    "hintergrund": "#fafbf8",
+    "text": "#1c2128",
+    "flaeche": "#eef2e6"
+  },
+  "hosting": {
+    "anbieter": "Vercel Inc.",
+    "sitz": "USA"
+  },
+  "canva": {
+    "ordnerId": "",
+    "vorlageId": ""
+  },
+  "logo": {
+    "datei": "logo.svg",
+    "zeichen": "logo-zeichen.svg"
+  }
+}
