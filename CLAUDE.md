@@ -336,6 +336,11 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
   Greift die Verbindung nicht (502 „injection failed“), API-Check „API nicht verfügbar“ und den Nutzer informieren.
 - **Canva:** Connector im Konto verbunden. Exporte lädt Claude per `curl` von der Download-URL herunter (in der
   Cloud-Umgebung erreichbar). Für geplante Aufgaben den Canva-Connector in der Aufgabe aktiviert lassen.
+  - Entscheidung des Nutzers: In Canva darf Claude alles ohne Rückfrage tun und verwenden (Designs anlegen,
+    bearbeiten und speichern, Bibliothek und Uploads nutzen, exportieren, in Ordner verschieben). Nie zur Freigabe
+    vorlegen; im Bericht Vorschau und Link nennen.
+  - Grafiken im Text (Schaubild, Vergleich, Steckbrief) ohne `references` auf die Titelbild-Vorlage anlegen und die
+    Farben im Brief nennen: Mit der Vorlage als Referenz übernimmt Canva deren Titelbild-Aufbau (Texte überlappen).
 - **Sitemap und robots.txt:** `@astrojs/sitemap` erzeugt `/sitemap-index.xml` bei jedem Build (ohne Tag-Seiten,
   Impressum, Datenschutz), `src/pages/robots.txt.ts` verweist darauf. In der Search Console reicht der Nutzer die
   Sitemap einmal je Blog ein (Domain-Property per DNS-TXT bei IONOS); das kann Claude nicht übernehmen.
