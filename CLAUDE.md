@@ -292,7 +292,9 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
    Auswahl mit AskUserQuestion. Das gewählte Logo kommt nach `src/inhalte/` und als `"logo"` in `site.config.json`.
    `neuer-blog` übernimmt das Platzhalter-Logo der Vorlage bewusst nicht.
 6. `STIL.md` aus Nische und Ausschlüssen ausfüllen (auch den Bildstil), `src/inhalte/ueber-uns.md` mit dem Nutzer klären.
-   Dann die Canva-Vorlage für Titelbilder anlegen (`/titelbild --vorlage`) und sie dem Nutzer zur Freigabe zeigen.
+   Dann die Canva-Vorlage für Titelbilder anlegen (`/titelbild --vorlage`), selbst prüfen und ohne Rückfrage eintragen.
+   Canva-Designs (Vorlage, Titelbilder, Grafiken) nie zur Freigabe vorlegen (Entscheidung des Nutzers);
+   im Bericht Vorschau und Link nennen.
 7. `npm install`, dann `npm run build -w sites/<domain>`.
 8. Dem Nutzer die Go-live-Schritte nennen (Leitfaden Abschnitt 3 und 15): Vercel-Projekt (Root Directory), DNS bei IONOS,
    Search Console (Sitemap `/sitemap-index.xml`), Domain in PartnerNet. Das Impressum füllt sich aus `betreiber.json`.
