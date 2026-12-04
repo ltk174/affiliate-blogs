@@ -2,7 +2,7 @@
 title: 'Lohnt sich ein Balkonkraftwerk? Rechenweg mit offenen Annahmen'
 description: 'Lohnt sich ein Balkonkraftwerk? Ertrag, Eigenverbrauch, Strompreis und Amortisation Schritt für Schritt gerechnet, dazu wann ein Speicher sinnvoll ist.'
 pubDate: 2026-12-03
-updatedDate: 2026-12-03
+updatedDate: 2026-12-04
 category: 'Balkonkraftwerk'
 tags: ['Balkonkraftwerk', 'Wirtschaftlichkeit', 'Eigenverbrauch']
 affiliate: false
@@ -98,6 +98,8 @@ Den Kaufpreis setzt du selbst ein, weil sich Preise schnell ändern. Seit 2023 s
 **Rechenbeispiel Amortisation:** Spart dein Set pro Jahr 300 kWh bei 37,3 Cent und hat es sich nach vier Jahren bezahlt gemacht, hat es bis dahin 1.200 kWh Netzstrom ersetzt. Jedes weitere Jahr kommen bei gleichem Verbrauch wieder rund 300 kWh dazu.
 
 Genauer rechnet der kostenlose Stecker-Solar-Simulator der HTW Berlin. Er bestimmt laut HTW Selbstversorgungsanteil, solaren Nutzungsgrad, Stromgestehungskosten und Amortisationszeit aus deinem Standort und Verbrauch.
+
+> **Aus der Praxis:** Rechne mit dem Strom, den dein Haushalt zeitgleich selbst verbraucht, und nicht mit dem gesamten Solarertrag. Als ausdrücklich angenommenes Beispiel ergeben 300 kWh vermiedener Netzbezug bei einem eigenen Arbeitspreis von 30 Cent je kWh eine jährliche Ersparnis von 300 × 30 Cent. Teile die vollständigen Anschaffungskosten einschließlich Halterung und Zubehör durch diese Ersparnis, um eine einfache Amortisationszeit abzuschätzen. Vergleiche anschließend im Stecker-Solar-Simulator der HTW Berlin dieselbe Anlage mit und ohne Speicher. Übernimm dafür deinen tatsächlichen Stromtarif und Standort; das Rechenbeispiel ist keine Ertrags- oder Renditezusage.
 
 ## Lohnt sich ein Balkonkraftwerk mit Speicher?
 
