@@ -2,7 +2,7 @@
 title: 'Wallbox anmelden: Meldepflicht, Genehmigung und § 14a erklärt'
 description: 'Wallbox anmelden: Wann die Meldung beim Netzbetreiber reicht, ab wann er zustimmen muss, was für mobile Wallboxen gilt und was § 14a EnWG bedeutet.'
 pubDate: 2026-12-03
-updatedDate: 2026-12-03
+updatedDate: 2026-12-04
 category: 'Wallbox'
 tags: ['Wallbox', 'Netzbetreiber', 'Anmeldung', '§ 14a EnWG']
 affiliate: false
@@ -64,6 +64,8 @@ Laut ADAC fragen die meisten Formulare diese Daten ab:
 4. **Mitteilung bzw. Antrag einreichen:** vor der Inbetriebnahme, bei mehr als 12 kVA mit Zustimmung.
 5. **Netzentgelt-Modul wählen:** bei Wallboxen über 4,2 kW nach § 14a EnWG, oft schon im Anmeldeformular.
 6. **Bestätigung abwarten und erst dann laden.**
+
+> **Aus der Praxis:** Ermittle zuerst den zuständigen Netzbetreiber und halte für die Meldung Standort, Wallbox-Datenblatt, gewünschte Anschlussleistung und Angaben zu weiteren Ladepunkten bereit. Für Deutschland sind Ladeeinrichtungen vor der Inbetriebnahme zu melden; oberhalb von 12 kVA Summen-Bemessungsleistung je elektrischer Anlage ist zusätzlich die vorherige Zustimmung erforderlich (Stand 04.12.2026). Kläre für neue private Ladeeinrichtungen über 4,2 kW außerdem die Vorgaben zur netzorientierten Steuerung. Auch mobile Ladegeräte können darunter fallen. Vereinbare mit dem eingetragenen Elektrofachbetrieb ausdrücklich, wer Meldung, technische Abstimmung und Dokumentation übernimmt, und bewahre die Bestätigung auf.
 
 In einer Eigentümergemeinschaft musst du die Wallbox laut ADAC zusätzlich mit der WEG abstimmen. Wohnst du zur Miete, sprichst du vorher mit der Vermieterseite.
 

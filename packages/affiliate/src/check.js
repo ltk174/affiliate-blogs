@@ -55,7 +55,9 @@ export const TEST_MUSTER = [
 ];
 
 /** Platzhalter und Reste. */
-export const PLATZHALTER_MUSTER = /\b(?:TODO|FIXME|TBD)\b|lorem ipsum|dolor sit amet|\bB0X{8}\b|ERGÄNZEN|\{\{[^}]*\}\}/i;
+export const PLATZHALTER_MUSTER = /\b(?:TODO|FIXME|TBD)\b|lorem ipsum|dolor sit amet|\bB0X{8}\b|\{\{[^}]*\}\}/i;
+/** Platzhalter der Vorlage, nur in Versalien (sonst träfe es das Wort „ergänzend“ im Fließtext). */
+export const ERGAENZEN_MUSTER = /ERGÄNZEN/;
 
 /** Handgeschriebene Amazon-Links (auch Kurzlinks). */
 export const AMAZON_URL_MUSTER =
@@ -421,7 +423,7 @@ function pruefeArtikel(a, k) {
 
 	// Platzhalter
 	a.inhalt.split('\n').forEach((text, i) => {
-		const treffer = text.match(PLATZHALTER_MUSTER);
+		const treffer = text.match(PLATZHALTER_MUSTER) ?? text.match(ERGAENZEN_MUSTER);
 		if (treffer) k.fehler(`Platzhalter „${treffer[0]}“ im Text.`, i + 1);
 	});
 
