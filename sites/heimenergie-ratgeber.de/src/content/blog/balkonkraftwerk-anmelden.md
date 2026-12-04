@@ -2,7 +2,7 @@
 title: 'Balkonkraftwerk anmelden: So geht die Registrierung 2026'
 description: 'Balkonkraftwerk anmelden: Wo die Registrierung nötig ist, welche Daten du brauchst, welche Frist gilt und was mit Zähler und Speicher passiert.'
 pubDate: 2026-12-03
-updatedDate: 2026-12-03
+updatedDate: 2026-12-04
 category: 'Balkonkraftwerk'
 tags: ['Balkonkraftwerk', 'Marktstammdatenregister', 'Anmeldung']
 affiliate: false
@@ -86,6 +86,8 @@ Halte diese Angaben bereit, bevor du das Formular öffnest:
 ### 3. Konto anlegen und Gerät eintragen
 
 Auf marktstammdatenregister.de legst du ein Benutzerkonto an und registrierst dich als Anlagenbetreiberin oder Anlagenbetreiber. Danach wählst du die Kategorie „Steckersolargerät“ und trägst die Daten ein. Das Register bietet dafür eine eigene Anleitung für Steckersolargeräte an. Einträge lassen sich laut Finanztip nachträglich korrigieren. Ändert sich etwas an der Anlage, zum Beispiel durch ein weiteres Modul, aktualisierst du den Eintrag.
+
+> **Aus der Praxis:** Halte für die Registrierung in Deutschland Standort, Zählernummer, erstes Inbetriebnahmedatum sowie die Datenblätter von Modulen und Wechselrichter bereit (Stand 04.12.2026). Addiere die Nennleistungen der Module und erfasse die Wechselrichterleistung getrennt, statt beide Angaben zu verwechseln. Lege im Marktstammdatenregister zunächst dein Benutzerkonto an und führe anschließend die Registrierung als Betreiber und die Erfassung des Balkonkraftwerks vollständig durch. Einen vorhandenen Batteriespeicher musst du ebenfalls als eigene Einheit erfassen; der Assistent fragt danach. Lade abschließend die Registrierungsbestätigungen herunter und kontrolliere, ob die Einheiten als abgeschlossen registriert erscheinen.
 
 ### 4. Danach: Zähler prüfen lassen
 

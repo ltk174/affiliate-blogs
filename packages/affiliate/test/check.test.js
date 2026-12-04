@@ -196,6 +196,12 @@ describe('pruefeBlog', () => {
 
 	test('Platzhalter', () => erwarteFehler({ text: `${LINKS_AB} TODO: Quelle ergänzen.` }, /Platzhalter „TODO“/));
 
+	test('Platzhalter ERGÄNZEN nur in Versalien', () => {
+		erwarteFehler({ text: `${LINKS_AB} Quelle: ERGÄNZEN.` }, /Platzhalter „ERGÄNZEN“/);
+		const ok = pruefeBlog(blog(dreiArtikel({ text: `${LINKS_AB} Prüfe ergänzend die Programme deiner Stadt.` })));
+		assert.doesNotMatch(meldungen(ok), /Platzhalter/);
+	});
+
 	test('zu wenige Wörter', () => {
 		const dateien = dreiArtikel({});
 		dateien['haupt.md'] = `---\ntitle: "Kurz"\ndescription: "Kurz"\npubDate: 2026-11-01\nupdatedDate: 2026-11-01\ncategory: "K"\ntags: ["t"]\naffiliate: false\nkeyword: "k"\n---\n\n${LINKS_AB} Nur wenige Wörter.\n`;

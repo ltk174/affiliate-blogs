@@ -2,7 +2,7 @@
 title: 'Mobile Wallbox Test: Drei Ladegeräte mit Note „gut“ im Vergleich'
 description: 'Mobile Wallbox Test: Juice Booster 3 air, NRGkick und Green Cell Habu laut ADAC-Test verglichen, mit Ladeleistung, Adaptern, Schutzart und Meldepflicht.'
 pubDate: 2026-12-03
-updatedDate: 2026-12-03
+updatedDate: 2026-12-04
 category: 'Wallbox'
 tags: ['Mobile Wallbox', 'Ladekabel', 'E-Auto laden']
 affiliate: true
@@ -20,6 +20,8 @@ Die beste mobile Wallbox im ADAC-Test 2024 ist der Juice Booster 3 air mit der N
 - **Für lange Wege vom Stecker zum Auto:** [Green Cell Habu](produkt:green-cell-habu). Note 1,8, laut ADAC mit 7 m Kabel, Display am Stecker und niedrigem Standby-Verbrauch, aber ohne Wechseladapter.
 
 Eine mobile Wallbox muss genauso wie eine feste Wallbox beim Netzbetreiber gemeldet werden. Wie das geht, steht im Ratgeber [Wallbox anmelden](/blog/wallbox-anmelden/).
+
+> **Aus der Praxis:** Fotografiere vor dem Kauf die vorgesehenen Steckdosen und lass deren Eignung zum Fahrzeugladen durch einen Elektrofachbetrieb prüfen. Beim go-e Charger Gemini flex 2.0 besitzt die 11-kW-Version einen roten CEE-16-A-Stecker, die 22-kW-Version einen roten CEE-32-A-Stecker; das benötigte Typ-2-Kabel kommt separat hinzu. Erstelle deshalb eine Packliste aus passendem Gerät, modellbezogenen Originaladaptern und Ladekabel. Für Auslandsfahrten zusätzlich die Länderfreigaben prüfen: Die go-e-Anleitung untersagt die Verwendung der Adapterkabel in der Schweiz. Kläre vor der ersten Nutzung in Deutschland auch die Meldepflicht beim Netzbetreiber.
 
 ## Was eine mobile Wallbox ist und wann sie sinnvoll ist
 

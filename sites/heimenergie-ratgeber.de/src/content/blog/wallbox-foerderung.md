@@ -2,7 +2,7 @@
 title: 'Wallbox-Förderung 2026: Welche Zuschüsse es noch gibt'
 description: 'Wallbox-Förderung 2026: Was Bund, Länder und Kommunen noch zahlen, wie du über § 14a EnWG und die Steuer sparst und was im Einfamilienhaus bleibt.'
 pubDate: 2026-12-03
-updatedDate: 2026-12-03
+updatedDate: 2026-12-04
 category: 'Wallbox'
 tags: ['Wallbox', 'Förderung', 'Zuschuss', 'Steuer']
 affiliate: false
@@ -94,6 +94,8 @@ Wichtig: Für Maßnahmen, für die du steuerfreie Zuschüsse oder zinsverbilligt
 3. **Bedingungen prüfen:** Ökostromvertrag, bestimmte Wallbox, Fachbetrieb, Fristen.
 4. **Wallbox beim Netzbetreiber anmelden** und dabei das Netzentgelt-Modul nach § 14a wählen.
 5. **Rechnung mit getrennt ausgewiesenen Arbeitskosten** für die Steuererklärung aufbewahren.
+
+> **Aus der Praxis:** Prüfe vor jeder Bestellung die aktuelle Programmseite für deinen Wohnort und deine Gebäudesituation und sichere die Förderbedingungen mit Abrufdatum. Für Deutschland gilt am 04.12.2026: KfW 442 ist für Neuanträge geschlossen; auch die Bundesförderaufrufe für Ladeinfrastruktur in Mehrparteienhäusern nehmen keine neuen Anträge mehr an. Prüfe ergänzend Landesprogramme, Kommune und Energieversorger, statt ältere Förderübersichten zu übernehmen. Lege Angebote, Modellbezeichnung und erforderliche Eigentümerzustimmungen gesammelt ab. Falls ein passendes Programm offen ist, kläre verbindlich den zulässigen Bestellzeitpunkt; etwa bei der NRW-Landesförderung muss vor der Auftragsvergabe der Bewilligungsbescheid vorliegen.
 
 Wer ohne feste Installation laden will, braucht weder Förderung noch Elektriker für die Montage, muss eine mobile Wallbox aber ebenfalls beim Netzbetreiber melden. Welche Modelle im Test gut abgeschnitten haben, zeigt unser [Vergleich mobiler Wallboxen](/blog/mobile-wallbox-test/).
 
