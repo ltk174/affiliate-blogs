@@ -24,7 +24,7 @@ Wenn du nur fünf Regeln mit auf den Platz nimmst, dann diese:
 5. **Zählweise wie Tennis:** 15, 30, 40, Spiel; sechs Spiele mit zwei Spielen Vorsprung gewinnen einen Satz, zwei Sätze das Match. Bei 40:40 entscheidet je nach Turnier der Golden Point oder der neue Star Point.
 
 Die passende Ausrüstung für den Einstieg findest du in unserer Kaufberatung [Padelschläger für Anfänger](/blog/padelschlaeger-anfaenger/).
-
+Die passende Ausrüstung für den Einstieg findest du in unserer Kaufberatung [Padelschläger für Anfänger](/blog/padelschlaeger-anfaenger/). Wie der Sport entstanden ist und was ihn ausmacht, erklärt unser Ratgeber [Was ist Padel?](/blog/was-ist-padel/)
 > **Aus der Praxis:** Übt vor dem ersten Match drei Ballfolgen bewusst: Auf der Gegenseite erst Boden, dann Glas ist erlaubt; direkt ins gegnerische Glas ist ein Fehler; beim Aufschlag ist der Gitterkontakt nach dem ersten und vor dem zweiten Aufsprung ebenfalls ein Fehler. Verabredet außerdem vor Beginn euer Zählsystem bei 40:40, statt mitten im Spiel zwischen Vorteil und Entscheidungspunkt zu wechseln.
 
 ## Der Platz: Maße, Netz und Wände
