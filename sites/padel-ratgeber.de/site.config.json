@@ -21,6 +21,11 @@
     "ordnerId": "FAHdCft_Re4",
     "vorlageId": "DAHdCVmxJVY"
   },
+  "autor": {
+    "name": "Jonas Winter",
+    "foto": "autor.jpg",
+    "beschreibung": "Jonas Winter kam über Tennis zum Padel und beschäftigt sich besonders mit Schlägern, Schuhen und Zubehör für Freizeitspieler. In seinen Ratgebern erklärt er verständlich, welche Ausrüstung zu welchem Spielniveau passt und wann sich ein höherer Preis lohnt. Sein Ziel: dir die Auswahl zu erleichtern, damit du mehr Zeit auf dem Court und weniger Zeit mit Produktvergleichen verbringst."
+  },
   "logo": {
     "datei": "logo.svg",
     "zeichen": "logo-zeichen.svg"
