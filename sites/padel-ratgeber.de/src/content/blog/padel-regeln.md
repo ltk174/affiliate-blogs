@@ -25,6 +25,8 @@ Wenn du nur fünf Regeln mit auf den Platz nimmst, dann diese:
 
 Die passende Ausrüstung für den Einstieg findest du in unserer Kaufberatung [Padelschläger für Anfänger](/blog/padelschlaeger-anfaenger/).
 
+> **Aus der Praxis:** Übt vor dem ersten Match drei Ballfolgen bewusst: Auf der Gegenseite erst Boden, dann Glas ist erlaubt; direkt ins gegnerische Glas ist ein Fehler; beim Aufschlag ist der Gitterkontakt nach dem ersten und vor dem zweiten Aufsprung ebenfalls ein Fehler. Verabredet außerdem vor Beginn euer Zählsystem bei 40:40, statt mitten im Spiel zwischen Vorteil und Entscheidungspunkt zu wechseln.
+
 ## Der Platz: Maße, Netz und Wände
 
 Laut Regelwerk der Internationalen Padel-Föderation (FIP, hier in der Fassung von 2017) ist der Platz innen 20 Meter lang und 10 Meter breit. Das Netz teilt ihn in zwei Hälften. Es ist in der Mitte 88 cm hoch und steigt zu den Seiten auf 92 cm an. Parallel zum Netz liegen in 6,95 Metern Abstand die Aufschlaglinien; die Fläche zwischen Netz und Aufschlaglinie wird durch die Mittellinie in zwei Aufschlagfelder geteilt.
