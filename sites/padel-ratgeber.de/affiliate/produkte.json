@@ -1,1 +1,11 @@
-{}
+{
+  "bullpadel-vertex-05": {"name": "Bullpadel Vertex 05", "asin": "B0FPT66NNF", "geprueft": "2026-12-07", "keywordId": "K-0082"},
+  "nox-at10-genius-12k-xtrem-lite": {"name": "Nox AT10 Genius 12K Alum Xtrem Lite 2026", "asin": "B0FX4PQ1CH", "geprueft": "2026-12-07", "keywordId": "K-0082"},
+  "adidas-metalbone-2026": {"name": "adidas Metalbone 2026", "asin": "B0FZX2P72Q", "geprueft": "2026-12-07", "keywordId": "K-0082"},
+  "babolat-technical-veron-2025": {"name": "Babolat Technical Veron 2025", "asin": "B0DTTB6S5K", "geprueft": "2026-12-07", "keywordId": "K-0082"},
+  "adidas-rx-series-2026": {"name": "adidas Rx Series 2026", "asin": "B0FZWYDL3L", "geprueft": "2026-12-07", "keywordId": "K-0082"},
+  "head-evo-extreme-2025": {"name": "HEAD Evo Extreme 2025", "asin": "B0FNRMWJF8", "geprueft": "2026-12-07", "keywordId": "K-0083"},
+  "wilson-optix-v1": {"name": "Wilson Optix V1", "asin": "B0DX2M3JYY", "geprueft": "2026-12-07", "keywordId": "K-0083"},
+  "dunlop-lumina": {"name": "Dunlop Lumina", "asin": "B0F8W5P3F8", "geprueft": "2026-12-07", "keywordId": "K-0083"},
+  "dunlop-megamax": {"name": "Dunlop Megamax", "asin": "B0G2LQD4HN", "geprueft": "2026-12-07", "keywordId": "K-0083"}
+}
