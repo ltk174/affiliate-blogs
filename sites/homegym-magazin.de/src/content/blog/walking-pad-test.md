@@ -27,7 +27,7 @@ Welche Modelle eine besonders hohe oder elektrisch verstellbare Steigung haben, 
 
 Ein Walking Pad ähnelt einem Laufband, ist aber deutlich kompakter und flacher. So beschreibt es Runner's World. Die meisten Walking Pads erreichen bis zu 6 km/h und haben weder Handlauf noch Konsole. Für langsames Gehen am Schreibtisch braucht es laut Runner's World auch keinen Handlauf. Spätestens ab etwa 7 km/h solltest du dich aber festhalten können. Ein Walking Pad ersetzt deshalb kein Laufband für Ausdauertraining im Laufschritt.
 
-Die Stiftung Warentest hat im Dezember 2025 elf Geräte geprüft, darunter drei Walking-Laufbänder. Bei den Walking-Modellen fehlen Handläufe und Not-Stopp bauartbedingt. Wegen dieser grundsätzlichen Sicherheitsbedenken kamen selbst die besseren Walking-Laufbänder nicht über die Note „befriedigend“ hinaus. Das betrifft die ganze Geräteklasse, nicht nur einzelne Modelle.
+Die Stiftung Warentest hat im Dezember 2025 elf Geräte geprüft, darunter drei Walking-Laufbänder. Bei den Walking-Modellen fehlen Handläufe und Not-Stopp bauartbedingt. Wegen dieser grundsätzlichen Sicherheitsbedenken kamen selbst die besseren Walking-Laufbänder nicht über die Note „befriedigend“ hinaus. Das betrifft die ganze Geräteklasse, nicht nur einzelne Modelle. Ob sich ein Walking Pad für deinen Arbeitsalltag überhaupt lohnt, klärt unser Ratgeber [Ist ein Walking Pad sinnvoll?](/blog/walking-pad-sinnvoll/)
 
 ## Worauf es bei einem Walking Pad ankommt
 

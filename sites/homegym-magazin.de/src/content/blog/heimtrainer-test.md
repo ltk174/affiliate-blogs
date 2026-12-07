@@ -25,7 +25,7 @@ Wer statt zu radeln lieber den ganzen Körper trainiert, findet in unserem Ratge
 
 ## Heimtrainer oder Ergometer: der Unterschied
 
-Umgangssprachlich heißt jedes Fahrrad für zu Hause Heimtrainer. Technisch gibt es einen Unterschied. Laut MediaMarkt gibt es für ein Ergometer klare Vorgaben, für den Heimtrainer dagegen keine genaue Definition.
+Umgangssprachlich heißt jedes Fahrrad für zu Hause Heimtrainer. Technisch gibt es einen Unterschied. Laut MediaMarkt gibt es für ein Ergometer klare Vorgaben, für den Heimtrainer dagegen keine genaue Definition. Ausführlich erklären wir das im Ratgeber [Heimtrainer oder Ergometer](/blog/unterschied-heimtrainer-ergometer/).
 
 - **Heimtrainer:** Die meisten haben laut MediaMarkt eine manuelle Magnetbremse, die du über ein Stellrad einstellst. Wie viel Leistung du gerade trittst, zeigt das Gerät nicht verlässlich an.
 - **Ergometer:** Ergometer haben laut MediaMarkt elektronisch gesteuerte Magnetbremsen oder Induktionsbremsen. Du gibst eine Leistung in Watt vor, und das Gerät regelt den Widerstand. Bei einer drehzahlunabhängigen Steuerung bleibt die Leistung gleich, auch wenn du schneller oder langsamer trittst. So beschreibt Kettler das beim Tour 600.
