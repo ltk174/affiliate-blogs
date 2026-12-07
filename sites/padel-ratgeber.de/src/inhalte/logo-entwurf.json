@@ -1,0 +1,25 @@
+{
+  "name": "Schläger & Ball im Quadrat",
+  "abstand": 14,
+  "zeichen": "<rect width=\"64\" height=\"64\" rx=\"15\" fill=\"{primaer}\"/><g transform=\"translate(2 -1) rotate(-35 30 32)\"><rect x=\"26.5\" y=\"36\" width=\"7\" height=\"22\" rx=\"3.5\" fill=\"#ffffff\"/><path d=\"M24 37 L36 37 L33.5 44 L26.5 44 Z\" fill=\"#ffffff\"/><ellipse cx=\"30\" cy=\"23\" rx=\"15\" ry=\"16.5\" fill=\"#ffffff\"/><circle cx=\"26.75\" cy=\"16.50\" r=\"1.9\" fill=\"{primaer}\"/><circle cx=\"33.25\" cy=\"16.50\" r=\"1.9\" fill=\"{primaer}\"/><circle cx=\"23.50\" cy=\"23.00\" r=\"1.9\" fill=\"{primaer}\"/><circle cx=\"30.00\" cy=\"23.00\" r=\"1.9\" fill=\"{primaer}\"/><circle cx=\"36.50\" cy=\"23.00\" r=\"1.9\" fill=\"{primaer}\"/><circle cx=\"26.75\" cy=\"29.50\" r=\"1.9\" fill=\"{primaer}\"/><circle cx=\"33.25\" cy=\"29.50\" r=\"1.9\" fill=\"{primaer}\"/></g><circle cx=\"48.5\" cy=\"16\" r=\"7\" fill=\"#b5e04a\"/>",
+  "zeilen": [
+    {
+      "groesse": 30,
+      "sperrung": 0,
+      "teile": [
+        {
+          "text": "Padel",
+          "schrift": "plus-jakarta-sans",
+          "schnitt": 800,
+          "farbe": "text"
+        },
+        {
+          "text": "Ratgeber",
+          "schrift": "plus-jakarta-sans",
+          "schnitt": 500,
+          "farbe": "primaer"
+        }
+      ]
+    }
+  ]
+}

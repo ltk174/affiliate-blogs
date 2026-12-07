@@ -1,0 +1,70 @@
+---
+import { webseiteSchema } from '@blogs/affiliate/schema';
+import ArtikelListe from '../components/ArtikelListe.astro';
+import Seite from '../layouts/Seite.astro';
+import { alleArtikel, kategorien, kategorieUrl } from '../lib/artikel';
+import { site } from '../site';
+
+const artikel = await alleArtikel();
+const neueste = artikel.slice(0, 10);
+const gruppen = kategorien(artikel);
+const jsonLd = webseiteSchema(site);
+---
+
+<Seite title={site.name} jsonLd={jsonLd}>
+	<div class="weit">
+		<section class="einleitung">
+			<h1>{site.name}</h1>
+			<p>{site.beschreibung}</p>
+		</section>
+
+		{
+			gruppen.length > 0 && (
+				<nav class="kategorien" aria-label="Kategorien">
+					<ul>
+						{gruppen.map((g) => (
+							<li>
+								<a href={kategorieUrl(g.name)}>{g.name}</a>
+							</li>
+						))}
+					</ul>
+				</nav>
+			)
+		}
+
+		<section aria-labelledby="neueste">
+			<h2 id="neueste">Neueste Artikel</h2>
+			{neueste.length ? <ArtikelListe artikel={neueste} ueberschrift="h3" /> : <p>Hier erscheinen bald die ersten Artikel.</p>}
+			{artikel.length > neueste.length && <p class="mehr"><a href="/blog/">Alle Artikel ansehen</a></p>}
+		</section>
+	</div>
+</Seite>
+
+<style>
+	.einleitung {
+		margin-bottom: 1.5rem;
+	}
+	.einleitung p {
+		max-width: var(--breite-text);
+		font-size: 1.125rem;
+	}
+	.kategorien ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin: 0 0 2rem;
+		padding: 0;
+		list-style: none;
+	}
+	.kategorien a {
+		display: inline-block;
+		padding: 0.35rem 0.9rem;
+		border-radius: 999px;
+		background: var(--farbe-primaer);
+		color: var(--farbe-hintergrund);
+		text-decoration: none;
+	}
+	.mehr {
+		margin-top: 1.5rem;
+	}
+</style>

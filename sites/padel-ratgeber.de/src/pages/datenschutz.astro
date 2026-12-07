@@ -1,0 +1,73 @@
+---
+import EmailAdresse from '../components/EmailAdresse.astro';
+import Seite from '../layouts/Seite.astro';
+import { betreiber } from '../lib/betreiber';
+import { site } from '../site';
+
+// Für eine statische Website ohne Cookies, Tracking und externe Ressourcen.
+// Bei jeder Änderung (z. B. Newsletter, Analyse-Tool, eingebettete Inhalte) anpassen.
+---
+
+<Seite title="Datenschutzerklärung" noindex>
+	<div class="prose eng">
+		<h1>Datenschutzerklärung</h1>
+
+		<h2>Verantwortlicher</h2>
+		<p>
+			{betreiber.name}<br />
+			{betreiber.anschrift.map((zeile) => <>{zeile}<br /></>)}
+			E-Mail: <EmailAdresse />
+		</p>
+
+		<h2>Grundsatz</h2>
+		<p>
+			{site.name} ist eine statische Website. Sie setzt keine Cookies, verwendet keine Analyse- oder Trackingdienste,
+			keine Social-Media-Plugins und lädt keine Inhalte wie Schriften oder Skripte von fremden Servern. Es gibt
+			keine Benutzerkonten und keine Kommentarfunktion.
+		</p>
+
+		<h2>Hosting und Server-Logdateien</h2>
+		<p>
+			Die Website wird bei {site.hosting.anbieter} ({site.hosting.sitz}) gehostet. Beim Aufruf einer Seite
+			verarbeitet der Hoster technisch notwendige Daten: IP-Adresse, Datum und Uhrzeit des Abrufs, aufgerufene
+			Adresse, übertragene Datenmenge, Browser und Betriebssystem sowie die zuvor besuchte Seite (Referrer). Diese
+			Daten werden benötigt, um die Website auszuliefern und vor Missbrauch und Angriffen zu schützen, und nach
+			kurzer Zeit gelöscht.
+		</p>
+		<p>
+			Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und stabilen Betrieb).
+			Mit dem Hoster besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO. Werden dabei Daten in ein Land
+			außerhalb der EU übermittelt, geschieht das auf Grundlage eines Angemessenheitsbeschlusses der
+			EU-Kommission oder von EU-Standardvertragsklauseln.
+		</p>
+
+		<h2>Affiliate-Links zu Amazon</h2>
+		<p>
+			Links, die mit einem Sternchen (*) gekennzeichnet sind, führen zu Amazon (Amazon Europe Core S.à r.l.,
+			Luxemburg). Beim Aufruf dieser Website werden keine Daten an Amazon übertragen. Erst wenn ein solcher Link
+			angeklickt wird, öffnet sich die Seite von Amazon; Amazon erfährt dabei, von welcher Website der Besuch kommt,
+			und kann Cookies setzen, um eine Bestellung diesem Partnerlink zuzuordnen. Für diese Verarbeitung ist Amazon
+			verantwortlich; Einzelheiten stehen in der Datenschutzerklärung auf amazon.de. Wir erhalten von Amazon keine
+			personenbezogenen Daten, sondern nur zusammengefasste Berichte über Klicks und Verkäufe.
+		</p>
+
+		<h2>Kontakt per E-Mail</h2>
+		<p>
+			Wer per E-Mail Kontakt aufnimmt, übermittelt die E-Mail-Adresse und den Inhalt der Nachricht. Diese Daten
+			werden nur zur Beantwortung verwendet (Art. 6 Abs. 1 lit. b bzw. f DSGVO) und gelöscht, sobald sie dafür nicht
+			mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.
+			{betreiber.emailAnbieter && <> Das E-Mail-Postfach wird bei {betreiber.emailAnbieter} betrieben, mit dem ein Vertrag zur Auftragsverarbeitung besteht.</>}
+		</p>
+
+		<h2>Rechte der betroffenen Personen</h2>
+		<p>
+			Es bestehen die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung,
+			Datenübertragbarkeit und Widerspruch (Art. 15 bis 21 DSGVO). Anfragen bitte an die oben genannte
+			E-Mail-Adresse.
+		</p>
+		<p>
+			Außerdem besteht das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde,
+			{betreiber.oesterreich ? ' in Österreich bei der Datenschutzbehörde (dsb.gv.at).' : ' etwa bei der Behörde des Bundeslandes, in dem man wohnt.'}
+		</p>
+	</div>
+</Seite>

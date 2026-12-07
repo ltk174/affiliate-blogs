@@ -1,0 +1,28 @@
+{
+  "blogId": "padel",
+  "name": "Padel-Ratgeber",
+  "domain": "padel-ratgeber.de",
+  "sprache": "de-DE",
+  "beschreibung": "Padel-Ratgeber: unabhängige Kaufberatung, Vergleiche und Ratgeber zur Padel-Ausrüstung – von Schläger und Bällen über Tasche und Schuhe bis zum Einstieg ins Spiel.",
+  "anrede": "du",
+  "amazonTag": "padel-ratgeber-21",
+  "farben": {
+    "primaer": "#4b2a7a",
+    "akzent": "#4a720c",
+    "hintergrund": "#fbfafd",
+    "text": "#1f1a28",
+    "flaeche": "#efe9f6"
+  },
+  "hosting": {
+    "anbieter": "Vercel Inc.",
+    "sitz": "USA"
+  },
+  "canva": {
+    "ordnerId": "FAHdCft_Re4",
+    "vorlageId": "DAHdCVmxJVY"
+  },
+  "logo": {
+    "datei": "logo.svg",
+    "zeichen": "logo-zeichen.svg"
+  }
+}
