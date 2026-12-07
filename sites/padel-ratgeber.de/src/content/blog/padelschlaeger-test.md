@@ -55,7 +55,7 @@ Carbon ist laut Red Bull steifer, gibt mehr Power, verzeiht weniger und hält l�
 
 Einige Modelle haben Gewichtssysteme im Kopf. Laut Red Bull lassen sich damit bis zu etwa 12 g zusätzlich anbringen. Das ist nützlich, wenn du den Schläger mit deinem Spiel mitwachsen lassen willst.
 
-Mehr dazu, wie Volley, Bandeja und Spiel mit den Wänden funktionieren, findest du in unserem Ratgeber [Padel Regeln](/blog/padel-regeln/).
+Mehr dazu, wie Volley und Spiel mit den Wänden funktionieren, findest du in unserem Ratgeber [Padel Regeln](/blog/padel-regeln/), die Technik des Überkopfschlags im Ratgeber [Bandeja beim Padel](/blog/bandeja-padel/).
 
 ## Vergleichstabelle: fünf Padelschläger im Überblick
 
