@@ -1,0 +1,14 @@
+---
+import ArtikelListe from '../../components/ArtikelListe.astro';
+import Seite from '../../layouts/Seite.astro';
+import { alleArtikel } from '../../lib/artikel';
+
+const artikel = await alleArtikel();
+---
+
+<Seite title="Alle Artikel">
+	<div class="weit">
+		<h1>Alle Artikel</h1>
+		{artikel.length ? <ArtikelListe artikel={artikel} /> : <p>Hier erscheinen bald die ersten Artikel.</p>}
+	</div>
+</Seite>

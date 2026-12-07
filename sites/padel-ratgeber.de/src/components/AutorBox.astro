@@ -1,0 +1,54 @@
+---
+// Autorenkasten: unter jedem Artikel und (mit profil) auf der Über-uns-Seite.
+import { Image } from 'astro:assets';
+import { autor } from '../lib/autor';
+
+interface Props {
+	/** Auf der Über-uns-Seite: Anker #autor, Name ohne Link */
+	profil?: boolean;
+}
+
+const { profil = false } = Astro.props;
+---
+
+{
+	autor && (
+		<aside class="autor" id={profil ? 'autor' : undefined} data-autor aria-label={`Über ${autor.name}`}>
+			{autor.bild && (
+				<Image class="foto" src={autor.bild} alt={`Porträtfoto von ${autor.name}`} width={128} height={128} fit="cover" />
+			)}
+			<div>
+				<p class="name">
+					{profil ? autor.name : <>Über <a href="/ueber-uns/#autor" rel="author">{autor.name}</a></>}
+				</p>
+				<p class="text">{autor.beschreibung}</p>
+			</div>
+		</aside>
+	)
+}
+
+<style>
+	.autor {
+		display: flex;
+		gap: 1rem;
+		align-items: flex-start;
+		margin: 2rem 0 0;
+		padding: 1rem;
+		border-radius: 6px;
+		background: var(--farbe-flaeche);
+	}
+	.foto {
+		flex: none;
+		width: 4rem;
+		height: 4rem;
+		border-radius: 50%;
+		object-fit: cover;
+	}
+	.name {
+		margin: 0 0 0.25rem;
+		font-weight: 700;
+	}
+	.text {
+		margin: 0;
+	}
+</style>
