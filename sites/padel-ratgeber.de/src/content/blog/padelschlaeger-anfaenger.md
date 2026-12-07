@@ -23,6 +23,8 @@ Ein guter Padelschläger für Anfänger ist rund oder leicht tropfenförmig, wie
 
 Wenn du schon sicherer spielst und Schläger mit mehr Power suchst, findest du in unserem [Padelschläger Test](/blog/padelschlaeger-test/) fünf Modelle bis zum kopflastigen Diamanten.
 
+> **Aus der Praxis:** Leihe dir für die ersten zwei bis drei Termine einen gut kontrollierbaren, eher leichten Schläger und probiere vor dem Kauf ein rundes Modell mit tiefem Balancepunkt. Spiele damit auch Rückhandvolleys und nicht mittig getroffene Bälle. Ein selbst gesetztes Übungsziel sind zehn ruhige Ballwechsel am Stück. Vergleiche Kandidaten mit ähnlich dickem Griff, damit nicht nur ein anderes Overgrip dein Urteil bestimmt.
+
 ## Diese Kriterien zählen für Einsteiger
 
 Wir haben die Schläger nicht selbst gespielt. Die Angaben stammen von den Herstellern, von Fachhändlern und aus dem Test von padelvergleich.de; alle Quellen sind unten verlinkt. Die Kriterien folgen dem Schläger-Ratgeber von Red Bull.

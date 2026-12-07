@@ -23,6 +23,8 @@ Den einen besten Padelschläger gibt es nicht: Welcher passt, hängt von Form, G
 
 Du suchst deinen ersten eigenen Schläger? Dann lies zuerst unsere Kaufberatung [Padelschläger für Anfänger](/blog/padelschlaeger-anfaenger/). Dort vergleichen wir Modelle, die gezielt für den Einstieg gebaut sind.
 
+> **Aus der Praxis:** Vergleiche zwei bis drei Schläger in derselben Einheit mit denselben Bällen: je zehn ruhige Grundschläge, Volleys und kontrollierte Überkopfbälle. Notiere saubere Treffer, Platzierung und das Handling am Ende der Einheit. Wiege die Schläger einschließlich Overgrip und Kantenschutz. Ähnliches Gewicht kann sich durch eine andere Balance unterschiedlich anfühlen; entscheide deshalb nicht allein nach der Grammangabe oder dem härtesten Smash.
+
 ## So haben wir verglichen
 
 Für diesen Vergleich haben wir keine Schläger selbst gespielt. Grundlage sind die Datenblätter der Hersteller und, wo der Hersteller keine Werte nennt, die Produktbeschreibungen großer Padel-Fachhändler. Jede Angabe ist in den Quellen am Ende verlinkt. Wo Quellen sich widersprechen, nennen wir das. Die Einordnung nach Spielertyp folgt den allgemeinen Kriterien unten.
