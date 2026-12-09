@@ -3113,5 +3113,50 @@
     "name": "Elektromobil Seniorenmobil",
     "asin": "B0GD1RDB8H",
     "geprueft": "2026-12-09"
+  },
+  "hudora-trampolin-fantastic-complete-max-300": {
+    "name": "HUDORA Trampolin Fantastic Complete Max 300",
+    "asin": "B0BVBS35GY",
+    "geprueft": "2026-12-09"
+  },
+  "hudora-trampolin-fantastic": {
+    "name": "HUDORA Trampolin Fantastic",
+    "asin": "B08F2LG5LG",
+    "geprueft": "2026-12-09"
+  },
+  "hudora-trampolin-first": {
+    "name": "HUDORA Trampolin First",
+    "asin": "B091Z86MPC",
+    "geprueft": "2026-12-09"
+  },
+  "berg-favorit-trampolin-270": {
+    "name": "BERG Favorit Trampolin Ø 270 cm",
+    "asin": "B08LDQ6HKY",
+    "geprueft": "2026-12-09"
+  },
+  "ampel24-trampolin-430": {
+    "name": "Ampel 24 Trampolin Outdoor Ø 430 cm",
+    "asin": "B07BMVGJ91",
+    "geprueft": "2026-12-09"
+  },
+  "kesser-trampolin-komplettset": {
+    "name": "KESSER Trampolin Outdoor Komplettset",
+    "asin": "B0F1DM4BYM",
+    "geprueft": "2026-12-09"
+  },
+  "theraline-das-original-schwangerschaftskissen": {
+    "name": "Theraline Das Original Schwangerschaftskissen 190 cm",
+    "asin": "B0C94MNWPK",
+    "geprueft": "2026-12-09"
+  },
+  "theraline-my7-seitenschlaeferkissen": {
+    "name": "Theraline my7 Seitenschläferkissen",
+    "asin": "B08HV9CQZV",
+    "geprueft": "2026-12-09"
+  },
+  "wwww-junior-ostern": {
+    "name": "Wieso? Weshalb? Warum? junior: Was machen wir an Ostern?",
+    "asin": "3473600148",
+    "geprueft": "2026-12-09"
   }
 }
