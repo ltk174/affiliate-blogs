@@ -121,7 +121,7 @@ Das hängt vom Platz und vom Training ab. Für viel und intensives Training lieg
 
 ### Wie sinnvoll ist ein Rudergerät für zuhause?
 
-Ein Rudergerät ist sinnvoll, wenn du genug Länge zum Rudern hast und es danach verstauen kannst. Plane die Fläche beim Training ein, beim Concept2 laut Hersteller 274 × 122 cm. Alle acht Geräte im Test der Stiftung Warentest ließen sich aufrecht verstauen. Achte bei Wasser-Rudergeräten auf das Gewicht mit Wasser und auf die Kippsicherheit im aufrechten Zustand.
+Ein Rudergerät ist sinnvoll, wenn du genug Länge zum Rudern hast und es danach verstauen kannst. Plane die Fläche beim Training ein, beim Concept2 laut Hersteller 274 × 122 cm. Alle acht Geräte im Test der Stiftung Warentest ließen sich aufrecht verstauen. Achte bei Wasser-Rudergeräten auf das Gewicht mit Wasser und auf die Kippsicherheit im aufrechten Zustand. Alle Nachteile im Überblick zeigt unser Ratgeber [Rudergerät Nachteile](/blog/rudergeraet-nachteile/).
 
 ### Welche Art von Rudergerät ist besser: Luft, Wasser oder Magnet?
 

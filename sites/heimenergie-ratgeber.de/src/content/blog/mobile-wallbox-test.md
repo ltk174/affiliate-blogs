@@ -46,7 +46,7 @@ Für das tägliche Laden zu Hause empfiehlt der ADAC dagegen eine fest installie
 | rote CEE-Steckdose, 16 A | 11 kW | dreiphasig |
 | rote CEE-Steckdose, 32 A | bis 22 kW | nur mit 22-kW-fähigem Gerät und Auto |
 
-**Rechenbeispiel Ladedauer:** Ein Auto verbraucht 15 kWh auf 100 km. An einer roten CEE-Steckdose mit 11 kW lädt eine mobile Wallbox in einer Stunde Strom für rund 73 km. An der Haushaltssteckdose mit 10 A, also rund 2,3 kW, sind es in einer Stunde rund 15 km. Für 300 km Reichweite brauchst du an Schuko also rund 20 Stunden, an CEE 16 A rund 4 Stunden. Ladeverluste kommen jeweils noch dazu.
+**Rechenbeispiel Ladedauer:** Ein Auto verbraucht 15 kWh auf 100 km. An einer roten CEE-Steckdose mit 11 kW lädt eine mobile Wallbox in einer Stunde Strom für rund 73 km. An der Haushaltssteckdose mit 10 A, also rund 2,3 kW, sind es in einer Stunde rund 15 km. Für 300 km Reichweite brauchst du an Schuko also rund 20 Stunden, an CEE 16 A rund 4 Stunden. Ladeverluste kommen jeweils noch dazu. Warum der ADAC die Haushaltssteckdose nur als Notlösung sieht, erklären wir unter [E-Auto an der Steckdose laden](/blog/e-auto-an-steckdose-laden/).
 
 ## Worauf es bei einer mobilen Wallbox ankommt
 
