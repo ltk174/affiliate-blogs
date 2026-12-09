@@ -27,6 +27,15 @@ npx astro build && python3 -I umzug/abgleich.py umzug/bericht/urls.tsv . <export
   Produkte fallen weg.
 - `--kurzlinks`: aufgelöste amzn.to-Links `{ "https://amzn.to/…": "B0…" }` (offen: `befunde.json`, `kurzlinks_offen`).
 
+## Stand Produktprüfung (09.12.2026)
+
+- `produkte-status.json`: 1.182 ASINs (1.128 aus `asins.json`, 54 nur aus Kurzlinks) über die Creators API
+  (`partnerTag` ltkholdings-21) geprüft. Regel wie im Skill `/produkte-pruefen`: `ok` nur mit einem Angebot
+  „IN_STOCK“ oder „IN_STOCK_SCARCE“; „Gewöhnlich versandfertig in …“ (LEADTIME), Vorbestellung und ohne Angebot =
+  `nicht lieferbar`; nicht in der Antwort = `nicht gefunden`. `name` ist automatisch aus dem Amazon-Titel gekürzt.
+- `kurzlinks.json`: 125 von 128 amzn.to-Links aufgelöst. Offen: `amzn.to/3XaksAy` (Kategorieseite, keine ASIN),
+  `amzn.to/475u727vor` und `amzn.to/4f9tMxuvor` (im Text mit „vor“ verklebt, führen auf die Startseite).
+
 ## Befunde (`bericht/befunde.json`)
 
 - `bestseller`: AAWP-Bestsellerlisten (live aus Amazon), entfallen. Texte wie „Liste wird laufend aktualisiert“ prüfen.
