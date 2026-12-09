@@ -1,0 +1,5 @@
+---
+import { betreiber } from '../lib/betreiber';
+---
+
+{betreiber.emailLink ? <a href={betreiber.emailLink}>{betreiber.email}</a> : betreiber.email}

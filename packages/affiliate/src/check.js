@@ -39,6 +39,15 @@ export const MIN_AUTORENFOTO = 400;
 export const MAX_DESCRIPTION = 155;
 export const PFLICHT_FRONTMATTER = ['title', 'description', 'pubDate', 'updatedDate', 'category', 'tags', 'affiliate', 'keyword'];
 
+/**
+ * Bestandsartikel (von einer alten Seite übernommen) behalten ihre alte URL: `pfad: '/alter-slug/'` im Frontmatter.
+ * Für sie sind Wortzahl, FAQ, Titelbild, Grafik, interne Links, Test-Formulierungen und Description-Länge nur
+ * Warnungen (der Text bleibt wie er rankt). Amazon-Links, Preise, Platzhalter und tote Links bleiben Fehler.
+ */
+export const BESTAND_PFAD_MUSTER = /^\/[a-z0-9][a-z0-9_-]*\/$/;
+/** Pfade, die die Seite selbst belegt. */
+export const RESERVIERTE_PFADE = ['blog', 'kategorie', 'tag', ...PFLICHTSEITEN, '404', 'rss.xml', 'robots.txt', 'logo.png', 'favicon.svg', '_astro'];
+
 /** Preise wie „19,99 €“, „€ 20“, „20 Euro“, „1.299,- EUR“. */
 export const PREIS_MUSTER =
 	/(?:\d{1,3}(?:[.  ]\d{3})+|\d+)(?:,\d{1,2}|,[-–])?\s?(?:€|EUR\b|Euro\b)|(?:€|EUR)\s?\d+(?:[.,]\d+)*(?:,[-–])?/i;
@@ -179,6 +188,25 @@ export function pruefeBlog(blogVerzeichnis, optionen = {}) {
 	}
 	const veroeffentlichteIds = new Set(veroeffentlicht.map((a) => a.id));
 
+	// Alte URLs der Bestandsartikel: Format, eindeutig, keine reservierten Pfade
+	/** @type {Map<string, string>} pfad → Slug */
+	const pfade = new Map();
+	for (const a of veroeffentlicht) {
+		if (a.daten.pfad === undefined) continue;
+		const pfad = a.daten.pfad;
+		if (typeof pfad !== 'string' || !BESTAND_PFAD_MUSTER.test(pfad)) {
+			fehler(a.datei, `pfad „${pfad}“: alte URL als /slug/ erwartet (Kleinbuchstaben, Ziffern, - und _).`, 1);
+			continue;
+		}
+		if (RESERVIERTE_PFADE.includes(pfad.slice(1, -1))) {
+			fehler(a.datei, `pfad „${pfad}“ ist von der Seite selbst belegt.`, 1);
+			continue;
+		}
+		const vorher = pfade.get(pfad);
+		if (vorher) fehler(a.datei, `pfad „${pfad}“ ist nicht eindeutig (auch „${vorher}“).`, 1);
+		else pfade.set(pfad, a.id);
+	}
+
 	// Autor (Byline, Autorenkasten, Person in den strukturierten Daten)
 	if (site) pruefeAutor(blogVerzeichnis, site, veroeffentlicht.length, fehler, warnung);
 	// Logo (Kopfzeile, Favicon, Organization-Logo)
@@ -190,6 +218,7 @@ export function pruefeBlog(blogVerzeichnis, optionen = {}) {
 			site,
 			produkte,
 			veroeffentlichteIds,
+			pfade,
 			fehler: (m, z) => fehler(a.datei, m, z),
 			warnung: (m, z) => warnung(a.datei, m, z),
 		});
@@ -275,6 +304,7 @@ function leseArtikel(absolut, datei, relativ, fehler) {
  *   site: import('./config.js').SiteConfig | undefined,
  *   produkte: import('./config.js').Produkte,
  *   veroeffentlichteIds: Set<string>,
+ *   pfade?: Map<string, string>,
  *   blogVerzeichnis: string,
  *   fehler: (meldung: string, zeile?: number) => void,
  *   warnung: (meldung: string, zeile?: number) => void,
@@ -284,9 +314,13 @@ function pruefeArtikel(a, k) {
 	const { daten, baum } = a;
 	/** @param {import('unist').Node} n */
 	const zeile = (n) => n.position?.start.line;
+	// Bestandsartikel: Regeln für neue Artikel nur als Warnung (siehe BESTAND_PFAD_MUSTER)
+	const bestand = daten.pfad !== undefined;
+	/** @type {(meldung: string, zeile?: number) => void} */
+	const neuRegel = bestand ? (m, z) => k.warnung(`Bestandsartikel: ${m}`, z) : k.fehler;
 
 	// Titelbild (Canva, 1200×630, lokal neben dem Artikel)
-	pruefeTitelbild(a, k);
+	pruefeTitelbild(a, { ...k, neuRegel });
 
 	// Frontmatter vollständig
 	for (const feld of PFLICHT_FRONTMATTER) {
@@ -296,7 +330,7 @@ function pruefeArtikel(a, k) {
 		if (daten[feld] !== undefined && typeof daten[feld] !== 'string') k.fehler(`Frontmatter: „${feld}“ muss ein Text sein.`, 1);
 	}
 	if (typeof daten.description === 'string' && daten.description.length > MAX_DESCRIPTION) {
-		k.fehler(`description hat ${daten.description.length} Zeichen (höchstens ${MAX_DESCRIPTION}).`, 1);
+		neuRegel(`description hat ${daten.description.length} Zeichen (höchstens ${MAX_DESCRIPTION}).`, 1);
 	}
 	if (daten.tags !== undefined && (!Array.isArray(daten.tags) || !daten.tags.length || !daten.tags.every((t) => typeof t === 'string' && t.trim()))) {
 		k.fehler('Frontmatter: „tags“ muss eine nicht leere Liste von Texten sein.', 1);
@@ -317,7 +351,7 @@ function pruefeArtikel(a, k) {
 	const produktJeAbschnitt = new Set();
 	/** @type {Set<string>} */
 	const interneZiele = new Set();
-	const basis = `https://${k.site?.domain ?? 'example.com'}${ARTIKEL_PFAD}${a.id}/`;
+	const basis = `https://${k.site?.domain ?? 'example.com'}${bestand ? daten.pfad : `${ARTIKEL_PFAD}${a.id}/`}`;
 
 	visit(baum, (knoten) => {
 		if (knoten.type === 'heading') {
@@ -352,11 +386,11 @@ function pruefeArtikel(a, k) {
 			k.fehler(`Handgeschriebener Amazon-Link: ${knoten.url} (stattdessen [Name](produkt:schluessel)).`, zeile(knoten));
 			return;
 		}
-		const ziel = internesZiel(knoten.url, basis, k.site?.domain);
+		const ziel = internesZiel(knoten.url, basis, k.site?.domain, k.pfade);
 		if (ziel === undefined) return;
 		if (ziel === a.id) return;
 		if (!k.veroeffentlichteIds.has(ziel)) {
-			k.fehler(`Interner Link auf „${ARTIKEL_PFAD}${ziel}/“ führt ins Leere (kein veröffentlichter Artikel).`, zeile(knoten));
+			k.fehler(`Interner Link auf „${knoten.url}“ führt ins Leere (kein veröffentlichter Artikel).`, zeile(knoten));
 		} else {
 			interneZiele.add(ziel);
 		}
@@ -382,7 +416,7 @@ function pruefeArtikel(a, k) {
 	const andere = k.veroeffentlichteIds.size - 1;
 	const noetig = Math.min(MIN_INTERNE_LINKS, andere);
 	if (interneZiele.size < noetig) {
-		k.fehler(`Nur ${interneZiele.size} interne(r) Link(s) auf andere Artikel des Blogs (mindestens ${MIN_INTERNE_LINKS}).`);
+		neuRegel(`Nur ${interneZiele.size} interne(r) Link(s) auf andere Artikel des Blogs (mindestens ${MIN_INTERNE_LINKS}).`);
 	} else if (interneZiele.size < MIN_INTERNE_LINKS) {
 		k.warnung(`Nur ${interneZiele.size} interne(r) Link(s); der Blog hat noch zu wenige Artikel für ${MIN_INTERNE_LINKS}. Später nachtragen.`);
 	}
@@ -410,12 +444,12 @@ function pruefeArtikel(a, k) {
 	});
 	for (const { text, zeile: z, praxis } of bloecke) {
 		const preis = text.match(PREIS_MUSTER);
-		if (preis) k.fehler(`Preisangabe „${preis[0].trim()}“ (keine Preise im Text, sie veralten).`, z);
+		if (preis) neuRegel(`Preisangabe „${preis[0].trim()}“ (keine Preise im Text, sie veralten).`, z);
 		if (praxis) continue;
 		for (const muster of TEST_MUSTER) {
 			const treffer = text.match(muster);
 			if (treffer) {
-				k.fehler(`Formulierung „${treffer[0]}“ täuscht einen eigenen Test vor. Stattdessen „laut Hersteller“ oder „laut Test von <Quelle>“.`, z);
+				neuRegel(`Formulierung „${treffer[0]}“ täuscht einen eigenen Test vor. Stattdessen „laut Hersteller“ oder „laut Test von <Quelle>“.`, z);
 				break;
 			}
 		}
@@ -439,15 +473,15 @@ function pruefeArtikel(a, k) {
 	// FAQ-Abschnitt (Grundlage für das FAQ-Markup)
 	const faq = findeFaq(baum);
 	if (!faq) {
-		k.fehler(`FAQ-Abschnitt fehlt: „## Häufige Fragen“ mit ${FAQ_MIN}–${FAQ_MAX} Fragen als „###“-Überschriften.`);
+		neuRegel(`FAQ-Abschnitt fehlt: „## Häufige Fragen“ mit ${FAQ_MIN}–${FAQ_MAX} Fragen als „###“-Überschriften.`);
 	} else {
 		const anzahl = faq.eintraege.length;
 		if (anzahl < FAQ_MIN || anzahl > FAQ_MAX) {
-			k.fehler(`FAQ hat ${anzahl} Fragen (${FAQ_MIN}–${FAQ_MAX}, je Frage eine „###“-Überschrift).`, faq.zeile);
+			neuRegel(`FAQ hat ${anzahl} Fragen (${FAQ_MIN}–${FAQ_MAX}, je Frage eine „###“-Überschrift).`, faq.zeile);
 		}
 		for (const e of faq.eintraege) {
-			if (!e.frage.endsWith('?')) k.fehler(`FAQ-Frage „${e.frage}“ endet nicht mit „?“.`, e.zeile);
-			if (!e.antwort) k.fehler(`FAQ-Frage „${e.frage}“ hat keine Antwort (Absatz oder Liste darunter).`, e.zeile);
+			if (!e.frage.endsWith('?')) neuRegel(`FAQ-Frage „${e.frage}“ endet nicht mit „?“.`, e.zeile);
+			if (!e.antwort) neuRegel(`FAQ-Frage „${e.frage}“ hat keine Antwort (Absatz oder Liste darunter).`, e.zeile);
 		}
 	}
 
@@ -458,19 +492,25 @@ function pruefeArtikel(a, k) {
 		if (knoten.type === 'text' || knoten.type === 'inlineCode') texte.push(knoten.value);
 	});
 	const woerter = (texte.join(' ').match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) ?? []).length;
-	if (woerter < MIN_WOERTER) k.fehler(`Nur ${woerter} Wörter (mindestens ${MIN_WOERTER}).`);
+	if (woerter < MIN_WOERTER) neuRegel(`Nur ${woerter} Wörter (mindestens ${MIN_WOERTER}).`);
 }
 
 /**
  * Titelbild aus dem Frontmatter und Bilder im Text.
  * @param {Artikel} a
- * @param {{ blogVerzeichnis: string, fehler: (meldung: string, zeile?: number) => void, warnung: (meldung: string, zeile?: number) => void }} k
+ * @param {{
+ *   blogVerzeichnis: string,
+ *   fehler: (meldung: string, zeile?: number) => void,
+ *   warnung: (meldung: string, zeile?: number) => void,
+ *   neuRegel?: (meldung: string, zeile?: number) => void,
+ * }} k
  */
 function pruefeTitelbild(a, k) {
 	const { heroImage, heroAlt } = a.daten;
+	const neuRegel = k.neuRegel ?? k.fehler;
 	const artikelOrdner = path.dirname(path.join(k.blogVerzeichnis, a.datei));
 	if (!heroImage) {
-		k.fehler(`Titelbild fehlt: heroImage: './${BILDER_ORDNER}/${a.id}.jpg' (Canva, Skill /titelbild) und heroAlt setzen.`, 1);
+		neuRegel(`Titelbild fehlt: heroImage: './${BILDER_ORDNER}/${a.id}.jpg' (Canva, Skill /titelbild) und heroAlt setzen.`, 1);
 	} else if (typeof heroImage !== 'string' || !heroImage.startsWith(`./${BILDER_ORDNER}/`) || !BILD_ENDUNGEN.test(heroImage)) {
 		k.fehler(`heroImage „${heroImage}“: lokale Datei unter ./${BILDER_ORDNER}/ (jpg, png oder webp) erwartet.`, 1);
 	} else {
@@ -480,7 +520,7 @@ function pruefeTitelbild(a, k) {
 		} else {
 			const groesse = bildGroesse(readFileSync(datei));
 			if (!groesse) k.fehler(`Titelbild ${heroImage} ist kein lesbares JPEG, PNG oder WebP.`, 1);
-			else pruefeTitelbildMasse(groesse).forEach((m) => k.fehler(m, 1));
+			else pruefeTitelbildMasse(groesse).forEach((m) => neuRegel(m, 1));
 		}
 	}
 	if (heroImage && (typeof heroAlt !== 'string' || !heroAlt.trim())) {
@@ -502,7 +542,7 @@ function pruefeTitelbild(a, k) {
 		if (!bild.alt?.trim()) k.fehler(`Bild ${bild.url} ohne Alt-Text (![Beschreibung](…)).`, z);
 	});
 	if (!grafiken) {
-		k.fehler(
+		neuRegel(
 			`Keine Grafik im Text: mindestens ein eigenes Bild außer dem Titelbild, z. B. ![Beschreibung](./${BILDER_ORDNER}/${a.id}-schaubild.jpg) ` +
 				'(Vergleichsgrafik bei Kaufberatung/Vergleich, Schaubild bei Ratgebern, Steckbrief bei Produktvorstellungen; Skill /titelbild).',
 		);
@@ -514,8 +554,9 @@ function pruefeTitelbild(a, k) {
  * @param {string} url
  * @param {string} basis
  * @param {string | undefined} domain
+ * @param {Map<string, string>} [pfade]  alte URLs der Bestandsartikel (pfad → Slug)
  */
-export function internesZiel(url, basis, domain) {
+export function internesZiel(url, basis, domain, pfade) {
 	if (url.startsWith('#') || url.startsWith('mailto:') || url.startsWith('tel:')) return undefined;
 	let u;
 	try {
@@ -526,7 +567,10 @@ export function internesZiel(url, basis, domain) {
 	const eigeneHosts = new Set([new URL(basis).host, ...(domain ? [domain, `www.${domain}`] : [])]);
 	if (!eigeneHosts.has(u.host)) return undefined;
 	const treffer = u.pathname.match(/^\/blog\/(.+?)\/?$/);
-	return treffer ? decodeURIComponent(treffer[1]) : undefined;
+	if (treffer) return decodeURIComponent(treffer[1]);
+	// Alte URL eines Bestandsartikels (mit oder ohne Schrägstrich am Ende)
+	const pfad = decodeURIComponent(u.pathname.endsWith('/') ? u.pathname : `${u.pathname}/`);
+	return pfade?.get(pfad);
 }
 
 /** @param {unknown} wert */
@@ -711,7 +755,10 @@ function pruefeDist(blogVerzeichnis, site, veroeffentlicht, fehler, warnung) {
 	}
 
 	for (const a of veroeffentlicht) {
-		const seite = path.join(dist, 'blog', ...a.id.split('/'), 'index.html');
+		const seite =
+			typeof a.daten.pfad === 'string'
+				? path.join(dist, ...a.daten.pfad.split('/').filter(Boolean), 'index.html')
+				: path.join(dist, 'blog', ...a.id.split('/'), 'index.html');
 		const datei = path.relative(blogVerzeichnis, seite);
 		if (!existsSync(seite)) {
 			fehler(datei, `Gebaute Seite für „${a.id}“ fehlt.`);

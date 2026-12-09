@@ -1,0 +1,1361 @@
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "trailingSlash": true,
+ "redirects": [
+  {
+   "source": "/category/alltag-sicherheit",
+   "destination": "/kategorie/alltag-sicherheit/",
+   "permanent": true
+  },
+  {
+   "source": "/category/alltag-sicherheit/:rest*",
+   "destination": "/kategorie/alltag-sicherheit/",
+   "permanent": true
+  },
+  {
+   "source": "/category/baby-spielzeug",
+   "destination": "/kategorie/baby-spielzeug/",
+   "permanent": true
+  },
+  {
+   "source": "/category/baby-spielzeug/:rest*",
+   "destination": "/kategorie/baby-spielzeug/",
+   "permanent": true
+  },
+  {
+   "source": "/category/baby-und-kinderbetten",
+   "destination": "/kategorie/baby-und-kinderbetten/",
+   "permanent": true
+  },
+  {
+   "source": "/category/baby-und-kinderbetten/:rest*",
+   "destination": "/kategorie/baby-und-kinderbetten/",
+   "permanent": true
+  },
+  {
+   "source": "/category/babyausstattung",
+   "destination": "/kategorie/babyausstattung/",
+   "permanent": true
+  },
+  {
+   "source": "/category/babyausstattung/:rest*",
+   "destination": "/kategorie/babyausstattung/",
+   "permanent": true
+  },
+  {
+   "source": "/category/babybetten",
+   "destination": "/kategorie/babybetten/",
+   "permanent": true
+  },
+  {
+   "source": "/category/babybetten/:rest*",
+   "destination": "/kategorie/babybetten/",
+   "permanent": true
+  },
+  {
+   "source": "/category/babykleidung",
+   "destination": "/kategorie/babykleidung/",
+   "permanent": true
+  },
+  {
+   "source": "/category/babykleidung/:rest*",
+   "destination": "/kategorie/babykleidung/",
+   "permanent": true
+  },
+  {
+   "source": "/category/babyphones-ueberblick",
+   "destination": "/kategorie/babyphone/",
+   "permanent": true
+  },
+  {
+   "source": "/category/babyphones-ueberblick/:rest*",
+   "destination": "/kategorie/babyphone/",
+   "permanent": true
+  },
+  {
+   "source": "/category/bettwaesche-und-kissen",
+   "destination": "/kategorie/bettwaesche-kissen/",
+   "permanent": true
+  },
+  {
+   "source": "/category/bettwaesche-und-kissen/:rest*",
+   "destination": "/kategorie/bettwaesche-kissen/",
+   "permanent": true
+  },
+  {
+   "source": "/category/buggy-kinderwagen",
+   "destination": "/kategorie/buggy-kinderwagen/",
+   "permanent": true
+  },
+  {
+   "source": "/category/buggy-kinderwagen/:rest*",
+   "destination": "/kategorie/buggy-kinderwagen/",
+   "permanent": true
+  },
+  {
+   "source": "/category/dekoration-und-lampen",
+   "destination": "/kategorie/dekoration-lampen/",
+   "permanent": true
+  },
+  {
+   "source": "/category/dekoration-und-lampen/:rest*",
+   "destination": "/kategorie/dekoration-lampen/",
+   "permanent": true
+  },
+  {
+   "source": "/category/elektronik",
+   "destination": "/kategorie/elektronik/",
+   "permanent": true
+  },
+  {
+   "source": "/category/elektronik/:rest*",
+   "destination": "/kategorie/elektronik/",
+   "permanent": true
+  },
+  {
+   "source": "/category/fuettern-und-stillen",
+   "destination": "/kategorie/fuettern-stillen/",
+   "permanent": true
+  },
+  {
+   "source": "/category/fuettern-und-stillen/:rest*",
+   "destination": "/kategorie/fuettern-stillen/",
+   "permanent": true
+  },
+  {
+   "source": "/category/haushalt",
+   "destination": "/kategorie/haushalt/",
+   "permanent": true
+  },
+  {
+   "source": "/category/haushalt/:rest*",
+   "destination": "/kategorie/haushalt/",
+   "permanent": true
+  },
+  {
+   "source": "/category/haustiere",
+   "destination": "/kategorie/haustiere/",
+   "permanent": true
+  },
+  {
+   "source": "/category/haustiere/:rest*",
+   "destination": "/kategorie/haustiere/",
+   "permanent": true
+  },
+  {
+   "source": "/category/kinderbekleidung",
+   "destination": "/kategorie/kinderbekleidung/",
+   "permanent": true
+  },
+  {
+   "source": "/category/kinderbekleidung/:rest*",
+   "destination": "/kategorie/kinderbekleidung/",
+   "permanent": true
+  },
+  {
+   "source": "/category/kinderbuecher",
+   "destination": "/kategorie/kinderbuecher/",
+   "permanent": true
+  },
+  {
+   "source": "/category/kinderbuecher/:rest*",
+   "destination": "/kategorie/kinderbuecher/",
+   "permanent": true
+  },
+  {
+   "source": "/category/kinderfahrzeuge-und-fahrraeder",
+   "destination": "/kategorie/kinderfahrzeuge-fahrraeder/",
+   "permanent": true
+  },
+  {
+   "source": "/category/kinderfahrzeuge-und-fahrraeder/:rest*",
+   "destination": "/kategorie/kinderfahrzeuge-fahrraeder/",
+   "permanent": true
+  },
+  {
+   "source": "/category/kindermoebel",
+   "destination": "/kategorie/kindermoebel/",
+   "permanent": true
+  },
+  {
+   "source": "/category/kindermoebel/:rest*",
+   "destination": "/kategorie/kindermoebel/",
+   "permanent": true
+  },
+  {
+   "source": "/category/kinderschuhe",
+   "destination": "/kategorie/kinderschuhe/",
+   "permanent": true
+  },
+  {
+   "source": "/category/kinderschuhe/:rest*",
+   "destination": "/kategorie/kinderschuhe/",
+   "permanent": true
+  },
+  {
+   "source": "/category/kinderzimmer",
+   "destination": "/kategorie/kinderzimmer/",
+   "permanent": true
+  },
+  {
+   "source": "/category/kinderzimmer/:rest*",
+   "destination": "/kategorie/kinderzimmer/",
+   "permanent": true
+  },
+  {
+   "source": "/category/ratgeber",
+   "destination": "/kategorie/ratgeber/",
+   "permanent": true
+  },
+  {
+   "source": "/category/ratgeber/:rest*",
+   "destination": "/kategorie/ratgeber/",
+   "permanent": true
+  },
+  {
+   "source": "/category/reise_freizei",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/category/reise_freizei/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/category/schulbedarf",
+   "destination": "/kategorie/schulbedarf/",
+   "permanent": true
+  },
+  {
+   "source": "/category/schulbedarf/:rest*",
+   "destination": "/kategorie/schulbedarf/",
+   "permanent": true
+  },
+  {
+   "source": "/category/smart-home",
+   "destination": "/kategorie/smart-home/",
+   "permanent": true
+  },
+  {
+   "source": "/category/smart-home/:rest*",
+   "destination": "/kategorie/smart-home/",
+   "permanent": true
+  },
+  {
+   "source": "/category/spielzeug",
+   "destination": "/kategorie/spielzeug/",
+   "permanent": true
+  },
+  {
+   "source": "/category/spielzeug/:rest*",
+   "destination": "/kategorie/spielzeug/",
+   "permanent": true
+  },
+  {
+   "source": "/category/uncategorized",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/category/uncategorized/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/category/unterwegs",
+   "destination": "/kategorie/unterwegs-mit-kindern/",
+   "permanent": true
+  },
+  {
+   "source": "/category/unterwegs/:rest*",
+   "destination": "/kategorie/unterwegs-mit-kindern/",
+   "permanent": true
+  },
+  {
+   "source": "/category/wickeln-babypflege",
+   "destination": "/kategorie/wickeln-babypflege/",
+   "permanent": true
+  },
+  {
+   "source": "/category/wickeln-babypflege/:rest*",
+   "destination": "/kategorie/wickeln-babypflege/",
+   "permanent": true
+  },
+  {
+   "source": "/category/wohnen",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/category/wohnen/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/category/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/abtropfstaender/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/arztkoffer/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/autositz/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/baby-erstausstattung/:rest*",
+   "destination": "/tag/baby-erstausstattung/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/baby-mobile/:rest*",
+   "destination": "/tag/baby-mobile/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/baby-reisebett/:rest*",
+   "destination": "/tag/baby-reisebett/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babyausstattung/:rest*",
+   "destination": "/tag/babyausstattung/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babybadewanne/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babybett/:rest*",
+   "destination": "/tag/babybett/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babycreme/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babyerstausstattung/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babyflasche/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babyflaschen/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babyflaschenwaermer/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babygeschirr/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babymatratze/:rest*",
+   "destination": "/tag/babymatratze/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babynahrungszubereiter/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babynest/:rest*",
+   "destination": "/tag/babynest/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babyoele/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babyphone-mit-kamera/:rest*",
+   "destination": "/tag/babyphone-mit-kamera/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babyphones/:rest*",
+   "destination": "/tag/babyphones/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babyphones-ratgeber/:rest*",
+   "destination": "/tag/babyphones-ratgeber/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babyphones-test/:rest*",
+   "destination": "/tag/babyphones-test/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babyschale/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babysitz/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babytrage/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/babywippen/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/baden/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/badeschuhe/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/baellebad/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/balance-board/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/baukloetze/:rest*",
+   "destination": "/tag/baukloetze/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/bausteine/:rest*",
+   "destination": "/tag/bausteine/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/beikost/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/beikosteinfuehrung/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/beistellbett/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/bettgitter/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/bettnestchen/:rest*",
+   "destination": "/tag/bettnestchen/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/bettumrandung-baby/:rest*",
+   "destination": "/tag/bettumrandung-baby/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/bollerwagen/:rest*",
+   "destination": "/tag/bollerwagen/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/bollerwagen-faltbar/:rest*",
+   "destination": "/tag/bollerwagen-faltbar/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/born-ready-toys/:rest*",
+   "destination": "/tag/born-ready-toys/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/brei/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/brotdose/:rest*",
+   "destination": "/tag/brotdose/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/buggy/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/camping/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/die-besten-babyphones/:rest*",
+   "destination": "/tag/die-besten-babyphones/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/die-besten-nachtlichter/:rest*",
+   "destination": "/tag/die-besten-nachtlichter/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/dubai/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/elektrische-zahnbuerste/:rest*",
+   "destination": "/tag/elektrische-zahnbuerste/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/elektroauto/:rest*",
+   "destination": "/tag/elektroauto/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/elektrofahrzeug/:rest*",
+   "destination": "/tag/elektrofahrzeug/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/erstausstattung/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/essen/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/fahrrad/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/feuerwehrauto/:rest*",
+   "destination": "/tag/feuerwehrauto/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/fieberthermometer/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/fliegen-mit-baby/:rest*",
+   "destination": "/tag/fliegen-mit-baby/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/fliegen-mit-kleinind/:rest*",
+   "destination": "/tag/fliegen-mit-kleinind/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/fuettern/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/garten/:rest*",
+   "destination": "/tag/garten/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/geburt/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/geburtstagsgeschenke/:rest*",
+   "destination": "/tag/geburtstagsgeschenke/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/gemuese/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/geschenk/:rest*",
+   "destination": "/tag/geschenk/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/geschenke/:rest*",
+   "destination": "/tag/geschenke/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/glamping/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/gummistiefel/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/hausbett/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/helm/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/herbst/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/hochstuehle/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/holz-baukloetze/:rest*",
+   "destination": "/tag/holz-baukloetze/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/holz-bausteine/:rest*",
+   "destination": "/tag/holz-bausteine/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/holzeisenbahn/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/holzschlitten/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/holzspielzeug/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/hotels/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kinder/:rest*",
+   "destination": "/tag/kinder/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kinder-tablet/:rest*",
+   "destination": "/tag/kinder-tablet/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kinderbett/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kinderbuecher/:rest*",
+   "destination": "/tag/kinderbuecher/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kinderhelm/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kinderkamera/:rest*",
+   "destination": "/tag/kinderkamera/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kinderkameras/:rest*",
+   "destination": "/tag/kinderkameras/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kinderrucksack/:rest*",
+   "destination": "/tag/kinderrucksack/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kindersicherungen/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kindersitz/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kinderspiele/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kinderstaubsauger/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kindertrage/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kinderwagen/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kinderzahnbuerste/:rest*",
+   "destination": "/tag/kinderzahnbuerste/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kinderzimmer/:rest*",
+   "destination": "/tag/kinderzimmer/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kissen/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kletterdreick/:rest*",
+   "destination": "/tag/kletterdreick/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kletterdreieck/:rest*",
+   "destination": "/tag/kletterdreieck/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kopfhoerer/:rest*",
+   "destination": "/tag/kopfhoerer/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/kuscheltier/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/lauflernschuhe/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/laufrad/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/lautsprecher-bluetooth/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/lego-friends/:rest*",
+   "destination": "/tag/lego-friends/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/lego-friends-haeuser/:rest*",
+   "destination": "/tag/lego-friends-haeuser/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/lenkbob/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/lenkschlitten/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/lernturm/:rest*",
+   "destination": "/tag/lernturm/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/magnetische-bausteine/:rest*",
+   "destination": "/tag/magnetische-bausteine/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/matratze-baby/:rest*",
+   "destination": "/tag/matratze-baby/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/matschhose/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/matschkueche/:rest*",
+   "destination": "/tag/matschkueche/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/memory/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/mixer/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/mobile/:rest*",
+   "destination": "/tag/mobile/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/mobile-fuer-babys/:rest*",
+   "destination": "/tag/mobile-fuer-babys/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/motorikschleife/:rest*",
+   "destination": "/tag/motorikschleife/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/motorikwuerfel/:rest*",
+   "destination": "/tag/motorikwuerfel/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/motorrad/:rest*",
+   "destination": "/tag/motorrad/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/mullwindeln/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/nachtlicht/:rest*",
+   "destination": "/tag/nachtlicht/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/nachtlicht-baby/:rest*",
+   "destination": "/tag/nachtlicht-baby/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/nachtlicht-kinder/:rest*",
+   "destination": "/tag/nachtlicht-kinder/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/nahrung/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/obst/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/paw-patrol/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/pikler-dreieck/:rest*",
+   "destination": "/tag/pikler-dreieck/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/piklerdreieck/:rest*",
+   "destination": "/tag/piklerdreieck/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/planschbecken/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/puzzle/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/rausfallschutz/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/regenjacke/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/regenkleidung/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/reinigung/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/reisebett/:rest*",
+   "destination": "/tag/reisebett/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/reisebett-baby/:rest*",
+   "destination": "/tag/reisebett-baby/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/reisebuggy/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/reiseziele/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/rodeln/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/rucksaecke/:rest*",
+   "destination": "/tag/rucksaecke/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/sandkasten/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/sandkiste/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/saugroboter/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/schwimmbad/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/schwimmfluegel/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/schwimmring/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/scooter/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/sitzsack/:rest*",
+   "destination": "/tag/sitzsack/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/sitzsack-kinder/:rest*",
+   "destination": "/tag/sitzsack-kinder/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/smoothie-maker/:rest*",
+   "destination": "/tag/smoothie-maker/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/smoothie-maker-to-go/:rest*",
+   "destination": "/tag/smoothie-maker-to-go/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/sommer/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/spielboegen/:rest*",
+   "destination": "/tag/spielboegen/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/spielbogen/:rest*",
+   "destination": "/tag/spielbogen/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/spielkueche-outdoor/:rest*",
+   "destination": "/tag/spielkueche-outdoor/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/spielzelt/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/spielzeug/:rest*",
+   "destination": "/tag/spielzeug/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/spucktuecher/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/sterilisator/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/stillen/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/stillkissen/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/stofftier/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/strand/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/stubenwagen/:rest*",
+   "destination": "/tag/stubenwagen/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/teddybaer/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/tipi/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/tiptoi/:rest*",
+   "destination": "/tag/tiptoi/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/toepfchen/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/toilette/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/tonie-box/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/tonieregal/:rest*",
+   "destination": "/tag/tonieregal/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/tonies/:rest*",
+   "destination": "/tag/tonies/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/tragetuch/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/treppenschutzgitter/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/tretroller/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/trinken/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/trinkflasche/:rest*",
+   "destination": "/tag/trinkflasche/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/trinklernbecher/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/trockengestell/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/unterwegs-mit-kindern/:rest*",
+   "destination": "/tag/unterwegs-mit-kindern/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/urlaub/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/vaporisator/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/vatertag/:rest*",
+   "destination": "/tag/vatertag/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/vatertagsgeschenk/:rest*",
+   "destination": "/tag/vatertagsgeschenk/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/waermelampe/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/wasserspieltisch/:rest*",
+   "destination": "/tag/wasserspieltisch/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/wasserspielzeug/:rest*",
+   "destination": "/tag/wasserspielzeug/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/werkbank/:rest*",
+   "destination": "/tag/werkbank/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/werkzeug/:rest*",
+   "destination": "/tag/werkzeug/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/wickelkommode/:rest*",
+   "destination": "/tag/wickelkommode/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/wickelrucksack/:rest*",
+   "destination": "/tag/wickelrucksack/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/wickeltasche/:rest*",
+   "destination": "/tag/wickeltasche/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/wickelunterlage/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/windeleimer/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/windeln/:rest*",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/tag/zahnbuerste/:rest*",
+   "destination": "/tag/zahnbuerste/",
+   "permanent": true
+  },
+  {
+   "source": "/privacy-policy",
+   "destination": "/datenschutz/",
+   "permanent": true
+  },
+  {
+   "source": "/amz-callback",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/onlinekurs",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/feuchttuchwaermer-vergleich-sanft-temperierte-tuecher-fuer-sensible-babyhaut",
+   "destination": "/kategorie/wickeln-babypflege/",
+   "permanent": true
+  },
+  {
+   "source": "/page/:n",
+   "destination": "/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/author/:rest*",
+   "destination": "/ueber-uns/",
+   "permanent": true
+  },
+  {
+   "source": "/feed",
+   "destination": "/rss.xml",
+   "permanent": true
+  },
+  {
+   "source": "/comments/feed",
+   "destination": "/rss.xml",
+   "permanent": true
+  },
+  {
+   "source": "/:artikel/feed",
+   "destination": "/:artikel/",
+   "permanent": true
+  },
+  {
+   "source": "/sitemap.xml",
+   "destination": "/sitemap-index.xml",
+   "permanent": true
+  },
+  {
+   "source": "/sitemap_index.xml",
+   "destination": "/sitemap-index.xml",
+   "permanent": true
+  },
+  {
+   "source": "/post-sitemap.xml",
+   "destination": "/sitemap-index.xml",
+   "permanent": true
+  },
+  {
+   "source": "/page-sitemap.xml",
+   "destination": "/sitemap-index.xml",
+   "permanent": true
+  },
+  {
+   "source": "/category-sitemap.xml",
+   "destination": "/sitemap-index.xml",
+   "permanent": true
+  },
+  {
+   "source": "/post_tag-sitemap.xml",
+   "destination": "/sitemap-index.xml",
+   "permanent": true
+  },
+  {
+   "source": "/author-sitemap.xml",
+   "destination": "/sitemap-index.xml",
+   "permanent": true
+  },
+  {
+   "source": "/wp-sitemap.xml",
+   "destination": "/sitemap-index.xml",
+   "permanent": true
+  }
+ ]
+}

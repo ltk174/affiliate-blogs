@@ -1,0 +1,24 @@
+{
+  "blogId": "mama",
+  "name": "Mama und mehr",
+  "domain": "mama-und-mehr.de",
+  "sprache": "de-DE",
+  "beschreibung": "Mama und mehr: Ratgeber und Kaufberatung.",
+  "anrede": "du",
+  "amazonTag": "ltkholdings-21",
+  "farben": {
+    "primaer": "#1d4ed8",
+    "akzent": "#d97706",
+    "hintergrund": "#ffffff",
+    "text": "#1f2937",
+    "flaeche": "#f3f4f6"
+  },
+  "hosting": {
+    "anbieter": "Vercel Inc.",
+    "sitz": "USA"
+  },
+  "canva": {
+    "ordnerId": "",
+    "vorlageId": ""
+  }
+}

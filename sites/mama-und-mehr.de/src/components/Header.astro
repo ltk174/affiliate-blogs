@@ -1,0 +1,98 @@
+---
+import { logoInline } from '../lib/logo';
+import { site } from '../site';
+
+const links = [
+	{ href: '/blog/', text: 'Artikel' },
+	{ href: '/kategorie/', text: 'Kategorien' },
+	{ href: '/ueber-uns/', text: 'Über uns' },
+];
+const pfad = Astro.url.pathname;
+const logo = logoInline();
+---
+
+<header class="kopf">
+	<div class="kopf-innen">
+		{
+			logo ? (
+				<a class="marke" href="/" aria-label={site.name} data-logo>
+					<Fragment set:html={logo} />
+				</a>
+			) : (
+				<a class="marke" href="/">
+					{site.name}
+				</a>
+			)
+		}
+		<nav aria-label="Hauptnavigation">
+			<ul>
+				{
+					links.map((l) => (
+						<li>
+							<a href={l.href} aria-current={pfad.startsWith(l.href) ? 'page' : undefined}>
+								{l.text}
+							</a>
+						</li>
+					))
+				}
+			</ul>
+		</nav>
+	</div>
+</header>
+
+<style>
+	.kopf {
+		border-bottom: 3px solid var(--farbe-primaer);
+		background: var(--farbe-hintergrund);
+	}
+	.kopf-innen {
+		max-width: var(--breite-weit);
+		margin: 0 auto;
+		padding: 0.75rem var(--rand);
+	}
+	.marke {
+		display: inline-block;
+		color: var(--farbe-text);
+		font-weight: 700;
+		font-size: 1.25rem;
+		text-decoration: none;
+	}
+	.marke :global(svg.logo) {
+		display: block;
+		width: auto;
+		height: 2.25rem;
+	}
+	ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.25rem 1.25rem;
+		margin: 0.5rem 0 0;
+		padding: 0;
+		list-style: none;
+	}
+	nav a {
+		display: inline-block;
+		padding: 0.25rem 0;
+		color: var(--farbe-text);
+		text-decoration: none;
+	}
+	nav a[aria-current='page'] {
+		color: var(--farbe-primaer);
+		font-weight: 600;
+		text-decoration: underline;
+		text-underline-offset: 0.3em;
+	}
+	@media (min-width: 40rem) {
+		.kopf-innen {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+		}
+		ul {
+			margin: 0;
+		}
+		.marke :global(svg.logo) {
+			height: 2.75rem;
+		}
+	}
+</style>
