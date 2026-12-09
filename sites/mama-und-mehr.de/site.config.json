@@ -20,5 +20,9 @@
   "canva": {
     "ordnerId": "",
     "vorlageId": ""
+  },
+  "logo": {
+    "datei": "logo.svg",
+    "zeichen": "logo-zeichen.svg"
   }
 }
