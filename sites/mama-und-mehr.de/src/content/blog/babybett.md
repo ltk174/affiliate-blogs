@@ -9,6 +9,8 @@ affiliate: true
 keyword: "babybett"
 pfad: "/babybett/"
 seoTitel: "Babybett - Vergleich & Empfehlungen (2025) - von Mama und mehr"
+heroImage: "./bilder/babybett-1-0-20250708-153730.jpg"
+heroAlt: "Babybett - Vergleich & Empfehlungen (2025)"
 ---
 
 Ein **Babybett** ist wahrscheinlich eine der ersten Anschaffungen, um die man sich kümmert, sobald sich Nachwuchs ankündigt. Wer kennt nicht die Filmszenen, in denen werdende Eltern Arm in Arm verträumt vor dem gerade aufgebauten Babybett im sonst noch leeren Kinderzimmer stehen.

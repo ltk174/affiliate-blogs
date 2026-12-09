@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "kindergeschirr und besteck materialien sicherheit pflege"
 pfad: "/kindergeschirr-und-besteck-materialien-sicherheit-pflege/"
+heroImage: "./bilder/kindergeschirr-und-besteck-materialien-sicherheit-pflege.jpg"
+heroAlt: "Kindergeschirr und Besteck: Materialien, Sicherheit & Pflege"
 ---
 
 Wenn du zum ersten Mal Kindergeschirr kaufst, fühlst du dich schnell erschlagen. Silikon hier, Bambus da, Edelstahl, Emaille, Glas. Und überall steht etwas anderes zu Mikrowelle, Spülmaschine und BPA. Ich war damals auch unsicher.

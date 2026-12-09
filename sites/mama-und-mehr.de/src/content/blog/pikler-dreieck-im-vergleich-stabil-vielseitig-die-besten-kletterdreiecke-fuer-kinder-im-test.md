@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "pikler dreieck im vergleich stabil vielseitig die besten kletterdreiecke fuer kinder im test"
 pfad: "/pikler-dreieck-im-vergleich-stabil-vielseitig-die-besten-kletterdreiecke-fuer-kinder-im-test/"
+heroImage: "./bilder/pikler-dreieck-im-vergleich-stabil-vielseitig-die-besten-kletterdreiecke-fuer-kinder-im-test.jpg"
+heroAlt: "Pikler-Dreieck im Vergleich: Stabil & Vielseitig – Die besten Kletterdreiecke für Kinder im Test"
 ---
 
 | Unsere Empfehlung | |

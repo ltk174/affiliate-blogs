@@ -8,6 +8,8 @@ tags: ["Kindermöbel"]
 affiliate: true
 keyword: "mitwachsende kinderschreibtische"
 pfad: "/mitwachsende-kinderschreibtische/"
+heroImage: "./bilder/mitwachsende-kinderschreibtische-im-vergleich-ergonomisch-durchdacht-und-familientauglich.jpg"
+heroAlt: "Mitwachsende Kinderschreibtische im Vergleich: ergonomisch, durchdacht und familientauglich"
 ---
 
 | Unsere Empfehlung | |

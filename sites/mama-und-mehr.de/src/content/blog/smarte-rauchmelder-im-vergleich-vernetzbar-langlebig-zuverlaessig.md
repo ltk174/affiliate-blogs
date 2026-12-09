@@ -8,6 +8,8 @@ tags: ["Smart Home"]
 affiliate: true
 keyword: "smarte rauchmelder im vergleich vernetzbar langlebig zuverlaessig"
 pfad: "/smarte-rauchmelder-im-vergleich-vernetzbar-langlebig-zuverlaessig/"
+heroImage: "./bilder/smarte-rauchmelder-im-vergleich-vernetzbar-langlebig-zuverlaessig.jpg"
+heroAlt: "Smarte Rauchmelder im Vergleich: Vernetzbar, langlebig & zuverlässig"
 ---
 
 | Unsere Empfehlung | |

@@ -8,6 +8,8 @@ tags: ["Haushalt"]
 affiliate: false
 keyword: "leise wischroboter im vergleich die besten modelle mit starker navigation und smarter wischfunktion"
 pfad: "/leise-wischroboter-im-vergleich-die-besten-modelle-mit-starker-navigation-und-smarter-wischfunktion/"
+heroImage: "./bilder/leise-wischroboter-im-vergleich-die-besten-modelle-mit-starker-navigation-und-smarter-wischfunktion.jpg"
+heroAlt: "Leise Wischroboter im Vergleich: Die besten Modelle mit starker Navigation und smarter Wischfunktion"
 ---
 
 | Unsere Empfehlung | |

@@ -8,6 +8,8 @@ tags: ["Kinderfahrzeuge & Fahrräder"]
 affiliate: true
 keyword: "gokarts fuer kinder im vergleich stabil leichtgaengig mitwachsend"
 pfad: "/gokarts-fuer-kinder-im-vergleich-stabil-leichtgaengig-mitwachsend/"
+heroImage: "./bilder/gokarts-fuer-kinder-im-vergleich-stabil-leichtgaengig-mitwachsend.jpg"
+heroAlt: "Gokarts für Kinder im Vergleich: stabil, leichtgängig & mitwachsend"
 ---
 
 | Unsere Empfehlung | |

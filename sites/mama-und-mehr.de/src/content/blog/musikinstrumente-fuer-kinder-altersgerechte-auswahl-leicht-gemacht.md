@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "musikinstrumente fuer kinder altersgerechte auswahl leicht gemacht"
 pfad: "/musikinstrumente-fuer-kinder-altersgerechte-auswahl-leicht-gemacht/"
+heroImage: "./bilder/musikinstrumente-fuer-kinder-altersgerechte-auswahl-leicht-gemacht.jpg"
+heroAlt: "Musikinstrumente für Kinder: Altersgerechte Auswahl leicht gemacht"
 ---
 
 Ich erinnere mich noch gut an den Morgen, an dem unser Wohnzimmer plötzlich zur Bühne wurde. Ein Topf, ein Holzlöffel, dazu das beherzte Lachen meines Kindes. Kein perfekter Takt, aber so viel Freude. In diesem Moment wusste ich: Musik gehört in unseren Alltag.

@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "kugelbahnen fuer kinder im vergleich robust erweiterbar"
 pfad: "/kugelbahnen-fuer-kinder-im-vergleich-robust-erweiterbar/"
+heroImage: "./bilder/kugelbahnen-fuer-kinder-im-vergleich-robust-erweiterbar.jpg"
+heroAlt: "Kugelbahnen für Kinder im Vergleich – robust & erweiterbar"
 ---
 
 | Unsere Empfehlung | |

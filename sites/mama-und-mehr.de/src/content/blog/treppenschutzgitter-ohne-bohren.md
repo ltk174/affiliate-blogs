@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: false
 keyword: "treppenschutzgitter ohne bohren"
 pfad: "/treppenschutzgitter-ohne-bohren/"
+heroImage: "./bilder/treppenschutzgitter-ohne-bohren-im-test-sicher-schnell-montiert-und-flexibel.jpg"
+heroAlt: "Treppenschutzgitter ohne Bohren im Test: sicher, schnell montiert und flexibel"
 ---
 
 | Unsere Empfehlung | |

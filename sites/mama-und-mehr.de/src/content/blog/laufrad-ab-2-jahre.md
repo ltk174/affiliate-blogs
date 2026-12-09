@@ -8,6 +8,8 @@ tags: ["Kinderfahrzeuge & Fahrräder"]
 affiliate: true
 keyword: "laufrad"
 pfad: "/laufrad-ab-2-jahre/"
+heroImage: "./bilder/die-besten-laufraeder-ab-2-jahren-leichte-modelle-im-vergleich-2024.jpg"
+heroAlt: "Die besten Laufräder ab 2 Jahren: Leichte Modelle im Vergleich"
 ---
 
 | Unsere Empfehlung | |

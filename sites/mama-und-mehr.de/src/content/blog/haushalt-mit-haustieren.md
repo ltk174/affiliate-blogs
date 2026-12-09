@@ -8,6 +8,8 @@ tags: ["Haustiere"]
 affiliate: true
 keyword: "haushalt mit haustieren"
 pfad: "/haushalt-mit-haustieren/"
+heroImage: "./bilder/haushalt-mit-haustieren-gerueche-fell-und-allergien-effektiv-reduzieren.jpg"
+heroAlt: "Haushalt mit Haustieren: Gerüche, Fell und Allergien effektiv reduzieren"
 ---
 
 Es gibt Tage, da liegen auf unserem Sofa mehr Tierhaare als Kissen. Und doch liebe ich unser wuscheliges Rudel. Ein Hund, eine Katze, zwei Kinder und wir mittendrin. Das ist laut, lebendig und manchmal auch ziemlich pelzig. Die gute Nachricht: Mit den richtigen Routinen bekommst du Gerüche, Fell und Allergene in den Griff. Ohne dass du jeden Tag Stunden putzt. Ich zeige dir hier, was bei uns wirklich funktioniert.

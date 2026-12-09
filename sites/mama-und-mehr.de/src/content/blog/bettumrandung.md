@@ -8,6 +8,8 @@ tags: ["bettnestchen", "Bettumrandung baby"]
 affiliate: true
 keyword: "Bettumrandung"
 pfad: "/bettumrandung/"
+heroImage: "./bilder/fusssack-flowers-minky-hellgrau-3-e1622663580796-20250708-153308.png"
+heroAlt: "Bettumrandung für Babys - Vergleich und Empfehlungen (2025)"
 ---
 
 ## Mit einer Bettumrandung wird das Babybett erst richtig kuschelig

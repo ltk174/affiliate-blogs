@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: false
 keyword: "ungiftiger malkoffer im vergleich vielseitige sets fuer kleine kuenstler"
 pfad: "/ungiftiger-malkoffer-im-vergleich-vielseitige-sets-fuer-kleine-kuenstler/"
+heroImage: "./bilder/ungiftiger-malkoffer-im-vergleich-vielseitige-sets-fuer-kleine-kuenstler.jpg"
+heroAlt: "Ungiftiger Malkoffer im Vergleich: vielseitige Sets für kleine Künstler"
 ---
 
 | Unsere Empfehlung | |

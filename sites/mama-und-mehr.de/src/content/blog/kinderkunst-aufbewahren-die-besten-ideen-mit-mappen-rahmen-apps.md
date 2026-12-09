@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: true
 keyword: "kinderkunst aufbewahren die besten ideen mit mappen rahmen apps"
 pfad: "/kinderkunst-aufbewahren-die-besten-ideen-mit-mappen-rahmen-apps/"
+heroImage: "./bilder/kinderkunst-aufbewahren-die-besten-ideen-mit-mappen-rahmen-apps.jpg"
+heroAlt: "Kinderkunst aufbewahren: Die besten Ideen mit Mappen, Rahmen & Apps"
 ---
 
 ## Kinderkunst aufbewahren: Mappen, Rahmen & smarte Apps

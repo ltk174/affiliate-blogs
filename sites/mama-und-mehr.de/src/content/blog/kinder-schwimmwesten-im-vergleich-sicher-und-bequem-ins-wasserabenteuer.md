@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: false
 keyword: "kinder schwimmwesten im vergleich sicher und bequem ins wasserabenteuer"
 pfad: "/kinder-schwimmwesten-im-vergleich-sicher-und-bequem-ins-wasserabenteuer/"
+heroImage: "./bilder/kinder-schwimmwesten-im-vergleich-sicher-und-bequem-ins-wasserabenteuer.jpg"
+heroAlt: "Kinder Schwimmwesten im Vergleich – Sicher und bequem ins Wasserabenteuer"
 ---
 
 | Unsere Empfehlung | |

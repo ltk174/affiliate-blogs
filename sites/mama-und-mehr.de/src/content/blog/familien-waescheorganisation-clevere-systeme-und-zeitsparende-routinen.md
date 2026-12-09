@@ -8,6 +8,8 @@ tags: ["Haushalt"]
 affiliate: true
 keyword: "familien waescheorganisation clevere systeme und zeitsparende routinen"
 pfad: "/familien-waescheorganisation-clevere-systeme-und-zeitsparende-routinen/"
+heroImage: "./bilder/familien-waescheorganisation-clevere-systeme-und-zeitsparende-routinen.jpg"
+heroAlt: "Familien-Wäscheorganisation: clevere Systeme und zeitsparende Routinen"
 ---
 
 Wäscheberge kennen wir alle. Mal wächst ein kleiner Hügel über Nacht zum Mount Everest. Und genau an solchen Tagen wünscht man sich ein System, das einfach funktioniert.

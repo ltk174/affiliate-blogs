@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "babyflaschen sterilisator im vergleich schnell bpa frei fuer den familienalltag"
 pfad: "/babyflaschen-sterilisator-im-vergleich-schnell-bpa-frei-fuer-den-familienalltag/"
+heroImage: "./bilder/babyflaschen-sterilisator-im-vergleich-schnell-bpa-frei-fuer-den-familienalltag.jpg"
+heroAlt: "Babyflaschen Sterilisator im Vergleich – Schnell & BPA-frei für den Familienalltag"
 ---
 
 | Unsere Empfehlung | |

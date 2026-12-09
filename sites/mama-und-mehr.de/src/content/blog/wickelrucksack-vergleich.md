@@ -8,6 +8,8 @@ tags: ["Wickeln & Babypflege"]
 affiliate: false
 keyword: "wickelrucksack vergleich"
 pfad: "/wickelrucksack-vergleich/"
+heroImage: "./bilder/wickelrucksack-vergleich-praktisch-stylisch-und-alltagstauglich.jpg"
+heroAlt: "Wickelrucksack Vergleich: praktisch, stylisch und alltagstauglich"
 ---
 
 | Unsere Empfehlung | |

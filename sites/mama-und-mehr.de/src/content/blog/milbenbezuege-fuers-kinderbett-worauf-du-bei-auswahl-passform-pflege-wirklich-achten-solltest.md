@@ -8,6 +8,8 @@ tags: ["Bettwäsche & Kissen"]
 affiliate: true
 keyword: "milbenbezuege fuers kinderbett worauf du bei auswahl passform pflege wirklich achten solltest"
 pfad: "/milbenbezuege-fuers-kinderbett-worauf-du-bei-auswahl-passform-pflege-wirklich-achten-solltest/"
+heroImage: "./bilder/milbenbezuege-fuers-kinderbett-worauf-du-bei-auswahl-passform-pflege-wirklich-achten-solltest.jpg"
+heroAlt: "Milbenbezüge fürs Kinderbett: Worauf du bei Auswahl, Passform & Pflege wirklich achten solltest"
 ---
 
 Wenn dein Kind nachts hustet, schnupft oder sich ständig die Nase reibt, fragst du dich vielleicht irgendwann: Könnten Milben dahinter stecken?

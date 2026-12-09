@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: true
 keyword: "kindersichere medikamentenboxen im vergleich abschliessbar kompakt sicher fuer familien"
 pfad: "/kindersichere-medikamentenboxen-im-vergleich-abschliessbar-kompakt-sicher-fuer-familien/"
+heroImage: "./bilder/kindersichere-medikamentenboxen-im-vergleich-abschliessbar-kompakt-sicher-fuer-familien.jpg"
+heroAlt: "Kindersichere Medikamentenboxen im Vergleich: Abschließbar, kompakt & sicher für Familien"
 ---
 
 | Unsere Empfehlung | |

@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "wasserkocher mit temperaturwahl fuers baby worauf du wirklich achten solltest"
 pfad: "/wasserkocher-mit-temperaturwahl-fuers-baby-worauf-du-wirklich-achten-solltest/"
+heroImage: "./bilder/wasserkocher-mit-temperaturwahl-fuers-baby-worauf-du-wirklich-achten-solltest.jpg"
+heroAlt: "Wasserkocher mit Temperaturwahl fürs Baby: Worauf du wirklich achten solltest"
 ---
 
 Wenn du gerade ein Baby bekommen hast oder mittendrin im Brei- und Fläschchen-Alltag steckst, kennst du das bestimmt:

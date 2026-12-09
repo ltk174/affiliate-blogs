@@ -8,6 +8,8 @@ tags: ["Baby-Spielzeug"]
 affiliate: false
 keyword: "haba kugelbahn"
 pfad: "/haba-kugelbahn/"
+heroImage: "./bilder/review-haba-kugelbahn-unser-test-mit-3-jaehrigem.jpg"
+heroAlt: "Review: Haba Kugelbahn – Unser Test mit 3-Jährigem"
 ---
 
 **Es gibt Spielzeug, das Kinderaugen zum Leuchten bringt – und Elternherzen gleich mit. Die HABA Kullerbü Spielbahn Große Baustelle ist so ein Kandidat. Als Mama von drei Kids habe ich schon so manche Kugelbahn erlebt, aber diese bunte Holz-Kugelbahn hat uns ehrlich überrascht. Heute teile ich meine Erfahrungen mit unserem 3-jährigen Sohn – und warum die Haba Kugelbahn vielleicht auch bei euch einziehen sollte.**
@@ -32,7 +34,7 @@ Unser Sohn liebt Baustellen – und die Kullerbü Baustelle hat voll ins Schwarz
 
 Auch für kleine Kinderhände ist alles gut greifbar. Die Bahn bleibt stabil, selbst wenn mal kräftiger daran gewerkelt wird. Ich habe keine Angst, dass etwas schnell kaputtgeht oder Holz splittert. Im Alltagstest hat sich das Set als robust und langlebig gezeigt – genau das, was ich mir von einer Haba Kugelbahn erhoffe.
 
-HABA Kullerbü Spielbahn Große Baustelle
+![Haba Kullerbü Spielbahn Große Baustelle Produktbild](./bilder/81s00xaivil-ac-sl1500.jpg)
 
 ## Was sagen andere Eltern? Kundenmeinungen im Überblick
 
@@ -40,7 +42,7 @@ Ich habe mir vor dem Kauf viele Rezensionen auf Amazon angesehen. Die meisten Fa
 
 Ein kleiner Kritikpunkt: Manche finden den Aufbau am Anfang etwas knifflig. Aber mit ein bisschen Geduld klappt es prima. Und wenn man die HABA Kullerbü Kugelbahn einmal zusammengebaut hat, läuft alles wie am Schnürchen.
 
-HABA Kullerbü Spielbahn Große Baustelle
+![Haba Kullerbü Spielbahn Große Baustelle Produktbild](./bilder/81v9hotytrl-ac-sl1500.jpg)
 
 | |
 | |
@@ -58,7 +60,7 @@ HABA Kullerbü Spielbahn Große Baustelle
   - Preislich etwas höher – aber die Qualität stimmt
   - Für absolute Kugelbahn-Anfänger kann der Aufbau etwas Zeit kosten
 
-HABA Kullerbü Spielbahn Große Baustelle
+![Haba Kullerbü Spielbahn Große Baustelle Produktbild](./bilder/71d9aonhk8l-ac-sl1500.jpg)
 
 ## Haba Kugelbahn Kullerbü im Alltag: Unser Fazit nach 4 Wochen
 
@@ -66,11 +68,11 @@ Nach gut einem Monat im Kinderzimmer ist die Haba Kullerbü Spielbahn Große Bau
 
 Was mir als Mama gefällt: Die Kugelbahn bleibt durch die Haba Kugelbahn Erweiterungen spannend. Ich kann nach und nach Zubehör dazukaufen. Das macht das Spielzeug nachhaltig und wertvoll.
 
-HABA Kullerbü Spielbahn Große Baustelle
+![Haba Kullerbü Spielbahn Große Baustelle Produktbild](./bilder/71fxc2g8f4l-ac-sl1500.jpg)
 
 Auch nach vielen Stürzen, wildem Umbauen und kleinen "Unfällen" sieht die Bahn aus wie neu. Das Holz hält einiges aus und die Farben bleiben schön. Die Kugeln gehen nicht verloren, weil sie genau in die Bahn passen und gut sichtbar sind.
 
-HABA Kullerbü Spielbahn Große Baustelle
+![Haba Kullerbü Spielbahn Große Baustelle Produktbild](./bilder/81hnbtrjspl-ac-sl1500.jpg)
 
 ## Fazit: Lohnt sich die Haba Kugelbahn Große Baustelle?
 

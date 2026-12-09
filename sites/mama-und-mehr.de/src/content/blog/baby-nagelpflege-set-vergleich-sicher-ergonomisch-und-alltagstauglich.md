@@ -8,6 +8,8 @@ tags: ["Wickeln & Babypflege"]
 affiliate: true
 keyword: "baby nagelpflege set vergleich sicher ergonomisch und alltagstauglich"
 pfad: "/baby-nagelpflege-set-vergleich-sicher-ergonomisch-und-alltagstauglich/"
+heroImage: "./bilder/baby-nagelpflege-set-vergleich-sicher-ergonomisch-und-alltagstauglich.jpg"
+heroAlt: "Baby Nagelpflege Set Vergleich: Sicher, ergonomisch und alltagstauglich"
 ---
 
 | Unsere Empfehlung | |

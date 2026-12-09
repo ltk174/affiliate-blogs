@@ -8,6 +8,8 @@ tags: ["Haushalt"]
 affiliate: true
 keyword: "wischroboter vergleich die leisesten und navigationsstaerksten modelle fuer ein sauberes zuhause"
 pfad: "/wischroboter-vergleich-die-leisesten-und-navigationsstaerksten-modelle-fuer-ein-sauberes-zuhause/"
+heroImage: "./bilder/wischroboter-vergleich-die-leisesten-und-navigationsstaerksten-modelle-fuer-ein-sauberes-zuhause.jpg"
+heroAlt: "Wischroboter Vergleich: Die leisesten und navigationsstärksten Modelle für ein sauberes Zuhause"
 ---
 
 ##

@@ -8,6 +8,8 @@ tags: ["Buggy & Kinderwagen"]
 affiliate: true
 keyword: "regenverdeck fuer kinderwagen darauf musst du bei passform belueftung sicht achten"
 pfad: "/regenverdeck-fuer-kinderwagen-darauf-musst-du-bei-passform-belueftung-sicht-achten/"
+heroImage: "./bilder/regenverdeck-fuer-kinderwagen-darauf-musst-du-bei-passform-belueftung-sicht-achten.jpg"
+heroAlt: "Regenverdeck für Kinderwagen: Darauf musst du bei Passform, Belüftung & Sicht achten"
 ---
 
 Es gibt Wetter, da möchte man mit Baby einfach drinnen bleiben. Und dann gibt es diese Tage, an denen ihr unbedingt raus müsst – obwohl der Himmel eher nach Weltuntergang aussieht.

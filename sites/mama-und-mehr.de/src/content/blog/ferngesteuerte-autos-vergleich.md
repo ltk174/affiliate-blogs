@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "ferngesteuerte autos vergleich"
 pfad: "/ferngesteuerte-autos-vergleich/"
+heroImage: "./bilder/ferngesteuerte-kinderautos-im-vergleich-robust-leicht-zu-steuern-und-richtig-spassig.jpg"
+heroAlt: "Ferngesteuerte Kinderautos im Vergleich: robust, leicht zu steuern und richtig spaßig"
 ---
 
 | Unsere Empfehlung | |

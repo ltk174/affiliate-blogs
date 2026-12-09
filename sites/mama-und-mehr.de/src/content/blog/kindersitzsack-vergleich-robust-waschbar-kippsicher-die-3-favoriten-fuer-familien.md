@@ -8,6 +8,8 @@ tags: ["Kindermöbel"]
 affiliate: true
 keyword: "kindersitzsack vergleich robust waschbar kippsicher die 3 favoriten fuer familien"
 pfad: "/kindersitzsack-vergleich-robust-waschbar-kippsicher-die-3-favoriten-fuer-familien/"
+heroImage: "./bilder/kindersitzsack-vergleich-robust-waschbar-kippsicher-die-3-favoriten-fuer-familien.jpg"
+heroAlt: "Kindersitzsack Vergleich: robust, waschbar & kippsicher – die 3 Favoriten für Familien"
 ---
 
 | Unsere Empfehlung | |

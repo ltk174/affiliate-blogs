@@ -8,6 +8,8 @@ tags: ["LEGO friends", "LEGO Friends Häuser"]
 affiliate: true
 keyword: "LEGO friends häuser"
 pfad: "/lego-friends-haeuser/"
+heroImage: "./bilder/lego-friends-haeuser-20250708-153911.jpg"
+heroAlt: "LEGO Friends Häuser (2025)"
 ---
 
 **LEGO Friends Häuser** sind Sets aus der LEGO Friends Reihe, die verschiedene Wohnhäuser und Wohnorte für die LEGO Friends Charaktere darstellen. Diese Sets bieten eine detaillierte Nachbildung eines Hauses mit verschiedenen Räumen, Möbeln und Accessoires, um realistische Spielumgebungen zu schaffen.

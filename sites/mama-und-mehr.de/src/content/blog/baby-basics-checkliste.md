@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: true
 keyword: "baby basics checkliste"
 pfad: "/baby-basics-checkliste/"
+heroImage: "./bilder/baby-basics-checkliste-windeln-schlaf-und-ernaehrung-leicht-gemacht.jpg"
+heroAlt: "Baby-Basics Checkliste: Windeln, Schlaf und Ernährung leicht gemacht"
 ---
 
 Du hältst endlich dein Baby im Arm. Alles ist neu. Wunderschön. Und manchmal auch ziemlich überwältigend.

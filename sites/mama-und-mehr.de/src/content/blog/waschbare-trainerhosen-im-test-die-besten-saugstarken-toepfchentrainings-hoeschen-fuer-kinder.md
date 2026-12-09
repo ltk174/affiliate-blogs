@@ -8,6 +8,8 @@ tags: ["Kinderbekleidung"]
 affiliate: true
 keyword: "waschbare trainerhosen im test die besten saugstarken toepfchentrainings hoeschen fuer kinder"
 pfad: "/waschbare-trainerhosen-im-test-die-besten-saugstarken-toepfchentrainings-hoeschen-fuer-kinder/"
+heroImage: "./bilder/waschbare-trainerhosen-im-test-die-besten-saugstarken-toepfchentrainings-hoeschen-fuer-kinder.jpg"
+heroAlt: "Waschbare Trainerhosen im Test: Die besten saugstarken Töpfchentrainings-Höschen für Kinder"
 ---
 
 | Unsere Empfehlung | |

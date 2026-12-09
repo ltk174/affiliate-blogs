@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "sandkaesten vergleich mit deckel wetterfest"
 pfad: "/sandkaesten-vergleich-mit-deckel-wetterfest/"
+heroImage: "./bilder/sandkaesten-vergleich-mit-deckel-wetterfest.jpg"
+heroAlt: "Sandkästen Vergleich: mit Deckel & wetterfest"
 ---
 
 | Unsere Empfehlung | |
@@ -25,7 +27,7 @@ pfad: "/sandkaesten-vergleich-mit-deckel-wetterfest/"
 
 Sandkasten zu und trocken – ohne schweres Holzdeckel-Basteln? Genau darum geht es hier. In meinem Sandkästen Vergleich schaue ich mir wetterfeste Abdeckungen an, die praktisch wie ein Deckel funktionieren. So bleibt der Sand sauber, Katzen fern und das Spielzeug trocken. Kurz, knackig und aus Elternsicht.
 
-| | Worauf man beim Kauf von Sandkästen mit Deckel achten sollte |
+| ![Tipp](./bilder/5-tipp-grafik-papawelten-e1758131287102.png) | Worauf man beim Kauf von Sandkästen mit Deckel achten sollte |
 | --- | --- |
 | **Material & Dichte:** Achte auf 420D Oxford oder stärker, UV-Beständigkeit und verstärkte Nähte für echte Langlebigkeit. **Sitz & Fixierung:** Kordelzug, Elastikband oder Ösen sorgen dafür, dass die Abdeckung auch bei Wind hält. ***Passform & Höhe:*** Modelle mit 20 cm Seitenhöhe umschließen den Kasten sauber – flache Planen sind flexibler. **Wasserablauf:** Leichte Neigung oder eine kleine Mittelstütze verhindern Pfützen und schont die Nähte. **Pflege & Lagerung:** Abwischbar, schnell trocknend und kompakt verstaubar spart Nerven im Alltag. | |
 

@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "hudora fußballtor"
 pfad: "/hudora-fussballtor/"
+heroImage: "./bilder/hudora-fussballtor-bild.jpg"
+heroAlt: "Hudora Fußballtor Vergleich: Die besten Tore für Kinder im großen Familientest"
 ---
 
 | Unsere Empfehlung | |

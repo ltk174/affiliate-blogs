@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "trinklernbecher fuer kleinkinder zahnschonend auslaufsicher"
 pfad: "/trinklernbecher-fuer-kleinkinder-zahnschonend-auslaufsicher/"
+heroImage: "./bilder/trinklernbecher-fuer-kleinkinder-zahnschonend-auslaufsicher.jpg"
+heroAlt: "Trinklernbecher für Kleinkinder: zahnschonend & auslaufsicher"
 ---
 
 ## Trinklernbecher für Kleinkinder: zahnschonend & auslaufsicher

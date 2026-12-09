@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: true
 keyword: "babytrage"
 pfad: "/babytrage-vergleich/"
+heroImage: "./bilder/diese-babytrage-ist-die-beste-unser-persoenlicher-vergleich-2024.jpg"
+heroAlt: "Diese Babytrage ist die Beste – Unser persönlicher Vergleich"
 ---
 
 | Unsere Empfehlung | |

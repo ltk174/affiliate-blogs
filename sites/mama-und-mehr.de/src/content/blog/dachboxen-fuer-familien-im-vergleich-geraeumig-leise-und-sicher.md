@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: true
 keyword: "dachboxen fuer familien im vergleich geraeumig leise und sicher"
 pfad: "/dachboxen-fuer-familien-im-vergleich-geraeumig-leise-und-sicher/"
+heroImage: "./bilder/dachboxen-fuer-familien-im-vergleich-geraeumig-leise-und-sicher.jpg"
+heroAlt: "Dachboxen für Familien im Vergleich: geräumig, leise und sicher"
 ---
 
 | Unsere Empfehlung | |

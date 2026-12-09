@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "stilleinlagen wegwerf oder waschbar passform hygiene einfach erklaert"
 pfad: "/stilleinlagen-wegwerf-oder-waschbar-passform-hygiene-einfach-erklaert/"
+heroImage: "./bilder/stilleinlagen-wegwerf-oder-waschbar-passform-hygiene-einfach-erklaert.jpg"
+heroAlt: "Stilleinlagen: Wegwerf oder waschbar? Passform & Hygiene einfach erklärt"
 ---
 
 Du sitzt mit deinem Baby auf dem Sofa, alles ist endlich ruhig – und plötzlich merkst du: Das Shirt ist nass. Willkommen in der Welt des Stillens und der Stilleinlagen.

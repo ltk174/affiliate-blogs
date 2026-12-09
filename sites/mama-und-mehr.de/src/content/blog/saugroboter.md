@@ -8,6 +8,8 @@ tags: ["Haushalt"]
 affiliate: false
 keyword: "saugroboter"
 pfad: "/saugroboter/"
+heroImage: "./bilder/saugroboter-fuer-familien-tierhaare-kruemel-und-sicherheit-im-alltag.jpg"
+heroAlt: "Saugroboter für Familien: Tierhaare, Krümel und Sicherheit im Alltag"
 ---
 
 Es gibt Tage, da liegt das Wohnzimmer wie ein kleiner Campingplatz vor mir. Hundehärchen glitzern im Licht. Krümel erzählen die Geschichte vom Frühstück. Und irgendwo ruft ein Kind: „Mama, der Becher ist schon wieder umgefallen!“ In solchen Momenten liebe ich unseren Saugroboter sehr.

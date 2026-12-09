@@ -8,6 +8,8 @@ tags: ["babynest", "bettnestchen"]
 affiliate: true
 keyword: "babynest"
 pfad: "/babynest/"
+heroImage: "./bilder/babynest-20250708-153612.jpg"
+heroAlt: "Babynest - Test und Empfehlungen (2025)"
 ---
 
 ## Ein **Babynest** gehört definitiv zur **Grundausstattung für werdende Eltern.**
@@ -35,6 +37,8 @@ Nachdem wir unzählige Babynester getestet haben und uns mit anderen Eltern ausg
 ## Babynest: Unsere Empfehlung
 
 > Wir haben uns nach langem Überlegen und trotz des recht hohen Preises für ein **[tragbares Babynest von Liewood](https://adtr.co/RXhCqM)** entschieden (**gibt es h**[https://adtr.co/RXhCqM](https://adtr.co/RXhCqM)**ier**). Die Kombination aus den **schönen Designs**, den **praktischen Tragegurten** und der **sehr guten Stabilität** ist für uns einfach perfekt.
+
+![Babynest - Test und Empfehlungen (2025)](./bilder/liewood-ss23-m173-286d.jpg)
 
 ## Babynest Checkliste
 

@@ -8,6 +8,8 @@ tags: ["Babyausstattung"]
 affiliate: true
 keyword: "inhalator kinder im vergleich die leisen wirksamen inhalationsgeraete fuer entspannte familienmomente"
 pfad: "/inhalator-kinder-im-vergleich-die-leisen-wirksamen-inhalationsgeraete-fuer-entspannte-familienmomente/"
+heroImage: "./bilder/inhalator-kinder-im-vergleich-die-leisen-wirksamen-inhalationsgeraete-fuer-entspannte-familienmomente.jpg"
+heroAlt: "Inhalator Kinder im Vergleich: Die leisen & wirksamen Inhalationsgeräte für entspannte Familienmomente"
 ---
 
 ## Inhalationsgeräte für Kinder im Vergleich – leise & wirksam im Familienalltag

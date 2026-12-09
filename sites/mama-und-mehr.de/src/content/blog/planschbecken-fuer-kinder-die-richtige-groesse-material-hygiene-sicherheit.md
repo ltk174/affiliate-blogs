@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: false
 keyword: "planschbecken fuer kinder die richtige groesse material hygiene sicherheit"
 pfad: "/planschbecken-fuer-kinder-die-richtige-groesse-material-hygiene-sicherheit/"
+heroImage: "./bilder/planschbecken-fuer-kinder-die-richtige-groesse-material-hygiene-sicherheit.jpg"
+heroAlt: "Planschbecken für Kinder: Die richtige Größe, Material, Hygiene & Sicherheit"
 ---
 
 Sobald die ersten warmen Tage kommen, fragen mich viele Mamas:

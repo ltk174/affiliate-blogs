@@ -8,6 +8,8 @@ tags: ["Babyausstattung"]
 affiliate: false
 keyword: "ergonomische babytrage"
 pfad: "/ergonomische-babytrage/"
+heroImage: "./bilder/ergonomische-babytrage-vs-tragetuch-auswahl-passform.jpg"
+heroAlt: "Ergonomische Babytrage vs. Tragetuch: Auswahl & Passform"
 ---
 
 Du stehst vor der Wahl: ergonomische Babytrage oder Tragetuch. Beides klingt gut. Beides verspricht Nähe. Doch welche Lösung passt zu euch und eurem Alltag.

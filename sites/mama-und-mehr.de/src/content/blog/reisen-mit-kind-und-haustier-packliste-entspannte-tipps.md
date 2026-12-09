@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: true
 keyword: "reisen mit kind und haustier packliste entspannte tipps"
 pfad: "/reisen-mit-kind-und-haustier-packliste-entspannte-tipps/"
+heroImage: "./bilder/reisen-mit-kind-und-haustier-packliste-entspannte-tipps.jpg"
+heroAlt: "Reisen mit Kind und Haustier: Packliste & entspannte Tipps"
 ---
 
 ## Einleitung: Warum ich Reisen mit Kind und Haustier liebe

@@ -8,6 +8,8 @@ tags: ["Kinderfahrzeuge & Fahrräder"]
 affiliate: true
 keyword: "elektrische kinderautos im vergleich sicher robust akkubetrieben"
 pfad: "/elektrische-kinderautos-im-vergleich-sicher-robust-akkubetrieben/"
+heroImage: "./bilder/elektrische-kinderautos-im-vergleich-sicher-robust-akkubetrieben.jpg"
+heroAlt: "Elektrische Kinderautos im Vergleich: sicher, robust & akkubetrieben"
 ---
 
 | Unsere Empfehlung | |

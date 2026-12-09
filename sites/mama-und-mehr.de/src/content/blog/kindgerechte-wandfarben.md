@@ -8,6 +8,8 @@ tags: ["Kinderzimmer"]
 affiliate: true
 keyword: "kindgerechte wandfarben"
 pfad: "/kindgerechte-wandfarben/"
+heroImage: "./bilder/kindgerechte-wandfarben-wohngesund-und-schadstofffrei.jpg"
+heroAlt: "Kindgerechte Wandfarben: Wohngesund und schadstofffrei"
 ---
 
 Als wir das Kinderzimmer neu gestrichen haben, war ich erst euphorisch. Neue Farbe, frischer Look, endlich weg mit den abgegriffenen Wänden. Dann kam der Geruch. Und mit ihm die Frage: Atmet mein Kind das jetzt ein? Ich habe mich reingefuchst, gelesen, getestet und mit Herstellern telefoniert. Heute weiß ich: Es gibt echte Unterschiede. Und es ist gar nicht so schwer, wohngesunde, kindgerechte Wandfarben zu finden. Ich nehme dich mit durch den Dschungel aus Etiketten, Siegeln und Fachbegriffen. Verständlich, praktisch und mit ganz viel Alltagserfahrung.

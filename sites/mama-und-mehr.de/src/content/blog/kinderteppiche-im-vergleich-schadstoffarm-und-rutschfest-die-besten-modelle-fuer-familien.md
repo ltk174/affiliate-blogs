@@ -8,6 +8,8 @@ tags: ["Kinderzimmer"]
 affiliate: true
 keyword: "kinderteppiche im vergleich schadstoffarm und rutschfest die besten modelle fuer familien"
 pfad: "/kinderteppiche-im-vergleich-schadstoffarm-und-rutschfest-die-besten-modelle-fuer-familien/"
+heroImage: "./bilder/kinderteppiche-im-vergleich-schadstoffarm-und-rutschfest-die-besten-modelle-fuer-familien.jpg"
+heroAlt: "Kinderteppiche im Vergleich: schadstoffarm und rutschfest – die besten Modelle für Familien"
 ---
 
 | Unsere Empfehlung | |

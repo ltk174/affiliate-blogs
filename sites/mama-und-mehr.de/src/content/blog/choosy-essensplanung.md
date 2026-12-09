@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: false
 keyword: "choosy essensplanung"
 pfad: "/choosy_essensplanung/"
+heroImage: "./bilder/bild-1-gastartikel-pl-20250708-153936.png"
+heroAlt: "Gastartikel: Mehr Zeit im Alltag durch Essensplanung"
 ---
 
 Du machst gerade die gefühlt fünfzigste Waschmaschine an, das kleine Kind schreit lauthals nach Snacks, das große Kind muss in fünf Minuten zum Sport und genau in diesem Moment fällt dir ein, dass du noch keine Antwort auf die Frage "Was essen wir heute?" hast. Stress pur! Dabei gibt es eine ganz einfache Lösung für dieses Alltagsproblem. Der Retter in der Not heißt: Essensplan!
@@ -67,11 +69,11 @@ Du siehst: Ein guter Plan spart Zeit, Geld und Nerven im Alltag und lässt dich 
 
 1. **Ausgewogen und auf deinen Bedarf abgestimmt:** Suche möglichst abwechslungsreiche Rezepte über die Woche heraus: Achte darauf, dass eure Ernährung möglichst bunt und vielfältig ist und ihr sowohl Kohlenhydrate, als auch Proteine und gesunde Fette abdeckt. Wenn du möglichst genau sein möchtest, kannst du euch basierend auf den Größen, dem Alter, dem Gewicht sowie dem Aktivitätslevel deinen bzw. euren Kalorienbedarf ausrechnen.
 2. **Wer isst mit?** Nun legst du die Portionen für eure Mahlzeiten anhand der Haushaltsmitglieder und ihren Bedarf fest.
-3. **Wie ernährst du dich?** Es ist wichtig, schon im Vornherein zu wissen, nach welchen Rezepten du Ausschau hältst bzw. welche für euch in Frage kommen. So kannst du deine Suche gezielt darauf anpassen.
+3. **Wie ernährst du dich?** Es ist wichtig, schon im Vornherein zu wissen, nach welchen Rezepten du Ausschau hältst bzw. welche für euch in Frage kommen. So kannst du deine Suche gezielt darauf anpassen. ![Gastartikel: Mehr Zeit im Alltag durch Essensplanung](./bilder/bild-2-gastartikel-pl.png)
 4. **Was darf auf keinen Fall rein?** Erstelle nun eine Liste an Zutaten, auf die in eurem Familienplan verzichtet werden soll.
-5. **Essen pünktlich auf dem Tisch:** Lege fest, wie viel Zeit du unter der Woche sowie am Wochenende zum Kochen hast.
+5. **Essen pünktlich auf dem Tisch:** Lege fest, wie viel Zeit du unter der Woche sowie am Wochenende zum Kochen hast. ![Gastartikel: Mehr Zeit im Alltag durch Essensplanung](./bilder/bild-3-gastartikel-pl.png)
 6. **Wie hoch ist dein Budget?** Lege schon vor der Planung ein grobes Budget fest, um entsprechende Rezepte auf deine Liste mit aufnehmen oder weglassen zu können.
-7. **Timing -** Planungstag festlegen und Startzeitpunkt des Plans: Am besten beginnt der Plan mit dem Wochentag, der auf deinen Einkaufstag folgt.
+7. **Timing -** Planungstag festlegen und Startzeitpunkt des Plans: Am besten beginnt der Plan mit dem Wochentag, der auf deinen Einkaufstag folgt. ![Gastartikel: Mehr Zeit im Alltag durch Essensplanung](./bilder/bild-4-gastartikel-pl.png)
 
 *Tipp: Bei vielen Supermarktketten gibt es Angebotsflyer inzwischen auch online. Vielleicht wirst du von den Angeboten inspiriert, suchst dir passende Rezepte raus und sparst so noch mehr Geld.*
 
@@ -83,10 +85,14 @@ Im Vergleich zu anderen Food Apps unterstützt dich Choosy ganzheitlich von der 
 
 1. **Paula mag keine Zucchini? Kein Problem,** Choosy merkt sich das und schlägt dir nur Rezepte vor, die der ganzen Familie schmecken. Egal, ob vegetarisch, vegan, flexitarisch oder Fleischliebhaber, die Choosy App generiert personalisierte Rezeptvorschläge, die zu den individuellen Vorlieben der ganzen Familie passen. Die App berücksichtigt auch Allergien und Unverträglichkeiten, um eine passende, aber trotzdem leckere Auswahl an Gerichten zu bieten.
 
+![Gastartikel: Mehr Zeit im Alltag durch Essensplanung](./bilder/bild-5-gastartikel-pl.png)
+
 Übrigens: Auch deine Kochzeit an den verschiedenen Tagen kannst du in der App angeben. So werden dir beispielsweise von Montag bis Freitag nur Rezepte unter 30 Minuten angezeigt, während du am Wochenende eine längere Kochdauer angeben kannst.
 
 2. **Du hast keine Lust mehr, jeden zweiten Tag fehlende Zutaten im Rewe zu besorgen?** Basierend auf den ausgewählten Rezepten erstellt dir Choosy automatisch eine übersichtliche Einkaufsliste, mit der du vor Ort einkaufen, und die einzelnen Lebensmittel abhaken kannst, oder du lässt dir direkt alles nach Hause liefern. So vergisst du keine Zutaten für deine Rezepte und reduzierst die Verschwendung von Lebensmitteln.
 3. **Du bist Team Planung - dein:e Partner:in Team Einkauf?** Mit Choosy kein Problem, ihr könnt beide auf Planung und Einkaufsliste zugreifen und so den Haushalt gemeinsam schmeißen.
+
+![Gastartikel: Mehr Zeit im Alltag durch Essensplanung](./bilder/bild-6-gastartikel-pl.png)
 
 Übrigens, viele Kinder haben auch viel Spaß beim Planen mit Choosy. Da man die Rezepte einfach "weiterswipen" kann, können sie so auswählen, was lecker aussieht. Und du kannst sicher sein, dass es trotzdem in den Alltag passt und gesund ist.
 

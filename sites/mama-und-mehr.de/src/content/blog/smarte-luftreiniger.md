@@ -8,6 +8,8 @@ tags: ["Smart Home"]
 affiliate: true
 keyword: "smarte luftreiniger"
 pfad: "/smarte-luftreiniger/"
+heroImage: "./bilder/smarte-luftreiniger-im-vergleich-frische-luft-fuer-familien.jpg"
+heroAlt: "Smarte Luftreiniger im Vergleich: Frische Luft für Familien"
 ---
 
 | Unsere Empfehlung | |

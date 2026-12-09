@@ -8,6 +8,8 @@ tags: ["Babykleidung"]
 affiliate: true
 keyword: "baby kleiderschrank organisieren so behaeltst du mit groessen trennern boxen den ueberblick"
 pfad: "/baby-kleiderschrank-organisieren-so-behaeltst-du-mit-groessen-trennern-boxen-den-ueberblick/"
+heroImage: "./bilder/baby-kleiderschrank-organisieren-so-behaeltst-du-mit-groessen-trennern-boxen-den-ueberblick.jpg"
+heroAlt: "Baby-Kleiderschrank organisieren: So behältst du mit Größen-Trennern & Boxen den Überblick"
 ---
 
 Ich erinnere mich noch genau an den Moment, als ich den Kleiderschrank für mein erstes Baby eingeräumt habe. So viele winzige Bodys, Strampler und Socken – und ich war völlig sicher: „Das bleibt bei mir alles super ordentlich.“

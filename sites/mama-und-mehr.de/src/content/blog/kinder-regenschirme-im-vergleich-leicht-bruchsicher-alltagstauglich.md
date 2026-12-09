@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: true
 keyword: "kinder regenschirme im vergleich leicht bruchsicher alltagstauglich"
 pfad: "/kinder-regenschirme-im-vergleich-leicht-bruchsicher-alltagstauglich/"
+heroImage: "./bilder/kinder-regenschirme-im-vergleich-leicht-bruchsicher-alltagstauglich.jpg"
+heroAlt: "Kinder Regenschirme im Vergleich: Leicht, bruchsicher & alltagstauglich"
 ---
 
 | Unsere Empfehlung | |

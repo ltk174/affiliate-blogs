@@ -8,6 +8,8 @@ tags: ["Kinderzimmer"]
 affiliate: false
 keyword: "kinderzimmer einrichten"
 pfad: "/kinderzimmer-einrichten/"
+heroImage: "./bilder/kinderzimmer-einrichten-platzsparend-sicher-und-gemuetlich.jpg"
+heroAlt: "Kinderzimmer einrichten: platzsparend, sicher und gemütlich"
 ---
 
 Ich sitze mit meinem Kaffee zwischen Bauklötzen und Puppenbett und denke: Dieses kleine Zimmer soll all das schaffen, was wir täglich brauchen. Schlafen, spielen, lesen, basteln, toben, kuscheln. Und bitte ohne, dass ich mir jeden Abend an einem Holzklotz den kleinen Zeh stoße. Kennst du dieses Gefühl?

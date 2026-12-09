@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "indoor rutschen fuer kleinkinder im vergleich die besten stabilen kippsicheren modelle fuers kinderzimmer"
 pfad: "/indoor-rutschen-fuer-kleinkinder-im-vergleich-die-besten-stabilen-kippsicheren-modelle-fuers-kinderzimmer/"
+heroImage: "./bilder/indoor-rutschen-fuer-kleinkinder-im-vergleich-die-besten-stabilen-kippsicheren-modelle-fuers-kinderzimmer.jpg"
+heroAlt: "Indoor-Rutschen für Kleinkinder im Vergleich: Die besten stabilen & kippsicheren Modelle fürs Kinderzimmer"
 ---
 
 | Unsere Empfehlung | |

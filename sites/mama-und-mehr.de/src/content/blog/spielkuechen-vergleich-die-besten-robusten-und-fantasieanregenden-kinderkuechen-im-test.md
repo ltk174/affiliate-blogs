@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "spielkuechen vergleich die besten robusten und fantasieanregenden kinderkuechen im test"
 pfad: "/spielkuechen-vergleich-die-besten-robusten-und-fantasieanregenden-kinderkuechen-im-test/"
+heroImage: "./bilder/spielkuechen-vergleich-die-besten-robusten-und-fantasieanregenden-kinderkuechen-im-test.jpg"
+heroAlt: "Spielküchen Vergleich: Die besten robusten und fantasieanregenden Kinderküchen im Test"
 ---
 
 | Unsere Empfehlung | |

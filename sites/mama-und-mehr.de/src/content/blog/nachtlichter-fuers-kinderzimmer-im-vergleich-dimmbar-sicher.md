@@ -8,6 +8,8 @@ tags: ["Dekoration & Lampen"]
 affiliate: true
 keyword: "nachtlichter fuers kinderzimmer im vergleich dimmbar sicher"
 pfad: "/nachtlichter-fuers-kinderzimmer-im-vergleich-dimmbar-sicher/"
+heroImage: "./bilder/nachtlichter-fuers-kinderzimmer-im-vergleich-dimmbar-sicher.jpg"
+heroAlt: "Nachtlichter fürs Kinderzimmer im Vergleich – dimmbar & sicher"
 ---
 
 | Unsere Empfehlung | |

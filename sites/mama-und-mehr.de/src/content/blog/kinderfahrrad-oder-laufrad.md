@@ -8,6 +8,8 @@ tags: ["Kinderfahrzeuge & Fahrräder"]
 affiliate: true
 keyword: "kinderfahrrad oder laufrad"
 pfad: "/kinderfahrrad-oder-laufrad/"
+heroImage: "./bilder/kinderfahrrad-oder-laufrad-groesse-bremsen-sicherheit-im-ueberblick.jpg"
+heroAlt: "Kinderfahrrad oder Laufrad? Größe, Bremsen, Sicherheit im Überblick"
 ---
 
 ## Warum die Entscheidung so schwer fällt

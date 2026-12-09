@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: true
 keyword: "elektrische kuehlboxen im vergleich leise effizient familienfreundlich 2"
 pfad: "/elektrische-kuehlboxen-im-vergleich-leise-effizient-familienfreundlich-2/"
+heroImage: "./bilder/elektrische-kuehlboxen-im-vergleich-leise-effizient-familienfreundlich-1.jpg"
+heroAlt: "Elektrische Kühlboxen im Vergleich: leise, effizient & familienfreundlich"
 ---
 
 ## Elektrische Kühlboxen im Vergleich: leise, effizient & familienfreundlich

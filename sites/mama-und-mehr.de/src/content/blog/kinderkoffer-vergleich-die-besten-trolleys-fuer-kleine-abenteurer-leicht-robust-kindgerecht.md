@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: true
 keyword: "kinderkoffer vergleich die besten trolleys fuer kleine abenteurer leicht robust kindgerecht"
 pfad: "/kinderkoffer-vergleich-die-besten-trolleys-fuer-kleine-abenteurer-leicht-robust-kindgerecht/"
+heroImage: "./bilder/kinderkoffer-vergleich-die-besten-trolleys-fuer-kleine-abenteurer-leicht-robust-kindgerecht.jpg"
+heroAlt: "Kinderkoffer Vergleich: Die besten Trolleys für kleine Abenteurer – leicht, robust & kindgerecht"
 ---
 
 | Unsere Empfehlung | |

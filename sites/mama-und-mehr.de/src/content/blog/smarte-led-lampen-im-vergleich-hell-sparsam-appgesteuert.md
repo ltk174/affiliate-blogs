@@ -8,6 +8,8 @@ tags: ["Smart Home"]
 affiliate: false
 keyword: "smarte led lampen im vergleich hell sparsam appgesteuert"
 pfad: "/smarte-led-lampen-im-vergleich-hell-sparsam-appgesteuert/"
+heroImage: "./bilder/smarte-led-lampen-im-vergleich-hell-sparsam-appgesteuert.jpg"
+heroAlt: "Smarte LED-Lampen im Vergleich: Hell, sparsam & appgesteuert"
 ---
 
 | Unsere Empfehlung | |

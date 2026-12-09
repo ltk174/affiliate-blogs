@@ -8,6 +8,8 @@ tags: ["Babyausstattung"]
 affiliate: true
 keyword: "krabbelmatten schadstofffrei"
 pfad: "/krabbelmatten-schadstofffrei/"
+heroImage: "./bilder/schadstofffreie-krabbelmatten-im-vergleich-rutschfest-pflegeleicht-sicher-spielen.jpg"
+heroAlt: "Schadstofffreie Krabbelmatten im Vergleich"
 ---
 
 | Unsere Empfehlung | |

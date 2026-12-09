@@ -8,6 +8,8 @@ tags: ["Babyausstattung"]
 affiliate: true
 keyword: "white noise geraete fuers baby im vergleich leise mit timer und wirklich hilfreich"
 pfad: "/white-noise-geraete-fuers-baby-im-vergleich-leise-mit-timer-und-wirklich-hilfreich/"
+heroImage: "./bilder/white-noise-geraete-fuers-baby-im-vergleich-leise-mit-timer-und-wirklich-hilfreich.jpg"
+heroAlt: "White-Noise-Geräte fürs Baby im Vergleich: leise, mit Timer und wirklich hilfreich"
 ---
 
 | Unsere Empfehlung | |

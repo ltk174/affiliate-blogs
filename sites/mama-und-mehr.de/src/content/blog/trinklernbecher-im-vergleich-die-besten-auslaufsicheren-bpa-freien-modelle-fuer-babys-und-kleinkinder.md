@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "trinklernbecher im vergleich die besten auslaufsicheren bpa freien modelle fuer babys und kleinkinder"
 pfad: "/trinklernbecher-im-vergleich-die-besten-auslaufsicheren-bpa-freien-modelle-fuer-babys-und-kleinkinder/"
+heroImage: "./bilder/trinklernbecher-im-vergleich-die-besten-auslaufsicheren-bpa-freien-modelle-fuer-babys-und-kleinkinder.jpg"
+heroAlt: "Trinklernbecher im Vergleich: Die besten auslaufsicheren & BPA-freien Modelle für Babys und Kleinkinder"
 ---
 
 | Unsere Empfehlung | |

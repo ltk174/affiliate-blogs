@@ -8,6 +8,8 @@ tags: ["Kinderfahrzeuge & Fahrräder"]
 affiliate: true
 keyword: "kinder tretroller vergleich leicht stabil klappbar welcher scooter passt zu euch"
 pfad: "/kinder-tretroller-vergleich-leicht-stabil-klappbar-welcher-scooter-passt-zu-euch/"
+heroImage: "./bilder/kinder-tretroller-vergleich-leicht-stabil-klappbar-welcher-scooter-passt-zu-euch.jpg"
+heroAlt: "Kinder Tretroller Vergleich: leicht, stabil & klappbar – welcher Scooter passt zu euch?"
 ---
 
 | Unsere Empfehlung | |

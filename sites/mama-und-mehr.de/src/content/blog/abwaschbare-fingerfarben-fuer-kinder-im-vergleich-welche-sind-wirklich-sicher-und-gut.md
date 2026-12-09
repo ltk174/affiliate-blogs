@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "abwaschbare fingerfarben fuer kinder im vergleich welche sind wirklich sicher und gut"
 pfad: "/abwaschbare-fingerfarben-fuer-kinder-im-vergleich-welche-sind-wirklich-sicher-und-gut/"
+heroImage: "./bilder/abwaschbare-fingerfarben-fuer-kinder-im-vergleich-welche-sind-wirklich-sicher-und-gut.jpg"
+heroAlt: "Abwaschbare Fingerfarben für Kinder im Vergleich – welche sind wirklich sicher und gut?"
 ---
 
 ##

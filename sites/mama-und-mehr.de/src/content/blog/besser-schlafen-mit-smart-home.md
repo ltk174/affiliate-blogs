@@ -8,6 +8,8 @@ tags: ["Smart Home"]
 affiliate: true
 keyword: "besser schlafen mit smart home"
 pfad: "/besser-schlafen-mit-smart-home/"
+heroImage: "./bilder/besser-schlafen-mit-smarthome-raumklima-licht-und-geraeusche-im-griff.jpg"
+heroAlt: "Besser schlafen mit Smart‑Home: Raumklima, Licht und Geräusche im Griff"
 ---
 
 Schlaf ist heilig. Und doch fühlt es sich oft an wie ein Glückstreffer, gerade mit Kindern. Bei uns war es lange zu warm, zu hell oder zu laut. Nichts Dramatisches. Aber genug, um jede Nacht ein bisschen zu stören. Genau hier hilft Smart‑Home. Nicht mit Bling‑Bling. Sondern mit kleinen, leisen Anpassungen.

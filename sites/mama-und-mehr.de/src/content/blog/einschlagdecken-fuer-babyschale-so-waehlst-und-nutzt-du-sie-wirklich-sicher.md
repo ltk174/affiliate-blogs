@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: true
 keyword: "einschlagdecken fuer babyschale so waehlst und nutzt du sie wirklich sicher"
 pfad: "/einschlagdecken-fuer-babyschale-so-waehlst-und-nutzt-du-sie-wirklich-sicher/"
+heroImage: "./bilder/einschlagdecken-fuer-babyschale-so-waehlst-und-nutzt-du-sie-wirklich-sicher.jpg"
+heroAlt: "Einschlagdecken für Babyschale: So wählst und nutzt du sie wirklich sicher"
 ---
 
 Wenn du mit deinem Baby im Auto unterwegs bist, willst du vor allem eins: Sicherheit.

@@ -8,6 +8,8 @@ tags: ["Haustiere"]
 affiliate: false
 keyword: "mikrochip katzenklappen im vergleich sicher zugluftarm leise"
 pfad: "/mikrochip-katzenklappen-im-vergleich-sicher-zugluftarm-leise/"
+heroImage: "./bilder/mikrochip-katzenklappen-im-vergleich-sicher-zugluftarm-leise.jpg"
+heroAlt: "Mikrochip-Katzenklappen im Vergleich – sicher, zugluftarm & leise"
 ---
 
 | Unsere Empfehlung | |

@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "flaschenwärmer"
 pfad: "/flaschenwaermer-sinnvoll-ratgeber/"
+heroImage: "./bilder/sind-flaschenwaermer-sinnvoll-der-grosse-ratgeber-fuer-eltern.jpg"
+heroAlt: "Sind Flaschenwärmer sinnvoll? Der große Ratgeber für Eltern"
 ---
 
 ## Einleitung: Flaschenwärmer – Praktischer Helfer oder unnötiges Gadget?

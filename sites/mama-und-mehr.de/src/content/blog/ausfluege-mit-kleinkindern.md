@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: false
 keyword: "ausfluege mit kleinkindern"
 pfad: "/ausfluege-mit-kleinkindern/"
+heroImage: "./bilder/ausfluege-mit-kleinkindern-rucksack-snacks-und-spiele-fuer-unterwegs.jpg"
+heroAlt: "Ausflüge mit Kleinkindern: Rucksack, Snacks und Spiele für unterwegs"
 ---
 
 Es gibt Tage, da ruft das kleine Abenteuer lauter als der Wäscheberg. Dann schnappen wir den Rucksack, packen ein paar Lieblingssnacks ein und ziehen los. Nicht weit. Manchmal nur in den Park um die Ecke. Manchmal mit Bahn und Buggy in die nächste Stadt. Es muss nicht groß sein, damit es sich groß anfühlt. Wichtig ist, dass wir gut vorbereitet sind. Und dabei trotzdem locker bleiben.

@@ -8,6 +8,8 @@ tags: ["Wickeln & Babypflege"]
 affiliate: false
 keyword: "elektrische nasensauger im vergleich sanft effektiv gegen verstopfte babynasen"
 pfad: "/elektrische-nasensauger-im-vergleich-sanft-effektiv-gegen-verstopfte-babynasen/"
+heroImage: "./bilder/elektrische-nasensauger-im-vergleich-sanft-effektiv-gegen-verstopfte-babynasen.jpg"
+heroAlt: "Elektrische Nasensauger im Vergleich – Sanft & Effektiv gegen verstopfte Babynasen"
 ---
 
 | Unsere Empfehlung | |

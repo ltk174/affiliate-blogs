@@ -8,6 +8,8 @@ tags: ["Baby-Spielzeug"]
 affiliate: true
 keyword: "krabbeldecke spielbogen materialien groesse foerderung der ehrliche eltern guide"
 pfad: "/krabbeldecke-spielbogen-materialien-groesse-foerderung-der-ehrliche-eltern-guide/"
+heroImage: "./bilder/krabbeldecke-spielbogen-materialien-groesse-foerderung-der-ehrliche-eltern-guide.jpg"
+heroAlt: "Krabbeldecke & Spielbogen: Materialien, Größe, Förderung – der ehrliche Eltern-Guide"
 ---
 
 ## Krabbeldecke und Spielbogen: Materialien, Größe & Förderung

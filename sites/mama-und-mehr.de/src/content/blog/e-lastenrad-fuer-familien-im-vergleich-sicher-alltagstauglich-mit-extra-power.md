@@ -8,6 +8,8 @@ tags: ["Kinderfahrzeuge & Fahrräder"]
 affiliate: true
 keyword: "e lastenrad fuer familien im vergleich sicher alltagstauglich mit extra power"
 pfad: "/e-lastenrad-fuer-familien-im-vergleich-sicher-alltagstauglich-mit-extra-power/"
+heroImage: "./bilder/e-lastenrad-fuer-familien-im-vergleich-sicher-alltagstauglich-mit-extra-power.jpg"
+heroAlt: "E-Lastenrad für Familien im Vergleich: Sicher, alltagstauglich & mit Extra-Power"
 ---
 
 | Unsere Empfehlung | |

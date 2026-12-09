@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: false
 keyword: "kindersonnenbrillen so findest du den richtigen uv schutz fuer dein kind"
 pfad: "/kindersonnenbrillen-so-findest-du-den-richtigen-uv-schutz-fuer-dein-kind/"
+heroImage: "./bilder/kindersonnenbrillen-so-findest-du-den-richtigen-uv-schutz-fuer-dein-kind.jpg"
+heroAlt: "Kindersonnenbrillen: So findest du den richtigen UV-Schutz für dein Kind"
 ---
 
 Wenn die Sonne rauskommt, greifen wir Eltern meist automatisch zur Sonnencreme und zum Sonnenhut. Aber die Augen unserer Kinder? Die geraten im Alltag leider oft ein bisschen in den Hintergrund. Dabei sind sie mindestens genauso empfindlich wie die Haut – eigentlich sogar noch empfindlicher.

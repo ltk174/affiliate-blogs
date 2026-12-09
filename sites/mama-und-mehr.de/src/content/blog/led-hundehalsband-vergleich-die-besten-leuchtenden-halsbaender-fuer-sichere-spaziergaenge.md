@@ -8,6 +8,8 @@ tags: ["Haustiere"]
 affiliate: true
 keyword: "led hundehalsband vergleich die besten leuchtenden halsbaender fuer sichere spaziergaenge"
 pfad: "/led-hundehalsband-vergleich-die-besten-leuchtenden-halsbaender-fuer-sichere-spaziergaenge/"
+heroImage: "./bilder/led-hundehalsband-vergleich-die-besten-leuchtenden-halsbaender-fuer-sichere-spaziergaenge.jpg"
+heroAlt: "LED Hundehalsband Vergleich: Die besten leuchtenden Halsbänder für sichere Spaziergänge"
 ---
 
 | Unsere Empfehlung | |

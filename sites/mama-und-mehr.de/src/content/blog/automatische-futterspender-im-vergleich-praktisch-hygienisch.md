@@ -8,6 +8,8 @@ tags: ["Haustiere"]
 affiliate: false
 keyword: "automatische futterspender im vergleich praktisch hygienisch"
 pfad: "/automatische-futterspender-im-vergleich-praktisch-hygienisch/"
+heroImage: "./bilder/automatische-futterspender-im-vergleich-praktisch-hygienisch.jpg"
+heroAlt: "Automatische Futterspender im Vergleich – praktisch & hygienisch"
 ---
 
 | Unsere Empfehlung | |

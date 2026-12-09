@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: true
 keyword: "fenstersicherung fuer kinder kippfunktion riegel schutz im alltag"
 pfad: "/fenstersicherung-fuer-kinder-kippfunktion-riegel-schutz-im-alltag/"
+heroImage: "./bilder/fenstersicherung-fuer-kinder-kippfunktion-riegel-schutz-im-alltag.jpg"
+heroAlt: "Fenstersicherung für Kinder: Kippfunktion, Riegel & Schutz im Alltag"
 ---
 
 Fenster sind zum Lüften da. Und Kinder sind neugierig. Diese Mischung kann heikel werden. Ich habe das unterschätzt. Bis mein Kleiner auf den Fenstergriff starrte wie auf ein Rätsel. In dem Moment wurde mir klar: Wir brauchen eine Fenstersicherung. Nicht morgen. Jetzt. Dieser Gedanke hat mich seitdem begleitet.

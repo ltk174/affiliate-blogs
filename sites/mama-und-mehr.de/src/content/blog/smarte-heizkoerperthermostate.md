@@ -8,6 +8,8 @@ tags: ["Smart Home"]
 affiliate: true
 keyword: "smarte heizkoerperthermostate"
 pfad: "/smarte-heizkoerperthermostate/"
+heroImage: "./bilder/smarte-heizkoerperthermostate-im-vergleich-clever-heizen-spuerbar-sparen.jpg"
+heroAlt: "Smarte Heizkörperthermostate im Vergleich: Clever heizen, spürbar sparen"
 ---
 
 | Unsere Empfehlung | |

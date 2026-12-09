@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: true
 keyword: "sinnvolle babygeschenke nachhaltig praktisch schadstofffrei"
 pfad: "/sinnvolle-babygeschenke-nachhaltig-praktisch-schadstofffrei/"
+heroImage: "./bilder/sinnvolle-babygeschenke-nachhaltig-praktisch-schadstofffrei.jpg"
+heroAlt: "Sinnvolle Babygeschenke: nachhaltig, praktisch & schadstofffrei"
 ---
 
 Ein Baby kommt auf die Welt – und mit ihm eine Flut an Geschenken. Rasseln, Kuscheltiere, Kleidung, Deko, Schnickschnack. Vieles davon ist süß, aber nicht unbedingt sinnvoll. Und manches landet leider fast unbenutzt in einer Kiste oder sogar im Müll.

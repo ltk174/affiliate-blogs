@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: true
 keyword: "herdschutzgitter ofensperren so machst du deine kueche wirklich kindersicher"
 pfad: "/herdschutzgitter-ofensperren-so-machst-du-deine-kueche-wirklich-kindersicher/"
+heroImage: "./bilder/herdschutzgitter-ofensperren-so-machst-du-deine-kueche-wirklich-kindersicher.jpg"
+heroAlt: "Herdschutzgitter & Ofensperren: So machst du deine Küche wirklich kindersicher"
 ---
 
 Die Küche ist bei uns zu Hause der Mittelpunkt. Hier wird gekocht, gebacken, genascht, gekleckert und viel gelacht.

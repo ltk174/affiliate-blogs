@@ -8,6 +8,8 @@ tags: ["Kinderfahrzeuge & Fahrräder"]
 affiliate: true
 keyword: "kinder fahrradhandschuhe im vergleich sicherer grip weiche polsterung echte mama erfahrungen"
 pfad: "/kinder-fahrradhandschuhe-im-vergleich-sicherer-grip-weiche-polsterung-echte-mama-erfahrungen/"
+heroImage: "./bilder/kinder-fahrradhandschuhe-im-vergleich-sicherer-grip-weiche-polsterung-echte-mama-erfahrungen.jpg"
+heroAlt: "Kinder-Fahrradhandschuhe im Vergleich: sicherer Grip, weiche Polsterung & echte Mama-Erfahrungen"
 ---
 
 | Unsere Empfehlung | |

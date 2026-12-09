@@ -9,6 +9,8 @@ affiliate: true
 keyword: "babymatratze"
 pfad: "/babymatratze/"
 seoTitel: "Babymatratze: Test und Empfehlungen (2025) | von Mama und mehr"
+heroImage: "./bilder/matratze-1-0-20250708-153504.jpg"
+heroAlt: "Babymatratze: Test und Empfehlungen (2025)"
 ---
 
 ## Mit der richtigen Babymatratze fühlen sich Eure Kleinsten wie auf Wolken

@@ -9,6 +9,8 @@ affiliate: true
 keyword: "tonie regal"
 pfad: "/tonie-regal/"
 seoTitel: "Tonie Regal - die 10 schönsten Regale für Tonies (2025)"
+heroImage: "./bilder/tonie-regal-20250708-153839.jpg"
+heroAlt: "Tonie Regal - die 10 schönsten Regale für Tonies  (2025)"
 ---
 
 Tonie-Figuren sind bei Kindern sehr beliebt und sorgen für stundenlangen Hörspaß. Um sicherzustellen, dass die Tonies nicht verloren gehen oder beschädigt werden, empfiehlt sich ein spezielles **Tonie Regal zur Aufbewahrung**.

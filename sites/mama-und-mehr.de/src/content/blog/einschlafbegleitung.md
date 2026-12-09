@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: true
 keyword: "einschlafbegleitung"
 pfad: "/einschlafbegleitung/"
+heroImage: "./bilder/einschlafbegleitung-was-wirklich-hilft-wenn-dein-kind-nicht-zur-ruhe-kommt.jpg"
+heroAlt: "Einschlafbegleitung: Was wirklich hilft, wenn dein Kind nicht zur Ruhe kommt"
 ---
 
 ## Warum Einschlafbegleitung so wichtig ist

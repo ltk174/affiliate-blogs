@@ -9,6 +9,8 @@ affiliate: true
 keyword: "ferdi Holzpferd"
 pfad: "/ferdi-holzpferd-testbericht/"
 seoTitel: "Das ferdi Holzpferd von kitito: Test und Erfahrungen von Mama und mehr"
+heroImage: "./bilder/ferdi-holzpferd-20250708-153928.jpg"
+heroAlt: "Das ferdi Holzpferd von kitito: Test und Erfahrungen"
 ---
 
 **Ein eigenes Pferd zu haben... davon träumen wahrscheinlich viele Kinder**. Für die meisten wird es wohl ein Traum bleiben. Wie gut, dass es **ferdi** gibt. **ferdi - dein Lieblingspferd.** So nennt der **[Hersteller kitito aus Berlin](https://kitito.de?sca_ref=4075485.mcFWFsmlZr)** sein tolles **Holzpferd**. Wir würden sogar noch einen Schritt weiter gehen und sagen: **ferdi - dein Lieblingsspielzeug!**
@@ -37,6 +39,16 @@ Unser ferdi Holzpferd kam wirklich schnell bei uns an und war **gut geschützt v
 
 Mit der **beiliegenden und** leicht verständlichen **Aufbauanleitung** war der **Aufbau zu zweit** in rund **einer halben Stunde** erledigt.
 
+![ferdi Holzpferd](./bilder/img-0484-2-768x1024.jpg)
+
+![ferdi Holzpferd](./bilder/img-0489-768x1024.jpg)
+
+![ferdi Holzpferd](./bilder/img-0499-2-768x1024.jpg)
+
+![ferdi Holzpferd](./bilder/img-0496-2-768x1024.jpg)
+
+![ferdi Holzpferd](./bilder/img-0502-2-768x1024.jpg)
+
 **Folgendes Werkzeug wird für den Aufbau benötigt:**
 
 - Schere (für das zuschneiden des beiliegenden Seils für die Mähne)
@@ -62,6 +74,14 @@ Kommen wir nur zum Wichtigsten. Wie hat ferdi unseren Kinder gefallen? Schon bei
 
 Und **in kurzer Zeit wurde ferdi zu einem richtigen Familienmitglied** (unsere Kinder haben ferdi übrigens den Namen Lilly gegeben). Schon gleich nach dem Aufstehen wollen die Kleinen schon zu ferdi und ihn füttern, bürsten und auf ihm reiten.
 
+![ferdi Holzpferd](./bilder/img-0524-768x1024.jpg)
+
+![ferdi Holzpferd](./bilder/img-0545-768x1024.jpg)
+
+![ferdi Holzpferd](./bilder/img-0552-768x1024.jpg)
+
+![ferdi Holzpferd](./bilder/img-0530-768x1024.jpg)
+
 Es ist wirklich faszinierend zu beobachten wie **kreativ und fantasievoll sie mit ferdi spielen** und wie **liebevoll und fürsorglich sie sich um ihn kümmern.** Sie kämmen ferdi die Mähne, striegeln ihn und decken ihn abends mit einer warmen Decke zu. Sie erleben **spannende Abenteuer** wenn ferdi auf einmal zum fliegenden Einhorn wird oder wenn sie mit ferdi zu Bibi & Tina auf den Martinshof reiten.
 
 Toll ist auch, dass zwei Kinder hintereinander wirklich ausreichend Platz auf ferdi haben. Außerdem ist ferdi **sehr stabil** und man muss sich keine Sorgen machen, dass das Holzpferd umfällt oder zusammenbricht.
@@ -71,6 +91,12 @@ Toll ist auch, dass zwei Kinder hintereinander wirklich ausreichend Platz auf fe
 ferdi das Spielzeugpferd wird zum Großteil aus beschichteten **Birkensperrholz** (FSC-zertifiziert) hergestellt. An den Füßen hat ferdi einen **Fußbodenschutz aus Leder**, der auch optisch toll zu der dunklen Farbe passt. ferdi ist wie wir finden **sehr stabil** und wir hatten nie Sorgen, dass er umkippen könnte.
 
 ferdi kostet **379 Euro** (Stand: November 2023). Das ist auf den ersten Blick sicher ein stolzer Preis, der viele Eltern abschreckt. Man muss aber bedenken, dass Kinder sicher **viele Jahre Freude** mit so einem tollen Holzpferd haben.
+
+![ferdi Holzpferd](./bilder/img-0519-768x1024.jpg)
+
+![ferdi Holzpferd](./bilder/img-0550-768x1024.jpg)
+
+![ferdi Holzpferd](./bilder/img-0510-3-768x1024.jpg)
 
 Aufgrund der guten und **hochwertigen Verarbeitung** und **Materialqualität** gehen wir davon aus, dass ferdi **sehr langlebig** ist und auch Geschwister und/oder Enkelkinder sicher noch Freude daran haben werden.
 
@@ -93,6 +119,10 @@ Hier sind unsere Empfehlungen für **Zaumzeug und Trensen für ferdi und andere 
 ## kitito - Infos zum Hersteller von ferdi
 
 kitito steht für **Ki** nder **Ti** mber **To** ys. kitito konzentrieren sich auf hochwertiges Spielzeug aus Holz, das von hoher Qualität und langlebig ist. ferdi wird in **Ludwigsfelde bei Berlin produziert.** Das **FSC-zertifizierte Holz** für die Produktion von ferdi stammt laut Hersteller von einem langjährigen Partner in der Ukraine. kitito entwickeln ihre Produkte von der ersten Idee an mit dem **Fokus auf Nachhaltigkeit**: zeitloses Design, materialgerechte Verarbeitung, leicht austauschbare Komponenten und am Ende kaum Verschnitt.
+
+![ferdi Holzpferd](./bilder/img-0511-768x1024.jpg)
+
+![ferdi Holzpferd](./bilder/img-0536-768x1024.jpg)
 
 ## Das ferdi Holzpferd von kitito: Unsere Erfahrungen und Fazit
 

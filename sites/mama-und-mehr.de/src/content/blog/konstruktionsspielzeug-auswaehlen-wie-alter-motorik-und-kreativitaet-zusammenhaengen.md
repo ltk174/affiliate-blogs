@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "konstruktionsspielzeug auswaehlen wie alter motorik und kreativitaet zusammenhaengen"
 pfad: "/konstruktionsspielzeug-auswaehlen-wie-alter-motorik-und-kreativitaet-zusammenhaengen/"
+heroImage: "./bilder/konstruktionsspielzeug-auswaehlen-wie-alter-motorik-und-kreativitaet-zusammenhaengen.jpg"
+heroAlt: "Konstruktionsspielzeug auswählen: Wie Alter, Motorik und Kreativität zusammenhängen"
 ---
 
 ## Konstruktionsspielzeug auswählen: Ein kleiner Kompass für Eltern

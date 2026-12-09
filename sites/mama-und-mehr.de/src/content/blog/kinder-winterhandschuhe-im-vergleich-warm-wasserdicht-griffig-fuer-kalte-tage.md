@@ -8,6 +8,8 @@ tags: ["Kinderbekleidung"]
 affiliate: true
 keyword: "kinder winterhandschuhe im vergleich warm wasserdicht griffig fuer kalte tage"
 pfad: "/kinder-winterhandschuhe-im-vergleich-warm-wasserdicht-griffig-fuer-kalte-tage/"
+heroImage: "./bilder/kinder-winterhandschuhe-im-vergleich-warm-wasserdicht-griffig-fuer-kalte-tage.jpg"
+heroAlt: "Kinder Winterhandschuhe im Vergleich: warm, wasserdicht & griffig für kalte Tage"
 ---
 
 ## Kinder-Winterhandschuhe im Vergleich – warm, wasserdicht & griffig

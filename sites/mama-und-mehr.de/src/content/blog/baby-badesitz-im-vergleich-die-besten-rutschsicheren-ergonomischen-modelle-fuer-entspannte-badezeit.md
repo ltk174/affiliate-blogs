@@ -8,6 +8,8 @@ tags: ["Wickeln & Babypflege"]
 affiliate: true
 keyword: "baby badesitz im vergleich die besten rutschsicheren ergonomischen modelle fuer entspannte badezeit"
 pfad: "/baby-badesitz-im-vergleich-die-besten-rutschsicheren-ergonomischen-modelle-fuer-entspannte-badezeit/"
+heroImage: "./bilder/baby-badesitz-im-vergleich-die-besten-rutschsicheren-ergonomischen-modelle-fuer-entspannte-badezeit.jpg"
+heroAlt: "Baby Badesitz im Vergleich: Die besten rutschsicheren & ergonomischen Modelle für entspannte Badezeit"
 ---
 
 | Unsere Empfehlung | |

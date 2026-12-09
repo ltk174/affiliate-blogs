@@ -8,6 +8,8 @@ tags: ["Buggy & Kinderwagen"]
 affiliate: false
 keyword: "reisebuggys im vergleich"
 pfad: "/reisebuggys-im-vergleich/"
+heroImage: "./bilder/reisebuggys-im-vergleich-leicht-kompakt-familientauglich.jpg"
+heroAlt: "Reisebuggys im Vergleich: leicht, kompakt, familientauglich"
 ---
 
 | Unsere Empfehlung | |

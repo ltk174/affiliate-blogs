@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: true
 keyword: "kinderschmuck sicher waehlen materialien verschluesse allergien"
 pfad: "/kinderschmuck-sicher-waehlen-materialien-verschluesse-allergien/"
+heroImage: "./bilder/kinderschmuck-sicher-waehlen-materialien-verschluesse-allergien.jpg"
+heroAlt: "Kinderschmuck sicher wählen: Materialien, Verschlüsse & Allergien"
 ---
 
 Kinderschmuck ist so ein Thema, das oft ganz nebenbei auftaucht. Erst will dein Kind „nur mal probieren“, dann hängt plötzlich täglich eine Kette um den Hals oder ein Armband am Handgelenk.

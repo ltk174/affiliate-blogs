@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "balanceboard fuer kinder im vergleich stabil rutschfest motorikfoerdernd"
 pfad: "/balanceboard-fuer-kinder-im-vergleich-stabil-rutschfest-motorikfoerdernd/"
+heroImage: "./bilder/balanceboard-fuer-kinder-im-vergleich-stabil-rutschfest-motorikfoerdernd.jpg"
+heroAlt: "Balanceboard für Kinder im Vergleich: stabil, rutschfest & motorikfördernd"
 ---
 
 | Unsere Empfehlung | |

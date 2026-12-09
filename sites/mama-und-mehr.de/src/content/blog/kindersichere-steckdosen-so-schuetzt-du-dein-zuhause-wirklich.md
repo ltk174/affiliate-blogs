@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: true
 keyword: "kindersichere steckdosen so schuetzt du dein zuhause wirklich"
 pfad: "/kindersichere-steckdosen-so-schuetzt-du-dein-zuhause-wirklich/"
+heroImage: "./bilder/kindersichere-steckdosen-so-schuetzt-du-dein-zuhause-wirklich.jpg"
+heroAlt: "Kindersichere Steckdosen: So schützt du dein Zuhause wirklich"
 ---
 
 ## Warum kindersichere Steckdosen so wichtig sind

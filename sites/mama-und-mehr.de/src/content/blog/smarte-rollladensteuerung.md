@@ -8,6 +8,8 @@ tags: ["Smart Home"]
 affiliate: true
 keyword: "smarte rollladensteuerung"
 pfad: "/smarte-rollladensteuerung/"
+heroImage: "./bilder/smarte-rollladensteuerung-im-vergleich-app-zeitplaene-alltag.jpg"
+heroAlt: "Smarte Rollladensteuerung im Vergleich: App, Zeitpläne & Alltag"
 ---
 
 | Unsere Empfehlung | |

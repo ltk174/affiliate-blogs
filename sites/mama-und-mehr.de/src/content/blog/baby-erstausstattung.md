@@ -8,6 +8,8 @@ tags: ["Baby-Erstausstattung", "Babyausstattung"]
 affiliate: true
 keyword: "baby erstausstattung"
 pfad: "/baby-erstausstattung/"
+heroImage: "./bilder/baby-erstausstattung-20250708-153313.jpg"
+heroAlt: "Baby-Erstausstattung: Was braucht man wirklich? [Checkliste]"
 ---
 
 Bevor der große Tag ansteht und Euer Neugeborenes nach Hause kommt, will alles fertig vorbereitet sein. **Im dichten Dschungel der Baby Erstausstattung verliert man aber ziemlich schnell den Überblick.**

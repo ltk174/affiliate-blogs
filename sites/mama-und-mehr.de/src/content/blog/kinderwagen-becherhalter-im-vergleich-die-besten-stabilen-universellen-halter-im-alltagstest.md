@@ -8,6 +8,8 @@ tags: ["Buggy & Kinderwagen"]
 affiliate: true
 keyword: "kinderwagen becherhalter im vergleich die besten stabilen universellen halter im alltagstest"
 pfad: "/kinderwagen-becherhalter-im-vergleich-die-besten-stabilen-universellen-halter-im-alltagstest/"
+heroImage: "./bilder/kinderwagen-becherhalter-im-vergleich-die-besten-stabilen-universellen-halter-im-alltagstest.jpg"
+heroAlt: "Kinderwagen Becherhalter im Vergleich: Die besten stabilen & universellen Halter im Alltagstest"
 ---
 
 ## Kinderwagen Becherhalter im Vergleich – stabil & universell im Alltagstest

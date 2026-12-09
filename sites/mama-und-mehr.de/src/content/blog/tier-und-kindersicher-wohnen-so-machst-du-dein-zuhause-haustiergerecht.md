@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: true
 keyword: "tier und kindersicher wohnen so machst du dein zuhause haustiergerecht"
 pfad: "/tier-und-kindersicher-wohnen-so-machst-du-dein-zuhause-haustiergerecht/"
+heroImage: "./bilder/tier-und-kindersicher-wohnen-so-machst-du-dein-zuhause-haustiergerecht.jpg"
+heroAlt: "Tier- und kindersicher wohnen: So machst du dein Zuhause haustiergerecht"
 ---
 
 Es gibt Tage, da liegen Bagger und Bauklötze neben dem Hundeknochen. Die Katze beobachtet das Treiben vom Regal. Und ich denke: Wie schön, aber bitte ohne Stress und ohne Gefahren. Genau darum geht es hier.

@@ -8,6 +8,8 @@ tags: ["Kinderfahrzeuge & Fahrräder"]
 affiliate: true
 keyword: "leichte kinderfahrradhelme im vergleich sicher stylisch unterwegs"
 pfad: "/leichte-kinderfahrradhelme-im-vergleich-sicher-stylisch-unterwegs/"
+heroImage: "./bilder/leichte-kinderfahrradhelme-im-vergleich-sicher-stylisch-unterwegs.jpg"
+heroAlt: "Leichte Kinderfahrradhelme im Vergleich: Sicher & stylisch unterwegs"
 ---
 
 | Unsere Empfehlung | |

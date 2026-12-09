@@ -8,6 +8,8 @@ tags: ["Kinderbekleidung"]
 affiliate: true
 keyword: "kinder regenanzug vergleich wasserdicht atmungsaktiv alltagstauglich"
 pfad: "/kinder-regenanzug-vergleich-wasserdicht-atmungsaktiv-alltagstauglich/"
+heroImage: "./bilder/kinder-regenanzug-vergleich-wasserdicht-atmungsaktiv-alltagstauglich.jpg"
+heroAlt: "Kinder Regenanzug Vergleich: wasserdicht, atmungsaktiv & alltagstauglich"
 ---
 
 | Unsere Empfehlung | |

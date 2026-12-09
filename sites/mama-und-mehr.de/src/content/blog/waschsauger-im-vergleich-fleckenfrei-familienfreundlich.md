@@ -8,6 +8,8 @@ tags: ["Haushalt"]
 affiliate: true
 keyword: "waschsauger im vergleich fleckenfrei familienfreundlich"
 pfad: "/waschsauger-im-vergleich-fleckenfrei-familienfreundlich/"
+heroImage: "./bilder/waschsauger-im-vergleich-fleckenfrei-familienfreundlich.jpg"
+heroAlt: "Waschsauger im Vergleich – fleckenfrei & familienfreundlich"
 ---
 
 | Unsere Empfehlung | |

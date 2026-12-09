@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: true
 keyword: "kindersichere steckdosen schutz kabelmanagement und tipps fuer ein sicheres zuhause"
 pfad: "/kindersichere-steckdosen-schutz-kabelmanagement-und-tipps-fuer-ein-sicheres-zuhause/"
+heroImage: "./bilder/kindersichere-steckdosen-schutz-kabelmanagement-und-tipps-fuer-ein-sicheres-zuhause.jpg"
+heroAlt: "Kindersichere Steckdosen: Schutz, Kabelmanagement und Tipps für ein sicheres Zuhause"
 ---
 
 ## Warum kindersichere Steckdosen so wichtig sind

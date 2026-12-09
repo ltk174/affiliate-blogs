@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "kinderbesteck vergleich ergonomisch bruchsicher bpa frei fuer kleine haende"
 pfad: "/kinderbesteck-vergleich-ergonomisch-bruchsicher-bpa-frei-fuer-kleine-haende/"
+heroImage: "./bilder/kinderbesteck-vergleich-ergonomisch-bruchsicher-bpa-frei-fuer-kleine-haende.jpg"
+heroAlt: "Kinderbesteck Vergleich – ergonomisch, bruchsicher & BPA-frei für kleine Hände"
 ---
 
 ## Kinderbesteck Vergleich – ergonomisch, bruchsicher & BPA-frei für kleine Hände

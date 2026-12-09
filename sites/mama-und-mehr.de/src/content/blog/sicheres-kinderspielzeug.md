@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: false
 keyword: "sicheres kinderspielzeug"
 pfad: "/sicheres-kinderspielzeug/"
+heroImage: "./bilder/sicheres-kinderspielzeug-finden-schadstofffrei-altersgerecht-und-langlebig.jpg"
+heroAlt: "Sicheres Kinderspielzeug finden: schadstofffrei, altersgerecht und langlebig"
 ---
 
 Als ich das erste Holzauto für mein Kind in der Hand hielt, roch es nach frischer Werkstatt. Es lag warm in der Hand. Es wirkte solide. Trotzdem fragte ich mich: Ist die Farbe speichelfest? Splittert das Holz? Und wie lange wird es geliebt, bevor es in einer Kiste verschwindet?

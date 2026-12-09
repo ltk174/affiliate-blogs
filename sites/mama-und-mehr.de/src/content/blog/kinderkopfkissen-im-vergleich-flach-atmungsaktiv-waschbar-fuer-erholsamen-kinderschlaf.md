@@ -8,6 +8,8 @@ tags: ["Bettwäsche & Kissen"]
 affiliate: true
 keyword: "kinderkopfkissen im vergleich flach atmungsaktiv waschbar fuer erholsamen kinderschlaf"
 pfad: "/kinderkopfkissen-im-vergleich-flach-atmungsaktiv-waschbar-fuer-erholsamen-kinderschlaf/"
+heroImage: "./bilder/kinderkopfkissen-im-vergleich-flach-atmungsaktiv-waschbar-fuer-erholsamen-kinderschlaf.jpg"
+heroAlt: "Kinderkopfkissen im Vergleich: flach, atmungsaktiv & waschbar für erholsamen Kinderschlaf"
 ---
 
 ## Kinderkopfkissen im Vergleich: flach, atmungsaktiv & waschbar für erholsamen Kinderschlaf

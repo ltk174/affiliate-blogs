@@ -8,6 +8,8 @@ tags: ["Babybetten"]
 affiliate: false
 keyword: "reisebett baby im vergleich"
 pfad: "/reisebett-baby-im-vergleich/"
+heroImage: "./bilder/reisebett-baby-im-vergleich-schnell-aufgebaut-kompakt-fuer-unterwegs.jpg"
+heroAlt: "Reisebett Baby im Vergleich: schnell aufgebaut & kompakt für unterwegs"
 ---
 
 | Unsere Empfehlung | |

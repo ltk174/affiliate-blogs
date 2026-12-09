@@ -8,6 +8,8 @@ tags: ["Babykleidung"]
 affiliate: true
 keyword: "wickelbody neugeborene im vergleich weich dehnbar hautfreundlich im mama praxistest"
 pfad: "/wickelbody-neugeborene-im-vergleich-weich-dehnbar-hautfreundlich-im-mama-praxistest/"
+heroImage: "./bilder/wickelbody-neugeborene-im-vergleich-weich-dehnbar-hautfreundlich-im-mama-praxistest.jpg"
+heroAlt: "Wickelbody Neugeborene im Vergleich: weich, dehnbar & hautfreundlich im Mama-Praxistest"
 ---
 
 | Unsere Empfehlung | |

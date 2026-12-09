@@ -8,6 +8,8 @@ tags: ["Elektronik"]
 affiliate: true
 keyword: "handy fotodrucker im vergleich die besten kompakten kabellosen sofortdrucker"
 pfad: "/handy-fotodrucker-im-vergleich-die-besten-kompakten-kabellosen-sofortdrucker/"
+heroImage: "./bilder/handy-fotodrucker-im-vergleich-die-besten-kompakten-kabellosen-sofortdrucker.jpg"
+heroAlt: "Handy Fotodrucker im Vergleich: Die besten kompakten & kabellosen Sofortdrucker"
 ---
 
 | Unsere Empfehlung | |

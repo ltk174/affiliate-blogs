@@ -8,6 +8,8 @@ tags: ["Babykleidung"]
 affiliate: true
 keyword: "rutschfeste baby knieschoner im vergleich weicher schutz fuer kleine entdecker"
 pfad: "/rutschfeste-baby-knieschoner-im-vergleich-weicher-schutz-fuer-kleine-entdecker/"
+heroImage: "./bilder/rutschfeste-baby-knieschoner-im-vergleich-weicher-schutz-fuer-kleine-entdecker.jpg"
+heroAlt: "Rutschfeste Baby Knieschoner im Vergleich: Weicher Schutz für kleine Entdecker"
 ---
 
 | Unsere Empfehlung | |

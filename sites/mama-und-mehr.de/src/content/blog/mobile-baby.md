@@ -9,6 +9,8 @@ affiliate: true
 keyword: "mobile baby"
 pfad: "/mobile-baby/"
 seoTitel: "Die besten Mobiles für Babys (2025) | Empfehlungen von Mama und mehr"
+heroImage: "./bilder/mobile-1-0-20250708-153507.jpg"
+heroAlt: "Die besten Mobiles für Babys (2025)"
 ---
 
 ## Die spannendsten Mobiles für Babys sind nicht immer die schönsten Mobiles

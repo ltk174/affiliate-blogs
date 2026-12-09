@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "milchpumpen vergleich leise effizient komfortabel die besten modelle im test"
 pfad: "/milchpumpen-vergleich-leise-effizient-komfortabel-die-besten-modelle-im-test/"
+heroImage: "./bilder/milchpumpen-vergleich-leise-effizient-komfortabel-die-besten-modelle-im-test.jpg"
+heroAlt: "Milchpumpen Vergleich: Leise, effizient & komfortabel – Die besten Modelle im Test"
 ---
 
 | Unsere Empfehlung | |

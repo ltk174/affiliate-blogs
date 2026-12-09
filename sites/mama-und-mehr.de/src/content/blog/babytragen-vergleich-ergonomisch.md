@@ -8,6 +8,8 @@ tags: ["Babyausstattung"]
 affiliate: false
 keyword: "babytragen vergleich ergonomisch"
 pfad: "/babytragen-vergleich-ergonomisch/"
+heroImage: "./bilder/babytragen-vergleich-ergonomisch-tragen-im-alltag-test-tipps-testsieger.jpg"
+heroAlt: "Babytragen Vergleich: Ergonomisch tragen im Alltag – Test, Tipps & Testsieger"
 ---
 
 | Unsere Empfehlung | |
