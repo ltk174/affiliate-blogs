@@ -54,6 +54,8 @@ Die Größe richtet sich nach eurem Garten, nicht nach dem Alter der Kinder. [Ö
 - 300 cm Trampolin: etwa 7 × 7 m Fläche
 - 430 cm Trampolin: etwa 8,3 × 8,3 m Fläche
 
+> **Aus der Praxis:** Markiere vor dem Kauf den Außendurchmesser und den nötigen Sicherheitsabstand im Garten. Beispiel: Ein Trampolin mit 3 m Durchmesser braucht bei 2 m Abstand rundherum etwa 7 m freie Breite. Prüfe außerdem, ob Fangnetz und Randpolster einzeln nachbestellbar sind. Plane für ein Gartentrampolin frühestens ab sechs Jahren und mit der Regel: immer nur ein Kind auf dem Sprungtuch. Eine hohe maximale Belastbarkeit ist keine Freigabe für gemeinsames Springen.
+
 ### Netz innen oder außen
 
 Laut [Stiftung Warentest](https://www.test.de/Trampoline-im-Test-5451736-0/) hat beides Vor- und Nachteile: Ein Außennetz lässt die ganze Sprungfläche frei, Stürze auf die Federn sind aber möglich. Ein Innennetz verkleinert die Sprungfläche um 50 bis 60 Zentimeter, senkt aber das Risiko, auf Federn und Rahmen zu landen. Für jüngere Kinder spricht deshalb viel für ein Innennetz.

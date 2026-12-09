@@ -55,6 +55,8 @@ Du wirst das Kissen viele Monate nutzen, später auch beim Stillen. Ein abnehmba
 
 Lange und U-förmige Kissen beanspruchen eine ganze Betthälfte. Bei einem 140-cm-Bett oder wenn du dein Bett mit Partner oder Partnerin teilst, ist eine Banane oder 7-Form meist die bessere Wahl.
 
+> **Aus der Praxis:** Vergleiche bei gebogenen Kissen Innen- und Außenmaß: Eine Angabe wie 190 cm kann sich auf den Außenbogen beziehen und entspricht nicht der nutzbaren geraden Länge. Prüfe außerdem den Platz im gemeinsamen Bett und die Pflege von Bezug und Inlett getrennt. Ein waschbarer Bezug bedeutet nicht, dass die Füllung mitgewaschen werden darf. Das Kissen ist für die erwachsene Person gedacht und gehört nicht als Schlafnest oder Begrenzung ins Babybett.
+
 ## Die Kissen im Vergleich
 
 | Kissen | Form | Maße laut Hersteller | Füllung | Waschbar |

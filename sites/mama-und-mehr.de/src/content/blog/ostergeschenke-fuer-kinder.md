@@ -22,6 +22,8 @@ Ostern fällt 2027 auf den 28. März. Wer Bücher oder größere Geschenke beste
 - **2 bis 3 Jahre, mit tiptoi-Stift:** [tiptoi Suchen und Entdecken: Die Jahreszeiten](produkt:a-3473492302), Suchbilder zu Frühling, Sommer, Herbst und Winter.
 - **Für den Kita-Alltag:** [HABA Trinkflasche Traktor](produkt:a-b07q3gknv1), ein nützliches Geschenk statt Süßigkeiten.
 
+> **Aus der Praxis:** Lege zuerst ein Gesamtbudget fest und stimme dich mit Großeltern oder Paten ab. Statt mehrerer großer Geschenke kannst du ein kleines Hauptgeschenk mit etwas Verbrauchbarem kombinieren, etwa altersgeeigneter Straßenmalkreide oder Bastelmaterial. Schau vorher nach, welche Spielsachen sich mit einem kleinen Zubehörteil sinnvoll ergänzen lassen. Plane für Geschwister passend zu ihren Interessen und beachte Altersangaben und Kleinteile, besonders wenn jüngere Kinder bei der Osternestsuche dabei sind.
+
 ## Worauf du bei Ostergeschenken achten solltest
 
 ### Alter und Entwicklung
