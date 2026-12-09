@@ -5,7 +5,7 @@ pubDate: "2026-08-29"
 updatedDate: "2026-08-29"
 category: "Alltag & Sicherheit"
 tags: ["Alltag & Sicherheit"]
-affiliate: false
+affiliate: true
 keyword: "tier und kindersicher wohnen so machst du dein zuhause haustiergerecht"
 pfad: "/tier-und-kindersicher-wohnen-so-machst-du-dein-zuhause-haustiergerecht/"
 ---
@@ -16,6 +16,8 @@ Ich zeige dir, wie du dein Zuhause so gestaltest, dass Kinder sicher spielen und
 
 Bei uns leben ein neugieriger Hund, eine entspannte Katze und zwei Kinder. Wir haben viel getestet. Wir haben umgestellt, gesichert, gelacht und manchmal geflucht. Heute weiß ich: Es braucht keine Perfektion. Es braucht gute Zonen, klare Routinen und die richtigen Materialien.
 
+- **[simplehuman CW1361 40 Liter](produkt:a-b004l9l42o)**
+
 Was heißt haustiergerecht und kindersicher überhaupt? Für mich heißt es: Jeder hat seinen Platz. Alle kommen an das, was sie brauchen. Und gefährliche Dinge bleiben zuverlässig außer Reichweite. Klingt simpel. Fühlt sich gut an.
 
 Die wichtigsten Prinzipien: rutschfeste Oberflächen, stabile Möbel, pflegeleichte Textilien, clevere Aufbewahrung und klare Wege. Du schützt kleine Finger und Tapsernasen. Du erleichterst dir das Aufräumen. Und du sparst Nerven.
@@ -25,6 +27,8 @@ Starte mit einem Rundgang. Schau aus Sicht deines Kindes: Was lädt zum Klettern
 Markiere Zonen. Eine Ruhezone für Tiere. Eine Spielzone für Kinder. Ein Futterbereich, der geschützt liegt. Ein fester Platz für Schuhe, Leinen und Kita-Beutel. So entsteht Struktur, die allen gut tut.
 
 Hilf dir mit Routinen: morgens lüften, schnell durchwischen, Körbe füllen, gefährliche Kleinteile einsammeln. Das hält weder ewig noch absolut. Aber es hält den Alltag leicht.
+
+- **simplehuman CW1361 40 Liter**
 
 ## Wohnzimmer: Herzstück mit Ruheinseln
 

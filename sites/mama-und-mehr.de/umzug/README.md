@@ -35,6 +35,13 @@ npx astro build && python3 -I umzug/abgleich.py umzug/bericht/urls.tsv . <export
   `nicht lieferbar`; nicht in der Antwort = `nicht gefunden`. `name` ist automatisch aus dem Amazon-Titel gekürzt.
 - `kurzlinks.json`: 125 von 128 amzn.to-Links aufgelöst. Offen: `amzn.to/3XaksAy` (Kategorieseite, keine ASIN),
   `amzn.to/475u727vor` und `amzn.to/4f9tMxuvor` (im Text mit „vor“ verklebt, führen auf die Startseite).
+- Konverter mit `--produkte` und `--kurzlinks` gelaufen (ohne `--uploads`, Bilder fehlen noch): 257 von 310 Artikeln
+  mit Affiliate-Links (1.460 `produkt:`-Links, 623 Produkte in `affiliate/produkte.json`).
+- Korrekturen im Konverter: Fettdruck mit Leerzeichen am Rand („** Text**“, auf der Seite als Sternchen sichtbar;
+  vorher 1.298 Stellen), fehlendes Leerzeichen nach Links, leere Amazon-Links wurden zum Produkttitel,
+  Produktboxen verschluckten den Fettdruck des folgenden Absatzes.
+- Bleibt wie im Original: Fettdruck über eine ganze Liste (`/baby-erstausstattung/`), „ausgestattet**. Und er**“
+  (`/bollerwagen/`), „robust**,“ (`/sitzsack/`), Link mitten im Wort (`/magnetbausteine_test/`).
 
 ## Befunde (`bericht/befunde.json`)
 

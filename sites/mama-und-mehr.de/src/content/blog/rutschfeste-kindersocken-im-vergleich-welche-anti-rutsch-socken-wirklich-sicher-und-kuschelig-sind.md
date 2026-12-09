@@ -12,12 +12,12 @@ pfad: "/rutschfeste-kindersocken-im-vergleich-welche-anti-rutsch-socken-wirklich
 
 | Unsere Empfehlung | |
 | --- | --- |
-|  | |
-|  | |
+| | |
+| | |
 | Vorteile: | ✅ *Vorteil1_Testsieger* ✅ T*Vorteil1_Testsieger* ✅ *Vorteil1_Testsieger* |
 | Nachteile: | ❌ *Nachteil1-Testsieger* ❌ *Nachteil2-Testsieger* |
-| Preis: |  |
-|  | |
+| Preis: | |
+| | |
 | FAZIT | |
 | **FAZIT-Testsieger** | |
 

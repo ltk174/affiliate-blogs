@@ -12,12 +12,12 @@ pfad: "/smarte-rollladensteuerung/"
 
 | Unsere Empfehlung | |
 | --- | --- |
-|  | |
-|  | |
+| | |
+| | |
 | Vorteile: | ✅ Kraftvoller, leiser Gurtwickler bis 60 kg – ideal für große Rollos ✅ Tolle App-Steuerung und zuverlässige Zeitpläne (via Gateway) ✅ Flexible Nachrüstung ohne Mauerschlitz, manueller Taster bleibt nutzbar |
 | Nachteile: | ❌ Für App- und Sprachsteuerung ist ein Gateway nötig ❌ Nicht für Rollläden mit Rohrmotor oder Kurbel geeignet |
-| Preis: |  |
-|  | |
+| Preis: | |
+| | |
 | FAZIT | |
 | *Der HOMEPILOT RolloTron classic smart Power punktet mit starker Leistung, leiser Bedienung und stabilen Zeitplänen. Wer eine stressfreie, familienfreundliche Lösung zum Nachrüsten sucht, liegt hier goldrichtig.* | |
 
@@ -29,9 +29,9 @@ Wichtig vorab: Es gibt grob zwei Wege. Entweder du ersetzt den Gurtwickler durch
 
 Im Vergleich habe ich drei Geräte im Alltag bewegt: den HOMEPILOT RolloTron classic smart Power (elektrischer Gurtwickler), die Selve Bluetooth-Rollladen-Zeitschaltuhr commeo Timer BT (kompakte Timer-Lösung) und den MOES WiFi WS-EUR-C Intelligenter Touch Panel Rolladenschalter (App-Schalter für motorisierte Rollläden). Drei Wege, ein Ziel: smart und zuverlässig hoch und runter.
 
-|  |
-|  |
-|  |
+| |
+| |
+| |
 
 ## Was bedeutet «schlausp0931t;smarte Rollladensteuerung«schlausp0931t; im Alltag?
 

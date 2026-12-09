@@ -332,6 +332,13 @@ class Umwandler(MarkdownConverter):
         return f'⟦{"KNOPF" if el.get("data-wert") == "button" else "TITEL"}:{el.get("data-asin")}⟧'
 
     def convert_a(self, el, text, *args, **kw):
+        # Leerzeichen am Rand des Linktexts (<a><strong>X</strong> </a>Wort) vor bzw. hinter den Link stellen
+        vorne = ' ' if text[:1].isspace() else ''
+        hinten = ' ' if text[-1:].isspace() else ''
+        ergebnis = self.convert_a_innen(el, text)
+        return f'{vorne}{ergebnis}{hinten}' if ergebnis.strip() else (vorne or hinten)
+
+    def convert_a_innen(self, el, text):
         href = (el.get('href') or '').strip()
         anker = text.strip()
         if not href or href.startswith('['):
@@ -358,6 +365,8 @@ class Umwandler(MarkdownConverter):
                 return '' if GENERISCH.match(re.sub(r'[*_]', '', anker).strip()) else anker
             sauber = re.sub(r'[*_]', '', anker)
             name = sauber if 3 < len(sauber) < 120 and not re.search(r'amazon|ansehen|kaufen|preis|hier|klick', sauber, re.I) else None
+            if not anker and not el.find('img'):
+                return ''  # leerer Link (nur Leerzeichen): nicht durch den Produkttitel ersetzen
             return f'⟦LINK:{asin}:{anker}⟧' if anker else f'⟦TITEL:{asin}⟧'
         ziel = self.ktx.internes_ziel(href)
         if ziel is not None:
@@ -395,6 +404,7 @@ def marker_aufloesen(md, ktx, artikel_id):
     """⟦…⟧-Marker -> produkt:-Links; höchstens ein Link je Produkt und Abschnitt, keine Links in Überschriften."""
     zeilen_aus = []
     benutzt = set()
+    md = re.sub(r'[ \t]*(⟦BOX:[^⟧]*⟧)[ \t]*', r'\n\n\1\n\n', md)  # Produktbox nie mit Text in einer Zeile
     for zeile in md.split('\n'):
         ist_ueberschrift = bool(re.match(r'#{1,6} ', zeile))
         if ist_ueberschrift:
@@ -446,10 +456,15 @@ def aufraeumen(md):
     # leere Listenpunkte und Tabellenzeilen ohne Inhalt
     md = re.sub(r'^\s*-\s*\*\*\s*\*\*\s*$', '', md, flags=re.M)
     md = re.sub(r'^\s*[-*]\s*$', '', md, flags=re.M)
-    md = re.sub(r'\*\*\s*\*\*', '', md)
+    md = re.sub(r'\*\*[ \t]*\*\*', '', md)  # leerer Fettdruck, nur innerhalb einer Zeile
     md = re.sub(r'\s*\(\s*\)', '', md)  # leere Klammern nach entfernten Links
     md = re.sub(r'(?<=[\w*)]) +([.,;:!?])(?=\s|$)', r'\1', md)  # Leerzeichen vor Satzzeichen
-    md = re.sub(r'\*\*([^*\n]+?)\*\*(?=[A-Za-zÄÖÜäöüß])', r'**\1** ', md)  # fehlendes Leerzeichen nach Fettdruck
+    # fehlendes Leerzeichen nach Fettdruck; Paare von links nach rechts, damit nie das schließende ** eines
+    # Fettdrucks mit dem öffnenden des nächsten gepaart wird (das ergab „** text**“)
+    md = re.sub(r'\*\*[^*\n]+?\*\*', lambda m: m.group(0) + (' ' if re.match(r'[A-Za-zÄÖÜäöüß]', m.string[m.end():m.end() + 1]) else ''), md)
+    # Leerzeichen innen am Rand eines Fettdrucks („**Text **“ wird nicht fett) nach außen stellen
+    md = re.sub(r'\*\*([ \t]*)([^*\n]*?[^*\s])([ \t]*)\*\*', lambda m: (' ' if m.group(1) and m.start() and m.string[m.start() - 1] != '\n' else '') + f'**{m.group(2)}**' + (' ' if m.group(3) else ''), md)
+    md = re.sub(r'(?<=\S)  +(?=\S)', ' ', md)
     md = re.sub(r'\n{3,}', '\n\n', md)
     return md.strip() + '\n'
 

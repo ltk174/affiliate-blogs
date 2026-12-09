@@ -5,7 +5,7 @@ pubDate: "2026-01-20"
 updatedDate: "2026-01-20"
 category: "Spielzeug"
 tags: ["Spielzeug"]
-affiliate: false
+affiliate: true
 keyword: "matschkueche wassertisch altersempfehlung sicherheit pflege"
 pfad: "/matschkueche-wassertisch-altersempfehlung-sicherheit-pflege/"
 ---
@@ -15,6 +15,10 @@ Eine Matschküche im Garten oder ein Wassertisch auf dem Balkon – das klingt n
 Bei uns war es genau so. Kaum stand die Matschküche im Garten, war sie der neue Mittelpunkt unseres Familienlebens im Sommer. Aber gleichzeitig kamen bei mir tausend Fragen hoch: Ab wann ist eine Matschküche sinnvoll? Wie sicher ist ein Wassertisch? Und wie pflege ich das Ganze, damit es nicht nach einer Saison im Müll landet?
 
 In diesem Artikel nehme ich dich mit in unseren Alltag mit Matschküche und Wassertisch. Ich erzähle dir, ab welchem Alter sich das Ganze lohnt, worauf du bei der Sicherheit achten solltest und wie du das Spielzeug pflegst, damit ihr lange Freude daran habt.
+
+- **[FRIEDO 2in1 Kindersitzgruppe](produkt:a-b089qthq7x)**
+- **[Smoby Life – Matschküche für Kinder](produkt:a-b0dt43x2l4)**
+- **[DOLU Sand und Wasser 3-in-1-Kreativit�tstisch](produkt:a-b0cynzgr5t)**
 
 ## Warum Matschküche & Wassertisch so beliebt sind
 
@@ -144,6 +148,10 @@ Eine Matschküche aus Holz freut sich, wenn du sie 1–2 Mal im Jahr mit Holzöl
 
 **5. Im Winter schützen**
 Wenn möglich, Matschküche und Wassertisch im Winter unterstellen oder gut abdecken. Frost und Dauerfeuchte setzen vor allem Holz stark zu.
+
+- **[FRIEDO 2in1 Kindersitzgruppe](produkt:a-b089qthq7x)**
+- **[Smoby Life – Matschküche für Kinder](produkt:a-b0dt43x2l4)**
+- **[DOLU Sand und Wasser 3-in-1-Kreativit�tstisch](produkt:a-b0cynzgr5t)**
 
 ## Gesundheit: Worauf du bei Wasser & Matsch achten solltest
 

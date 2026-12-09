@@ -14,7 +14,7 @@ Wenn die Sonne rauskommt, greifen wir Eltern meist automatisch zur Sonnencreme u
 
 Ich erinnere mich noch gut an den ersten Sommer mit meinem älteren Kind. Sonnenhut saß, Nacken war geschützt, Arme eingecremt – und dann stand er da, blinzelnd im Sandkasten, die Augen ganz klein zusammengekniffen. In dem Moment wurde mir klar: Eine Kindersonnenbrille ist kein nettes Accessoire, sondern wirklich wichtig.
 
-In diesem Artikel nehme ich dich mit durch den Sonnenbrillen-Dschungel. Wir schauen uns gemeinsam an, worauf du bei **UV-Schutz**, ** Passform** und ** bruchsicheren Gläsern** achten solltest. Und ich erzähle dir ehrlich, was bei uns im Alltag gut funktioniert – und was gar nicht.
+In diesem Artikel nehme ich dich mit durch den Sonnenbrillen-Dschungel. Wir schauen uns gemeinsam an, worauf du bei **UV-Schutz**, **Passform** und **bruchsicheren Gläsern** achten solltest. Und ich erzähle dir ehrlich, was bei uns im Alltag gut funktioniert – und was gar nicht.
 
 ## Warum Kindersonnenbrillen so wichtig sind
 
@@ -32,7 +32,7 @@ Das Wichtigste zuerst: **Dunkle Gläser bedeuten nicht automatisch guten Schutz*
 
 Entscheidend ist deshalb nicht die Farbe der Gläser, sondern der **UV-Schutz**. Achte beim Kauf unbedingt auf folgende Angaben:
 
-- **100 % UV-Schutz** oder ** UV400**
+- **100 % UV-Schutz** oder **UV400**
 - **CE-Kennzeichnung** (zeigt an, dass die Brille EU-Anforderungen erfüllt)
 - Optimal: Zusätzliche Hinweise wie „UV-A, UV-B und UV-C Schutz“
 
@@ -42,7 +42,7 @@ Wenn du unsicher bist: Frag nach oder schau auf der Website des Herstellers. Ser
 
 ## Wie dunkel sollten Kindersonnenbrillen sein?
 
-Neben dem UV-Schutz spielt die **Tönung** der Gläser eine Rolle. Dafür gibt es die sogenannten ** Filterkategorien** von 0 bis 4. Für Kinder im Alltag sind meist diese relevant:
+Neben dem UV-Schutz spielt die **Tönung** der Gläser eine Rolle. Dafür gibt es die sogenannten **Filterkategorien** von 0 bis 4. Für Kinder im Alltag sind meist diese relevant:
 
 - **Filterkategorie 2**: mittlere Tönung, geeignet für bewölkte bis sonnige Tage
 - **Filterkategorie 3**: dunkler, ideal für sehr sonnige Tage, Strand, Berge

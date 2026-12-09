@@ -5,7 +5,7 @@ pubDate: "2026-10-03"
 updatedDate: "2026-10-03"
 category: "Spielzeug"
 tags: ["Spielzeug"]
-affiliate: false
+affiliate: true
 keyword: "experimentierkaesten fuer kinder sicher auswaehlen spielerisch foerdern"
 pfad: "/experimentierkaesten-fuer-kinder-sicher-auswaehlen-spielerisch-foerdern/"
 ---
@@ -17,6 +17,8 @@ Wenn meine Kinder forschen, wird unser Esstisch zur kleinen Werkstatt. Da stehen
 Experimentierkästen geben uns dabei Struktur. Sie führen kleine Hände und große Fragen zusammen. Sie bieten Ideen, Material und Anleitungen. Und sie schenken uns Eltern etwas Ruhe, weil wir nicht alles selbst zusammenstellen müssen. Das tut gut im Alltag zwischen Brotdosen und Wäschebergen.
 
 Aber welcher Kasten passt? Was ist sicher? Und wie begleite ich mein Kind so, dass der Funke überspringt? In diesem Artikel teile ich unsere Erfahrungen, viele konkrete Tipps und ein paar Aha-Momente aus unserer Küche.
+
+- **[KOSMOS Mein erster Experimentierkasten Technik](produkt:a-b08syqwn4w)**
 
 ## Warum Experimentierkästen so wertvoll sind
 
@@ -45,6 +47,8 @@ Allergien und Empfindlichkeiten spiele ich nicht runter. Mein Tipp: Zutatenliste
 Elektronikkästen laufen sicher am besten mit Batterien in einem geschützten Fach. Keine losen Drähte ohne Klemmen. Keine scharfen Kanten. Bei Magnetbausätzen achte ich auf fest verbundene Gehäuse. Und ich kontrolliere, ob die Magnete stark sind und ob Teile splittern können.
 
 Zu guter Letzt: Aufsicht. Ich bleibe in der Nähe, gerade bei Flüssigkeiten, Hitze oder schneidenden Kanten. Ich sorge für klare Regeln. Wir experimentieren am Tisch, nicht auf dem Teppich. Wir essen nicht nebenbei. Und wir waschen am Ende die Hände. Klingt streng, fühlt sich aber nach kurzer Zeit ganz normal an.
+
+- **[KOSMOS Mein erster Experimentierkasten Technik](produkt:a-b08syqwn4w)**
 
 ## Den richtigen Kasten auswählen
 

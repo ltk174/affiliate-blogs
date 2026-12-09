@@ -18,9 +18,9 @@ Hektik, Arbeit, Verpflichtungen - oft haben wir zu wenig Freizeit im Alltag. Und
 
 Das ständige Suchen neuer Rezepte aus verschiedenen Quellen, um genug Abwechslung auf den Tellern zu haben, kann echt langwierig sein. Auch das Schreiben der Einkaufsliste ist oft zeitraubend: Welche Zutaten werden benötigt? Stimmt die Anzahl der Portionen? Was haben wir noch auf Vorrat? Und dann am besten nochmal neu schreiben, damit man im Supermarkt nicht hin und her rennt. Tschüss Freizeit.
 
-Und wir Eltern  essen ja nicht allein. Es muss die beste Ernährung für die gesamte Familie auf den Tisch, insbesondere wenn verschiedene Abneigungen und Allergien berücksichtigt werden müssen. Zu wissen, wann der Essensplan wirklich gesund ist, und wann wichtige Nährstoffe fehlen, ist außerdem alles andere als einfach.
+Und wir Eltern essen ja nicht allein. Es muss die beste Ernährung für die gesamte Familie auf den Tisch, insbesondere wenn verschiedene Abneigungen und Allergien berücksichtigt werden müssen. Zu wissen, wann der Essensplan wirklich gesund ist, und wann wichtige Nährstoffe fehlen, ist außerdem alles andere als einfach.
 
-*Etwa jedes sechste Kind in Deutschland ist übergewichtig oder adipös* -  aber akribisch Kalorien zählen ist auch ungesund.. Mit der richtigen Essensplanung können wir Krankheiten verhindern und trotzdem genießen!
+*Etwa jedes sechste Kind in Deutschland ist übergewichtig oder adipös* - aber akribisch Kalorien zählen ist auch ungesund.. Mit der richtigen Essensplanung können wir Krankheiten verhindern und trotzdem genießen!
 
 Damit du die Zeit auf dem Sofa besser nutzen kannst, gibt es viele Apps, die dir beim Zeit sparen helfen. Eine Lösung, die all das in drei Minuten für dich erledigt und dabei noch auf die Gesundheit achtet, möchten wir dir heute vorstellen: Die [Choosy App](https://choosy.de/). Bisher machst du keinen Essensplan? Dann kommen jetzt hier ein paar gute Gründe, warum sich das Ganze lohnt.
 
@@ -41,18 +41,18 @@ Es ist schon ziemlich gruselig, wenn man erstmal drüber nachdenkt, was man bei 
 Ohne eine gute Planung besteht natürlich oft, gerade an Tagen mit wenig Zeit, die Versuchung, auf schnelle und ungesunde Optionen zurückzugreifen.
 
 **Wenn dein Kind sich gesund ernährt, dann…**
-… Hat es **genügend Energie**, um zu spielen und sich ** ausreichend zu bewegen**
+… Hat es **genügend Energie**, um zu spielen und sich **ausreichend zu bewegen**
 … Kann es **besser mit Stress umgehen** und sich schneller selbst beruhigen
 … **Sicherst du seine körperliche und geistige Entwicklung** und schützt es vor Diabetes, Bluthochdruck und Übergewicht
 
-Leider wird dem Thema Ernährung in der Realität oft zu wenig Bedeutung geschenkt, was zur Folge hat, dass 30% der Kinder im Alter von 6-11 nicht auf ihre empfohlene Menge an Obst und Gemüse kommen -  dafür jedoch die Verzehrempfehlung für Fleischwaren und Süßigkeiten überschreiten.
+Leider wird dem Thema Ernährung in der Realität oft zu wenig Bedeutung geschenkt, was zur Folge hat, dass 30% der Kinder im Alter von 6-11 nicht auf ihre empfohlene Menge an Obst und Gemüse kommen - dafür jedoch die Verzehrempfehlung für Fleischwaren und Süßigkeiten überschreiten.
 
 **Hier haben wir dir ein paar simple Tipps für eine gesunde (Kindes)-Ernährung zusammengefasst:**
 
 - **Neugierde:** Probiert gemeinschaftlich neue Dinge aus. Insbesondere jüngere Kinder sind in ihrer Auswahl an Lebensmitteln noch nicht festgefahren. Lass sie neue Gerüche, Farben, Zusammensetzungen oder Geschmäcker entdecken und ausprobieren! Wenn der Brokkoli gekocht nicht schmeckt, dann schmeckt er vielleicht roh oder umgekehrt.
 - **Genugtrinken**: Und zwar: Wasser oder andere ungesüßte Getränke. In Saft und Limonade ist viel Zucker, den unsere Kinder gar nicht brauchen. Damit Wasser trinken Spaß macht, einfach mal aus verschiedenen Dingen trinken - z.B. aus Opas alten Schnapsgläsern. Da ist Spaß garantiert!
 - **Verarbeitetes Fleisch nur in Maßen:** Deine Kinder lieben die Bärchenwurst? Leider enthält sie viele ungesunde Fette und Salze. Zwei bis drei Portionen pro Woche sollten nicht überschritten werden. Vielleicht findet ihr gemeinsam einen anderen Aufstrich, der deinem Kind schmeckt.
-- **Macht Gemüse und Obst nicht zum Muss** - sondern zu euren Freunden.  Ein nett angerichteter Snackteller oder eine Obstschale, von der man so viel essen darf, wie eben drin ist, können Wunder wirken.
+- **Macht Gemüse und Obst nicht zum Muss** - sondern zu euren Freunden. Ein nett angerichteter Snackteller oder eine Obstschale, von der man so viel essen darf, wie eben drin ist, können Wunder wirken.
 - **Am wichtigsten ist aber: Nehmt euch die Zeit gemeinsam zu essen und vielleicht auch zu kochen** (wenn dein Stresspegel das aushält). Je mehr deine Kinder merken, dass es euch selbst gut schmeckt, desto mehr werden sie geneigt sein auszuprobieren.
 
 ### **Bonus: Weniger Lebensmittelverschwendung**
@@ -73,7 +73,7 @@ Du siehst: Ein guter Plan spart Zeit, Geld und Nerven im Alltag und lässt dich 
 6. **Wie hoch ist dein Budget?** Lege schon vor der Planung ein grobes Budget fest, um entsprechende Rezepte auf deine Liste mit aufnehmen oder weglassen zu können.
 7. **Timing -** Planungstag festlegen und Startzeitpunkt des Plans: Am besten beginnt der Plan mit dem Wochentag, der auf deinen Einkaufstag folgt.
 
-*Tipp: Bei vielen Supermarktketten gibt es Angebotsflyer inzwischen auch online.  Vielleicht wirst du von den Angeboten inspiriert, suchst dir passende Rezepte raus und sparst so noch mehr Geld.*
+*Tipp: Bei vielen Supermarktketten gibt es Angebotsflyer inzwischen auch online. Vielleicht wirst du von den Angeboten inspiriert, suchst dir passende Rezepte raus und sparst so noch mehr Geld.*
 
 ## **Dein ganzer Plan in 3 Minuten: Mit der Choosy App**
 
@@ -90,7 +90,7 @@ Im Vergleich zu anderen Food Apps unterstützt dich Choosy ganzheitlich von der 
 
 Übrigens, viele Kinder haben auch viel Spaß beim Planen mit Choosy. Da man die Rezepte einfach "weiterswipen" kann, können sie so auswählen, was lecker aussieht. Und du kannst sicher sein, dass es trotzdem in den Alltag passt und gesund ist.
 
-4. **Du möchtest dich gesund ernähren, hast aber keinen blassen Schimmer worauf du achten sollst?** Choosy hat eine künstliche Intelligenz, die schneller als jeder Mensch berechnet,  welche vorgeschlagenen Rezepte ausgewogen und nährstoffreich sind. Damit du alles nachvollziehen und selbst entscheiden kannst, gibt es einen “Health Score”, der dir unter anderem zeigt, wie viel welcher Nährstoffgruppen ihr braucht und tatsächlich zu euch nehmt.
+4. **Du möchtest dich gesund ernähren, hast aber keinen blassen Schimmer worauf du achten sollst?** Choosy hat eine künstliche Intelligenz, die schneller als jeder Mensch berechnet, welche vorgeschlagenen Rezepte ausgewogen und nährstoffreich sind. Damit du alles nachvollziehen und selbst entscheiden kannst, gibt es einen “Health Score”, der dir unter anderem zeigt, wie viel welcher Nährstoffgruppen ihr braucht und tatsächlich zu euch nehmt.
 5. **Etwas nachhaltiger zu leben kommt dir zugute?** Durch die gezielte Einkaufsliste und die Vermeidung von Lebensmittelverschwendung leistest du sowieso schon einen wertvollen Beitrag zur Nachhaltigkeit und Umweltschutz. In der App bekommst du durch deinen Nachhaltigkeitsscore nochmal einen detaillierten Einblick, wie nachhaltig du dich ernährst.
 
 ***Probier’s doch gerne mal aus - um so mehr Zeit für wichtige Dinge im Alltag zu haben: sei es Zeit mit den Kleinen oder einfach mal zusätzliche Zeit für dich selbst. Wir wünschen guten Appetit!***

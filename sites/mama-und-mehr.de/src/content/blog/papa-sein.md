@@ -38,7 +38,7 @@ Finanziell geht es sich einfach nicht aus. Wir haben gerechnet, jongliert, gehof
 
 Und da beginnt der Spagat.
 
-Ich **will** Zeit mit meinem Kind verbringen. Ich ** will** ein präsenter Papa sein. Einer, der mittags das Lächeln sieht, nicht nur Fotos am Abend.
+Ich **will** Zeit mit meinem Kind verbringen. Ich **will** ein präsenter Papa sein. Einer, der mittags das Lächeln sieht, nicht nur Fotos am Abend.
 
 Aber ich **muss** auch arbeiten. Ich habe Verantwortung im Job. Ziele. Erwartungen. Und das Gefühl, meiner Familie auch finanziell etwas bieten zu müssen.
 

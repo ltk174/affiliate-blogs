@@ -14,8 +14,8 @@ Als zweifache Mama weiß ich nur zu gut, wie wertvoll wenige Minuten Entspannung
 
 | Für die Eiligen unter Euch: Das ist unser Testsieger |
 | --- |
-|  |
-|  |
+| |
+| |
 | --- |
 
 ## Warum eine elektrische Babywippe? – Hilfe im Mama-Alltag
@@ -40,9 +40,9 @@ Bevor ich die einzelnen Modelle vorstelle, möchte ich dir ein paar Tipps mitgeb
 
 Manche dieser Punkte klingen vielleicht selbstverständlich – doch ich habe im Alltag schon so oft erlebt, dass sich kleine Details als entscheidend herausstellen. Gerade, wenn man mit Baby im Arm versucht, eine Taste zu finden oder den Bezug abnehmen muss.
 
-|  |
-|  |
-|  |
+| |
+| |
+| |
 
 ## Maxi-Cosi Cassia Babywippe Elektrisch
 

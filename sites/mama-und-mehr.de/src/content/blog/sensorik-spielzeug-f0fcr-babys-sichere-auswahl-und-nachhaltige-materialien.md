@@ -18,6 +18,9 @@ Ich nehme dich mit in unseren Familienalltag. Mit Paul mochte ich früh schlicht
 
 In diesem Artikel bekommst du eine klare Anleitung. Ich erkläre dir sichere Siegel. Ich gehe Materialien durch. Ich gebe dir eine Einkaufsliste für den Kopf. Und ich teile Tipps für Pflege, Reinigung und Altersstufen. Alles aus der Praxis. Alles ohne Angst, dafür mit Bauchgefühl.
 
+- **[Eichhorn Klangbausteine](produkt:a-b000t7hecg)**
+- **[JOYIN 4-Stück Tropfen Sanduhr Flüssig Bewegung Blasen](produkt:a-b0ctt6w4bn)**
+
 ## Was ist Sensorik-Spielzeug überhaupt?
 
 Sensorik-Spielzeug regt die Sinne an. Sehen, Hören, Fühlen, Riechen, manchmal auch Schmecken. Es geht um Reize, die Babys mit ihren Händen und ihrem Mund entdecken. Es muss nicht elektronisch sein. Oft sind es kleine, einfache Dinge mit unterschiedlicher Oberfläche, Gewicht oder Temperatur.
@@ -47,6 +50,9 @@ Preis und Wert: Du musst nicht das Teuerste kaufen. Aber Billigstware spart oft 
 Holz: robust, warm, verträglich. Beliebt sind Buche, Ahorn und Birke. Sie sind hart genug für Greiflinge und Rasseln. Oberflächen sollten glatt geschliffen sein. Öle und Wachse sollten speichelfest sein. Lacke müssen EN 71-3 erfüllen. Holz fühlt sich angenehm an. Es bringt Gewicht mit und fordert Muskeln und Koordination.
 
 Holz-Praxis: Holz mag kein Vollbad. Wische feucht ab und trockne gut. Ein Tropfen Leinöl oder ein Bienenwachs-Balsam frischen nach. Splitter? Dann trenne dich davon oder schleife sauber nach. Achte auf feine Risse an Greifringen. Holz kann mit Speichel dunkler werden. Das ist normal und nur Optik. FSC oder PEFC sind schöne Pluspunkte.
+
+- **[Eichhorn Klangbausteine](produkt:a-b000t7hecg)**
+- **[JOYIN 4-Stück Tropfen Sanduhr Flüssig Bewegung Blasen](produkt:a-b0ctt6w4bn)**
 
 Silikon: vielseitig, weich, pflegeleicht. Lebensmittel-Silikon ist hitzebeständig und robust. Beissringe, Stapelbecher, Noppenbälle. Alles lässt sich leicht reinigen. Es ist geschmacksneutral. Achte auf hochwertige Qualität. In der EU muss es die Anforderungen für Spielzeug und Babykontakt erfüllen. Ein Tipp: Kein stechender Geruch, keine klebrigen Oberflächen.
 

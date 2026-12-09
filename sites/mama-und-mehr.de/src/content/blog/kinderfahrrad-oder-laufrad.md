@@ -5,7 +5,7 @@ pubDate: "2026-09-06"
 updatedDate: "2026-09-06"
 category: "Kinderfahrzeuge & Fahrräder"
 tags: ["Kinderfahrzeuge & Fahrräder"]
-affiliate: false
+affiliate: true
 keyword: "kinderfahrrad oder laufrad"
 pfad: "/kinderfahrrad-oder-laufrad/"
 ---
@@ -17,6 +17,8 @@ Vielleicht stehst du auch gerade vor dieser Frage: Laufrad oder doch gleich ein 
 Unser älteres Kind war ein Laufrad-Profi. Immer in Bewegung, sicher im Gleichgewicht, aber an den Bremsen noch unsicher. Unser jüngeres Kind wollte sofort Pedale. Zwei Kinder, zwei Wege. Am Ende zählt, was zum Kind passt. Nicht, was das Alter vorgibt.
 
 Ich nehme dich mit durch Größenwahl, Bremsen und Sicherheit. Dazu viele Praxis-Tipps. Und ehrliche Erfahrungen, was im Alltag wirklich hilft.
+
+- **[PUKY LR 1L BR Supermoto Laufrad Weiß](produkt:a-b0ckyzfh6y)**
 
 ## Laufrad oder Fahrrad: Was passt wann?
 
@@ -49,6 +51,8 @@ Aber: Ein Fahrrad wiegt oft deutlich mehr als ein Laufrad. Viele Kinderräder si
 Die wichtigste Zahl ist die Innenbeinlänge deines Kindes. Stell dein Kind barfuß an eine Wand. Klemme ein Buch zwischen die Beine, so hoch, wie ein Sattel sitzen würde. Miss vom Boden bis zur Oberkante des Buchs. Das ist die Innenbeinlänge.
 
 Die Sattelhöhe des Laufrads oder Fahrrads sollte in der untersten Einstellung etwa 2–3 cm niedriger als die Innenbeinlänge sein. So stehen beide Füße sicher auf dem Boden. Beim Fahrrad kannst du später den Sattel höher stellen, wenn dein Kind sicherer wird.
+
+- **[PUKY LR 1L BR Supermoto Laufrad Weiß](produkt:a-b0ckyzfh6y)**
 
 ## Radgröße: Zollangaben sind nur ein grober Richtwert
 

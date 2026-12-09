@@ -5,7 +5,7 @@ pubDate: "2026-08-29"
 updatedDate: "2026-08-29"
 category: "Unterwegs mit Kindern"
 tags: ["Unterwegs mit Kindern"]
-affiliate: false
+affiliate: true
 keyword: "reisen mit kind und haustier packliste entspannte tipps"
 pfad: "/reisen-mit-kind-und-haustier-packliste-entspannte-tipps/"
 ---
@@ -17,6 +17,8 @@ Reisen mit Kind und Haustier klingt nach Abenteuer. Und ein bisschen nach Chaos.
 Ich reise mit einem neugierigen Kind und einem sensiblen Vierbeiner. Wir haben schon Autofahrten, Bahnfahrten und Fähren gemeistert. Nicht alles lief glatt. Aber jedes Mal wurde es leichter. Genau das möchte ich mit dir teilen.
 
 Hier findest du meine erprobte Packliste. Dazu bekommst du entspannte Tipps für die Planung. Für den Weg. Für die Unterkunft. Für die kleinen Notfälle zwischendurch. Mit diesen Bausteinen fühlt sich eure Reise sicherer und leichter an.
+
+- **[Huskl Faltbarer Silikon Hundenapf Unterwegs](produkt:a-b08bdcbl8x)**
 
 ## Gute Vorbereitung macht den Unterschied
 
@@ -69,6 +71,8 @@ Auch Tiere brauchen ihr vertrautes Setup. Geruch beruhigt. Routine entspannt. Ic
 Für Hunde: Maulkorb trainiert und passend, falls in Verkehrsmitteln vorgeschrieben. Für Katzen: Sichere Transportbox, zusätzlich eine zweite Decke über die Box. Das dämpft Reize und macht es kuschelig dunkel.
 
 Denk an lokale Regeln. Manche Länder verlangen Wurmkuren, bestimmte Impfungen oder Leinenpflicht. Kläre das vorab. Notiere die Nummer einer Tierarztpraxis am Ziel. Das gibt Sicherheit.
+
+- **[Huskl Faltbarer Silikon Hundenapf Unterwegs](produkt:a-b08bdcbl8x)**
 
 ## Reiseapotheke: Für Kind und Tier
 

@@ -5,7 +5,7 @@ pubDate: "2026-09-06"
 updatedDate: "2026-09-06"
 category: "Smart Home"
 tags: ["Smart Home"]
-affiliate: false
+affiliate: true
 keyword: "besser schlafen mit smart home"
 pfad: "/besser-schlafen-mit-smart-home/"
 ---
@@ -15,6 +15,9 @@ Schlaf ist heilig. Und doch fühlt es sich oft an wie ein Glückstreffer, gerade
 Ich habe viel ausprobiert. Sensoren, Licht, Geräusche, Routinen. Erst nur im Schlafzimmer. Dann auch im Kinderzimmer. Schritt für Schritt wurde es ruhiger. Nicht perfekt. Aber spürbar besser. Und das ohne, dass unser Zuhause wie ein Technikladen wirkt.
 
 In diesem Artikel zeige ich dir, was bei uns wirklich hilft. Raumklima, Licht und Geräusche. Plus einfache Automationen, die sich gut in den Familienalltag fügen. Nimm dir einen Tee. Wir gehen das entspannt an.
+
+- **[Dreo 6L Smart Luftbefeuchter für große Räume](produkt:a-b0cb4ck3zs)**
+- **[Lyridz Nachtlicht mit Bewegungsmelder](produkt:a-b09n75wmyx)**
 
 ## Warum Smart‑Home beim Schlaf hilft
 
@@ -41,6 +44,9 @@ Bei Kindern gilt: lieber in Schichten denken als zu heizen. Ein Schlafsack oder 
 Zur Luftfeuchte: Ideal sind etwa 40 bis 60 Prozent. Darunter trocken, darüber klamm. Beides kann den Schlaf nerven. Trockene Luft reizt Schleimhäute. Zu feuchte Luft lässt das Zimmer stickig wirken. Schimmel wollen wir natürlich vermeiden.
 
 Ein einfacher Luftfeuchte‑Sensor zeigt die Werte. Bei uns schaltet sich der Luftbefeuchter automatisch für 20 Minuten ein, wenn die Luft unter 35 Prozent fällt. Im Sommer steht ein kleines Entfeuchter‑Programm bereit, falls die Luft kippt. Alles sehr sanft. Keine Dauerkorrektur. Nur kurze Hilfen.
+
+- **[Dreo 6L Smart Luftbefeuchter für große Räume](produkt:a-b0cb4ck3zs)**
+- **[Lyridz Nachtlicht mit Bewegungsmelder](produkt:a-b09n75wmyx)**
 
 Pflanzen helfen übrigens ein bisschen. Aber sie ersetzen keinen Luftbefeuchter, wenn es im Winter sehr trocken wird. Ich sehe sie als Bonus. Schön fürs Auge. Good Vibes. Fürs Messen und Steuern setze ich trotzdem auf Sensoren.
 

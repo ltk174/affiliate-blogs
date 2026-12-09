@@ -13,12 +13,12 @@ draft: true
 
 | Unsere Empfehlung | |
 | --- | --- |
-|  | |
-|  | |
+| | |
+| | |
 | Vorteile: | ✅ *Vorteil1_Testsieger* ✅ T*Vorteil1_Testsieger* ✅ *Vorteil1_Testsieger* |
 | Nachteile: | ❌ *Nachteil1-Testsieger* ❌ *Nachteil2-Testsieger* |
-| Preis: |  |
-|  | |
+| Preis: | |
+| | |
 | FAZIT | |
 | **FAZIT-Testsieger** | |
 

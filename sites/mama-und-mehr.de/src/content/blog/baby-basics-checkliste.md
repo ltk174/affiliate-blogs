@@ -5,7 +5,7 @@ pubDate: "2026-09-01"
 updatedDate: "2026-09-01"
 category: "Ratgeber"
 tags: ["Ratgeber"]
-affiliate: false
+affiliate: true
 keyword: "baby basics checkliste"
 pfad: "/baby-basics-checkliste/"
 ---
@@ -15,6 +15,9 @@ Du hältst endlich dein Baby im Arm. Alles ist neu. Wunderschön. Und manchmal a
 Ich erinnere mich noch gut an die ersten Tage mit meinem ersten Kind. Der Wickeltisch war perfekt sortiert. In mir aber war pures Chaos. Was brauche ich wirklich? Wieviel ist genug? Und warum schläft dieses Kind nur in 30-Minuten-Häppchen?
 
 Wenn es dir ähnlich geht, atme einmal tief durch. Hier kommt meine einfache, ehrliche und erprobte Checkliste für die drei großen Baby-Basics: Windeln, Schlaf und Ernährung. Mit konkreten Einkaufslisten, Alltagstipps und einem Blick dafür, was im echten Leben hilft.
+
+- **[Bambo Nature Baby Windeln Größe 3 168 St. Monatsbox](produkt:a-b0867fylrl)**
+- **[Pampers Baby-Dry Pants Größe](produkt:a-b0blw5zxtp)**
 
 ## Windeln: alles, was du wirklich brauchst
 
@@ -43,6 +46,9 @@ Nachts ist dicht halten Gold wert. Probier eine Nummer größer oder spezielle N
 Babyschlaf ist wild, wunderschön und manchmal völlig rätselhaft. Das Wichtigste zuerst: Kurze Schlafphasen sind normal. Besonders am Anfang. Dein Baby ist nicht „schwierig“. Es ist klein und braucht dich. Punkt.
 
 Für sicheren Schlaf gilt: Rückenlage, im eigenen Bett oder Beistellbett, feste Matratze, keine Kissen, keine Decken, keine Nestchen, kein Spielzeug im Bett. Ein gut passender Schlafsack ersetzt die Decke. Lege dein Baby zum Schlafen in den ersten Monaten im Elternzimmer ab. Das reduziert Risiken und beruhigt auch dich.
+
+- **[Bambo Nature Baby Windeln Größe 3 168 St. Monatsbox](produkt:a-b0867fylrl)**
+- **[Pampers Baby-Dry Pants Größe](produkt:a-b0blw5zxtp)**
 
 Die richtige Raumtemperatur liegt etwa zwischen 16 und 20 Grad. Achte auf den Nacken: warm, aber nicht schwitzig. Der Schlafsack sollte zur Jahreszeit passen. Als Orientierung dient der TOG-Wert. Lieber eine Schicht weniger als eine zu viel.
 

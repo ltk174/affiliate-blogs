@@ -16,6 +16,8 @@ Ich bin Mama und mag es praktisch. Ich will nicht ständig neue Sachen kaufen. I
 
 Teure Sets beeindrucken kurz. Alltagsmaterialien begeistern länger. Sie sind echt. Sie machen Sinn. Genau das liebt Montessori. Und genau das klappt auch bei dir zu Hause.
 
+- **[Devolamn Montessori Spielzeug für 3 4 5 Jahre](produkt:a-b0c99kcqfw)**
+
 ## Was Montessori zu Hause wirklich bedeutet
 
 Montessori ist kein Produkt. Es ist eine Haltung. Dein Kind darf selbst ausprobieren. In seinem Tempo. Mit echter Verantwortung. Und du begleitest ruhig. Ohne Druck.
@@ -49,6 +51,8 @@ Schneiden mit dem Buttermesser: Weiche Banane. Gekochte Karotte. Weicher Mozzare
 Aufstrich streichen: Ein Kindermesser, ein kleiner Teller, Butter oder Frischkäse. Eine Scheibe Brot. Zeig es langsam. Loben musst du nicht viel. Die erfolgreiche Handlung motiviert.
 
 Ei schälen oder Orange pellen: Das ist haptisch toll. Und riecht gut. Stelle einen kleinen Abfallbecher daneben. Zeig, wohin die Schale kommt. Am Ende gemeinsam entsorgen.
+
+- **[Devolamn Montessori Spielzeug für 3 4 5 Jahre](produkt:a-b0c99kcqfw)**
 
 ## Praktisches Leben im Bad: selbstständig werden
 

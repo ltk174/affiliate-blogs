@@ -5,7 +5,7 @@ pubDate: "2026-09-06"
 updatedDate: "2026-09-06"
 category: "Kinderzimmer"
 tags: ["Kinderzimmer"]
-affiliate: false
+affiliate: true
 keyword: "kindgerechte wandfarben"
 pfad: "/kindgerechte-wandfarben/"
 ---
@@ -15,6 +15,10 @@ Als wir das Kinderzimmer neu gestrichen haben, war ich erst euphorisch. Neue Far
 Warum das wichtig ist? Kinder atmen schneller, schlafen länger und spielen näher an Wänden als wir. Sie stecken die Nase in Kuschelecken. Sie malen im Sitzen auf dem Fußboden. Sie krabbeln an Leisten entlang. All das passiert in der Luftschicht direkt an der Wand. Wenn dort Lösungsmittel, Weichmacher oder Konservierer ausdünsten, landen sie genau da, wo kleine Lungen arbeiten. Darum lohnt es sich, bei Wandfarben genauer hinzusehen.
 
 Was macht eine Wandfarbe wohngesund? Sie enthält wenig bis keine flüchtigen organischen Verbindungen (VOC). Sie verzichtet auf aggressive Lösemittel, Weichmacher, Formaldehydabspalter und problematische Konservierer wie Isothiazolinone, soweit möglich. Sie riecht unaufdringlich und verfliegt schnell. Sie trägt ehrliche Deklarationen und aussagekräftige Siegel. Und sie funktioniert im Alltag: gute Deckkraft, leichte Verarbeitung, stabile Oberfläche. All das zusammen ergibt am Ende ein Kinderzimmer, in dem ihr gern atmet.
+
+- **[Lignocolor Wandfarbe Innenfarbe Deckenfarbe ultramatt](produkt:a-b07nbnshq4)**
+- **[Alpina Farbenfreunde](produkt:a-b06x9g59c6)**
+- **[MissPompadour abwaschbare Wandfarbe Orange mit Rost](produkt:a-b0bb2ybpj5)**
 
 ## Farbenarten im Überblick: Was steckt an der Wand?
 
@@ -47,6 +51,10 @@ Vorbereitung ist halbe Miete. Räume so viel wie möglich raus. Decke den Rest a
 Streichen mit Kind? Ja, aber mit Plan. Kleine Hände dürfen Proberollen auf Karton. Oder eine Holzleiste anmalen. Am eigentlichen Streichen arbeiten wir Erwachsenen. Frisch gestrichene Räume bleiben tabu, bis die Farbe durchgetrocknet ist. Das ist kein Drama, sondern Fürsorge. Snacks, Hörspiel, Oma-Bonus – alles erlaubt, damit das Projekt flott gelingt.
 
 So gehe ich Schritt für Schritt vor: Untergrund prüfen. Ist die Wand fest, sauber, trocken? Glänzende Flächen leicht anschleifen. Abkleben, abdecken, Ecken und Kanten zuerst mit Pinsel schneiden. Dann mit der Rolle in Bahnen arbeiten, nass in nass. Nicht im Raum „kochen“, also nicht überheizen. Lieber normal temperiert und gut lüften. Zwei deckende, dünne Schichten sind fast immer besser als eine dicke. Ergebnis: gleichmäßig, matt, schön.
+
+- **[Lignocolor Wandfarbe Innenfarbe Deckenfarbe ultramatt](produkt:a-b07nbnshq4)**
+- **[Alpina Farbenfreunde](produkt:a-b06x9g59c6)**
+- **[MissPompadour abwaschbare Wandfarbe Orange mit Rost](produkt:a-b0bb2ybpj5)**
 
 ## Glanzgrad, Diffusion und Co.: Was die Oberfläche verrät
 
