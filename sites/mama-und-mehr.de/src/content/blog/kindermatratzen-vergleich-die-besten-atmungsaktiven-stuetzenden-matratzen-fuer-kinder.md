@@ -8,6 +8,8 @@ tags: ["Baby- und Kinderbetten"]
 affiliate: true
 keyword: "kindermatratzen vergleich die besten atmungsaktiven stuetzenden matratzen fuer kinder"
 pfad: "/kindermatratzen-vergleich-die-besten-atmungsaktiven-stuetzenden-matratzen-fuer-kinder/"
+heroImage: "./bilder/kindermatratzen-vergleich-die-besten-atmungsaktiven-stuetzenden-matratzen-fuer-kinder.jpg"
+heroAlt: "Kindermatratzen Vergleich: Die besten atmungsaktiven & stützenden Matratzen für Kinder"
 ---
 
 | Unsere Empfehlung | |

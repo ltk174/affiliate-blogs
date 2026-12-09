@@ -8,6 +8,8 @@ tags: ["Babyausstattung"]
 affiliate: true
 keyword: "laufgitter vergleich stabil flexibel schnell aufgebaut"
 pfad: "/laufgitter-vergleich-stabil-flexibel-schnell-aufgebaut/"
+heroImage: "./bilder/laufgitter-vergleich-stabil-flexibel-schnell-aufgebaut.jpg"
+heroAlt: "Laufgitter Vergleich – Stabil, Flexibel & Schnell Aufgebaut"
 ---
 
 | Unsere Empfehlung | |

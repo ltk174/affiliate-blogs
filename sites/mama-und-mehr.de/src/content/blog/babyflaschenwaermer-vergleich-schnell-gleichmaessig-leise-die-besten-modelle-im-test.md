@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: false
 keyword: "babyflaschenwaermer vergleich schnell gleichmaessig leise die besten modelle im test"
 pfad: "/babyflaschenwaermer-vergleich-schnell-gleichmaessig-leise-die-besten-modelle-im-test/"
+heroImage: "./bilder/babyflaschenwaermer-vergleich-schnell-gleichmaessig-leise-die-besten-modelle-im-test.jpg"
+heroAlt: "Babyflaschenwärmer Vergleich: Schnell, gleichmäßig & leise – die besten Modelle im Test"
 ---
 
 | Unsere Empfehlung | |

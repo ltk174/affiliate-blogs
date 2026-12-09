@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "puppenhaeuser vergleich robust detailreich erweiterbar"
 pfad: "/puppenhaeuser-vergleich-robust-detailreich-erweiterbar/"
+heroImage: "./bilder/puppenhaeuser-vergleich-robust-detailreich-erweiterbar.jpg"
+heroAlt: "Puppenhäuser Vergleich: robust, detailreich & erweiterbar"
 ---
 
 | Unsere Empfehlung | |
@@ -27,7 +29,7 @@ Du suchst ein robustes Puppenhaus mit vielen Details und Erweiterungsmöglichkei
 
 Im Test sind ein buntes Sounds-Highlight und zwei solide Holzmodelle. So findest du schnell das passende Haus für dein Kind und eure Spielideen.
 
-| | Worauf man beim Kauf von Puppenhäusern achten sollte |
+| ![Tipp](./bilder/10-tipp-grafik-papawelten-e1758131287102.png) | Worauf man beim Kauf von Puppenhäusern achten sollte |
 | --- | --- |
 | **Material & Verarbeitung:** Massives Holz wirkt langlebig und kippsicher. Kunststoff ist leichter und farbenfroh. Achte auf glatte Kanten und speichelfeste Lacke. Nützliche Infos zur Spielzeugprüfung gibt’s beim [TÜV](https://www.tuv.com/germany/de/spielzeugprüfung.html). **Größe & Maßstab:** Passt das Haus zu euren Figuren (ca. 10–15 cm, oft 1:12–1:16)? Lieber einmal nachmessen, dann gibt’s keine Enttäuschung. **Erweiterbarkeit:** Zusätzliche Möbel, Räume oder Licht sind super. So wächst das Puppenhaus mit. Kompatibilität spart Geld. **Stabilität & Aufbau:** Solide Verbindungen, gute Schrauben und eine klare Anleitung. Ein Haus steht und fällt mit der Montage. **Sicherheit:** Kleine Teile erst ab 3 Jahren. Prüfe Altersangaben und Hinweise zur EU-Spielzeugrichtlinie (z. B. [2009/48/EG](https://eur-lex.europa.eu/eli/dir/2009/48/2019-11-10)). | |
 

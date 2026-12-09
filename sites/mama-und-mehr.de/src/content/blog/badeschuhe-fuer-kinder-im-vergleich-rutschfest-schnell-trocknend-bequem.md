@@ -8,6 +8,8 @@ tags: ["Kinderschuhe"]
 affiliate: true
 keyword: "badeschuhe fuer kinder im vergleich rutschfest schnell trocknend bequem"
 pfad: "/badeschuhe-fuer-kinder-im-vergleich-rutschfest-schnell-trocknend-bequem/"
+heroImage: "./bilder/badeschuhe-fuer-kinder-im-vergleich-rutschfest-schnell-trocknend-bequem.jpg"
+heroAlt: "Badeschuhe für Kinder im Vergleich – rutschfest, schnell trocknend & bequem"
 ---
 
 | Unsere Empfehlung | |

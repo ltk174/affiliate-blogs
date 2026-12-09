@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "brettspiele kinder"
 pfad: "/brettspiele-kinder/"
+heroImage: "./bilder/brettspiele-fuer-kinder-altersstufen-lernfaktor-spass.jpg"
+heroAlt: "Brettspiele für Kinder: Altersstufen, Lernfaktor & Spaß"
 ---
 
 Es ist Sonntagnachmittag. Der Tee dampft. Bunte Spielsteine liegen auf dem Teppich. Unsere Kinder grinsen schon. Jetzt ist Brettspiel-Zeit.

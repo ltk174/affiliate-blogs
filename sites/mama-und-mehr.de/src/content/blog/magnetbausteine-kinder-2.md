@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "magnetbausteine kinder"
 pfad: "/magnetbausteine-kinder/"
+heroImage: "./bilder/magnetbausteine-kinder-im-test-sichere-kreative-sets-im-vergleich.jpg"
+heroAlt: "Magnetbausteine Kinder im Test: sichere, kreative Sets im Vergleich"
 ---
 
 | Unsere Empfehlung | |

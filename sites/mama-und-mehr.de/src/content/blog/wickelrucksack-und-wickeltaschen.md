@@ -8,6 +8,8 @@ tags: ["Wickelrucksack", "Wickeltasche"]
 affiliate: true
 keyword: "Wickelrucksäcke"
 pfad: "/wickelrucksack-und-wickeltaschen/"
+heroImage: "./bilder/wickelrucksack-20250708-153454.jpg"
+heroAlt: "Wickelrucksack - Vergleich und Empfehlungen (2025)"
 ---
 
 ## Unterwegs mit Baby ... und Wickelrucksack

@@ -8,6 +8,8 @@ tags: ["Wickeln & Babypflege"]
 affiliate: false
 keyword: "feuchttuchwaermer vergleich sanft temperierte tuecher fuer sensible babyhaut"
 pfad: "/feuchttuchwaermer-vergleich-sanft-temperierte-tuecher-fuer-sensible-babyhaut/"
+heroImage: "./bilder/feuchttuchwaermer-vergleich-sanft-temperierte-tuecher-fuer-sensible-babyhaut.jpg"
+heroAlt: "Feuchttuchwärmer Vergleich: Sanft temperierte Tücher für sensible Babyhaut"
 draft: true
 ---
 

@@ -35,13 +35,28 @@ npx astro build && python3 -I umzug/abgleich.py umzug/bericht/urls.tsv . <export
   `nicht lieferbar`; nicht in der Antwort = `nicht gefunden`. `name` ist automatisch aus dem Amazon-Titel gekürzt.
 - `kurzlinks.json`: 125 von 128 amzn.to-Links aufgelöst. Offen: `amzn.to/3XaksAy` (Kategorieseite, keine ASIN),
   `amzn.to/475u727vor` und `amzn.to/4f9tMxuvor` (im Text mit „vor“ verklebt, führen auf die Startseite).
-- Konverter mit `--produkte` und `--kurzlinks` gelaufen (ohne `--uploads`, Bilder fehlen noch): 257 von 310 Artikeln
+- Konverter mit `--produkte` und `--kurzlinks` gelaufen (zunächst ohne `--uploads`, siehe „Stand Bilder“): 257 von 310 Artikeln
   mit Affiliate-Links (1.460 `produkt:`-Links, 623 Produkte in `affiliate/produkte.json`).
 - Korrekturen im Konverter: Fettdruck mit Leerzeichen am Rand („** Text**“, auf der Seite als Sternchen sichtbar;
   vorher 1.298 Stellen), fehlendes Leerzeichen nach Links, leere Amazon-Links wurden zum Produkttitel,
   Produktboxen verschluckten den Fettdruck des folgenden Absatzes.
 - Bleibt wie im Original: Fettdruck über eine ganze Liste (`/baby-erstausstattung/`), „ausgestattet**. Und er**“
   (`/bollerwagen/`), „robust**,“ (`/sitzsack/`), Link mitten im Wort (`/magnetbausteine_test/`).
+
+## Stand Bilder (09.12.2026)
+
+- `wp-content/uploads` liegt als freigegebener Google-Drive-Ordner vor (Unterordner `uploads/uploads/<Jahr>/<Monat>`).
+  Geladen wurden nur die 484 Dateien, die die Artikel brauchen (Liste `bilder_offen` aus dem Lauf ohne `--uploads`):
+  422 Originale, bei 62 Bildern (vor allem `2025/07`) gibt es kein Original mehr, dann die größte Variante
+  (z. B. `-1024x768.jpg`), die auch im Artikel verlinkt war. Dateiliste über
+  `https://drive.google.com/embeddedfolderview?id=<Ordner-ID>`, Download über
+  `https://drive.usercontent.google.com/download?id=<Datei-ID>&export=download`.
+- Konverter mit `--uploads` gelaufen: keine Bilder offen oder fehlend. 308 Artikel mit Titelbild, 184 Bilder im Text
+  in 58 Artikeln, 475 Dateien (55 MB) in `src/content/blog/bilder/`. Abgleich unverändert (307 URLs erreichbar).
+- Die alten Titelbilder sind meist 1024 × 1024 px (quadratisch); das Layout zeigt sie im Bannerformat, das
+  Prüfskript warnt nur (Bestandsartikel). Sehr klein: `/rutschautos-kleinkinder-leise-kippsicher-und-langlebig-im-vergleich/`
+  (150 × 150 px) und `/luftreiniger-fuer-allergiker-test-2026-die-besten-geraete-fuer-familien/` (266 × 443 px);
+  beim Überarbeiten (`/artikel-aktualisieren`) durch ein Titelbild aus Canva ersetzen.
 
 ## Befunde (`bericht/befunde.json`)
 

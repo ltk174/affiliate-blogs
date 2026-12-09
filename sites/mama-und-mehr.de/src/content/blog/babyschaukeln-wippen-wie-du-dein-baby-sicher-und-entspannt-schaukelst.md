@@ -8,6 +8,8 @@ tags: ["Babyausstattung"]
 affiliate: true
 keyword: "babyschaukeln wippen wie du dein baby sicher und entspannt schaukelst"
 pfad: "/babyschaukeln-wippen-wie-du-dein-baby-sicher-und-entspannt-schaukelst/"
+heroImage: "./bilder/babyschaukeln-wippen-wie-du-dein-baby-sicher-und-entspannt-schaukelst.jpg"
+heroAlt: "Babyschaukeln & Wippen: Wie du dein Baby sicher und entspannt schaukelst"
 ---
 
 Babyschaukeln und Wippen sind für viele Eltern ein kleiner Rettungsanker im Alltag. Sie versprechen: freie Hände, ein zufriedenes Baby und vielleicht sogar einen warmen Kaffee, der nicht kalt wird. Zumindest in der Theorie.

@@ -8,6 +8,8 @@ tags: ["Kinderzimmer"]
 affiliate: true
 keyword: "tonie regal selber bauen"
 pfad: "/tonie-regal-selber-bauen/"
+heroImage: "./bilder/tonie-regal-selber-bauen-schritt-fuer-schritt-anleitung-kreative-ideen-fuer-dein-diy-regal.jpg"
+heroAlt: "Tonie Regal selber bauen: Schritt-für-Schritt-Anleitung & kreative Ideen für dein DIY-Regal"
 ---
 
 ## Einleitung: Warum ein Tonie Regal selber bauen?

@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "kindergeschirr set im vergleich bruchfest bpa frei und alltagstauglich"
 pfad: "/kindergeschirr-set-im-vergleich-bruchfest-bpa-frei-und-alltagstauglich/"
+heroImage: "./bilder/kindergeschirr-set-im-vergleich-bruchfest-bpa-frei-und-alltagstauglich.jpg"
+heroAlt: "Kindergeschirr Set im Vergleich: bruchfest, BPA-frei und alltagstauglich"
 ---
 
 | Unsere Empfehlung | |

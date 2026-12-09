@@ -8,6 +8,8 @@ tags: ["Baby-Spielzeug"]
 affiliate: true
 keyword: "babymobile vergleich beruhigend hochwertig sicher"
 pfad: "/babymobile-vergleich-beruhigend-hochwertig-sicher/"
+heroImage: "./bilder/babymobile-vergleich-beruhigend-hochwertig-sicher.jpg"
+heroAlt: "Babymobile Vergleich: beruhigend, hochwertig & sicher"
 ---
 
 | Unsere Empfehlung | |

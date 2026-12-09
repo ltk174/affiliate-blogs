@@ -8,6 +8,8 @@ tags: ["Haushalt"]
 affiliate: true
 keyword: "rutschfeste duschmatten im vergleich sicher schimmelarm familienfreundlich"
 pfad: "/rutschfeste-duschmatten-im-vergleich-sicher-schimmelarm-familienfreundlich/"
+heroImage: "./bilder/rutschfeste-duschmatten-im-vergleich-sicher-schimmelarm-familienfreundlich.jpg"
+heroAlt: "Rutschfeste Duschmatten im Vergleich: Sicher, schimmelarm & familienfreundlich"
 ---
 
 | Unsere Empfehlung | |

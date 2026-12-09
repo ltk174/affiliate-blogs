@@ -8,6 +8,8 @@ tags: ["Kindermöbel"]
 affiliate: true
 keyword: "kinderfreundliche moebel"
 pfad: "/kinderfreundliche-moebel/"
+heroImage: "./bilder/kinderfreundliche-moebel-robust-platzsparend-und-stilvoll-einrichten.jpg"
+heroAlt: "Kinderfreundliche Möbel: robust, platzsparend und stilvoll einrichten"
 ---
 
 Unser Wohnzimmer sah lange aus wie ein kleiner Abenteuerspielplatz. Bausteine, Puppenwagen, Kissenberge. Ich mochte das. Aber ich wünschte mir Möbel, die das Chaos bändigen. Ohne dass es steril wirkt. Und ohne, dass ich alle zwei Wochen etwas repariere. Also habe ich unser Zuhause nach und nach kinderfreundlich eingerichtet.

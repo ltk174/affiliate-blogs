@@ -8,6 +8,8 @@ tags: ["Elektronik"]
 affiliate: false
 keyword: "kinder smartwatch ortung datenschutz sinnvolle funktionen"
 pfad: "/kinder-smartwatch-ortung-datenschutz-sinnvolle-funktionen/"
+heroImage: "./bilder/kinder-smartwatch-ortung-datenschutz-sinnvolle-funktionen.jpg"
+heroAlt: "Kinder-Smartwatch: Ortung, Datenschutz & sinnvolle Funktionen"
 ---
 
 ## Kinder-Smartwatch: Was sie kann – und was Eltern wirklich davon haben

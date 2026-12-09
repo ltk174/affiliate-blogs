@@ -8,6 +8,8 @@ tags: ["Kinderzimmer"]
 affiliate: true
 keyword: "betthimmel baldachin im kinderzimmer sicher waehlen und richtig montieren"
 pfad: "/betthimmel-baldachin-im-kinderzimmer-sicher-waehlen-und-richtig-montieren/"
+heroImage: "./bilder/betthimmel-baldachin-im-kinderzimmer-sicher-waehlen-und-richtig-montieren.jpg"
+heroAlt: "Betthimmel & Baldachin im Kinderzimmer: sicher wählen und richtig montieren"
 ---
 
 Ein Betthimmel oder Baldachin im Kinderzimmer kann so viel ausmachen. Plötzlich wirkt das Bett wie eine kleine Höhle. Ein Rückzugsort, ein Kuschelplatz, manchmal sogar ein kleiner Zauberort.

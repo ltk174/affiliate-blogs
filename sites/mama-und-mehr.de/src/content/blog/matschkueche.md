@@ -8,6 +8,8 @@ tags: ["garten", "matschküche", "Spielküche outdoor"]
 affiliate: true
 keyword: "matschküche"
 pfad: "/matschkueche/"
+heroImage: "./bilder/matschkueche-20250708-153808.jpg"
+heroAlt: "Matschküche für Kinder: Test und Empfehlungen (2025)"
 ---
 
 In diesem Artikel stellen wir euch unsere **empfohlene Matschküche** vor und geben Euch **Tipps und Empfehlungen**, um Euch bei der Kaufentscheidung zu unterstützen.

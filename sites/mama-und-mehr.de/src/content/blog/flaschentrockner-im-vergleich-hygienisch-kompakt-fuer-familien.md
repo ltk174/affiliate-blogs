@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "flaschentrockner im vergleich hygienisch kompakt fuer familien"
 pfad: "/flaschentrockner-im-vergleich-hygienisch-kompakt-fuer-familien/"
+heroImage: "./bilder/flaschentrockner-im-vergleich-hygienisch-kompakt-fuer-familien.jpg"
+heroAlt: "Flaschentrockner im Vergleich: hygienisch & kompakt für Familien"
 ---
 
 | Unsere Empfehlung | |

@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "kinder fussballtor testsieger"
 pfad: "/kinder-fussballtor-testsieger/"
+heroImage: "./bilder/kinder-fussballtor-testsieger-die-besten-tore-fuer-garten-park-und-training-im-vergleich.jpg"
+heroAlt: "Kinder Fußballtor Testsieger: Die besten Tore für Garten, Park und Training im Vergleich"
 ---
 
 ## Kinder Fußballtor Testsieger: Die besten Tore für Garten, Park und Training im Vergleich

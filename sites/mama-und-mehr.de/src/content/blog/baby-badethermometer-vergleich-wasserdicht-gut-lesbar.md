@@ -8,6 +8,8 @@ tags: ["Wickeln & Babypflege"]
 affiliate: true
 keyword: "baby badethermometer vergleich wasserdicht gut lesbar"
 pfad: "/baby-badethermometer-vergleich-wasserdicht-gut-lesbar/"
+heroImage: "./bilder/baby-badethermometer-vergleich-wasserdicht-gut-lesbar.jpg"
+heroAlt: "Baby Badethermometer Vergleich: wasserdicht & gut lesbar"
 ---
 
 | Unsere Empfehlung | |

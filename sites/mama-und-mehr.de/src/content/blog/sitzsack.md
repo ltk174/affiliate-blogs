@@ -8,6 +8,8 @@ tags: ["Sitzsack", "Sitzsack Kinder"]
 affiliate: true
 keyword: "Sitzsack kinder"
 pfad: "/sitzsack/"
+heroImage: "./bilder/sitzsack-scaled-2.jpg"
+heroAlt: "Sitzsack für Kinder: Unsere Empfehlungen (2025)"
 ---
 
 In wohl kaum eine andere Sitzgelegenheit kann man sich so **gemütlich reinfallen lassen**, wie in einen **Sitzsack**. Außerdem sieht ein Sitzsack für Kinder meist auch noch niedlich aus und **passt daher ideal in jedes Kinderzimmer.**

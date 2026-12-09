@@ -8,6 +8,8 @@ tags: ["Kinderbekleidung"]
 affiliate: true
 keyword: "stoppersocken fuer kinder groessen materialien rutschschutz einfach erklaert"
 pfad: "/stoppersocken-fuer-kinder-groessen-materialien-rutschschutz-einfach-erklaert/"
+heroImage: "./bilder/stoppersocken-fuer-kinder-groessen-materialien-rutschschutz-einfach-erklaert.jpg"
+heroAlt: "Stoppersocken für Kinder: Größen, Materialien & Rutschschutz einfach erklärt"
 ---
 
 ## Stoppersocken für Kinder: Größe, Materialien & Rutschschutz

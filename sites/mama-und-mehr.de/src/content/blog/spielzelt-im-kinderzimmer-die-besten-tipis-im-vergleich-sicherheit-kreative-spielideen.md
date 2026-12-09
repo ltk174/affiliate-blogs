@@ -8,6 +8,8 @@ tags: ["Kinderzimmer"]
 affiliate: true
 keyword: "spielzelt im kinderzimmer die besten tipis im vergleich sicherheit kreative spielideen"
 pfad: "/spielzelt-im-kinderzimmer-die-besten-tipis-im-vergleich-sicherheit-kreative-spielideen/"
+heroImage: "./bilder/spielzelt-im-kinderzimmer-die-besten-tipis-im-vergleich-sicherheit-kreative-spielideen.jpg"
+heroAlt: "Spielzelt im Kinderzimmer: Die besten Tipis im Vergleich, Sicherheit & kreative Spielideen"
 ---
 
 ## Spielzelt Kinderzimmer: Die besten Tipi-Zelte im Vergleich

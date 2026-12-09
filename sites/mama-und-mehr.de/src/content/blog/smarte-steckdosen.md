@@ -8,6 +8,8 @@ tags: ["Smart Home"]
 affiliate: false
 keyword: "smarte steckdosen"
 pfad: "/smarte-steckdosen/"
+heroImage: "./bilder/smarte-steckdosen-im-vergleich-komfort-und-energie-sparen-im-alltag.jpg"
+heroAlt: "Smarte Steckdosen im Vergleich: Komfort und Energie sparen im Alltag"
 ---
 
 | Unsere Empfehlung | |

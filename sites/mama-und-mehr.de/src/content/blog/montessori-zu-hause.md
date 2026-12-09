@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: true
 keyword: "montessori zu hause"
 pfad: "/montessori-zu-hause/"
+heroImage: "./bilder/montessori-zu-hause-spielideen-ohne-teures-spielzeug.jpg"
+heroAlt: "Montessori zu Hause: Spielideen ohne teures Spielzeug"
 ---
 
 Montessori zu Hause funktioniert auch ohne teures Spielzeug. Wirklich. Du brauchst vor allem Zeit, Geduld und ein bisschen Ordnung. Der Rest ist oft schon da. In deinen Schränken. In der Küche. Oder draußen in der Natur.

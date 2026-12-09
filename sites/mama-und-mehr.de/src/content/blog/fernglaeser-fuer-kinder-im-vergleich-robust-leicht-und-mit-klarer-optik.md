@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "fernglaeser fuer kinder im vergleich robust leicht und mit klarer optik"
 pfad: "/fernglaeser-fuer-kinder-im-vergleich-robust-leicht-und-mit-klarer-optik/"
+heroImage: "./bilder/fernglaeser-fuer-kinder-im-vergleich-robust-leicht-und-mit-klarer-optik.jpg"
+heroAlt: "Ferngläser für Kinder im Vergleich: robust, leicht und mit klarer Optik"
 ---
 
 | Unsere Empfehlung | |

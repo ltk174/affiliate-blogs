@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "matschkueche wassertisch altersempfehlung sicherheit pflege"
 pfad: "/matschkueche-wassertisch-altersempfehlung-sicherheit-pflege/"
+heroImage: "./bilder/matschkueche-wassertisch-altersempfehlung-sicherheit-pflege.jpg"
+heroAlt: "Matschküche & Wassertisch: Altersempfehlung, Sicherheit & Pflege"
 ---
 
 Eine Matschküche im Garten oder ein Wassertisch auf dem Balkon – das klingt nach Kindheit pur. Nach nassen Hosen, dreckigen Händen und glücklichen Gesichtern.

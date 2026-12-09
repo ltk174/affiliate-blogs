@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: false
 keyword: "baby tracker apps wie sinnvoll sind sie wirklich und was ist mit dem datenschutz"
 pfad: "/baby-tracker-apps-wie-sinnvoll-sind-sie-wirklich-und-was-ist-mit-dem-datenschutz/"
+heroImage: "./bilder/baby-tracker-apps-wie-sinnvoll-sind-sie-wirklich-und-was-ist-mit-dem-datenschutz.jpg"
+heroAlt: "Baby-Tracker-Apps: Wie sinnvoll sind sie wirklich – und was ist mit dem Datenschutz?"
 ---
 
 Die ersten Wochen mit Baby fühlen sich oft an wie ein einziges großes Fragezeichen.

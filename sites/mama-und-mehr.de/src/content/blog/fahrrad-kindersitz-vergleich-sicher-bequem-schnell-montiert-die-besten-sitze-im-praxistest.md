@@ -8,6 +8,8 @@ tags: ["Kinderfahrzeuge & Fahrräder"]
 affiliate: true
 keyword: "fahrrad kindersitz vergleich sicher bequem schnell montiert die besten sitze im praxistest"
 pfad: "/fahrrad-kindersitz-vergleich-sicher-bequem-schnell-montiert-die-besten-sitze-im-praxistest/"
+heroImage: "./bilder/fahrrad-kindersitz-vergleich-sicher-bequem-schnell-montiert-die-besten-sitze-im-praxistest.jpg"
+heroAlt: "Fahrrad-Kindersitz Vergleich: sicher, bequem & schnell montiert – die besten Sitze im Praxistest"
 ---
 
 | Unsere Empfehlung | |

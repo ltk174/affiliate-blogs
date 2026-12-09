@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "baby led weaning einstieg utensilien sicherheit leicht gemacht"
 pfad: "/baby-led-weaning-einstieg-utensilien-sicherheit-leicht-gemacht/"
+heroImage: "./bilder/baby-led-weaning-einstieg-utensilien-sicherheit-leicht-gemacht.jpg"
+heroAlt: "Baby-led Weaning: Einstieg, Utensilien & Sicherheit leicht gemacht"
 ---
 
 Als mein Baby das erste Mal ein Brokkoli-Röschen in der Hand hielt, blieb die Zeit kurz stehen. Kleine Finger, große Augen und ein entschlossener Griff. Kein Brei, kein Löffel. Nur echter Brokkoli und ganz viel Neugier. In diesem Moment habe ich verstanden, warum Baby-led Weaning so viele Familien begeistert.

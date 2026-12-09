@@ -8,6 +8,8 @@ tags: ["Fliegen mit Baby", "Fliegen mit kleinind"]
 affiliate: true
 keyword: "Fliegen mit Baby"
 pfad: "/fliegen_mit_baby/"
+heroImage: "./bilder/fliegen-mit-baby-2-20250708-153410.jpg"
+heroAlt: "Fliegen mit Baby: Unsere Erfahrungen und Tipps"
 ---
 
 Für einen Teil von Paul & Lotte ging es auf die **erste Flugreisemit Kleinkindern**. Ein Besuch bei Oma und Opa in Hamburg stand an. **Fliegen mit Baby oder Kleinkind ist schon etwas Besonderes.** Wir waren daher ziemlich aufgeregt, ob alles gut gehen wird. Soviel können wir vorab verraten: Unsere beiden Kleinen (16 Monate alt) waren richtig entspannt und haben ihre ersten Flüge mit Bravour gemeistert. Trotzdem waren wir Eltern nach dem Flug ziemlich erledigt...
@@ -30,6 +32,11 @@ Von der **Buchung** über die **Sitzplatzauswahl** bis hin zur **Sicherheitskont
 - Um die Kleinen beim **Druckausgleich** zu unterstützen, gebt eine halbe Stunde vor dem Flug **abschwellende Nasentropfen**
 - Während **Start und Landung** sollten die Kleinen **Essen oder Trinken bzw. einen Schnuller** benutzen
 - Und last but not least: **Seit selbst entspannt und ruhig**, dann sind es Eure Kleinen meistens auch
+
+![Fliegen mit Baby: Unsere Erfahrungen und Tipps](./bilder/1-6cd44850-4624-4524-afaf-eccbc96f3e7b-1024x768.jpg)
+![Fliegen mit Baby: Unsere Erfahrungen und Tipps](./bilder/img-2345-768x1024.jpg)
+![Fliegen mit Baby: Unsere Erfahrungen und Tipps](./bilder/img-2346-768x1024.jpg)
+![Fliegen mit Baby: Unsere Erfahrungen und Tipps](./bilder/img-2348-768x1024.jpg)
 
 ## Checkliste Fliegen mit Baby: Was sollte ins Handgepäck
 

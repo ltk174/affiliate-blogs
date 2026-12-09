@@ -8,6 +8,8 @@ tags: ["Babyphone"]
 affiliate: true
 keyword: "babyphone mit kamera im vergleich"
 pfad: "/babyphone-mit-kamera-im-vergleich/"
+heroImage: "./bilder/babyphone-mit-kamera-im-vergleich-4-starke-modelle-fuer-jedes-budget.jpg"
+heroAlt: "Babyphone mit Kamera im Vergleich: 4 starke Modelle für jedes Budget"
 ---
 
 | Unsere Empfehlung | |

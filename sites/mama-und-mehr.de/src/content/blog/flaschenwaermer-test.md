@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "flaschenwärmer"
 pfad: "/flaschenwaermer-test/"
+heroImage: "./bilder/welcher-flaschenwaermer-ist-der-beste-grosser-vergleich-persoenliche-erfahrungen-2024.jpg"
+heroAlt: "Welcher Flaschenwärmer ist der beste? Großer Vergleich & persönliche Erfahrungen"
 ---
 
 | Unsere Empfehlung | |

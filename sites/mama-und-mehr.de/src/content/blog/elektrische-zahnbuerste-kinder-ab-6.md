@@ -8,6 +8,8 @@ tags: ["Elektronik"]
 affiliate: true
 keyword: "elektrische zahnbuerste kinder ab 6"
 pfad: "/elektrische-zahnbuerste-kinder-ab-6/"
+heroImage: "./bilder/elektrische-zahnbuerste-kinder-ab-3-im-vergleich-welche-lohnt-sich-wirklich.jpg"
+heroAlt: "Elektrische Kinderzahnbürste ab 6 Jahren im Test: Welche ist wirklich gut für Kinderzähne?"
 ---
 
 ## Elektrische Kinderzahnbürste ab 6 Jahren im Vergleich: Welche passt wirklich zu deinem Kind?

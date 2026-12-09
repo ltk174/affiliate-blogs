@@ -8,6 +8,8 @@ tags: ["Wickeln & Babypflege"]
 affiliate: false
 keyword: "windeleimer vergleich"
 pfad: "/windeleimer-vergleich/"
+heroImage: "./bilder/windeleimer-vergleich-geruchsneutral-hygienisch-und-alltagstauglich-im-praxistest.jpg"
+heroAlt: "Windeleimer Vergleich: Geruchsneutral, hygienisch und alltagstauglich im Praxistest"
 ---
 
 | Unsere Empfehlung | |

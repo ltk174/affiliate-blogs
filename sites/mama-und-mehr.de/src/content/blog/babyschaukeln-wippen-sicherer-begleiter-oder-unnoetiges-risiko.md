@@ -8,6 +8,8 @@ tags: ["Babyausstattung"]
 affiliate: true
 keyword: "babyschaukeln wippen sicherer begleiter oder unnoetiges risiko"
 pfad: "/babyschaukeln-wippen-sicherer-begleiter-oder-unnoetiges-risiko/"
+heroImage: "./bilder/babyschaukeln-wippen-sicherer-begleiter-oder-unnoetiges-risiko.jpg"
+heroAlt: "Babyschaukeln & Wippen: Sicherer Begleiter oder unnötiges Risiko?"
 ---
 
 Babyschaukeln und Wippen sind für viele Eltern ein echter Rettungsanker im Alltag. Ein paar Minuten Hände frei, während das Baby entspannt schaukelt – klingt traumhaft, oder?

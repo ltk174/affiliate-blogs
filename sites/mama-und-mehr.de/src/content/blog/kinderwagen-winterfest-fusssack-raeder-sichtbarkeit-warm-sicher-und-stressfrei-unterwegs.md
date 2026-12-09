@@ -8,6 +8,8 @@ tags: ["Buggy & Kinderwagen"]
 affiliate: true
 keyword: "kinderwagen winterfest fusssack raeder sichtbarkeit warm sicher und stressfrei unterwegs"
 pfad: "/kinderwagen-winterfest-fusssack-raeder-sichtbarkeit-warm-sicher-und-stressfrei-unterwegs/"
+heroImage: "./bilder/kinderwagen-winterfest-fusssack-raeder-sichtbarkeit-warm-sicher-und-stressfrei-unterwegs.jpg"
+heroAlt: "Kinderwagen winterfest: Fußsack, Räder & Sichtbarkeit – warm, sicher und stressfrei unterwegs"
 ---
 
 Wenn der Atem kleine Wölkchen macht und der Gehweg glitzert, will ich raus. Frische Luft tut uns gut, auch im Winter. Aber nur, wenn der Kinderwagen mitspielt. Warm. Sicher. Und ohne nervige Ausfälle auf halber Strecke.

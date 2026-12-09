@@ -8,6 +8,8 @@ tags: ["Wickeln & Babypflege"]
 affiliate: true
 keyword: "wickelkommode richtig einrichten hoehe sicherheit stauraum fuer entspannte wickelzeiten"
 pfad: "/wickelkommode-richtig-einrichten-hoehe-sicherheit-stauraum-fuer-entspannte-wickelzeiten/"
+heroImage: "./bilder/wickelkommode-richtig-einrichten-hoehe-sicherheit-stauraum-fuer-entspannte-wickelzeiten.jpg"
+heroAlt: "Wickelkommode richtig einrichten: Höhe, Sicherheit & Stauraum für entspannte Wickelzeiten"
 ---
 
 ## Wickelkommode richtig einrichten: Höhe, Sicherheit & Stauraum für entspannte Wickelzeiten

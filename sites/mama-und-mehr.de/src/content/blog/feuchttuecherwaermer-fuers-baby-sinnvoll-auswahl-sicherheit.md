@@ -8,6 +8,8 @@ tags: ["Wickeln & Babypflege"]
 affiliate: true
 keyword: "feuchttuecherwaermer fuers baby sinnvoll auswahl sicherheit"
 pfad: "/feuchttuecherwaermer-fuers-baby-sinnvoll-auswahl-sicherheit/"
+heroImage: "./bilder/feuchttuecherwaermer-fuers-baby-sinnvoll-auswahl-sicherheit.jpg"
+heroAlt: "Feuchttücherwärmer fürs Baby: Sinnvoll, Auswahl & Sicherheit"
 ---
 
 Feuchttücherwärmer fürs Baby klingen im ersten Moment ein bisschen nach Luxus, oder?

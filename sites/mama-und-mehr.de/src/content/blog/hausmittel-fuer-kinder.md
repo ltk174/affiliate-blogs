@@ -8,6 +8,8 @@ tags: ["Kinderbücher"]
 affiliate: true
 keyword: "tiptoi bücher"
 pfad: "/hausmittel_fuer_kinder/"
+heroImage: "./bilder/5b4ef5f5-ec55-4316-aecf-9b4fa770130a-20250708-154127.webp"
+heroAlt: "Hausmittel für Kinder - Natürlich gesund durch den Winter"
 ---
 
 Hausmittel sind seit Generationen bewährte Helfer bei kleineren Beschwerden, vor allem bei Kindern. Sie sind nicht nur sanft und natürlich, sondern oft auch schnell zur Hand. Ob bei Erkältungen, Bauchschmerzen oder kleinen Verletzungen – mit den richtigen Hausmitteln kannst du deinem Kind liebevoll und sicher helfen. In diesem Beitrag zeigen wir dir, welche Hausmittel besonders gut für Kinder geeignet sind und wie du sie richtig anwendest.

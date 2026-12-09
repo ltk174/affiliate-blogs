@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "spielzeug organisieren mit rotationssystem kisten cleverer ordnung mehr ruhe im kinderzimmer"
 pfad: "/spielzeug-organisieren-mit-rotationssystem-kisten-cleverer-ordnung-mehr-ruhe-im-kinderzimmer/"
+heroImage: "./bilder/spielzeug-organisieren-mit-rotationssystem-kisten-cleverer-ordnung-mehr-ruhe-im-kinderzimmer.jpg"
+heroAlt: "Spielzeug organisieren: Mit Rotationssystem, Kisten & cleverer Ordnung mehr Ruhe im Kinderzimmer"
 ---
 
 ## Warum ein Ordnungssystem fürs Spielzeug?

@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: false
 keyword: "camping mit kindern ausruestung schlaf sicherheit dein guide fuer stressfreie abenteuer"
 pfad: "/camping-mit-kindern-ausruestung-schlaf-sicherheit-dein-guide-fuer-stressfreie-abenteuer/"
+heroImage: "./bilder/camping-mit-kindern-ausruestung-schlaf-sicherheit-dein-guide-fuer-stressfreie-abenteuer.jpg"
+heroAlt: "Camping mit Kindern: Ausrüstung, Schlaf & Sicherheit – Dein Guide für stressfreie Abenteuer"
 ---
 
 ## Camping mit Kindern: Ein echtes Abenteuer für die ganze Familie

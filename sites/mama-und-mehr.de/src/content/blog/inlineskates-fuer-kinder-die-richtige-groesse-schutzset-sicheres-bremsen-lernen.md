@@ -8,6 +8,8 @@ tags: ["Kinderfahrzeuge & Fahrräder"]
 affiliate: true
 keyword: "inlineskates fuer kinder die richtige groesse schutzset sicheres bremsen lernen"
 pfad: "/inlineskates-fuer-kinder-die-richtige-groesse-schutzset-sicheres-bremsen-lernen/"
+heroImage: "./bilder/inlineskates-fuer-kinder-die-richtige-groesse-schutzset-sicheres-bremsen-lernen.jpg"
+heroAlt: "Inlineskates für Kinder: Die richtige Größe, Schutzset & sicheres Bremsen lernen"
 ---
 
 Ich weiß noch genau, wie mein Sohn das erste Mal auf Inlineskates stand. Die Knie haben gezittert, die Augen haben gestrahlt – und ich hatte gleichzeitig Herzklopfen und Gänsehaut. Vielleicht stehst du gerade an genau diesem Punkt: Dein Kind möchte Inlineskates, und du fragst dich, welche Größe, welches Schutzset und wie das mit dem Bremsen überhaupt klappt.

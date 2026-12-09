@@ -8,6 +8,8 @@ tags: ["Kinderzimmer"]
 affiliate: true
 keyword: "spielzelte fuers kinderzimmer materialien sicherheit kreative ideen"
 pfad: "/spielzelte-fuers-kinderzimmer-materialien-sicherheit-kreative-ideen/"
+heroImage: "./bilder/spielzelte-fuers-kinderzimmer-materialien-sicherheit-kreative-ideen.jpg"
+heroAlt: "Spielzelte fürs Kinderzimmer: Materialien, Sicherheit & kreative Ideen"
 ---
 
 ## Spielzelte fürs Kinderzimmer: Materialien, Sicherheit & kreative Ideen

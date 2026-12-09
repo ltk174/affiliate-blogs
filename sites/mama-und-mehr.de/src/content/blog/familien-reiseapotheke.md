@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: false
 keyword: "familien reiseapotheke"
 pfad: "/familien-reiseapotheke/"
+heroImage: "./bilder/familien-reiseapotheke-medikamente-verbandszeug-und-notfall-checkliste.jpg"
+heroAlt: "Familien-Reiseapotheke: Medikamente, Verbandszeug und Notfall-Checkliste"
 ---
 
 Kaum ist der Urlaub geplant, denke ich an Sonnencreme, Tickets und Snacks. Und dann an das Wichtigste: unsere Reiseapotheke. Sie hat uns schon oft den Tag gerettet.

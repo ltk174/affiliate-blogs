@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "stillkissen vergleich die besten ergonomischen stuetzenden waschbaren stillkissen im test"
 pfad: "/stillkissen-vergleich-die-besten-ergonomischen-stuetzenden-waschbaren-stillkissen-im-test/"
+heroImage: "./bilder/stillkissen-vergleich-die-besten-ergonomischen-stuetzenden-waschbaren-stillkissen-im-test.jpg"
+heroAlt: "Stillkissen Vergleich: Die besten ergonomischen, stützenden & waschbaren Stillkissen im Test"
 ---
 
 | Unsere Empfehlung | |

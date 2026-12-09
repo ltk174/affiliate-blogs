@@ -8,6 +8,8 @@ tags: ["Kinderbekleidung"]
 affiliate: true
 keyword: "kinder schneeanzug im vergleich warm wasserdicht robust fuer aktive winterkinder"
 pfad: "/kinder-schneeanzug-im-vergleich-warm-wasserdicht-robust-fuer-aktive-winterkinder/"
+heroImage: "./bilder/kinder-schneeanzug-im-vergleich-warm-wasserdicht-robust-fuer-aktive-winterkinder.jpg"
+heroAlt: "Kinder Schneeanzug im Vergleich: warm, wasserdicht & robust für aktive Winterkinder"
 ---
 
 | Unsere Empfehlung | |

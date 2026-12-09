@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: true
 keyword: "uv schutz fuer kinder sonnensegel kleidung kinderwagen"
 pfad: "/uv-schutz-fuer-kinder-sonnensegel-kleidung-kinderwagen/"
+heroImage: "./bilder/uv-schutz-fuer-kinder-sonnensegel-kleidung-kinderwagen.jpg"
+heroAlt: "UV-Schutz für Kinder: Sonnensegel, Kleidung & Kinderwagen"
 ---
 
 ## UV-Schutz für Kinder im Alltag: so wird Sonne entspannt

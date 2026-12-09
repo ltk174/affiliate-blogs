@@ -8,6 +8,8 @@ tags: ["Haustiere"]
 affiliate: false
 keyword: "katzenbrunnen vergleich"
 pfad: "/katzenbrunnen-vergleich/"
+heroImage: "./bilder/katzenbrunnen-vergleich-leise-hygienisch-und-leicht-zu-reinigen.jpg"
+heroAlt: "Katzenbrunnen Vergleich: leise, hygienisch und leicht zu reinigen"
 ---
 
 | Unsere Empfehlung | |

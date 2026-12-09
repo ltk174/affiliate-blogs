@@ -8,6 +8,8 @@ tags: ["Kinderbekleidung"]
 affiliate: false
 keyword: "rutschfeste kindersocken im vergleich welche anti rutsch socken wirklich sicher und kuschelig sind"
 pfad: "/rutschfeste-kindersocken-im-vergleich-welche-anti-rutsch-socken-wirklich-sicher-und-kuschelig-sind/"
+heroImage: "./bilder/rutschfeste-kindersocken-im-vergleich-welche-anti-rutsch-socken-wirklich-sicher-und-kuschelig-sind.jpg"
+heroAlt: "Rutschfeste Kindersocken im Vergleich: Welche Anti-Rutsch-Socken wirklich sicher und kuschelig sind"
 ---
 
 | Unsere Empfehlung | |

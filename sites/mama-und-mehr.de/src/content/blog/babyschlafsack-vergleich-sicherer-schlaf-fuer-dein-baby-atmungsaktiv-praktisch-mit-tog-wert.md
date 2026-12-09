@@ -8,6 +8,8 @@ tags: ["Babykleidung"]
 affiliate: true
 keyword: "babyschlafsack vergleich sicherer schlaf fuer dein baby atmungsaktiv praktisch mit tog wert"
 pfad: "/babyschlafsack-vergleich-sicherer-schlaf-fuer-dein-baby-atmungsaktiv-praktisch-mit-tog-wert/"
+heroImage: "./bilder/babyschlafsack-vergleich-sicherer-schlaf-fuer-dein-baby-atmungsaktiv-praktisch-mit-tog-wert.jpg"
+heroAlt: "Babyschlafsack Vergleich: Sicherer Schlaf für dein Baby – atmungsaktiv, praktisch & mit TOG-Wert"
 ---
 
 | Unsere Empfehlung | |

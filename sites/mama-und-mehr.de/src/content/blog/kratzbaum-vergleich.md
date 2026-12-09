@@ -8,6 +8,8 @@ tags: ["Haustiere"]
 affiliate: true
 keyword: "kratzbaum vergleich"
 pfad: "/kratzbaum-vergleich/"
+heroImage: "./bilder/kratzbaum-vergleich-stabil-platzsparend-langlebig-mein-ehrlicher-test-mit-3-favoriten.jpg"
+heroAlt: "Kratzbaum Vergleich: stabil, platzsparend, langlebig – mein ehrlicher Test mit 3 Favoriten"
 ---
 
 | Unsere Empfehlung | |

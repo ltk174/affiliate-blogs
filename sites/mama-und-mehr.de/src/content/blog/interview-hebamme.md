@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: true
 keyword: "Hebamme"
 pfad: "/interview-hebamme/"
+heroImage: "./bilder/hebamme-interview4-20250708-153412.jpg"
+heroAlt: "Interview mit Hebamme Daniela Prem"
 ---
 
 ---
@@ -80,7 +82,7 @@ xxx
 
 [https://www.inhebammenhand.at](https://www.inhebammenhand.at)
 
-##
+## ![Interview mit Hebamme Daniela Prem](./bilder/20200501-120853-jpg.webp)
 
 - **[Guter Hoffnung – Hebammenwissen für Mama und Baby](produkt:a-3466310768)**
 - **[Hebammen-Gesundheitswissen](produkt:a-383381408x)**

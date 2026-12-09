@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "hautvertraegliche kinderschminke im vergleich abwaschbar sicher ohne mikroplastik"
 pfad: "/hautvertraegliche-kinderschminke-im-vergleich-abwaschbar-sicher-ohne-mikroplastik/"
+heroImage: "./bilder/hautvertraegliche-kinderschminke-im-vergleich-abwaschbar-sicher-ohne-mikroplastik.jpg"
+heroAlt: "Hautverträgliche Kinderschminke im Vergleich: abwaschbar, sicher & ohne Mikroplastik"
 ---
 
 | Unsere Empfehlung | |

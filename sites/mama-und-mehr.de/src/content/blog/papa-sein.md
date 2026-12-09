@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: false
 keyword: "papa sein"
 pfad: "/papa-sein/"
+heroImage: "./bilder/img-3569-scaled.jpg"
+heroAlt: "Papa sein – mein größtes Abenteuer (und meine größte Herausforderung)"
 ---
 
 ## Papa sein – mein größtes Abenteuer (und meine größte Herausforderung)

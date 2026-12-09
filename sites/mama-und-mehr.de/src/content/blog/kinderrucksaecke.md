@@ -8,6 +8,8 @@ tags: ["Kinderrucksack", "Rucksäcke"]
 affiliate: true
 keyword: "Kinderrucksäcke"
 pfad: "/kinderrucksaecke/"
+heroImage: "./bilder/kinderrucksaecke-20250708-153824.jpg"
+heroAlt: "Kinderrucksack - Test und Empfehlungen (2025)"
 ---
 
 Der **richtige Kinderrucksack ist ein Muss für aktive Kinder**. Sie wollen ihre eigenen Sachen tragen und ihre Unabhängigkeit zeigen. Aber **welcher Kinderrucksack ist empfehlenswert** und **worauf sollten Eltern beim Kauf achten?**

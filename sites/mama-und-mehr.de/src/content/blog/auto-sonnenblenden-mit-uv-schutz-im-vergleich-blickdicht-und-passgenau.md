@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: true
 keyword: "auto sonnenblenden mit uv schutz im vergleich blickdicht und passgenau"
 pfad: "/auto-sonnenblenden-mit-uv-schutz-im-vergleich-blickdicht-und-passgenau/"
+heroImage: "./bilder/auto-sonnenblenden-mit-uv-schutz-im-vergleich-blickdicht-und-passgenau.jpg"
+heroAlt: "Auto-Sonnenblenden mit UV-Schutz im Vergleich: blickdicht und passgenau"
 ---
 
 | Unsere Empfehlung | |

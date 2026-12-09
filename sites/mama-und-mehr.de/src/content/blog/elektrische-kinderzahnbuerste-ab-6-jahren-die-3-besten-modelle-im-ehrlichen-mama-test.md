@@ -8,6 +8,8 @@ tags: ["Elektronik"]
 affiliate: true
 keyword: "elektrische kinderzahnbuerste ab 6 jahren die 3 besten modelle im ehrlichen mama test"
 pfad: "/elektrische-kinderzahnbuerste-ab-6-jahren-die-3-besten-modelle-im-ehrlichen-mama-test/"
+heroImage: "./bilder/elektrische-kinderzahnbuerste-ab-6-jahren-die-3-besten-modelle-im-ehrlichen-mama-test.jpg"
+heroAlt: "Elektrische Kinderzahnbürste ab 6 Jahren: Die 3 besten Modelle im ehrlichen Mama-Test"
 ---
 
 ##

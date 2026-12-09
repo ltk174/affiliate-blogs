@@ -8,6 +8,8 @@ tags: ["Kinderschuhe"]
 affiliate: true
 keyword: "lauflernschuhe babys im vergleich flexibel barfussnah und alltagstauglich"
 pfad: "/lauflernschuhe-babys-im-vergleich-flexibel-barfussnah-und-alltagstauglich/"
+heroImage: "./bilder/lauflernschuhe-babys-im-vergleich-flexibel-barfussnah-und-alltagstauglich.jpg"
+heroAlt: "Lauflernschuhe Babys im Vergleich: Flexibel, barfußnah und alltagstauglich"
 ---
 
 | Unsere Empfehlung | |

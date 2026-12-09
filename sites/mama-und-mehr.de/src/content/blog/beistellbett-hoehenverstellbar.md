@@ -8,6 +8,8 @@ tags: ["Babybetten"]
 affiliate: true
 keyword: "beistellbett hoehenverstellbar"
 pfad: "/beistellbett-hoehenverstellbar/"
+heroImage: "./bilder/beistellbett-vergleich-die-besten-hoehenverstellbaren-sicheren-baby-beistellbetten-im-test.jpg"
+heroAlt: "Baby-Beistellbett Vergleich: Sicher & Höhenverstellbar – Die besten Modelle im Test"
 ---
 
 | Unsere Empfehlung | |

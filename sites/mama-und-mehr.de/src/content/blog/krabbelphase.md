@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: true
 keyword: "krabbelphase"
 pfad: "/krabbelphase/"
+heroImage: "./bilder/krabbelphase-warum-bewegung-fuer-babys-so-wichtig-ist-entwicklung-foerderung-tipps.jpg"
+heroAlt: "Krabbelphase: Warum Bewegung für Babys so wichtig ist – Entwicklung, Förderung & Tipps"
 ---
 
 ## Krabbelphase: Warum Bewegung für Babys so wichtig ist – Entwicklung, Förderung & Tipps

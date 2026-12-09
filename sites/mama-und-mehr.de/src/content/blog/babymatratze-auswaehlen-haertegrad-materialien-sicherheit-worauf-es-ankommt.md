@@ -8,6 +8,8 @@ tags: ["Babybetten"]
 affiliate: true
 keyword: "babymatratze auswaehlen haertegrad materialien sicherheit worauf es ankommt"
 pfad: "/babymatratze-auswaehlen-haertegrad-materialien-sicherheit-worauf-es-ankommt/"
+heroImage: "./bilder/babymatratze-auswaehlen-haertegrad-materialien-sicherheit-worauf-es-ankommt.jpg"
+heroAlt: "Babymatratze auswählen: Härtegrad, Materialien & Sicherheit – Worauf es ankommt"
 ---
 
 ## Die richtige Babymatratze: Ein Thema, das viele Eltern beschäftigt

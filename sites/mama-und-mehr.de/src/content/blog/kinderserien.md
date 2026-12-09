@@ -8,6 +8,8 @@ tags: ["Kinderbücher"]
 affiliate: true
 keyword: "kinderserien"
 pfad: "/kinderserien/"
+heroImage: "./bilder/image-20250708-154128.png"
+heroAlt: "Kinderserien – Empfehlungen für unterhaltsames und lehrreiches Fernsehen"
 ---
 
 **## -50% ## Aktuell gibt es ein tolles Angebot bei Amazon, schaut es euch mal an: [Ravensburger tiptoi Starter-Set – Stift](produkt:a-b09tprpdf9)**

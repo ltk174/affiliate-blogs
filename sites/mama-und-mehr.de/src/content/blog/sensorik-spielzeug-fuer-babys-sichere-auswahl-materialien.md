@@ -8,6 +8,8 @@ tags: ["Baby-Spielzeug"]
 affiliate: true
 keyword: "sensorik spielzeug fuer babys sichere auswahl materialien"
 pfad: "/sensorik-spielzeug-fuer-babys-sichere-auswahl-materialien/"
+heroImage: "./bilder/sensorik-spielzeug-fuer-babys-sichere-auswahl-materialien.jpg"
+heroAlt: "Sensorik-Spielzeug für Babys: sichere Auswahl & Materialien"
 ---
 
 Ich liebe diesen Moment, wenn kleine Finger zum ersten Mal über eine neue Oberfläche streichen. Erst zögerlich. Dann mutig. Ein Rascheln, ein Knistern, ein leises Klingeln. Man sieht förmlich, wie das Hirn arbeitet und die Augen größer werden. Genau das ist Sensorik-Spielzeug. Es lädt Babys ein, die Welt mit allen Sinnen zu entdecken – sanft, sicher und spielerisch.

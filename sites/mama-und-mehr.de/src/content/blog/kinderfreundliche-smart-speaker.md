@@ -8,6 +8,8 @@ tags: ["Smart Home"]
 affiliate: true
 keyword: "kinderfreundliche smart speaker"
 pfad: "/kinderfreundliche-smart-speaker/"
+heroImage: "./bilder/kinderfreundliche-smart-speaker-im-vergleich-datenschutz-elternsteuerung-im-alltagstest.jpg"
+heroAlt: "Kinderfreundliche Smart Speaker im Vergleich: Datenschutz & Elternsteuerung im Alltagstest"
 ---
 
 | Unsere Empfehlung | |

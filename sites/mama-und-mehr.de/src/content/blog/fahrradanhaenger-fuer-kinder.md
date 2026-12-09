@@ -8,6 +8,8 @@ tags: ["Kinderfahrzeuge & Fahrräder"]
 affiliate: false
 keyword: "fahrradanhaenger fuer kinder"
 pfad: "/fahrradanhaenger-fuer-kinder/"
+heroImage: "./bilder/fahrradanhaenger-fuer-kinder-im-vergleich-sicher-praktisch-im-alltagstest.jpg"
+heroAlt: "Fahrradanhänger für Kinder im Vergleich – sicher & praktisch im Alltagstest"
 ---
 
 | Unsere Empfehlung | |

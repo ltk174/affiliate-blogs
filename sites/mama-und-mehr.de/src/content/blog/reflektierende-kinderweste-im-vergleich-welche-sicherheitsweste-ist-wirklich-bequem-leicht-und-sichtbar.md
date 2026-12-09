@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: true
 keyword: "reflektierende kinderweste im vergleich welche sicherheitsweste ist wirklich bequem leicht und sichtbar"
 pfad: "/reflektierende-kinderweste-im-vergleich-welche-sicherheitsweste-ist-wirklich-bequem-leicht-und-sichtbar/"
+heroImage: "./bilder/reflektierende-kinderweste-im-vergleich-welche-sicherheitsweste-ist-wirklich-bequem-leicht-und-sichtbar.jpg"
+heroAlt: "Reflektierende Kinderweste im Vergleich: Welche Sicherheitsweste ist wirklich bequem, leicht und sichtbar?"
 ---
 
 | Unsere Empfehlung | |

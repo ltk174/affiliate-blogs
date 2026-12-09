@@ -8,6 +8,8 @@ tags: ["Smart Home"]
 affiliate: true
 keyword: "smart home fuer familien sicherheit komfort und einfache steuerung"
 pfad: "/smart-home-fuer-familien-sicherheit-komfort-und-einfache-steuerung/"
+heroImage: "./bilder/smart-home-fuer-familien-sicherheit-komfort-und-einfache-steuerung.jpg"
+heroAlt: "Smart Home für Familien: Sicherheit, Komfort und einfache Steuerung"
 ---
 
 Es ist 7:15 Uhr. Der Frühstückstisch ist ein kleiner Flughafen. Brotdosen, Saft, ein verlorener Turnbeutel. Ich rufe nur noch „Wir sind weg!“. Und das Haus macht mit: Lichter aus, Heizung runter, Roboter saugt später. Ich atme durch und wir gehen zur Tür. So fühlt sich Smart Home für Familien an. Nicht wie Spielerei. Sondern wie ein freundlicher Helfer.

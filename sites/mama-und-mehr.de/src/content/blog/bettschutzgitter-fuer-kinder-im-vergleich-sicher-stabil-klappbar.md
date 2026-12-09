@@ -8,6 +8,8 @@ tags: ["Baby- und Kinderbetten"]
 affiliate: true
 keyword: "bettschutzgitter fuer kinder im vergleich sicher stabil klappbar"
 pfad: "/bettschutzgitter-fuer-kinder-im-vergleich-sicher-stabil-klappbar/"
+heroImage: "./bilder/bettschutzgitter-fuer-kinder-im-vergleich-sicher-stabil-klappbar.jpg"
+heroAlt: "Bettschutzgitter für Kinder im Vergleich – sicher, stabil & klappbar"
 ---
 
 | Unsere Empfehlung | |

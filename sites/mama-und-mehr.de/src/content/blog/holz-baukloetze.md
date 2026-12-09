@@ -8,6 +8,8 @@ tags: ["Bauklötze", "Bausteine", "Holz-Bauklötze", "Holz-Bausteine"]
 affiliate: true
 keyword: "Bauklötze holz"
 pfad: "/holz-baukloetze/"
+heroImage: "./bilder/baukloetze-20250708-153555.jpg"
+heroAlt: "Die besten Bauklötze aus Holz (2025)"
 ---
 
 Bauklötzen aus Holz gehören unserer Meinung nach zur Grundausstattung für kleine Entdecker. Mit kaum einem anderen Spielzeug können Eure Kleinen so gut ihre **Geschicklichkeit**, ihre **Kreativität** und die **Hand-Augen-Koordination trainieren.**

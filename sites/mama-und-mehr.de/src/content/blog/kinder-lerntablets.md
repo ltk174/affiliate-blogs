@@ -8,6 +8,8 @@ tags: ["Elektronik"]
 affiliate: false
 keyword: "kinder lerntablets"
 pfad: "/kinder-lerntablets/"
+heroImage: "./bilder/kinder-lerntablets-im-vergleich-robust-werbefrei-altersgerecht.jpg"
+heroAlt: "Kinder-Lerntablets im Vergleich: robust, werbefrei & altersgerecht"
 ---
 
 | Unsere Empfehlung | |

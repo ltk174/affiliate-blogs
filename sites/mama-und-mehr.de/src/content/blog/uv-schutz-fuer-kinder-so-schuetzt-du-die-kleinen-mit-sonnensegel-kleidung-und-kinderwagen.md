@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: true
 keyword: "uv schutz fuer kinder so schuetzt du die kleinen mit sonnensegel kleidung und kinderwagen"
 pfad: "/uv-schutz-fuer-kinder-so-schuetzt-du-die-kleinen-mit-sonnensegel-kleidung-und-kinderwagen/"
+heroImage: "./bilder/uv-schutz-fuer-kinder-so-schuetzt-du-die-kleinen-mit-sonnensegel-kleidung-und-kinderwagen.jpg"
+heroAlt: "UV-Schutz für Kinder: So schützt du die Kleinen mit Sonnensegel, Kleidung und Kinderwagen"
 ---
 
 ## Warum ist UV-Schutz für Kinder so wichtig?

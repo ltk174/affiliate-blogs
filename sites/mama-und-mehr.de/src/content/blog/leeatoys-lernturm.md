@@ -9,6 +9,8 @@ affiliate: false
 keyword: "Leea Toys Lernturm"
 pfad: "/leeatoys-lernturm/"
 seoTitel: "Der Leea Toys Lernturm - Test und Erfahrungen von Mama und mehr"
+heroImage: "./bilder/leea-toys-titel-scaled-1-20250708-153527.jpg"
+heroAlt: "Der Leea Toys Lernturm - Test und Erfahrungen"
 ---
 
 **Ein Lernturm eröffnet unseren Kindern eine neue Welt.** Sie können praktisch auf Augenhöhe bei Allem dabei sein, was wir Großen so tun. Das kann z.B. in der Küche beim Kochen sein oder im Badezimmer beim Zähneputzen. So entdecken Eure Kleinen nicht nur neue Dinge, sondern stärken auch ihre motorischen Fähigkeiten.
@@ -27,6 +29,12 @@ Wir haben uns als Zubehör für unseren Test die **Rutsche mit Magnettafel** und
 
 Der Lernturm kam super schnell bei uns an und war **sicher verpackt**, sodass er vor Transportschäden gut geschützt ist. Mit dem **beiliegenden Werkzeug** (Inbusschlüssel) und der gut bebilderten und **verständlichen Anleitung** war der **Aufbau in rd. 30 Minuten von einer Person erledigt**. Zu zweit wäre man sicher noch ein bisschen schneller.
 
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/leetoys-lernturm-12-768x1024.jpg)
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/leetoys-lernturm-18-1024x1024.jpg)
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/leetoys-lernturm-17-1024x1024.jpg)
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/leetoys-lernturm-16-768x1024.jpg)
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/leetoys-lernturm-11-768x1024.jpg)
+
 Im beiliegenden Booklet sind die **verschiedenen Anwendungsbereiche und Erweiterungsmöglichkeiten** noch einmal mit einem kleinen Bildchen dargestellt. Dieses Booklet könnt Ihr Euch auch direkt bei Leea Toys [hier](https://leeatoys.eu/leeas-turm) runterladen.
 
 Die beiden verfügbaren Größen M und XL haben **folgende Abmessungen**:
@@ -43,17 +51,29 @@ Gleich nach dem Aufstellen haben unsere Beiden (22 Monate) den Lernturm schon gl
 
 Das Tolle war, dass beide Kinder dabei nebeneinander wirklich viel Platz hatten. Außerdem ist der Lernturm **sehr stabil** und durch die **Querstreben vorne und hinten**, können die Kleinen auch **nicht einfach nach hinten fallen** wie z.B. wenn sie auf einem Stuhl stehen würden. Bei kleineren Kindern kann man auch noch das Brett, das in unserem Fall als Stufe eingesetzt ist, als Rückwand verwenden, um ein Rausfallen zu verhindern.
 
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/leetoys-lernturm-12-768x1024.jpg)
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/leetoys-lernturm-09-768x1024.jpg)
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/leetoys-lernturm-05-984x1024.jpg)
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/leetoys-lernturm-02-768x1024.jpg)
+
 Den ersten Test hat der Lernturm von Leea Toys also schon einmal mit Bravour bestanden. **So richtig begeistert waren wir dann von den Aktivitätsbrettern und der Rutsche.**
 
 Das **Motorikbrett** "Baum des Lebens" ist wunderschön verarbeitet und die Formen zum Einsetzten greifen sich sehr hochwertig an und sind perfekt verarbeitet. Das hat nicht nur sichtlich Spaß gemacht, sondern ist auch ein tolles **Entwicklungsspiel** für die **Feinmotorik**, die **Hand-Augen-Koordination** und das **Erlernen des 3-Punkt-Griffes**.
 
 Das **Rutschbrett mit Magnettafel** ist aber definitiv das **Highlight** für uns. Die Kleinen konnten sich gar nicht entscheiden, ob sie nun Rutschen, auf die Tafel malen oder die Tafel mit Magneten verschönern. Sie lieben es, auf den Turm zu klettern und uns so laut sie können ein "Haaalloooo Mama, Haaalloooo Papa" zuzurufen. Und mit Begeisterung und vollem Einsatz rutschen Sie hinunter. Aber nicht nur die Kinder selber, sondern auch Ihre Kuscheltiere, Autos, Murmeln und eigentlich alles, was sie finden können. Die Rutsche ist dabei in mehreren Stufen **höhenverstellbar**.
 
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/leetoys-lernturm-03-768x1024.jpg)
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/leetoys-lernturm-08-768x1024.jpg)
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/leetoys-lernturm-05-984x1024.jpg)
+
 ## Material, Verarbeitung und Preis
 
 Der Leea Toys Lernturm wird zum Großteil aus **Birkensperrholz** hergestellt. Einige Teile bestehen aus **Vollholz**. Der Turm ist wie wir finden sehr stabil und wir hatten nie Sorgen, dass er umkippen könnte. Durch die **praktischen Rollen** ist der Lernturm außerdem leicht zu bewegen und an unterschiedlichsten Orten schnell einsatzbereit. Die verwendeten **Farben basieren allesamt auf Wasserbasis** und sind absolut unschädlich.
 
 Den Leea Toys Lernturm gibt es ab **245 Euro für die Größe M** bzw. **255 Euro für die Größe XL**.Der Preis wirkt zwar im Vergleich zu manch anderen Lerntürmen etwas hoch, dafür überzeugt das Modell von Leea Toys durch seine hohe Verarbeitungsqualität sowie das wirklich toll durchdachte Konzept mit unzähligen Verwendungsmöglichkeiten und tollem Zubehör.
+
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/7cc20b25-e66f-4b2b-a371-7c456af689f7-3-1024x1024.jpg)
+- ![Der Leea Toys Lernturm - Test und Erfahrungen](./bilder/4d998502-2b5a-4895-8ce7-feac6c441024-819x1024.jpg)
 
 ## **Wo kann man den Leea Toys Lernturm kaufen?**
 

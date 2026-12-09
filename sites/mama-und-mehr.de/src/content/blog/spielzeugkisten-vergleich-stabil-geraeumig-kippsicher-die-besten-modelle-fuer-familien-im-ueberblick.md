@@ -8,6 +8,8 @@ tags: ["Kindermöbel"]
 affiliate: true
 keyword: "spielzeugkisten vergleich stabil geraeumig kippsicher die besten modelle fuer familien im ueberblick"
 pfad: "/spielzeugkisten-vergleich-stabil-geraeumig-kippsicher-die-besten-modelle-fuer-familien-im-ueberblick/"
+heroImage: "./bilder/spielzeugkisten-vergleich-stabil-geraeumig-kippsicher-die-besten-modelle-fuer-familien-im-ueberblick.jpg"
+heroAlt: "Spielzeugkisten Vergleich: Stabil, geräumig & kippsicher – Die besten Modelle für Familien im Überblick"
 ---
 
 | Unsere Empfehlung | |

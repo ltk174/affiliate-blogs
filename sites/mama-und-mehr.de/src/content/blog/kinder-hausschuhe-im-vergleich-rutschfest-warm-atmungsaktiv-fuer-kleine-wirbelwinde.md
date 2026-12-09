@@ -8,6 +8,8 @@ tags: ["Kinderschuhe"]
 affiliate: true
 keyword: "kinder hausschuhe im vergleich rutschfest warm atmungsaktiv fuer kleine wirbelwinde"
 pfad: "/kinder-hausschuhe-im-vergleich-rutschfest-warm-atmungsaktiv-fuer-kleine-wirbelwinde/"
+heroImage: "./bilder/kinder-hausschuhe-im-vergleich-rutschfest-warm-atmungsaktiv-fuer-kleine-wirbelwinde.jpg"
+heroAlt: "Kinder-Hausschuhe im Vergleich: rutschfest, warm & atmungsaktiv für kleine Wirbelwinde"
 ---
 
 | Unsere Empfehlung | |

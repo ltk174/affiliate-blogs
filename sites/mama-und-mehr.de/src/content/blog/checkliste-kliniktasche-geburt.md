@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: true
 keyword: "kliniktasche geburt checkliste"
 pfad: "/checkliste-kliniktasche-geburt/"
+heroImage: "./bilder/checkliste-was-gehoert-wirklich-in-die-kliniktasche-zur-geburt-die-beste-liste-fuer-mama-baby-papa-inkl-pdf.jpg"
+heroAlt: "Checkliste: Was gehört wirklich in die Kliniktasche zur Geburt?"
 ---
 
 Die Zeit rund um die Geburt ist aufregend, voller Vorfreude und – wenn wir ehrlich sind – manchmal auch ein bisschen chaotisch. Spätestens ab dem dritten Trimester schleicht sich die Frage ein: **Was muss eigentlich alles in die Kliniktasche?** Ich weiß noch, wie ich vor meiner ersten Geburt gefühlt das halbe Haus eingepackt hätte, nur um dann festzustellen: Vieles davon blieb ungenutzt. Aber keine Sorge, mit dieser Checkliste bist du bestens vorbereitet – ohne unnötigen Ballast!

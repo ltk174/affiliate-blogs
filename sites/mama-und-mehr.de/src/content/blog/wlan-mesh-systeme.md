@@ -8,6 +8,8 @@ tags: ["Smart Home"]
 affiliate: true
 keyword: "wlan mesh systeme"
 pfad: "/wlan-mesh-systeme/"
+heroImage: "./bilder/wlan-mesh-systeme-im-vergleich-stabiles-internet-fuer-familien.jpg"
+heroAlt: "WLAN-Mesh-Systeme im Vergleich: Stabiles Internet für Familien"
 ---
 
 | Unsere Empfehlung | |

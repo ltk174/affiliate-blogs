@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: false
 keyword: "gartenwerkzeug fuer kinder robust sicher altersgerecht auswaehlen"
 pfad: "/gartenwerkzeug-fuer-kinder-robust-sicher-altersgerecht-auswaehlen/"
+heroImage: "./bilder/gartenwerkzeug-fuer-kinder-robust-sicher-altersgerecht-auswaehlen.jpg"
+heroAlt: "Gartenwerkzeug für Kinder: Robust, sicher & altersgerecht auswählen"
 ---
 
 Ein eigenes kleines Gartenwerkzeug in der Hand zu haben, ist für viele Kinder etwas ganz Besonderes.

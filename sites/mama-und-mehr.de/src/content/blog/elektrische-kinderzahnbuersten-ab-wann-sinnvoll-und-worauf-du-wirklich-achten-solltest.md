@@ -8,6 +8,8 @@ tags: ["Wickeln & Babypflege"]
 affiliate: true
 keyword: "elektrische kinderzahnbuersten ab wann sinnvoll und worauf du wirklich achten solltest"
 pfad: "/elektrische-kinderzahnbuersten-ab-wann-sinnvoll-und-worauf-du-wirklich-achten-solltest/"
+heroImage: "./bilder/elektrische-kinderzahnbuersten-ab-wann-sinnvoll-und-worauf-du-wirklich-achten-solltest.jpg"
+heroAlt: "Elektrische Kinderzahnbürsten: Ab wann sinnvoll und worauf du wirklich achten solltest"
 ---
 
 Ich erinnere mich noch gut an die erste elektrische Zahnbürste bei uns im Bad. Nicht meine, nicht die meines Mannes – nein, die von unserem damals dreijährigen Wirbelwind. Die Zahnbürste hat gesummt, unser Kind hat gekichert, und ich habe mich gefragt: Ist das jetzt eigentlich schon sinnvoll? Oder einfach nur ein weiteres Gadget im Badezimmer?

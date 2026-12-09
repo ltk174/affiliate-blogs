@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "turnmatten fuer kinder im vergleich rutschfest stossdaempfend sicher spielen"
 pfad: "/turnmatten-fuer-kinder-im-vergleich-rutschfest-stossdaempfend-sicher-spielen/"
+heroImage: "./bilder/turnmatten-fuer-kinder-im-vergleich-rutschfest-stossdaempfend-sicher-spielen.jpg"
+heroAlt: "Turnmatten für Kinder im Vergleich: Rutschfest, stoßdämpfend & sicher spielen"
 ---
 
 | Unsere Empfehlung | |

@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "experimentierkaesten fuer kinder sicher auswaehlen spielerisch foerdern"
 pfad: "/experimentierkaesten-fuer-kinder-sicher-auswaehlen-spielerisch-foerdern/"
+heroImage: "./bilder/experimentierkaesten-fuer-kinder-sicher-auswaehlen-spielerisch-foerdern.jpg"
+heroAlt: "Experimentierkästen für Kinder: sicher auswählen & spielerisch fördern"
 ---
 
 ## Experimentierkästen für Kinder: sicher auswählen & fördern

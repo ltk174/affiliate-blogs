@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "snackbecher fuer kleinkinder auslaufsicher bpa frei hygienisch im alltagstest"
 pfad: "/snackbecher-fuer-kleinkinder-auslaufsicher-bpa-frei-hygienisch-im-alltagstest/"
+heroImage: "./bilder/snackbecher-fuer-kleinkinder-auslaufsicher-bpa-frei-hygienisch-im-alltagstest.jpg"
+heroAlt: "Snackbecher für Kleinkinder: auslaufsicher, BPA-frei & hygienisch im Alltagstest"
 ---
 
 Snackbecher standen bei mir lange auf der „Brauche ich das wirklich?“-Liste. So ein typisches Produkt, bei dem man denkt: Nett, aber wahrscheinlich überflüssig. Bis das erste Mal eine halbe Packung Maisflips im Auto verteilt lag. Und im Kinderwagen. Und in der Wickeltasche.

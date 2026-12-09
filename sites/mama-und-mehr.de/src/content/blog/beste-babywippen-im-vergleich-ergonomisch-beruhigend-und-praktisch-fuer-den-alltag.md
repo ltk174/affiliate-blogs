@@ -8,6 +8,8 @@ tags: ["Babyausstattung"]
 affiliate: true
 keyword: "beste babywippen im vergleich ergonomisch beruhigend und praktisch fuer den alltag"
 pfad: "/beste-babywippen-im-vergleich-ergonomisch-beruhigend-und-praktisch-fuer-den-alltag/"
+heroImage: "./bilder/beste-babywippen-im-vergleich-ergonomisch-beruhigend-und-praktisch-fuer-den-alltag.jpg"
+heroAlt: "Beste Babywippen im Vergleich: Ergonomisch, beruhigend und praktisch für den Alltag"
 ---
 
 | Unsere Empfehlung | |

@@ -9,6 +9,8 @@ affiliate: true
 keyword: "stubenwagen"
 pfad: "/stubenwagen/"
 seoTitel: "Die besten Stubenwagen (2025) - Test und Empfehlungen - mit Empfehlungen von Mama und mehr"
+heroImage: "./bilder/sandro-gonzalez-hqnlzjisak0-unsplash-1-e1620732098182-20250708-153604.jpg"
+heroAlt: "Die besten Stubenwagen (2025) - Test und Empfehlungen"
 ---
 
 ## Ein Stubenwagen gehört für viele zur Grundausstattung für werdende Eltern

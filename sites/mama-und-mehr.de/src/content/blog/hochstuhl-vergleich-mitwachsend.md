@@ -8,6 +8,8 @@ tags: ["Füttern & Stillen"]
 affiliate: true
 keyword: "hochstuhl vergleich mitwachsend"
 pfad: "/hochstuhl-vergleich-mitwachsend/"
+heroImage: "./bilder/hochstuhl-vergleich-mitwachsend-und-leicht-zu-reinigen-ehrlicher-mama-test.jpg"
+heroAlt: "Hochstuhl Vergleich: Mitwachsend und leicht zu reinigen – ehrlicher Mama-Test"
 ---
 
 | Unsere Empfehlung | |

@@ -8,6 +8,8 @@ tags: ["Haushalt"]
 affiliate: true
 keyword: "bester saugroboter"
 pfad: "/bester-saugroboter/"
+heroImage: "./bilder/bester-saugroboter-fuer-tierhaare-vergleichstest-erfahrungen-und-klare-empfehlungen.jpg"
+heroAlt: "Bester Saugroboter für Tierhaare: Vergleichstest, Erfahrungen und klare Empfehlungen"
 ---
 
 | Unsere Empfehlung | |

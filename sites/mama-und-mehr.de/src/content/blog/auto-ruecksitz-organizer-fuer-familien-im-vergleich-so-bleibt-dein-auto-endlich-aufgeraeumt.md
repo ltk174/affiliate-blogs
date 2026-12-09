@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: true
 keyword: "auto ruecksitz organizer fuer familien im vergleich so bleibt dein auto endlich aufgeraeumt"
 pfad: "/auto-ruecksitz-organizer-fuer-familien-im-vergleich-so-bleibt-dein-auto-endlich-aufgeraeumt/"
+heroImage: "./bilder/auto-ruecksitz-organizer-fuer-familien-im-vergleich-so-bleibt-dein-auto-endlich-aufgeraeumt.jpg"
+heroAlt: "Auto Rücksitz-Organizer für Familien im Vergleich: So bleibt dein Auto endlich aufgeräumt"
 ---
 
 | Unsere Empfehlung | |

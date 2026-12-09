@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: false
 keyword: "winterurlaub mit kleinkind kleidung schlitten sicherheit entspannt rodeln statt frieren"
 pfad: "/winterurlaub-mit-kleinkind-kleidung-schlitten-sicherheit-entspannt-rodeln-statt-frieren/"
+heroImage: "./bilder/winterurlaub-mit-kleinkind-kleidung-schlitten-sicherheit-entspannt-rodeln-statt-frieren.jpg"
+heroAlt: "Winterurlaub mit Kleinkind: Kleidung, Schlitten, Sicherheit – entspannt rodeln statt frieren"
 ---
 
 Der erste Winterurlaub mit Kleinkind fühlt sich an wie ein kleines Abenteuer. Alles ist neu. Alles ist weiß. Und du fragst dich: Friert mein Kind? Ist der Hang zu steil? Habe ich das Richtige eingepackt?

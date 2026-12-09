@@ -8,6 +8,8 @@ tags: ["Haushalt"]
 affiliate: true
 keyword: "wischroboter vergleich leise helfer mit starker navigation fuer ein entspanntes zuhause"
 pfad: "/wischroboter-vergleich-leise-helfer-mit-starker-navigation-fuer-ein-entspanntes-zuhause/"
+heroImage: "./bilder/wischroboter-vergleich-leise-helfer-mit-starker-navigation-fuer-ein-entspanntes-zuhause.jpg"
+heroAlt: "Wischroboter Vergleich: Leise Helfer mit starker Navigation für ein entspanntes Zuhause"
 ---
 
 | Unsere Empfehlung | |

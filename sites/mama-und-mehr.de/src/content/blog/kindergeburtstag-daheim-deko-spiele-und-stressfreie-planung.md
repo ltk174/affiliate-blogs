@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: true
 keyword: "kindergeburtstag daheim deko spiele und stressfreie planung"
 pfad: "/kindergeburtstag-daheim-deko-spiele-und-stressfreie-planung/"
+heroImage: "./bilder/kindergeburtstag-daheim-deko-spiele-und-stressfreie-planung.jpg"
+heroAlt: "Kindergeburtstag daheim: Deko, Spiele und stressfreie Planung"
 ---
 
 ## Warum der Kindergeburtstag daheim gar nicht so kompliziert ist

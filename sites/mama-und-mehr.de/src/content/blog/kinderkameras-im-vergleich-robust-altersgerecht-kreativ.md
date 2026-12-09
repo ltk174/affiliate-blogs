@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "kinderkameras im vergleich robust altersgerecht kreativ"
 pfad: "/kinderkameras-im-vergleich-robust-altersgerecht-kreativ/"
+heroImage: "./bilder/kinderkameras-im-vergleich-robust-altersgerecht-kreativ.jpg"
+heroAlt: "Kinderkameras im Vergleich: robust, altersgerecht, kreativ"
 ---
 
 ## Kinderkameras im Vergleich: robust, altersgerecht, kreativ

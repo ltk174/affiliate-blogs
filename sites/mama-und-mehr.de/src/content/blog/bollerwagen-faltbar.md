@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: false
 keyword: "bollerwagen faltbar"
 pfad: "/bollerwagen-faltbar/"
+heroImage: "./bilder/bollerwagen-faltbar-im-praxistest-3-modelle-die-wirklich-was-wegschaffen.jpg"
+heroAlt: "Bollerwagen faltbar im Praxistest: 3 Modelle, die wirklich was wegschaffen"
 ---
 
 | Unsere Empfehlung | |

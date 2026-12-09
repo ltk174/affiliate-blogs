@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "fussballtor decathlon testsieger"
 pfad: "/fussballtor-decathlon-testsieger/"
+heroImage: "./bilder/decathlon-fussballtor-alternative-das-ist-unser-testsieger-fuer-den-garten.jpg"
+heroAlt: "Decathlon Fußballtor : Das ist unser Testsieger"
 ---
 
 ## Decathlon Fußballtor Alternative: Das ist unser Testsieger für den Garten

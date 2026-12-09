@@ -8,6 +8,8 @@ tags: ["Kinderfahrzeuge & Fahrräder"]
 affiliate: true
 keyword: "kinderfahrraeder vergleich leicht robust und kindgerecht"
 pfad: "/kinderfahrraeder-vergleich-leicht-robust-und-kindgerecht/"
+heroImage: "./bilder/kinderfahrraeder-vergleich-leicht-robust-und-kindgerecht.jpg"
+heroAlt: "Kinderfahrräder Vergleich: leicht, robust und kindgerecht"
 ---
 
 | Unsere Empfehlung | |
@@ -25,7 +27,7 @@ Du suchst ein leichtes, robustes und kindgerechtes Bike? In meinem Kinderfahrrä
 
 Ich schaue auf Gewicht, Handling und Alltagstauglichkeit. Kurz, ehrlich und aus Elternsicht. So triffst du schnell die richtige Wahl.
 
-| | Worauf man beim Kauf von Kinderfahrrädern achten sollte |
+| ![Tipp](./bilder/4-tipp-grafik-papawelten-e1758131287102.png) | Worauf man beim Kauf von Kinderfahrrädern achten sollte |
 | --- | --- |
 | **1. Gewicht:** Je leichter, desto besser. Kleine Fahrerinnen und Fahrer steuern sichere Räder unter ca. 8–9 kg viel entspannter. **2. Größe & Ergonomie:** Sattelhöhe zur Innenbeinlänge passend wählen. Lenker und Sattel sollten mitwachsen. **3. Bremsen & Bedienung:** Handbremsen mit kurzen Hebeln, griffige Reifen und ein rutschfester Griffbereich helfen enorm. Rücktritt ist Geschmackssache. **4. Reifen & Wartung:** Luftreifen dämpfen besser. Pannenschutz spart Nerven. Kugellager sorgen für ruhiges Rollen. **5. Sicherheit & Licht:** Reflektoren, Kettenschutz und Klingel sind Pflicht. Für die Straße empfehle ich ein StVZO-Lichtset. | |
 

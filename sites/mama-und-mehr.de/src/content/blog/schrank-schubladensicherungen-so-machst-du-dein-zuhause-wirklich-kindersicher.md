@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: true
 keyword: "schrank schubladensicherungen so machst du dein zuhause wirklich kindersicher"
 pfad: "/schrank-schubladensicherungen-so-machst-du-dein-zuhause-wirklich-kindersicher/"
+heroImage: "./bilder/schrank-schubladensicherungen-so-machst-du-dein-zuhause-wirklich-kindersicher.jpg"
+heroAlt: "Schrank- & Schubladensicherungen: So machst du dein Zuhause wirklich kindersicher"
 ---
 
 Kaum können unsere Kleinen krabbeln oder sich hochziehen, wird plötzlich jeder Schrank spannend. Jede Schublade ein Abenteuer. Und wir Eltern? Rennen hinterher, halten Türen zu und denken: „Das kann doch nicht die Lösung sein.“

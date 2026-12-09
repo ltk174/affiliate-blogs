@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "lernspielzeug fuer kleinkinder"
 pfad: "/lernspielzeug-fuer-kleinkinder/"
+heroImage: "./bilder/lernspielzeug-fuer-kleinkinder-im-vergleich-sicher-sinnvoll-und-spielerisch-foerdern.jpg"
+heroAlt: "Lernspielzeug für Kleinkinder im Vergleich: sicher, sinnvoll und spielerisch fördern"
 ---
 
 | Unsere Empfehlung | |

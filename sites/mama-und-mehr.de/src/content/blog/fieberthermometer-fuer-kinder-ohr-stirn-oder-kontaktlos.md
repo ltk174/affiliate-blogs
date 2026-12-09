@@ -8,6 +8,8 @@ tags: ["Ratgeber"]
 affiliate: true
 keyword: "fieberthermometer fuer kinder ohr stirn oder kontaktlos"
 pfad: "/fieberthermometer-fuer-kinder-ohr-stirn-oder-kontaktlos/"
+heroImage: "./bilder/fieberthermometer-fuer-kinder-ohr-stirn-oder-kontaktlos.jpg"
+heroAlt: "Fieberthermometer für Kinder: Ohr, Stirn oder kontaktlos?"
 ---
 
 ## Fiebermessen bei Kindern: So findest du die Methode, die zu euch passt

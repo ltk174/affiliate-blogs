@@ -8,6 +8,8 @@ tags: ["Elektronik"]
 affiliate: false
 keyword: "kinderkopfhoerer im vergleich"
 pfad: "/kinderkopfhoerer-im-vergleich/"
+heroImage: "./bilder/kinderkopfhoerer-im-vergleich-lautstaerkebegrenzt-robust-und-alltagstauglich.jpg"
+heroAlt: "Kinderkopfhörer im Vergleich: lautstärkebegrenzt, robust und alltagstauglich"
 ---
 
 | Unsere Empfehlung | |

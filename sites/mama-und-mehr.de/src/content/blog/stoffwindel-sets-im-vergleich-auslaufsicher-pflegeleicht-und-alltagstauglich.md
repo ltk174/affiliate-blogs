@@ -8,6 +8,8 @@ tags: ["Wickeln & Babypflege"]
 affiliate: true
 keyword: "stoffwindel sets im vergleich auslaufsicher pflegeleicht und alltagstauglich"
 pfad: "/stoffwindel-sets-im-vergleich-auslaufsicher-pflegeleicht-und-alltagstauglich/"
+heroImage: "./bilder/stoffwindel-sets-im-vergleich-auslaufsicher-pflegeleicht-und-alltagstauglich.jpg"
+heroAlt: "Stoffwindel-Sets im Vergleich: auslaufsicher, pflegeleicht und alltagstauglich"
 ---
 
 | Unsere Empfehlung | |

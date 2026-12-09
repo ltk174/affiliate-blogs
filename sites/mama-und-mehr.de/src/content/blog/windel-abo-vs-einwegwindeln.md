@@ -8,6 +8,8 @@ tags: ["Wickeln & Babypflege"]
 affiliate: false
 keyword: "windel abo vs einwegwindeln"
 pfad: "/windel-abo-vs-einwegwindeln/"
+heroImage: "./bilder/windel-abo-vs-einwegwindeln-kosten-komfort-nachhaltigkeit-im-alltagstest.jpg"
+heroAlt: "Windel-Abo vs. Einwegwindeln: Kosten, Komfort & Nachhaltigkeit im Alltagstest"
 ---
 
 ## Windel-Abo vs. Einwegwindeln: Was passt zu uns als Familie?

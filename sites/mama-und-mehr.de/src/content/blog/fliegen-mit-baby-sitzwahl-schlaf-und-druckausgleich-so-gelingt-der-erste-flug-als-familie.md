@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: true
 keyword: "fliegen mit baby sitzwahl schlaf und druckausgleich so gelingt der erste flug als familie"
 pfad: "/fliegen-mit-baby-sitzwahl-schlaf-und-druckausgleich-so-gelingt-der-erste-flug-als-familie/"
+heroImage: "./bilder/fliegen-mit-baby-sitzwahl-schlaf-und-druckausgleich-so-gelingt-der-erste-flug-als-familie.jpg"
+heroAlt: "Fliegen mit Baby: Sitzwahl, Schlaf und Druckausgleich – So gelingt der erste Flug als Familie"
 ---
 
 ## Fliegen mit Baby: Unsere Erfahrung und was du wissen solltest

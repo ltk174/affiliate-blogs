@@ -8,6 +8,8 @@ tags: ["Kinderzimmer"]
 affiliate: true
 keyword: "akustik im kinderzimmer"
 pfad: "/akustik-im-kinderzimmer/"
+heroImage: "./bilder/akustik-im-kinderzimmer-verbessern-teppiche-vorhaenge-paneele.jpg"
+heroAlt: "Akustik im Kinderzimmer verbessern: Teppiche, Vorhänge, Paneele"
 ---
 
 Morgens um sieben. Bauklötze klackern, ein Holzauto brummt, und irgendwo singt eine Spieluhr gegen den Echo an. Ich stehe mit dem Kaffee in der Tür und denke: Hübsch ist das Zimmer. Aber der Klang? Der ist hart.

@@ -8,6 +8,8 @@ tags: ["Unterwegs mit Kindern"]
 affiliate: true
 keyword: "kindersitze fuers auto"
 pfad: "/kindersitze-fuers-auto/"
+heroImage: "./bilder/kindersitze-fuers-auto-im-vergleich-sicherheit-komfort-im-alltagstest.jpg"
+heroAlt: "Kindersitze fürs Auto im Vergleich: Sicherheit & Komfort im Alltagstest"
 ---
 
 | Unsere Empfehlung | |

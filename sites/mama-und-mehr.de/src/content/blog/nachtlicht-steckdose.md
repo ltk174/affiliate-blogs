@@ -8,6 +8,8 @@ tags: ["Kinderzimmer"]
 affiliate: true
 keyword: "nachtlicht Steckdose"
 pfad: "/nachtlicht-steckdose/"
+heroImage: "./bilder/nachtlicht-fuer-die-steckdose-unser-testsieger-fuer-mehr-geborgenheit-im-kinderzimmer.jpg"
+heroAlt: "Nachtlicht für die Steckdose: Unser Testsieger steht fest"
 ---
 
 | Unsere Empfehlung | |

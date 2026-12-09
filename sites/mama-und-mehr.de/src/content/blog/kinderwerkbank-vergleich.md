@@ -8,6 +8,8 @@ tags: ["Spielzeug"]
 affiliate: true
 keyword: "kinderwerkbank vergleich"
 pfad: "/kinderwerkbank-vergleich/"
+heroImage: "./bilder/kinderwerkbaenke-im-vergleich-robust-realistisch-mit-zubehoer.jpg"
+heroAlt: "Kinderwerkbank im Vergleich: robust, realistisch & mit Zubehör"
 ---
 
 | Unsere Empfehlung | |

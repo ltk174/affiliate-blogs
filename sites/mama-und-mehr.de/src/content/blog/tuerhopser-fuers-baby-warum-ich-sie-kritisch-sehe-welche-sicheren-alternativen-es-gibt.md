@@ -8,6 +8,8 @@ tags: ["Alltag & Sicherheit"]
 affiliate: true
 keyword: "tuerhopser fuers baby warum ich sie kritisch sehe welche sicheren alternativen es gibt"
 pfad: "/tuerhopser-fuers-baby-warum-ich-sie-kritisch-sehe-welche-sicheren-alternativen-es-gibt/"
+heroImage: "./bilder/tuerhopser-fuers-baby-warum-ich-sie-kritisch-sehe-welche-sicheren-alternativen-es-gibt.jpg"
+heroAlt: "Türhopser fürs Baby: Warum ich sie kritisch sehe & welche sicheren Alternativen es gibt"
 ---
 
 Türhopser fürs Baby sehen auf den ersten Blick super praktisch aus. Das Baby hängt sicher eingeklemmt im Stoff, lacht, hüpft fröhlich vor sich hin – und wir Eltern haben kurz die Hände frei. Klingt verlockend, oder?

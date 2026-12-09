@@ -8,6 +8,8 @@ tags: ["Elektronik"]
 affiliate: false
 keyword: "elektronik fuer familien"
 pfad: "/elektronik-fuer-familien/"
+heroImage: "./bilder/elektronik-fuer-familien-tablets-babyphone-und-sinnvolle-gadgets-im-alltag.jpg"
+heroAlt: "Elektronik für Familien: Tablets, Babyphone und sinnvolle Gadgets im Alltag"
 ---
 
 Elektronik gehört heute zu unserem Familienalltag. Sie hilft uns, organisiert zu bleiben. Sie schenkt den Kindern Unterhaltung und uns Eltern kleine Atempausen. Und sie kann sogar die Nerven schonen, wenn sie klug gewählt ist.
