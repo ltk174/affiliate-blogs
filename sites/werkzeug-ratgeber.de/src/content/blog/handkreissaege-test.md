@@ -34,7 +34,7 @@ Die Schnitttiefe hängt am Blattdurchmesser. Die Bosch-Sägen mit 190-mm-Blatt s
 
 ### Führungsschiene
 
-Für lange gerade Schnitte in Platten ist die Führungsschiene das wichtigste Zubehör. Die BGHM empfiehlt, möglichst eine Führungsschiene zu verwenden und sie festzuspannen. Doch nicht jede Säge passt: Bosch gibt die GKS 190 ausdrücklich als nicht führungsschienenkompatibel an. Bei der PKS 66 AF passt laut Bosch die Nut in der Fußplatte zum Führungsschienensystem, eine Schiene liegt bei. Für die Makita DHS680 führt Makita einen Führungsschienenadapter als Zubehör. Die Einhell-Säge lässt sich laut dadslife.de mit einer Einhell-Schiene nachrüsten.
+Für lange gerade Schnitte in Platten ist die Führungsschiene das wichtigste Zubehör. Die BGHM empfiehlt, möglichst eine Führungsschiene zu verwenden und sie festzuspannen. Doch nicht jede Säge passt: Bosch gibt die GKS 190 ausdrücklich als nicht führungsschienenkompatibel an. Bei der PKS 66 AF passt laut Bosch die Nut in der Fußplatte zum Führungsschienensystem, eine Schiene liegt bei. Für die Makita DHS680 führt Makita einen Führungsschienenadapter als Zubehör. Die Einhell-Säge lässt sich laut dadslife.de mit einer Einhell-Schiene nachrüsten. Wann statt der Handkreissäge eine Tauchsäge sinnvoll ist, erklären wir unter [Tauchsäge oder Handkreissäge](/blog/tauchsaege-oder-handkreissaege/).
 
 ### Akku oder Netz
 

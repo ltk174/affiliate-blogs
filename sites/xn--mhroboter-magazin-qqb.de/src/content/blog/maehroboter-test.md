@@ -133,7 +133,7 @@ Für offene Gärten bis 500 m² eignet sich ein Netz-RTK-Modell wie der Segway N
 
 ### Welche Nachteile hat ein Mähroboter?
 
-Mähroboter schaffen Rasenkanten meist nicht vollständig: Laut Stiftung Warentest blieben je nach Modell bis zu 20 cm breite Streifen stehen. Viele erkannten Attrappen von Kinderfüßen nicht rechtzeitig, deshalb sollten Kinder und Haustiere nicht unbeaufsichtigt in der Nähe sein. Dazu kommen Einrichtung, Wartung und Winterlagerung.
+Mähroboter schaffen Rasenkanten meist nicht vollständig: Laut Stiftung Warentest blieben je nach Modell bis zu 20 cm breite Streifen stehen. Viele erkannten Attrappen von Kinderfüßen nicht rechtzeitig, deshalb sollten Kinder und Haustiere nicht unbeaufsichtigt in der Nähe sein. Dazu kommen Einrichtung, Wartung und Winterlagerung. Alle Nachteile im Einzelnen erklären wir unter [Mähroboter Nachteile](/blog/maehroboter-nachteile/).
 
 ### Welche Mähroboter brauchen kein Begrenzungskabel?
 
