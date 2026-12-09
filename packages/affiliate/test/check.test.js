@@ -279,6 +279,66 @@ describe('pruefeBlog', () => {
 
 	test('interner Link ins Leere', () => erwarteFehler({ text: `${LINKS_AB} [Weg](/blog/gibt-es-nicht/)` }, /führt ins Leere/));
 
+	describe('Bestandsartikel (pfad)', () => {
+		/** Kurzer übernommener Artikel ohne FAQ, Titelbild und Grafik, mit Test-Formulierung. */
+		const alt = (daten = {}, text = 'Wir haben drei Matratzen getestet.') =>
+			artikel({ daten: { pfad: '/babymatratze/', heroImage: undefined, heroAlt: undefined, ...daten }, text, faq: '', grafik: '' }).replace(
+				fuelltext(),
+				'Kurzer alter Text.',
+			);
+
+		test('Regeln für neue Artikel sind nur Warnungen', () => {
+			const ergebnis = pruefeBlog(blog({ 'babymatratze.md': alt({ description: 'x'.repeat(170) }), ...dreiArtikel() }));
+			assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+			const w = ergebnis.warnungen.map((x) => x.meldung).join('\n');
+			for (const muster of [/Titelbild fehlt/, /FAQ-Abschnitt fehlt/, /Wörter/, /Keine Grafik/, /täuscht einen eigenen Test vor/, /description hat 170/]) {
+				assert.match(w, muster);
+			}
+			assert.match(w, /^Bestandsartikel: /m);
+		});
+
+		test('Amazon-Links und Platzhalter bleiben Fehler, Preise sind Warnungen', () => {
+			const text = 'Hier [kaufen](https://www.amazon.de/dp/B0ABCDEF12?tag=x-21) für 19,99 €. TODO';
+			const ergebnis = pruefeBlog(blog({ 'babymatratze.md': alt({}, text), ...dreiArtikel() }));
+			const f = meldungen(ergebnis);
+			assert.match(f, /Handgeschriebener Amazon-Link/);
+			assert.match(f, /Platzhalter/);
+			assert.doesNotMatch(f, /Preisangabe/);
+			assert.ok(ergebnis.warnungen.some((w) => /Bestandsartikel: Preisangabe/.test(w.meldung)));
+		});
+
+		test('Links auf alte URLs zählen als interne Links, tote alte URLs sind Fehler', () => {
+			const neu = artikel({ text: '[Matratze](/babymatratze/) und [Matratze absolut](https://camping-test.at/babymatratze) und [A](/blog/a/).' });
+			const ok = pruefeBlog(blog({ 'babymatratze.md': alt(), 'neu.md': neu, 'a.md': artikel({ text: '[Neu](/blog/neu/) und [M](/babymatratze/).' }) }));
+			assert.equal(ok.fehler.length, 0, meldungen(ok));
+
+			const tot = alt({}, '[Weg](/babymatratze/) [Kaputt](/blog/gibt-es-nicht/)');
+			assert.match(meldungen(pruefeBlog(blog({ 'babymatratze.md': tot, ...dreiArtikel() }))), /führt ins Leere/);
+		});
+
+		test('pfad: Format, eindeutig, nicht reserviert', () => {
+			const f = meldungen(
+				pruefeBlog(
+					blog({
+						'x.md': alt({ pfad: '/Gross/' }),
+						'y.md': alt({ pfad: '/impressum/' }),
+						'z1.md': alt({ pfad: '/doppelt/' }),
+						'z2.md': alt({ pfad: '/doppelt/' }),
+						...dreiArtikel(),
+					}),
+				),
+			);
+			assert.match(f, /pfad „\/Gross\/“: alte URL/);
+			assert.match(f, /pfad „\/impressum\/“ ist von der Seite selbst belegt/);
+			assert.match(f, /pfad „\/doppelt\/“ ist nicht eindeutig/);
+		});
+
+		test('Unterstriche im alten Slug sind erlaubt', () => {
+			const ergebnis = pruefeBlog(blog({ 'zahnbuerste-kinder.md': alt({ pfad: '/zahnbuerste_kinder/' }), ...dreiArtikel() }));
+			assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+		});
+	});
+
 	test('erster Artikel eines Blogs: fehlende interne Links nur Warnung', () => {
 		const ergebnis = pruefeBlog(blog({ 'erster.md': artikel() }));
 		assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));

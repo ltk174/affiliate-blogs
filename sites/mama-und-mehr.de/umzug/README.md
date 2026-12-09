@@ -1,0 +1,53 @@
+# Umzug mama-und-mehr.de (WordPress → Astro)
+
+Die 306 veröffentlichten WordPress-Artikel sind **Bestandsartikel**: Sie behalten ihre alte URL direkt unter der
+Domain (`pfad: '/babymatratze/'` im Frontmatter, Route `src/pages/[alt].astro`). Neue Artikel kommen wie bei allen
+Blogs unter `/blog/<slug>/`. Für Bestandsartikel sind die Regeln für neue Artikel (Wortzahl, FAQ, Titelbild, Grafik,
+interne Links, Test-Formulierungen, Preise, Description-Länge) nur Warnungen; Amazon-Links, Platzhalter und tote
+Links bleiben Fehler (`packages/affiliate/src/check.js`, `BESTAND_PFAD_MUSTER`).
+
+## Erneut umwandeln
+
+Der Konverter überschreibt alle Artikel in `src/content/blog/`, `affiliate/produkte.json` und `vercel.json`.
+Den WordPress-Export (`mamaundmehr.WordPress.2026-12-09.xml`) nicht ins Repository legen: Er enthält E-Mail-Adressen,
+und das Repository ist öffentlich.
+
+```bash
+pip install --break-system-packages markdownify beautifulsoup4 lxml
+python3 -I umzug/umwandeln.py --export <export.xml> --site . --bericht umzug/bericht \
+  [--uploads <wp-content/uploads>] [--produkte umzug/produkte-status.json] [--kurzlinks umzug/kurzlinks.json]
+npx astro build && python3 -I umzug/abgleich.py umzug/bericht/urls.tsv . <export.xml>
+```
+
+- `--uploads`: Ordner `wp-content/uploads` der alten Seite. Titelbilder und Bilder im Text werden nach
+  `src/content/blog/bilder/` kopiert.
+- `--produkte`: Ergebnis der Creators API je ASIN (`umzug/bericht/asins.json` listet alle 1.130 ASINs mit den
+  Artikeln, in denen sie vorkommen): `{ "B0…": { "name": "…", "status": "ok", "geprueft": "JJJJ-MM-TT" } }`.
+  Nur `status: "ok"` wird verlinkt; Produktboxen (AAWP) werden zu Listen mit `produkt:`-Links, nicht lieferbare
+  Produkte fallen weg.
+- `--kurzlinks`: aufgelöste amzn.to-Links `{ "https://amzn.to/…": "B0…" }` (offen: `befunde.json`, `kurzlinks_offen`).
+
+## Stand Produktprüfung (09.12.2026)
+
+- `produkte-status.json`: 1.182 ASINs (1.128 aus `asins.json`, 54 nur aus Kurzlinks) über die Creators API
+  (`partnerTag` ltkholdings-21) geprüft. Regel wie im Skill `/produkte-pruefen`: `ok` nur mit einem Angebot
+  „IN_STOCK“ oder „IN_STOCK_SCARCE“; „Gewöhnlich versandfertig in …“ (LEADTIME), Vorbestellung und ohne Angebot =
+  `nicht lieferbar`; nicht in der Antwort = `nicht gefunden`. `name` ist automatisch aus dem Amazon-Titel gekürzt.
+- `kurzlinks.json`: 125 von 128 amzn.to-Links aufgelöst. Offen: `amzn.to/3XaksAy` (Kategorieseite, keine ASIN),
+  `amzn.to/475u727vor` und `amzn.to/4f9tMxuvor` (im Text mit „vor“ verklebt, führen auf die Startseite).
+- Konverter mit `--produkte` und `--kurzlinks` gelaufen (ohne `--uploads`, Bilder fehlen noch): 257 von 310 Artikeln
+  mit Affiliate-Links (1.460 `produkt:`-Links, 623 Produkte in `affiliate/produkte.json`).
+- Korrekturen im Konverter: Fettdruck mit Leerzeichen am Rand („** Text**“, auf der Seite als Sternchen sichtbar;
+  vorher 1.298 Stellen), fehlendes Leerzeichen nach Links, leere Amazon-Links wurden zum Produkttitel,
+  Produktboxen verschluckten den Fettdruck des folgenden Absatzes.
+- Bleibt wie im Original: Fettdruck über eine ganze Liste (`/baby-erstausstattung/`), „ausgestattet**. Und er**“
+  (`/bollerwagen/`), „robust**,“ (`/sitzsack/`), Link mitten im Wort (`/magnetbausteine_test/`).
+
+## Befunde (`bericht/befunde.json`)
+
+- `bestseller`: AAWP-Bestsellerlisten (live aus Amazon), entfallen. Texte wie „Liste wird laufend aktualisiert“ prüfen.
+- `aawp_tabelle_leer`: AAWP-Tabellen, die es im Export nicht mehr gibt.
+- `tablepress`: TablePress-Tabellen, deren Inhalt nicht im Export ist.
+- `preise`: Preisangaben im Text (Bestandsartikel: Warnung).
+- `platzhalter`: Artikel mit Platzhaltern, als Entwurf übernommen und per `vercel.json` weitergeleitet.
+- `amazon_ohne_asin`: Amazon-Suchlinks, Wunschlisten-Links u. Ä., als Text übernommen.

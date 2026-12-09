@@ -1,0 +1,27 @@
+---
+import { render } from 'astro:content';
+import BlogPost from '../../layouts/BlogPost.astro';
+import { type Artikel, alleArtikel, istBestand, verwandteArtikel } from '../../lib/artikel';
+
+// Neue Artikel unter /blog/<slug>/; Bestandsartikel liegen unter ihrer alten URL (src/pages/[alt].astro).
+export async function getStaticPaths() {
+	const artikel = await alleArtikel();
+	return artikel
+		.filter((a) => !istBestand(a))
+		.map((a) => ({ params: { slug: a.id }, props: { artikel: a, verwandte: verwandteArtikel(a, artikel) } }));
+}
+
+interface Props {
+	artikel: Artikel;
+	verwandte: Artikel[];
+}
+
+const { artikel, verwandte } = Astro.props;
+const { Content, headings, remarkPluginFrontmatter } = await render(artikel);
+// FAQ aus dem Abschnitt „Häufige Fragen“, ausgelesen vom Remark-Plugin der Affiliate-Integration.
+const faq = (remarkPluginFrontmatter.faq ?? []) as { frage: string; antwort: string }[];
+---
+
+<BlogPost artikel={artikel} headings={headings} verwandte={verwandte} faq={faq}>
+	<Content />
+</BlogPost>

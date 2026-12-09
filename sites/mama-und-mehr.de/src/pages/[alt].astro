@@ -1,0 +1,29 @@
+---
+import { render } from 'astro:content';
+import BlogPost from '../layouts/BlogPost.astro';
+import { type Artikel, alleArtikel, istBestand, verwandteArtikel } from '../lib/artikel';
+
+// Bestandsartikel der alten WordPress-Seite unter ihrer bisherigen URL (pfad im Frontmatter), damit Rankings bleiben.
+export async function getStaticPaths() {
+	const artikel = await alleArtikel();
+	return artikel
+		.filter(istBestand)
+		.map((a) => ({
+			params: { alt: a.data.pfad!.slice(1, -1) },
+			props: { artikel: a, verwandte: verwandteArtikel(a, artikel) },
+		}));
+}
+
+interface Props {
+	artikel: Artikel;
+	verwandte: Artikel[];
+}
+
+const { artikel, verwandte } = Astro.props;
+const { Content, headings, remarkPluginFrontmatter } = await render(artikel);
+const faq = (remarkPluginFrontmatter.faq ?? []) as { frage: string; antwort: string }[];
+---
+
+<BlogPost artikel={artikel} headings={headings} verwandte={verwandte} faq={faq}>
+	<Content />
+</BlogPost>

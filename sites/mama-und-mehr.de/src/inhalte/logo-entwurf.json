@@ -1,0 +1,26 @@
+{
+  "name": "Zwei Herzen",
+  "abstand": 13,
+  "zeichen": "<rect width=\"64\" height=\"64\" rx=\"15\" fill=\"{primaer}\"/><g transform=\"translate(3 -2)\"><path d=\"M28 51 C11 40 8 27 16 20.5 C21.5 16 26.5 18.5 28 22.5 C29.5 18.5 34.5 16 40 20.5 C48 27 45 40 28 51 Z\" fill=\"#ffffff\"/><g transform=\"translate(30.5 29) scale(0.5)\"><path d=\"M28 51 C11 40 8 27 16 20.5 C21.5 16 26.5 18.5 28 22.5 C29.5 18.5 34.5 16 40 20.5 C48 27 45 40 28 51 Z\" fill=\"{akzent}\" stroke=\"{primaer}\" stroke-width=\"6\" stroke-linejoin=\"round\" paint-order=\"stroke\"/></g></g>",
+  "zeilen": [
+    {
+      "groesse": 31,
+      "sperrung": 0,
+      "teile": [
+        {
+          "text": "Mama",
+          "schrift": "nunito",
+          "schnitt": 800,
+          "farbe": "text",
+          "luecke": 0.22
+        },
+        {
+          "text": "und mehr",
+          "schrift": "nunito",
+          "schnitt": 600,
+          "farbe": "primaer"
+        }
+      ]
+    }
+  ]
+}
