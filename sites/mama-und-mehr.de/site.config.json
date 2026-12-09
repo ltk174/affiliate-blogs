@@ -7,11 +7,11 @@
   "anrede": "du",
   "amazonTag": "ltkholdings-21",
   "farben": {
-    "primaer": "#1d4ed8",
-    "akzent": "#d97706",
-    "hintergrund": "#ffffff",
-    "text": "#1f2937",
-    "flaeche": "#f3f4f6"
+    "primaer": "#9d2463",
+    "akzent": "#b45309",
+    "hintergrund": "#fffaf7",
+    "text": "#2a2326",
+    "flaeche": "#f8ede9"
   },
   "hosting": {
     "anbieter": "Vercel Inc.",
