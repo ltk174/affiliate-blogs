@@ -24,5 +24,10 @@
   "logo": {
     "datei": "logo.svg",
     "zeichen": "logo-zeichen.svg"
+  },
+  "autor": {
+    "name": "Lena Bergmann",
+    "foto": "autor.jpg",
+    "beschreibung": "Lena Bergmann schreibt über Baby- und Kinderprodukte und hilft Eltern, sich zwischen großen Versprechen und praktischen Details zurechtzufinden. Ihr Fokus: sinnvolle Ausstattung, einfache Handhabung und ein gutes Preis-Leistungs-Verhältnis. Ihre Ratgeber sollen dir helfen, Produkte zu finden, die zu deinem Kind, eurem Alltag und eurem Budget passen."
   }
 }
