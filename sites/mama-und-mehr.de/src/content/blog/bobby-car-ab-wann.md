@@ -35,6 +35,8 @@ Laufen ist laut babyartikel.de keine Pflicht. Das richtige Abstoßen gelingt abe
 
 ![Schaubild: Checkliste mit fünf Anzeichen, dass ein Kind bereit für das Bobby-Car ist – frei sitzen, Füße auf dem Boden, hochziehen und stehen, auf- und absteigen, mit den Füßen abstoßen und bremsen](./bilder/bobby-car-ab-wann-schaubild.jpg)
 
+> **Aus der Praxis:** BIG gibt das Bobby Car Classic ab einem Jahr an. Prüfe trotzdem am konkreten Fahrzeug, ob dein Kind stabil sitzt, den Lenker gut erreicht und sich mit beiden Füßen am Boden kontrolliert abstoßen und anhalten kann. Lass die ersten Versuche unter direkter Aufsicht auf einer ebenen, abgesicherten Fläche stattfinden, fern von Treppen, Gefälle und Straßen. Für die Wohnung lohnt sich zusätzlich ein Blick auf leise Räder und die verfügbare Wendefläche.
+
 ## Wann schenkt man ein Bobby-Car?
 
 Ein beliebter Anlass ist der erste Geburtstag, weil die Herstellerangabe „ab 1 Jahr“ genau dazu passt. Ist dein Kind dann noch nicht so weit, ist das kein Problem: Das Bobby-Car kann warten, bis die Füße sicher den Boden erreichen.

@@ -34,7 +34,7 @@ Zwei weitere Tipps aus den Ratgebern:
 
 Eine feste Gewichtsgrenze nennen die Ratgeber nicht, aber alle raten zu einer leichten Tüte. Johanna Haug, Leiterin des Bayerischen Schulmuseums, empfiehlt laut [evangelisch.de](https://www.evangelisch.de/inhalte/257167/13-07-2026/nicht-zu-voll-nicht-zu-schwer-tipps-zum-schultueten-befuellen), die Schultüte lieber etwas weniger und leichter zu befüllen, weil der Schulranzen schon groß genug ist. Auch kaufDA betont: Dein Kind muss die Tüte allein tragen können, und eine zu volle Tüte kann reißen.
 
-Ein einfacher Test: Lass dein Kind die gepackte Tüte ein paar Minuten halten. Wird es schnell müde, nimm das schwerste Geschenk heraus und überreiche es zu Hause.
+> **Aus der Praxis:** Lege den gesamten Inhalt vor dem Befüllen nebeneinander und prüfe, was bereits im Schulranzen steckt. Polstere die Spitze mit leichtem Material und packe nach oben hin möglichst leichte Dinge ein. Lass dein Kind die gefüllte Tüte vor der Feier probeweise kurz halten, ohne den Inhalt zu sehen. Wenn sie zu schwer ist, überreiche größere Geschenke separat. Eine Tüte muss nicht bis zum Rand mit gekauften Kleinigkeiten gefüllt sein.
 
 ## Was darf in keiner Schultüte fehlen?
 
