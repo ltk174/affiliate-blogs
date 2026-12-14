@@ -39,6 +39,8 @@ Die Form bestimmt, wo der Sweet Spot liegt, also der Bereich, in dem der Ball am
 - **Tropfen (auch Hybrid):** Kompromiss aus Power und Präzision; passt zu Allroundern.
 - **Diamant:** maximale Power, aber ein kleinerer und höher liegender Sweet Spot; verlangt eine saubere Technik.
 
+Wann sich die Zwischenform lohnt, erklärt unser Ratgeber [Padelschläger in Tropfenform](/blog/padel-schlaeger-tropfenform/).
+
 ### Gewicht
 
 Die Schläger in diesem Vergleich wiegen 345 bis 375 g. Der Red-Bull-Ratgeber empfiehlt als Richtwerte 350 bis 360 g für Einsteiger, 360 bis 370 g für Fortgeschrittene und 370 bis 380 g für kräftige, fortgeschrittene Spieler. Ein Gewichtslimit gibt es laut Regelwerk der Internationalen Padel-Föderation (FIP) nicht, wohl aber Maße: höchstens 45,5 cm Länge, 26 cm Breite und 38 mm Dicke.

@@ -47,6 +47,8 @@ Der Jahresertrag hängt von Modulleistung, Ausrichtung, Neigung und Verschattung
 - **Ost oder West:** laut Verbraucherzentrale Niedersachsen etwas weniger Ertrag, dafür mehr Strom morgens oder abends, wenn viele Haushalte ihn auch brauchen. Der ADAC nennt bei Ost- oder Westausrichtung mit steiler Neigung, etwa 70 Grad, sehr gute Erträge.
 - **Nord:** nicht geeignet.
 
+Wie viel Ertrag jede Himmelsrichtung und Neigung bringt, rechnet unser Ratgeber [Balkonkraftwerk Ausrichtung](/blog/balkonkraftwerk-ausrichtung/) mit Werten der HTW Berlin vor.
+
 ## Schritt 2: Wie viel davon du selbst verbrauchst
 
 Ein Balkonkraftwerk spart nur dort Geld, wo du den Strom im selben Moment selbst verbrauchst. Für Strom, der ins Netz fließt, bekommst du im Regelfall keine Vergütung. Das Bundeswirtschaftsministerium nennt diese Form „unentgeltliche Abnahme“. Eine Einspeisevergütung ist zwar möglich, lohnt sich laut ADAC aber meistens nicht.

@@ -8,5 +8,7 @@
   "joroto-mr380": {"name": "Joroto MR380", "asin": "B0DBZM6TGJ", "geprueft": "2026-12-02", "keywordId": "K-0048"},
   "kettler-tour-600": {"name": "Kettler Ergometer Tour 600", "asin": "B09ZLTL82L", "geprueft": "2026-12-02", "keywordId": "K-0046"},
   "christopeit-et-6": {"name": "Christopeit ET 6", "asin": "B0BY2X4D93", "geprueft": "2026-12-02", "keywordId": "K-0046"},
-  "ultrasport-f-bike": {"name": "Ultrasport F-Bike", "asin": "B003FSTA0U", "geprueft": "2026-12-02", "keywordId": "K-0046"}
+  "ultrasport-f-bike": {"name": "Ultrasport F-Bike", "asin": "B003FSTA0U", "geprueft": "2026-12-02", "keywordId": "K-0046"},
+  "tretmann-home": {"name": "Tretmann Home", "asin": "B0CFYPFQKW", "geprueft": "2026-12-14", "keywordId": "K-0047"},
+  "tretmann-ride": {"name": "Tretmann 3in1 Heimtrainer (Ride, tiefer Einstieg)", "asin": "B0BP8CNBCF", "geprueft": "2026-12-14", "keywordId": "K-0047"}
 }

@@ -104,6 +104,8 @@ Das F-Bike ist laut fitzuhause.net ein klappbarer Heimtrainer mit Magnetbremse, 
 **Contra:** geringe Schwungmasse, keine Wattsteuerung, keine Programme.
 **Für wen:** gelegentliches lockeres Radeln in kleinen Wohnungen.
 
+Weitere platzsparende Modelle mit Maßen in beiden Stellungen vergleicht unsere Kaufberatung [Heimtrainer klappbar](/blog/heimtrainer-klappbar/).
+
 ## Für wen sich welcher Heimtrainer eignet
 
 - **Trainieren nach Watt und mit Plan:** Kettler Tour 600 oder Christopeit ET 6.
