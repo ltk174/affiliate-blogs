@@ -41,7 +41,7 @@ Beim Stabgriff hältst du die Säge direkt am Motorgehäuse und führst sie tief
 
 ### Sägeblattwechsel und Zubehör
 
-Bei den meisten Sägen im Test der Stiftung Warentest wechselst du das Blatt ohne Werkzeug, ein Hebel genügt. Alle drei Modelle in diesem Vergleich haben laut Hersteller einen werkzeuglosen Wechsel (Bosch SDS, Festool FastFix). Achte auch auf das Sägeblatt: Laut Stiftung Warentest war die Qualität der mitgelieferten Blätter unterschiedlich. Ein stumpfes Blatt erhitzt sich, das Holz kann qualmen und dunkel werden. Ein Spanreißschutz (bei allen drei dabei) verhindert ausgefranste Kanten auf der Oberseite.
+Bei den meisten Sägen im Test der Stiftung Warentest wechselst du das Blatt ohne Werkzeug, ein Hebel genügt. Alle drei Modelle in diesem Vergleich haben laut Hersteller einen werkzeuglosen Wechsel (Bosch SDS, Festool FastFix). Achte auch auf das Sägeblatt: Laut Stiftung Warentest war die Qualität der mitgelieferten Blätter unterschiedlich. Ein stumpfes Blatt erhitzt sich, das Holz kann qualmen und dunkel werden. Ein Spanreißschutz (bei allen drei dabei) verhindert ausgefranste Kanten auf der Oberseite. Was du tun kannst, wenn der Schnitt trotzdem verläuft, erklärt unser Ratgeber [Stichsäge sägt schief](/blog/stichsaege-saegt-schief/).
 
 ### Sicherheit
 

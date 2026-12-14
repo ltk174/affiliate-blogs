@@ -146,6 +146,8 @@ Der [Aspire R6V](produkt:husqvarna-aspire-r6v) nutzt laut Husqvarna Satellitenna
 
 ## Für wen eignet sich welcher Mähroboter?
 
+Welche kabellosen Einstiegsmodelle es gibt und was bei ihnen im Lieferumfang fehlt, zeigt unsere Kaufberatung [Mähroboter ohne Begrenzungskabel günstig](/blog/maehroboter-ohne-begrenzungskabel-guenstig/).
+
 - **Offener Rasen, wenig Bäume, Hang:** Netz-RTK-Modelle wie Segway i205 AWD oder Mammotion Yuka mini 2 500.
 - **Alter Baumbestand, hohe Hecken, Hauswände:** LiDAR-Modelle wie Dreame A2 1200 oder MOVA LiDAX Ultra 1200.
 - **Kleiner, ebener Garten ohne Hang:** Kamera-Modelle wie Worx WR206E.1 oder eufy C15.
