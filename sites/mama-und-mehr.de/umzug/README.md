@@ -66,3 +66,11 @@ npx astro build && python3 -I umzug/abgleich.py umzug/bericht/urls.tsv . <export
 - `preise`: Preisangaben im Text (Bestandsartikel: Warnung).
 - `platzhalter`: Artikel mit Platzhaltern, als Entwurf übernommen und per `vercel.json` weitergeleitet.
 - `amazon_ohne_asin`: Amazon-Suchlinks, Wunschlisten-Links u. Ä., als Text übernommen.
+
+## Nach dem Umzug von Hand geändert
+
+Ein erneuter Lauf des Konverters überschreibt diese Änderungen; danach von Hand wiederherstellen.
+
+- 15.12.2026: `kinderkameras-im-vergleich-robust-altersgerecht-kreativ` in `/kinderkamera/` zusammengelegt
+  (Artikel gelöscht, 301 in `vercel.json`); `/zahnbuerste_kinder/`, `/kinderkamera/` und
+  `/stilleinlagen-wegwerf-oder-waschbar-passform-hygiene-einfach-erklaert/` überarbeitet (Sistrix-Seite-2-Keywords).
