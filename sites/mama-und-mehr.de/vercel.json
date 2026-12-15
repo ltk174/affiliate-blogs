@@ -1356,6 +1356,11 @@
    "source": "/wp-sitemap.xml",
    "destination": "/sitemap-index.xml",
    "permanent": true
+  },
+  {
+   "source": "/kinderkameras-im-vergleich-robust-altersgerecht-kreativ",
+   "destination": "/kinderkamera/",
+   "permanent": true
   }
  ]
 }
