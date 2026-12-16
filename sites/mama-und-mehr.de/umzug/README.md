@@ -85,3 +85,8 @@ Ein erneuter Lauf des Konverters überschreibt diese Änderungen; danach von Han
   neue Bilder; alte Artikel und ungenutzte Bilder gelöscht, 301 in `vercel.json`). Links darauf in
   `stillkissen-im-test`, `baby-erstausstattung-checkliste`, `die-besten-nachtlichter-bewegungsmelder`,
   `babybett-schlafumgebung` (unpassende Linktexte, Link entfernt) und `philips-avent-scd713-test` angepasst.
+- 16.12.2026: Weitere Duplikate zusammengelegt (neu geschrieben, neue Bilder; alte Artikel, ungenutzte Bilder und
+  Amazon-Produktbilder gelöscht, 301 in `vercel.json`): `wickelrucksack-vergleich` und `wickelrucksaecke-fuer-unterwegs`
+  in `/wickelrucksack-und-wickeltaschen/`, `tiptoi-buecher-2` (`/tiptoi_buecher/`) in `/tiptoi-buecher/`,
+  `babymatratze-auswaehlen-haertegrad-materialien-sicherheit-worauf-es-ankommt` in `/babymatratze/`,
+  `smoothie-maker-to-go` in `/smoothie-maker/`.

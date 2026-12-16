@@ -1,113 +1,130 @@
 ---
-title: "Babymatratze: Test und Empfehlungen"
-description: "Welche Babymatratze ist die beste fürs Babybett? Worauf müsst ihr beim Kauf achten? Hier findet ihr die besten Babymatratzen inkl. Vergleich."
+title: "Babymatratze: Testergebnisse, Größe und Härtegrad"
+description: "Welche Babymatratze passt ins Babybett? Was Stiftung Warentest und ÖKO-TEST zeigen, wie hart sie sein sollte, welche Größe passt und zwei Modelle."
 pubDate: "2026-08-30"
-updatedDate: "2026-08-30"
+updatedDate: "2026-12-16"
 category: "Baby- und Kinderbetten"
-tags: ["babymatratze", "Matratze Baby"]
+tags: ["babymatratze", "Matratze Baby", "Kindermatratze"]
 affiliate: true
 keyword: "babymatratze"
 pfad: "/babymatratze/"
-seoTitel: "Babymatratze: Test und Empfehlungen (2025) | von Mama und mehr"
-heroImage: "./bilder/matratze-1-0-20250708-153504.jpg"
-heroAlt: "Babymatratze: Test und Empfehlungen"
+heroImage: "./bilder/babymatratze.jpg"
+heroAlt: "Weißes Gitterbett mit heller, glatt bezogener Matratze in einem sonnigen Kinderzimmer"
 ---
 
-## Mit der richtigen Babymatratze fühlen sich Eure Kleinsten wie auf Wolken
+Eine gute Babymatratze ist eher fest, passt ohne Lücken ins Babybett und hat einen waschbaren Bezug. Zu weiche Matratzen sind gefährlich: Gerät ein Baby im Schlaf in Bauchlage, kann es auf zu weichen Matratzen ersticken, warnt die [Stiftung Warentest](https://www.test.de/kindermatratzen-matratzen-fuer-babys-und-kleinkinder-im-test-4669392-4669399/). Die Größe richtet sich nach dem Bett, üblich sind 60 × 120 und 70 × 140 Zentimeter.
 
-Eure Kleinen werden zu Beginn ihres Lebens (hoffentlich) noch **viel schlafen** und eine Menge Zeit in ihrem [Babybett](/babybett/) verbringen. Meistens sind sie dabei **unbeaufsichtigt**, deswegen ist die **Wahl der richtigen Babymatratze so wichtig.** Zwar sinken sie aufgrund ihres geringen Gewichts im Vergleich zu uns Erwachsenen weniger ein, dennoch ist die richtige Stärke wichtig.
+Hier findest du, was die aktuellen Tests zeigen, woran du eine sichere Babymatratze erkennst und zwei Modelle mit Herstellerangaben. Einen eigenen Test haben wir nicht durchgeführt.
 
-**Aber wie sollte die perfekte Babymatratze sein?** Natürlich **gut für den Rücken euer Kleinen**, also nicht zu hart und nicht zu weich. Außerdem sollte sie natürlich **schadstofffrei** sein. Da Babys viel Zeit im [Stubenwagen](/stubenwagen/), Kinderwagen, Buggy und Babybett verbringen werden ist stets wichtig, auf eine gute Qualität zu achten. Besonders eben bei Babymatratzen.
+## Babymatratze im Test: Was Stiftung Warentest und ÖKO-TEST zeigen
 
-## Die 3 beliebtesten Babymatratzen im Vergleich
+Die **Stiftung Warentest** hat im September 2024 neun Matratzen aus Schaumstoff für Babys und kleine Kinder in der Größe 70 × 140 Zentimeter geprüft ([test.de](https://www.test.de/kindermatratzen-matratzen-fuer-babys-und-kleinkinder-im-test-4669392-4669399/)). Anders als im Test von 2021 fanden die Tester keine gravierenden Mängel bei der Sicherheit mehr. Geprüft wurden unter anderem:
 
-Wir haben uns durch unzählige Testberichte gewühlt, Kundenrezessionen gelesen und uns mit anderen Eltern ausgetauscht. Hier stellen wir Euch unsere **Top 3 Babymatratzen** vor.
+- ob ein Säuglingskopf zu tief einsinkt (Kugeltest),
+- ob die angegebenen Maße stimmen; bei einigen Modellen war das nicht der Fall,
+- ob sich Teile ablösen lassen, die ein Kind verschlucken könnte,
+- Schadstoffe wie Weichmacher, Antimon und zinnorganische Verbindungen sowie Ausdünstungen in die Raumluft.
 
-## Babymatratze: Unsere Empfehlung
+Die Einzelergebnisse und damit den Testsieger gibt es kostenpflichtig auf test.de.
 
-> Wir haben uns für die **Sky Comfort Baby** von Julius Zöllner entschieden. Sie ist schadstoffgeprüft nach OEKOTEX 100, für Allergiker geeignet und unsere Kleinen scheinen sie sehr bequem zu finden.
+**ÖKO-TEST** hat 2022 fünfzehn Kindermatratzen in 70 × 140 Zentimetern getestet ([ÖKO-TEST](https://www.oekotest.de/kinder-familie/Erstickungsrisiko-Drei-Babymatratzen-im-Test-sind-zu-weich_12846_1.html)). Nur zwei schnitten „sehr gut“ ab, sechs fielen durch. Drei Matratzen waren auf einer Seite so weich, dass Babys mit dem Gesicht einsinken könnten. Zwei Drittel verstießen gegen Vorgaben der Sicherheitsnorm für Kindermatratzen (DIN EN 16890); ein gravierendes Schadstoffproblem hatte keine.
 
-Hier ist unsere empfohlene Babymatratze erhältlich
+## Wie hart sollte eine Babymatratze sein?
 
-Hier erfahrt ihr, worauf es beim Kauf einer Babymatratze ankommt und worauf ihr unbedingt achten müsst. Falls ihr noch das passende Babybett dazu sucht, lest doch auch **unseren Artikel zu den besten Babybetten.**
+Eher hart. „Eine Babymatratze sollte eher hart sein“, schreibt ÖKO-TEST, damit Säuglinge nicht mit Mund und Nase einsinken. Viele Babymatratzen haben deshalb zwei Seiten: eine festere Babyseite und eine weichere Kleinkindseite. Die Träumeland Polarstern etwa hat laut Hersteller eine Babyseite und eine Kleinkindseite mit zwei Härtegraden.
 
-## Babymatratze Checkliste
+Eine einfache Kontrolle beim Kauf: Drück mit der flachen Hand in die Mitte der Babyseite. Die Matratze sollte nur wenig nachgeben und sofort zurückfedern. Wenn du unsicher bist, schau, ob der Hersteller die Norm DIN EN 16890 nennt.
 
-- **WICHTIG: Ihr solltet unbedingt darauf achten, dass Ihr das Babybett nicht noch zusätzlich mit Kuscheltieren oder unzähligen Kissen voll stopft! Wichtig ist, dass ihr immer für eine ausreichende Luftzirkulation sorgt und Mund und Nase eures Babys nicht verdeckt werden, auch wenn es den Kopf auf die Seite legt.**
-- **Größe:** Die **Standardgrößen** für Babymatratzen sind **140 cm x 70 cm** und **120 cm x 60 cm.** Selbsterklärend ist, dass die Matratzengröße zu der Größe Eures Babybetts passen muss. Für uns sind die **größeren Maße von 140 x 70cm** optimal. Dadurch haben Eure Kleinen **mehr Bewegungsfreiheit** und man kann die **Matratze** im Vergleich **länger nutzen (ungefähr bis zum 5. - 6. Lebensjahr)**.
-- **Härtegrad:** Auch wenn manche von Euch vielleicht eine möglichst weiche Matratze bevorzugen, ist für eine Babymatratze ein **mittlerer Härtegrad** optimal. So kann der Kopf eures Babys nicht zu tief einsinken, wenn es sich auf den Bauch dreht. Bei einer **zu weichen Matratze droht nämlich Erstickungsgefahr!**
-- Wichtig ist auch eine **integrierte Trittkante.** Die schützt eure Kleinen vor Verletzungen, wenn sie anfangen im Bett aufzustehen.
-- **Material:** Wir empfehlen eine Matratze aus **Kaltschaum** oder **Schaumstoff**. Diese Materialien sind **atmungsaktiv**, sorgen für eine **gute Luftzirkulation** und verteilen das Körpergewichts des Babys optimal. Außerdem sind sie im Regelfall **für Allergiker geeignet.**
-- **Testsiegel / Zertifikate für Schadstofffreiheit:** Achtet unbedingt auf unabhängige Testsiegel zur **Schadstofffreiheit** wie z.B. [OEKO-TEX und ähnliche](https://utopia.de/ratgeber/siegel-kleidung-textilien-ohne-gift-textilratgeber-greenpeace/) bzw. schaut auch auf die unabhängigen Testberichte von [Öko-Test](https://www.oekotest.de/kinder-familie/Babymatratzen-Test-Die-besten-Matratzen-fuer-Kinder-von-Ikea-Co-_10812_1.html) und Stiftung Warentest.
+## Welche Matratze für das Babybett?
 
-## Empfehlenswerte Babymatratzen
+Die Matratze muss zum Bett passen. Ist sie zu klein, entstehen Lücken, in denen sich Babys etwa mit den Armen verfangen können ([test.de](https://www.test.de/kindermatratzen-matratzen-fuer-babys-und-kleinkinder-im-test-4669392-4669399/)). ÖKO-TEST rät: Zwischen Matratze und Bettgestell sollten nicht mehr als zwei Finger passen, also etwa drei Zentimeter.
 
-Weitere empfehlenswerte Babymatratzen, die von vielen anderen Eltern empfohlen werden findet ihr hier:
+| Größe | Typisch für | Nutzungsdauer |
+|---|---|---|
+| 60 × 120 cm | kleinere Babybetten und Gitterbetten | bis etwa zum Wechsel ins Kinderbett |
+| 70 × 140 cm | Babybetten, die zum Kinderbett umgebaut werden | laut Stiftung Warentest bis etwa fünf bis sieben Jahre |
+| Sondermaße | Stubenwagen, Beistellbett, Reisebett | nur passend zum jeweiligen Gestell |
 
-- **[Ehrenkind Babymatratze Kokos](produkt:a-b07tc3wz8c)**
-- **[Träumeland Baumwolle Baby- und Kindermatratze](produkt:a-b001axldf2)**
-- **[Julius Zöllner Reisebettmatratze Travelsoft Premium](produkt:a-b01mcrdqt5)**
+Die 70 × 140 Zentimeter großen Matratzen im Warentest-Test eignen sich laut test.de schon für Neugeborene und passen bis zu einem Alter von etwa fünf bis sieben Jahren. Für Stubenwagen und Reisebett nimmst du immer die Matratze, die der Hersteller des Bettes vorsieht oder deren Maße genau passen. Mehr zum passenden Bett steht in unserem Ratgeber zum [Babybett](/babybett/).
 
-## Bestseller: Matratzen fürs Babybett
+## Worauf achten beim Kauf?
 
-Ein Platz unter den Bestsellern ist eine glaubwürdige Empfehlung. Daher haben wir für euch die **beliebtesten Babymatratzen** in einer Bestseller-Liste zusammengefasst. Die **Liste wird laufend aktualisiert.**
+| Kriterium | Worauf achten | Warum |
+|---|---|---|
+| Härte | feste Babyseite, Hinweis auf DIN EN 16890 | Baby sinkt nicht mit dem Gesicht ein |
+| Passform | höchstens zwei Finger Abstand zum Bettgestell | keine Lücken zum Einklemmen |
+| Bezug | abnehmbar und waschbar | Hygiene bei Spucken und auslaufenden Windeln |
+| Schadstoffe | Prüfsiegel wie OEKO-TEX Standard 100 | Baby atmet nah an der Oberfläche |
+| Verarbeitung | Reißverschluss verdeckt, keine losen Teile | nichts zum Ablösen und Verschlucken |
+| Rand | stabile Trittkante | Halt, wenn dein Kind im Bett aufsteht |
 
-## Babymatratze: Darauf sollte man achten
+Kindermatratzen sollten laut Stiftung Warentest über einen waschbaren Bezug verfügen, was meistens der Fall ist. Von einer wasserdichten Auflage, mit der die ganze Matratze abgedichtet wird, rät die Stiftung Warentest in einer Antwort an Leser ab.
 
-### **Abmessungen** / Größe
+## Sicherer Babyschlaf: mehr als die Matratze
 
-Die **Standardgrößen** für Babymatratzen sind **140 cm x 70 cm.** und **120 cm x 60 cm.** Selbsterlärend ist, dass die Matratzengröße zu der Größe Eures Babybetts passen muss. Die **größeren Maße von 140 x 70cm** sind unserer Meinung nach die bessere Wahl. Eure Kleinen haben dann einfach **mehr Bewegungsfreiheit**. Eine größere Matratze kann man auch **länger nutzen (ungefähr bis zum 5. - 6. Lebensjahr)**
+Die beste Matratze hilft nur, wenn auch der Rest der Schlafumgebung stimmt. Das [Bayerische Landesamt für Gesundheit und Lebensmittelsicherheit](https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/sicherer_babyschlaf/index.htm) empfiehlt:
 
-Von der **Höhe** her empfehlen wir Euch eine Matratze von **ca. 10 cm.** Das ist für das erste Jahr vollkommen ausreichend. In den ersten Jahren muss man sowieso regelmäßig die Matratze wechseln und an die Größe und dem Gewicht des Babys anpassen.
+- Rückenlage, vom ersten Tag an und auch tagsüber.
+- Eine feste Matratze, in der das Kind nicht versinken kann.
+- Kein Kissen, kein Nestchen, keine Decke und keine großen Kuscheltiere im Bett.
+- Einen Babyschlafsack statt einer Decke.
+- Eine rauchfreie Umgebung.
+- Im ersten Jahr im eigenen Bett im Schlafzimmer der Eltern.
 
-**Fazit: Solange ihr nicht vom Platz im Zimmer eingeschränkt seid, nehmt auf jeden Fall eine Babymatratze (und natürlich das [passende Babybett](/babybett/)) in den größeren Maßen 140 cm x 120 cm.**
+Worauf es beim passenden Schlafsack ankommt, steht in unserem [Babyschlafsack-Vergleich](/babyschlafsack-vergleich-sicherer-schlaf-fuer-dein-baby-atmungsaktiv-praktisch-mit-tog-wert/), mehr zur gesamten Schlafumgebung in unserem Ratgeber [Sicherer Schlaf](/babybett-schlafumgebung/).
 
-### **Härtegrad einer Babymatratze**
+## Zwei Babymatratzen im Vergleich
 
-Manche von Euch bevorzugen vielleicht eine möglichst weiche Matratze, in die man so richtig schön einsinken kann. Für eine Babymatratze ist ein **mittlerer Härtegrad** optimal.
+Die beiden Modelle stammen aus unserer Produktliste und sind bei Amazon verfügbar (Stand: 16.12.2026). Die Angaben stammen von den Herstellern.
 
-So kann der Kopf eures Babys nicht zu tief einsinken, wenn es sich auf den Bauch dreht. Bei einer **zu weichen Matratze droht Erstickungsgefahr!** Der Kopf Eurer Kleinen sollte **max. 2-3 cm in die Matratze einsinken.**
+| Modell | Größen | Höhe | Kern | Bezug | Prüfung laut Hersteller |
+|---|---|---|---|---|---|
+| Träumeland Polarstern | 60 × 120, 70 × 140 cm | 11 cm | Kaltschaum, Baby- und Kleinkindseite | waschbar bis 60 °C | OEKO-TEX, DIN EN 16890 |
+| Ehrenkind Kokos | 60 × 120, 70 × 140 cm | 10 cm | Kokos und Schaumstoff, Härtegrad H3 | abnehmbar, waschbar | OEKO-TEX Standard 100, Produktklasse I |
 
-Auch für die **Unterstützung der Wirbelsäule** Eurer Lieblinge ist ein mittlerer Härtegrad optmimal.
+![Vergleichsgrafik: zwei Babymatratzen mit Größen, Höhe, Kern, Bezug und Prüfsiegeln im Überblick](./bilder/babymatratze-vergleich.jpg)
 
-### **Material**
+### Träumeland Polarstern: zwei Seiten, Trittkante
 
-Babymatratzen gibt es in unzähligen Materialien wie **Kokos, Latex, Schaumstoff oder Kaltschaum**.
+Die [Träumeland Babymatratze Polarstern](produkt:a-b001axldf2) hat laut [Träumeland](https://www.traeumeland.com/de/produkte/details-matratze/produkt.babymatratze-polarstern) einen Kaltschaumkern mit Belüftungssystem, eine Babyseite und eine Kleinkindseite sowie belüftete Sicherheitstrittkanten. Sie ist 11 Zentimeter hoch, der Bezug ist bis 60 °C waschbar. Der Hersteller nennt OEKO-TEX und DIN EN 16890 und gibt die Matratze für 0 bis 5 Jahre beziehungsweise bis 25 Kilogramm an.
 
-Eine Babymatratze aus **Schaumstoff** bzw. **Kaltschaum** ist unsere Empfehlung. Diese haben den Vorteil, dass sie für eine **optimale Verteilung des Körpergewichtes Eures Babys sorgen** und eine **gute Luftzirkulation** gewährleisten. Kaltschaum und Schaumstoff sind auch **für Allergiker-Babys geeignet.**
+- **Pro:** zwei Härtegrade, Trittkanten, Bezug bei 60 °C waschbar, Norm genannt.
+- **Contra:** für ältere Kinder ist eine neue Matratze nötig.
+- **Passt zu:** Eltern, die eine Matratze vom ersten Tag bis ins Kindergartenalter suchen.
 
-Egal für welches Material Ihr Euch entscheidet, wichtig ist auch eine **regelmäßige gründliche Lüftung** der Matratze und mindestens alle **2-3 Monate die Matratze einmal umdrehen.**
+### Ehrenkind Kokos: mit Kokosfaser
 
-### **Matratzenbezug / Auflage**
+Die [Ehrenkind Babymatratze Kokos](produkt:a-b07tc3wz8c) kombiniert laut [Ehrenkind](https://ehrenkind.de/products/babymatratze-kokos) Kokos und Schaumstoff, verklebt mit natürlichem Latex. Sie ist 10 Zentimeter hoch, hat den Härtegrad H3 und ist nach OEKO-TEX Standard 100, Produktklasse I zertifiziert. Der Bezug ist abnehmbar und waschbar; geeignet ist sie laut Hersteller bis 30 Kilogramm.
 
-Den Bezug der Matratze solltet ihr bei **mindestens 60° C waschen**, damit ihr ihn wirklich gründliche reinigen könnt. Dadurch wird der Bezug wieder hygienisch und sauber und Eure Kleinen haben einen gesunden Schlaf.
+- **Pro:** OEKO-TEX Produktklasse I (für Babyartikel), Kokoskern.
+- **Contra:** keine Angabe zur Waschtemperatur und zur Norm DIN EN 16890 auf der Produktseite.
+- **Passt zu:** Eltern, die eine Matratze mit Naturfaseranteil suchen.
 
-Am besten sind **Bezüge aus Baumwolle (schadstofffrei!)**, weil sie atmungsaktiv und angenehm weich sind.
+Für ältere Kinder ab dem Kindergartenalter haben wir einen eigenen [Kindermatratzen-Vergleich](/kindermatratzen-vergleich-die-besten-atmungsaktiven-stuetzenden-matratzen-fuer-kinder/).
 
-**Verzichtet besser auf zu aggressive und stark duftende Waschmittel und Weichspüler.**
+## Häufige Fragen
 
-### Babymatratze mit Trittkante
+### Welche Matratze ist die beste für das Babybett?
 
-Spätestens wenn Eure Kleinen anfangen sind an der Bettkante hochzuziehen und im Bett aufstehen, ist **eine integrierte Trittkante** wichtig. Dadurch bekommt die Matratze die **notwendige Stabilität** und verhindert, dass eurer Zwerg zwischen den Gitterstäben und der Matratze durchrutscht.
+Eine feste Matratze, die genau ins Bett passt, einen waschbaren Bezug hat und schadstoffgeprüft ist. Im Test der Stiftung Warentest von 2024 fanden sich bei neun Schaumstoffmatratzen keine gravierenden Sicherheitsmängel mehr; die Einzelergebnisse sind kostenpflichtig auf test.de abrufbar. Bei ÖKO-TEST schnitten 2022 zwei von fünfzehn Matratzen „sehr gut“ ab.
 
-## Häufige Fragen zu Babymatratzen
+### Wie hart sollte eine Babymatratze sein?
 
-### 1. Worauf muss man beim Kauf einer Babymatratze achten?
+Eher hart, damit Säuglinge nicht mit Mund und Nase einsinken. ÖKO-TEST fand 2022 drei Matratzen, die auf einer Seite zu weich waren. Viele Modelle haben eine festere Babyseite und eine weichere Kleinkindseite; für Babys gehört die feste Seite nach oben.
 
-Achtet unbedingt auf eine **schadstofffreie und ausreichend harte Matratze**, in das der Kopf Eures Babys nicht zu sehr einsinkt (max. 2-3 cm). Von den **Maßen** empfehlen wir eine Matratze in der Größe **140 cm x 70 cm** nehmen.
+### Welche Größe braucht eine Babymatratze?
 
-### 2. Welche Babymatratze ist empfehlenswert?
+Die Größe richtet sich nach dem Babybett, üblich sind 60 × 120 und 70 × 140 Zentimeter. Zwischen Matratze und Bettgestell sollten laut ÖKO-TEST nicht mehr als zwei Finger, also etwa drei Zentimeter, Platz haben. Matratzen in 70 × 140 Zentimetern passen laut Stiftung Warentest bis zu einem Alter von etwa fünf bis sieben Jahren.
 
-Die aus unserer Sicht drei besten Babymatratzen sind:
+### Darf ich eine wasserdichte Auflage auf die Babymatratze legen?
 
-Julius Zöllner Babymatratze Sky Comfort
-[Träumeland Baby- und Kindermatratze Polarstern](produkt:a-b001axldf2)
-Sky Garden Kindermatratze
+Die Stiftung Warentest rät davon ab, eine Kindermatratze mit einer wasserdichten Auflage abzudichten. Besser ist eine Matratze mit abnehmbarem, waschbarem Bezug, den du bei Bedarf wäschst.
 
-### 3. Wie reinigt man eine Babymatratze?
+## Quellen
 
-Eine Babymatratze zu Hause zu reinigen ist gar nicht so leicht. Daher empfehlen wir Euch, **die Matratze mindestens einmal im Jahr von einem Fachmann (Reinigung) reinigen zu lassen.** So gebt Ihr Schmutz, Staub, Milben und sonstige Flecken keine Chance. Zudem solltet ihr auf eine **ausreichende Luftzirkulation** unter der Matratze und im Raum achten.
-
-### 4. Wie oft sollte man ein Babymatratze wenden?
-
-Um die Bildung von Kuhlen zu verhindern, solltet ihr die Babymatratze für eine gleichmäßige Abnutzung **ungefähr alle 2-3 Monate** auf die andere Seite wenden.
+- Stiftung Warentest: [Kindermatratzen im Test](https://www.test.de/kindermatratzen-matratzen-fuer-babys-und-kleinkinder-im-test-4669392-4669399/) (26.09.2024)
+- Stiftung Warentest: [So schlafen Babys am sichersten](https://www.test.de/Kindermatratzen-Matratzen-fuer-Babys-und-Kleinkinder-im-Test-4669392-5380542/)
+- ÖKO-TEST: [Erstickungsrisiko: Drei Babymatratzen im Test sind zu weich](https://www.oekotest.de/kinder-familie/Erstickungsrisiko-Drei-Babymatratzen-im-Test-sind-zu-weich_12846_1.html) (2022)
+- Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit: [Sicherer und gesunder Babyschlaf](https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/sicherer_babyschlaf/index.htm)
+- Träumeland: [Babymatratze Polarstern](https://www.traeumeland.com/de/produkte/details-matratze/produkt.babymatratze-polarstern)
+- Ehrenkind: [Babymatratze Kokos](https://ehrenkind.de/products/babymatratze-kokos)

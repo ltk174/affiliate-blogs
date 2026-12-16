@@ -1,112 +1,128 @@
 ---
-title: "Wickelrucksack - Vergleich und Empfehlungen"
-description: "Wir haben für euch den besten Wickelrucksack und die beste Wickeltasche gesucht und stellen euch unsere Empfehlungen vor. Mit Checkliste!"
+title: "Wickelrucksack oder Wickeltasche: Vergleich und Packliste"
+description: "Wickelrucksack oder Wickeltasche? Vor- und Nachteile, Kaufkriterien, Größe in Litern, zwei Modelle im Vergleich und eine Packliste für unterwegs mit Baby."
 pubDate: "2026-08-30"
-updatedDate: "2026-08-30"
+updatedDate: "2026-12-16"
 category: "Alltag & Sicherheit"
-tags: ["Wickelrucksack", "Wickeltasche"]
+tags: ["Wickelrucksack", "Wickeltasche", "Packliste"]
 affiliate: true
-keyword: "Wickelrucksäcke"
+keyword: "wickelrucksack"
 pfad: "/wickelrucksack-und-wickeltaschen/"
-heroImage: "./bilder/wickelrucksack-20250708-153454.jpg"
-heroAlt: "Wickelrucksack - Vergleich und Empfehlungen"
+heroImage: "./bilder/wickelrucksack-und-wickeltaschen.jpg"
+heroAlt: "Beiger Rucksack mit Wickelunterlage, Windeln und Fläschchen auf einem hellen Holzboden"
 ---
 
-## Unterwegs mit Baby ... und Wickelrucksack
+Ein Wickelrucksack ist für die meisten Eltern die praktischere Wahl: Er verteilt das Gewicht auf beide Schultern, lässt die Hände frei und passt Mama wie Papa. Eine Wickeltasche öffnet sich meist weiter und ist am Kinderwagen schneller im Zugriff. Entscheidend sind bei beiden Varianten eine durchdachte Fächeraufteilung, eine Wickelunterlage und eine Befestigung für den Kinderwagen.
 
-Man sagt, mit dem ersten Baby ändert sich das ganze Leben. Jeder Tag, jede Feier und jeder Ausflug braucht nun mehr Planung. Vor allem Euer **Leben unterwegs**, mit oder ohne **Wickelrucksack**, wird sich **stark verändern**. Alles muss zeitlich abgestimmt werden. Wann muss das Baby essen? Wann macht es seine Schläfchen? Zu welcher Uhrzeit muss es ins Bett? Zudem ist eine gute **Packliste für Ausflüge unerlässlich**. Falls man mal vergessen hat Windeln, Feuchttücher oder Babyflaschen einzupacken, kann das Stimmungskrisen auslösen. Mit einer der vielen **Wickelrucksäcke** oder **Wickeltaschen** an Bord fällt jedoch einiges leichter.
+Auf dieser Seite findest du die Vor- und Nachteile beider Varianten, die wichtigsten Kaufkriterien, zwei Modelle mit Herstellerangaben und eine Packliste für den Ausflug. Einen eigenen Test haben wir nicht durchgeführt; Produktangaben stammen von Hersteller und Händlern.
 
-**Extra-Tipp:** Legt euch bei Amazon eine **Baby-Wunschliste** an und sichert euch **bis zu 15% Rabatt**. Mehr Infos.
+## Wickelrucksack oder Wickeltasche?
 
-**Wickeltaschen** und **Wickelrucksäcke** bieten **genug Platz** für alle wichtigen Babyartikel für unterwegs. Es finden sogar auch Sachen Platz, die Ihr als Eltern nicht tragen wollt. Letztlich sind Wickelrucksäcke fast ganz normale Rucksäcke. Aber eben nur fast. Denn sie sind ganz speziell **auf die Bedürfnisse von Eltern zugeschnitten** und haben einige **wichtigeMerkmale**. Oft enthalten Wickelrucksäcke **eigene Wickelunterlagen** und sind leicht **am Kinderwagen oder Buggy zu befestigen**.
+Stell dir vor dem Kauf drei Fragen: Wer ist am häufigsten mit dem Baby unterwegs? Trägst du lieber auf dem Rücken oder über der Schulter? Und hängt die Tasche meist am Kinderwagen oder trägst du sie selbst, etwa mit Babytrage?
 
-Jetzt denkt ihr, **Wickelrucksack** oder **Wickeltasche**, das hört sich doch altbacken an. Jedoch wir können Euch beruhigen. Sie sind ganz meist recht **modern** und **hip**. So hip, dass selbst **Väter** immer öfter bei der Auswahl des Wickelrucksacks mitreden möchten. Daher wird beim Design der Modelle immer mehr auf die Vorlieben von Vätern geachtet. Und das finden wir großartig.
+**Vorteile eines Wickelrucksacks:**
 
-## Die 3 beliebtesten Wickelrucksäcke im Vergleich
+- verteilt das Gewicht auf beide Schultern
+- Hände bleiben frei, auch mit Baby in der Trage
+- lässt sich wie ein Alltagsrucksack weiter nutzen, wenn die Windelzeit vorbei ist
+- viele Modelle haben zusätzlich Kinderwagenhaken
 
-Die folgende Auswahl der besten Wickelrucksäcke und -taschen wurde anhand von Erfahrungen und Bewertungen festgelegt. Diese Produkte können wir mit gutem Gewissen empfehlen.
+**Vorteile einer Wickeltasche:**
 
-## Wickelrucksäcke: Unsere Empfehlung
+- meist größere Öffnung, Dinge sind schneller gefunden
+- am Kinderwagen leichter zu öffnen und zu schließen
+- kürzere Wege, wenn du nur kurz unterwegs bist
 
-> Für uns war von vornherein klar, dass sowohl Mama als auch Papa den Wickelrucksack verwenden werden. Daher haben wir uns gegen eine Wickeltasche entschieden. Nachdem wir uns viele Modelle angesehen haben, hat uns der Hersteller **[Lässig](https://tidd.ly/3iLIPC6)** am meisten überzeugt. Die Rucksäcke von Lässig überzeugen mit einer hohen Verarbeitungsqualität und vielen nützlichen Funktionen. Das Modell Lässig Little One & Me bietet dabei einiges an Zubehör, ausreichend Stauraum und eine Reflexionsfunktion. Nach vielen Monaten ist der Rucksack immer noch in Verwendung und selbst Papa trägt diesen ganz stolz mit sich.
+Manche Familien kombinieren beides: einen Rucksack für Ausflüge und eine kleine Tasche für den Kinderwagen. Wer nur eins kaufen möchte, fährt mit einem Rucksack flexibler, der sich zusätzlich zur Umhängetasche umbauen lässt. Beim Lässig Glam Goldie geht das laut Händler über einen mitgelieferten Schultergurt ([mypram](https://www.mypram.com/de/laessig-wickelrucksack-glam-goldie-wickeltasche.html)).
 
-[Hier sind die Wickelrucksäcke von Lässig erhältlich](https://tidd.ly/3iLIPC6)
+## Worauf achten beim Kauf?
 
-In Folge findet ihr eine Checkliste zu den wichtigsten **Kaufkriterien** für einen Wickelrucksack oder eine Wickeltasche:
+| Kriterium | Worauf achten | Warum |
+|---|---|---|
+| Fächer | mindestens drei Fächer, eigenes Flaschenfach | Windeln und Schnuller sind schnell griffbereit |
+| Volumen | etwa 14 bis 20 Liter | reicht für Tagesausflüge mit einem Kind |
+| Wickelunterlage | im Lieferumfang, wasserabweisend | Wickeln unterwegs auf jeder Fläche |
+| Kinderwagenbefestigung | Haken oder Gurte im Lieferumfang | Rucksack hängt sicher am Schieber |
+| Flaschenhalter | isoliert, am besten herausnehmbar | Milch oder Tee bleibt länger warm |
+| Feuchtfach | wasserabweisend | nasse Kleidung oder benutzte Lätzchen getrennt verstauen |
+| Material | abwischbar | Flecken lassen sich mit einem feuchten Tuch entfernen |
 
-## Wickelrucksack Checkliste
+### Wie groß sollte ein Wickelrucksack sein?
 
-- **Stauraum** und **Aufteilung**: Wie bei einem Wanderrucksack verhält es sich auch mit einem Wickelrucksack. **Stauraum ist nicht alles**. Die **richtige Aufteilung der Fächer ist das A und O**. Wichtig ist die Frage, ob ihr in kritischen Situationen die Windeln und Schnuller auch rechtzeitig findet. Bedenkt, ihr werdet einiges mittragen. Da müssen die Sachen jederzeit griffbereit sein. Daher empfehlen wir Rucksäcke und Taschen mit **zumindest drei Fächern** und **eigenem Flaschenfach**. Dafür könnt Ihr auch ruhig Abstriche bei der Größe in Kauf nehmen. Idealerweise hat das Wunschmodell auch ein eigenes Fach für Handy, Geldbörse und Co.
-- **Kinderwagen-Ösen:** Mittlerweile sind Kinderwagen-Ösen auf Wickelrucksäcken und -taschen eine Selbstverständlichkeit. Dennoch solltet Ihr darauf achten. Die empfehlenswertesten Modelle verfügen über solche **Ösen für eine leichte Befestigung am Kinderwagen** oder **Buggy**. Ohne diesem Extra wird es mühsam oder unmöglich sein, den Wickelrucksack oder -tasche an Eurem Kinderwagen zu befestigen.
-- **Wickelunterlage**: Die meisten Modelle sind **bereits mit einer Wickelunterlage ausgestattet**. In diesem Fall müsst Ihr keine weitere Wickelunterlage kaufen. Es bleibt euch natürlich selbst überlassen, eine Reserve-Wickelunterlage zu kaufen. Vielleicht wollt Ihr ja auch eine spezielle Unterlage in einem schönen Design oder Stoff. Falls diese jedoch bereits beim Wickelrucksack enthalten ist, bedeutet das zumindest eine Sorge weniger.
-- **Papa-gerechtes Design:** Die aktuellen Designs befeuern die Motivation der Väter, sich Wickelrucksäcke umzuschnallen und damit gemeinsam mit ihrem Nachwuchs die Stadt unsicher zu machen. Das gefällt uns natürlich. Deshalb haben wir an alle Mamas einen Ratschlag: **lasst die Papas beim Design der Wickelrucksäcke mitentscheiden**. Ihr werdet sehen, die Papas werden es euch danken. Spätestens wenn sie mit Eurem Nachwuchs im Kinderwagen und dem Wickelrucksack am Rücken durch die City stolzieren und sich dabei wohlfühlen.
+Für Spaziergang und Tagesausflug mit einem Kind reichen etwa 14 bis 20 Liter. Zum Vergleich: Der Lässig Tender Backpack fasst laut Hersteller 14 Liter ([Lässig](https://www.laessig-fashion.de/wickelrucksack-tender-backpack-anthracite)), die Zwillingsversion des Glam Goldie 23 Liter. Ein großer Wickelrucksack lohnt sich, wenn du zwei Kinder versorgst oder Laptop und eigene Sachen mitnimmst. Bedenke: Je größer der Rucksack, desto mehr packst du hinein und desto schwerer wird er.
 
-## Empfehlenswerte Wickelrucksäcke und -taschen
+### Am Kinderwagen befestigen
 
-Weitere empfehlenswerte Wickelrucksäcke und -taschen findet ihr hier:
+Ein Wickelrucksack muss nicht von der Marke des Kinderwagens sein. Wichtig ist, dass Haken oder Gurte dabei sind. Fehlen sie, gibt es universelle Kinderwagenhaken. Häng nur so viel an den Schieber, dass der Kinderwagen nicht nach hinten kippt, besonders wenn das Kind aussteigt. Für Kleinkram wie Schnuller und Taschentücher ist ein [Kinderwagen-Organizer](/kinderwagen-organizer-im-vergleich-aufgeraeumt-griffbereit/) eine gute Ergänzung.
 
-- **[Dikaslon Großer Wickelrucksack Wickeltasche](produkt:a-b08b5s51s2)**
-- **[Lekebaby Baby Wickelrucksack Wickeltasche](produkt:a-b07b7h6l9t)**
-- **[LÄSSIG Wickeltasche](produkt:a-b082j4ybgz)**
+## Zwei Wickelrucksäcke im Vergleich
 
-## Bestseller
+Die beiden Modelle stammen aus unserer Produktliste und sind bei Amazon verfügbar (Stand: 16.12.2026). Die Angaben stammen von Hersteller und Händlern.
 
-Welcher Wickelrucksack wird am häufigsten gekauft? Ein relevantes Kriterium ist der "Bestseller-Status". Denn wurde ein Produkt oft gekauft, muss es ja gut sein. Findet hier die **Bestsellerliste für Wickelrucksäcke**:
+| Modell | Volumen | Maße | Lieferumfang | Material |
+|---|---|---|---|---|
+| Lässig Tender Backpack | 14 Liter | 31 × 14 × 35 cm | Wickelunterlage, Kinderwagenbefestigung, Utensilientasche, isolierter Flaschenhalter, Feuchtfach | Polyester mit PU-Beschichtung, Veloursoptik |
+| Lässig Glam Goldie Backpack | keine Angabe | 30 × 20 × 36 cm | Wickelunterlage, Kinderwagenbefestigung, isolierter Flaschenhalter, Feuchtfach, Gläschenhalterung, Schultergurt | 100 % Polyester |
 
-Damit noch nicht genug, hier haben wir die **Bestsellerliste für Wickeltaschen** für Euch:
+![Vergleichsgrafik: zwei Wickelrucksäcke von Lässig mit Volumen, Maßen und Zubehör im Überblick](./bilder/wickelrucksack-und-wickeltaschen-vergleich.jpg)
 
-## Darauf solltet Ihr achten
+### Lässig Tender Backpack: schlicht und leicht
 
-### Packliste für Wickelrucksäcke und Wickeltaschen
+Der [Lässig Tender Backpack](produkt:a-b08443dldf) wiegt laut [Lässig](https://www.laessig-fashion.de/wickelrucksack-tender-backpack-anthracite) 0,89 kg und fasst 14 Liter. Dabei sind eine Wickelunterlage, eine Kinderwagenbefestigung, eine Utensilientasche, ein isolierter, herausnehmbarer Flaschenhalter und ein wasserabweisendes Feuchtfach. Das Außenmaterial erinnert laut Hersteller an Leder; zur Reinigung wischst du es mit einem feuchten Tuch ab, waschen ist nicht vorgesehen.
 
-Zu Beginn weiß man oft nicht, was man für einen Spaziergang oder Tagesausflug einpacken muss. Das hängt auch zum Teil auch vom Alter Eures Babys ab. Grundlegend solltet ihr jedoch folgende Sachen stets mitführen:
+- **Pro:** leicht, viel Zubehör, unauffälliges Design, das auch nach der Babyzeit passt.
+- **Contra:** nicht waschbar, mit 14 Litern eher kompakt.
+- **Passt zu:** Eltern, die einen schlanken Rucksack für den Alltag suchen.
 
-- 2-3 **Windeln** (je nach Länge des Ausflugs, jedoch sollten 2-3 Windeln zur Standardausrüstung eines Wickelrucksacks zählen)
-- 1 Packung **Feuchttücher**
-- 1 **Stoffwindel** bzw. Spucktuch
-- 2 **Schnuller** (einer davon als Ersatz, da jederzeit ein Schnuller mal auf den Boden fallen kann)
-- **Ersatzkleidung** (je nach Jahreszeit und Wetterlage, zumindest Body, Hose und bei Sonnenschein einen Hut oder eine dünne Mütze)
-- **Rassel** und/oder **Spielzeug**
-- Vorbereitete **Babyflasche** und / oder Gläschen **Beikost** (je nachdem ob Euer Baby Milch und / oder Beikost bekommt)
+### Lässig Glam Goldie Backpack: Rucksack und Umhängetasche
 
-### Wickelrucksack oder Wickeltasche?
+Der [Lässig Glam Goldie Backpack](produkt:a-b06xk8ltyf) misst laut Händler [mypram](https://www.mypram.com/de/laessig-wickelrucksack-glam-goldie-wickeltasche.html) 30 × 20 × 36 cm. Zum Lieferumfang gehören ein isolierter, herausnehmbarer Flaschenhalter, eine wasserabweisende Wickelunterlage, ein Feuchtfach, eine Gläschenhalterung, ein Handyfach und eine Kinderwagenbefestigung. Mit dem Schultergurt wird er zur Umhängetasche.
 
-Bevor ihr Euch für einen Wickelrucksack oder eine Wickeltasche entscheidet, solltet Ihr Euch folgende **Fragen** stellen: Wer wird öfter mit dem Baby unterwegs sein? Bevorzugt Ihr Rücksäcke oder Taschen zum Umhängen? Wieviele Fächer wollt Ihr?
+- **Pro:** zwei Trageweisen, viele Fächer, Gläschenhalterung für Beikost.
+- **Contra:** keine Literangabe für das Einzelmodell.
+- **Passt zu:** Familien, in denen ein Elternteil lieber Rucksack und der andere lieber Tasche trägt.
 
-Manchmal macht es auch Sinn, sich **jeweils eine Wickeltasche und einen Wickelrucksack** zu kaufen. Das ist dann der Fall wenn die Mama lieber eine Tasche hat, der Papa jedoch einen Wickelrucksack möchte. Wir haben Euch eine kurze Liste von **Vor- und Nachteilen der beiden Modelle** zusammengestellt. Wir hoffen, Euch damit ein wenig bei der Entscheidung zu helfen. Aber vergesst nicht. Letzten Endes entscheiden Eure Vorlieben.
+Die Wickelrucksäcke von Lässig gibt es in weiteren Modellen und Farben auch bei [baby-walz](https://tidd.ly/3iLIPC6).
 
-#### Vorteile eines Wickelrucksacks:
+## Packliste für Wickelrucksack und Wickeltasche
 
-- ohne Einschränkungen **am Rücken tragbar**
-- **Hände** bleiben **frei**
-- **verteilt das Gewicht** auf beiden Schultern
-- **leicht** am **Kinderwagen** zu **montieren**
-- teilweise **mehr Fächer**
+Was du einpackst, hängt vom Alter deines Babys und von der Dauer des Ausflugs ab. Diese Grundausstattung passt für die meisten Tage:
 
-#### Vorteile einer Wickeltasche:
+1. **Windeln:** zwei bis drei Stück, bei längeren Ausflügen mehr.
+2. **Feuchttücher** und ein Spucktuch oder eine Stoffwindel.
+3. **Wickelunterlage**, falls sie nicht fest im Rucksack steckt.
+4. **Wechselkleidung:** mindestens Body und Hose, je nach Wetter Mütze oder Sonnenhut.
+5. **Schnuller**, falls dein Kind einen nimmt, am besten mit Ersatz.
+6. **Essen und Trinken:** vorbereitete Flasche, Gläschen oder Snacks, je nach Alter.
+7. **Beutel** für volle Windeln und nasse Kleidung.
+8. **Spielzeug** oder ein Buch für Wartezeiten.
 
-- meist **größere Öffnung**
-- je nach Modell **leichteres Befüllen** und Entnehmen von Sachen
-- am Kinderwagen leichteres Öffnen und Schließen
+So packst du, damit du alles schnell findest: Wechselkleidung nach unten ins Hauptfach, darauf Windeln und Wickelunterlage. Feuchttücher, Schnuller und Creme kommen in die kleinen Innenfächer, die warme Flasche in den isolierten Flaschenhalter. Handy, Schlüssel und Geldbörse gehören in ein Außenfach, damit du nicht im Babyfach wühlen musst. Mehr Ideen für Tagesausflüge stehen in unserem Ratgeber zu [Ausflügen mit Kleinkindern](/ausfluege-mit-kleinkindern/).
 
-## Häufige Fragen zu Wickelrucksäcken und -taschen
+## Häufige Fragen
 
-### 1. Muss der Wickelrucksack von der Marke des Kinderwagens sein?
+### Was ist besser, Wickelrucksack oder Wickeltasche?
 
-Nein. Die **gängigsten Wickelrucksäcke und -taschen** sind auch **mit den meisten Kinderwägen und Buggys kompatibel**. Falls nicht mitgeliefert, benötigt Ihr manchmal eine **Befestigung für den Kinderwagen**. Das sind meist Karabinerhaken mit Laschen und Reissverschluss. Damit kann man jeden normalen Rucksack an einem Kinderwagen befestigen.
+Ein Wickelrucksack verteilt das Gewicht auf beide Schultern und lässt die Hände frei, deshalb ist er für längere Strecken und mit Babytrage meist praktischer. Eine Wickeltasche hat oft eine größere Öffnung und ist am Kinderwagen schneller zugänglich. Ein Rucksack, der sich zusätzlich als Umhängetasche tragen lässt, verbindet beides.
 
-### 2. Wie packe ich meinen Wickelrucksack am besten?
+### Wie groß sollte ein Wickelrucksack sein?
 
-Einen Wickelrucksack solltet Ihr **mit Bedacht packen**. Denn es ist **wichtig**, dass alles **gut verstaut und stets griffbereit** ist.
+Für Ausflüge mit einem Kind reichen etwa 14 bis 20 Liter. Der Lässig Tender Backpack fasst laut Hersteller 14 Liter. Größere Modelle lohnen sich bei Zwillingen oder Geschwisterkindern oder wenn du eigene Sachen wie einen Laptop mitnimmst.
 
-Im **großen Fach** sollte **unten** zuerst die **Wechselkleidung** gepackt werden. Da Ihr diese meist nach dem Wickeln benötigen werdet, sollten dann **Windeln** und **Wickelunterlagedarauf** folgen. Dazu kommen dann die **Stoffwindeln** und **Feuchttücher**. Diese könnt ihr ansonsten auch in ein **separates Fach für Feuchttücher** (Easy-Wipes-Fach) stecken.
+### Muss der Wickelrucksack von der Marke des Kinderwagens sein?
 
-In den kleinen **Innenfächern** an den Seiten ist genug Platz für **kleine Utensilien** wie Schnuller, Taschentücher oder **Babycremes**. Wenn Euer Rucksack oder Eure Tasche ein **wärmeisoliertes Flaschenfach** hat könnt Ihr dort die warmen Babyflaschen hineingeben. So bleiben sie länger warm. Weitere **kleine Vorder- und Seitenfächer** könnt Ihr für **Handy**, **Geldbörse** und **Schlüssel** verwenden.
+Nein. Die meisten Wickelrucksäcke und Wickeltaschen bringen eigene Haken oder Gurte mit, die an gängige Kinderwagen und Buggys passen. Fehlen sie, helfen universelle Kinderwagenhaken. Achte darauf, den Schieber nicht zu schwer zu beladen.
 
-### 3. Wie reinige ich meinen Wickelrucksack oder -tasche?
+### Was gehört in die Wickeltasche?
 
-Die meisten Modelle sind aus einem **robusten Polyesterstoff** gemacht. Das heisst, dass sie auch **einfach gereinigt** werden können. Oft reicht ein Abwischen mit einem **feuchten Tuch** aus. Falls Ihr Euer Modell in der Waschmaschine waschen wollt, achtet unbedingt auf die Herstellerangaben.
+Windeln, Feuchttücher, eine Wickelunterlage, Wechselkleidung, Schnuller, Essen und Trinken passend zum Alter, ein Beutel für volle Windeln und etwas zum Spielen. Wechselkleidung kommt nach unten, Windeln und Wickelunterlage obendrauf, Kleinkram in die Innenfächer.
 
-### 4. Welcher ist der beste Wickelrucksack oder Wickeltasche?
+### Wie reinige ich einen Wickelrucksack?
 
-Zuerst müsst Ihr Euch entscheiden, ob Ihr eine Wickeltasche oder einen Wickelrucksack haben möchtet. Viele Eltern entscheiden sich für einen Rucksack, da man diesen bequem am Rücken tragen kann. So auch wir. Nachdem wir uns viele verschiedene Modelle angesehen haben, hat uns der Hersteller LÄSSIG am meisten überzeugt. Dabei fiel unsere Wahl auf das Modell **LÄSSIG Little One & Me**. Dieses bietet einiges an Zubehör, ausreichend Stauraum und eine reflektierende Oberfläche. Nach vielen Monaten ist der Rucksack immer noch in Verwendung und selbst Papa trägt diesen sehr stolz mit sich.
+Das hängt vom Material ab, schau auf das Pflegeetikett. Den Lässig Tender Backpack wischst du laut Hersteller nur mit einem feuchten Tuch ab; Waschen, Bleichen und Trockner sind nicht vorgesehen. Wickelunterlagen lassen sich bei vielen Modellen abwischen oder nach Herstellerangabe waschen.
+
+## Quellen
+
+- Lässig: [Wickelrucksack Tender Backpack](https://www.laessig-fashion.de/wickelrucksack-tender-backpack-anthracite)
+- Lässig: [Wickelrucksack Zwillinge Goldie Twin Backpack](https://www.laessig-fashion.de/wickelrucksack-zwillinge-goldie-twin-backpack-anthracite)
+- mypram: [Lässig Wickelrucksack Glam Goldie](https://www.mypram.com/de/laessig-wickelrucksack-glam-goldie-wickeltasche.html)
