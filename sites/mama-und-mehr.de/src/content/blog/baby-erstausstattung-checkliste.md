@@ -391,7 +391,7 @@ Für die Haarpflege reicht eine weiche Babybürste aus. Zu häufiges Bürsten ka
 
 ## Spiel, Spaß und Wohlbefinden
 
-Neugeborene benötigen sanfte Stimulation und Beruhigung in den ersten Lebensmonaten. Das richtige Spielzeug, [Beruhigungshilfen](/babyphone_mit_kamera/) und Komfortgegenstände unterstützen die Entwicklung und fördern das Wohlbefinden des Babys.
+Neugeborene benötigen sanfte Stimulation und Beruhigung in den ersten Lebensmonaten. Das richtige Spielzeug, Beruhigungshilfen und Komfortgegenstände unterstützen die Entwicklung und fördern das Wohlbefinden des Babys.
 
 ### Erstes Spielzeug für Neugeborene
 

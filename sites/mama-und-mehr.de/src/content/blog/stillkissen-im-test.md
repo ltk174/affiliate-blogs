@@ -152,7 +152,7 @@ Dieses vielseitige Mondkissen eignet sich perfekt für werdende Mütter und alle
 
 Das weiche Plüschmaterial fühlt sich angenehm auf der Haut an und macht jede Berührung zu einem gemütlichen Erlebnis. Die Kombination aus Frotteeplüsch und Stretchstoff sorgt für die richtige Balance zwischen Komfort und Flexibilität.
 
-Besonders während der Schwangerschaft erweist sich dieses Kissen als treuer Begleiter. Es stützt den Bauch beim Seitenschlafen und entlastet den Rücken spürbar. Nach der Geburt verwandelt es sich mühelos in eine [praktische Stillhilfe](/babyphone_mit_kamera/).
+Besonders während der Schwangerschaft erweist sich dieses Kissen als treuer Begleiter. Es stützt den Bauch beim Seitenschlafen und entlastet den Rücken spürbar. Nach der Geburt verwandelt es sich mühelos in eine praktische Stillhilfe.
 
 Die Perlenfüllung macht den Unterschied - sie gibt genau so weit nach, wie der Körper es braucht. Gleichzeitig behält das Kissen seine Form und bietet dauerhaften Komfort. Auch nach mehreren Waschgängen bleibt die Qualität konstant hoch.
 
