@@ -1,5 +1,5 @@
 ---
-title: "Die besten Mobiles für Babys (2025)"
+title: "Die besten Mobiles für Babys"
 description: "Welches ist das beste Baby-Mobile? Wir haben für Euch einen Vergleich der besten Mobiles für Babybetten und zeigen Euch unsere Empfehlungen."
 pubDate: "2026-08-29"
 updatedDate: "2026-08-29"
@@ -10,7 +10,7 @@ keyword: "mobile baby"
 pfad: "/mobile-baby/"
 seoTitel: "Die besten Mobiles für Babys (2025) | Empfehlungen von Mama und mehr"
 heroImage: "./bilder/mobile-1-0-20250708-153507.jpg"
-heroAlt: "Die besten Mobiles für Babys (2025)"
+heroAlt: "Die besten Mobiles für Babys"
 ---
 
 ## Die spannendsten Mobiles für Babys sind nicht immer die schönsten Mobiles

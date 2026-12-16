@@ -1,5 +1,5 @@
 ---
-title: "Holzpferd für Kinder: Test und Empfehlungen (2025)"
+title: "Holzpferd für Kinder: Test und Empfehlungen"
 description: "Hier findet ihr die besten Holzpferde für Kinder im Test. Außerdem: Empfehlungen Holzpferd für Kinder mit Kauftipps sowie aktuelle Bestseller"
 pubDate: "2026-09-04"
 updatedDate: "2026-09-04"
@@ -9,7 +9,7 @@ affiliate: true
 keyword: "holzpferd"
 pfad: "/holzpferd/"
 heroImage: "./bilder/holzpferd-20250708-153952.jpg"
-heroAlt: "Holzpferd für Kinder: Test und Empfehlungen (2025)"
+heroAlt: "Holzpferd für Kinder: Test und Empfehlungen"
 ---
 
 Welches Holzpferd ist das richtige für euer Kind und worauf müsst ihr beim Kauf achten? Mittlerweile gibt es **unzählige Holzpferde auf dem Markt.** Auch Discounter wie Aldi und Lidl haben ab und zu mal ein Holzpferd im Programm. In diesem Artikel stellen wir euch die besten Holzpferde für Kinder vor.

@@ -1,5 +1,5 @@
 ---
-title: "Bettumrandung für Babys - Vergleich und Empfehlungen (2025)"
+title: "Bettumrandung für Babys - Vergleich und Empfehlungen"
 description: "Welche ist die beste Bettumrandung für Babybetten? Wir haben verschiedene Bettumrandungen verglichen und zeigen euch unsere Empfehlungen."
 pubDate: "2026-08-30"
 updatedDate: "2026-08-30"
@@ -9,7 +9,7 @@ affiliate: true
 keyword: "Bettumrandung"
 pfad: "/bettumrandung/"
 heroImage: "./bilder/fusssack-flowers-minky-hellgrau-3-e1622663580796-20250708-153308.png"
-heroAlt: "Bettumrandung für Babys - Vergleich und Empfehlungen (2025)"
+heroAlt: "Bettumrandung für Babys - Vergleich und Empfehlungen"
 ---
 
 ## Mit einer Bettumrandung wird das Babybett erst richtig kuschelig

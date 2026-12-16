@@ -1,5 +1,5 @@
 ---
-title: "Matschküche für Kinder: Test und Empfehlungen (2025)"
+title: "Matschküche für Kinder: Test und Empfehlungen"
 description: "Welches ist die beste Matschküche? Wir haben für Euch Matschküchen und Zubehör getestet und verglichen. Hier sind unsere Empfehlungen."
 pubDate: "2026-08-31"
 updatedDate: "2026-08-31"
@@ -9,7 +9,7 @@ affiliate: true
 keyword: "matschküche"
 pfad: "/matschkueche/"
 heroImage: "./bilder/matschkueche-20250708-153808.jpg"
-heroAlt: "Matschküche für Kinder: Test und Empfehlungen (2025)"
+heroAlt: "Matschküche für Kinder: Test und Empfehlungen"
 ---
 
 In diesem Artikel stellen wir euch unsere **empfohlene Matschküche** vor und geben Euch **Tipps und Empfehlungen**, um Euch bei der Kaufentscheidung zu unterstützen.

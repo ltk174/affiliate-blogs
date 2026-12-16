@@ -1,5 +1,5 @@
 ---
-title: "Die besten Schulranzen für die 1. Klasse 2025"
+title: "Die besten Schulranzen für die 1. Klasse"
 description: "Entdecken Sie die besten Schulranzen für die 1. Klasse 2025! Unser umfassender Ratgeber hilft Ihnen, den perfekten Ranzen für Ihr Kind zu finden – ergonomisch, robust und kindgerecht."
 pubDate: "2026-09-06"
 updatedDate: "2026-09-06"
@@ -9,7 +9,7 @@ affiliate: true
 keyword: "die besten schulranzen fuer die 1 klasse 2025"
 pfad: "/die-besten-schulranzen-fuer-die-1-klasse-2025/"
 heroImage: "./bilder/die-besten-schulranzen-fuer-die-1-klasse-2025.jpg"
-heroAlt: "Die besten Schulranzen für die 1. Klasse 2025"
+heroAlt: "Die besten Schulranzen für die 1. Klasse"
 ---
 
 ## Die besten Schulranzen für die 1. Klasse 2025

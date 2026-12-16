@@ -74,3 +74,9 @@ Ein erneuter Lauf des Konverters überschreibt diese Änderungen; danach von Han
 - 15.12.2026: `kinderkameras-im-vergleich-robust-altersgerecht-kreativ` in `/kinderkamera/` zusammengelegt
   (Artikel gelöscht, 301 in `vercel.json`); `/zahnbuerste_kinder/`, `/kinderkamera/` und
   `/stilleinlagen-wegwerf-oder-waschbar-passform-hygiene-einfach-erklaert/` überarbeitet (Sistrix-Seite-2-Keywords).
+- 16.12.2026: Zahnbürsten-Artikel `elektrische-zahnbuerste-kinder-ab-3`, `elektrische-zahnbuerste-kinder-ab-6`,
+  `elektrische-kinderzahnbuersten-ab-wann-sinnvoll-und-worauf-du-wirklich-achten-solltest`,
+  `elektrische-kinderzahnbuersten-im-vergleich-sanft-putzen-mit-timer-kurz-klar` und
+  `elektrische-kinderzahnbuerste-ab-6-jahren-die-3-besten-modelle-im-ehrlichen-mama-test` in `/zahnbuerste_kinder/`
+  zusammengelegt (Artikel und ungenutzte Bilder gelöscht, 301 in `vercel.json`). Jahreszahlen aus 49 Titeln und
+  `heroAlt`-Texten entfernt.

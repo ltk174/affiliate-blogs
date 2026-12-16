@@ -1,5 +1,5 @@
 ---
-title: "Kinderwagen im Vergleich: Buggy, Kombikinderwagen & Jogger 2025"
+title: "Kinderwagen im Vergleich: Buggy, Kombikinderwagen & Jogger"
 description: "Entdecken Sie den ultimativen Kinderwagen-Vergleich 2025: Buggy, Kombikinderwagen & Jogger im Test. Finden Sie den perfekten Kinderwagen für Ihr Baby – praktisch, sicher und komfortabel!"
 pubDate: "2026-09-05"
 updatedDate: "2026-09-05"
@@ -9,7 +9,7 @@ affiliate: true
 keyword: "kinderwagen im vergleich"
 pfad: "/kinderwagen-im-vergleich/"
 heroImage: "./bilder/kinderwagen-im-vergleich-buggy-kombikinderwagen-jogger-2025.jpg"
-heroAlt: "Kinderwagen im Vergleich: Buggy, Kombikinderwagen & Jogger 2025"
+heroAlt: "Kinderwagen im Vergleich: Buggy, Kombikinderwagen & Jogger"
 ---
 
 ## Kinderwagen im Vergleich: Buggy, Kombikinderwagen & Jogger 2025

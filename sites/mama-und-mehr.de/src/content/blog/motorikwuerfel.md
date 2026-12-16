@@ -1,5 +1,5 @@
 ---
-title: "Die besten Motorikwürfel für Kinder (2025)"
+title: "Die besten Motorikwürfel für Kinder"
 description: "Mit einem Motorikwürfel können Eure Kleinen spielerisch ihre motorischen Fähigkeiten trainieren. Wir stellen euch die besten Modelle vor."
 pubDate: "2026-08-31"
 updatedDate: "2026-08-31"
@@ -9,7 +9,7 @@ affiliate: true
 keyword: "Motorikwürfel"
 pfad: "/motorikwuerfel/"
 heroImage: "./bilder/motorikwuerfel-20250708-153558.jpg"
-heroAlt: "Die besten Motorikwürfel für Kinder (2025)"
+heroAlt: "Die besten Motorikwürfel für Kinder"
 ---
 
 Babys und Kleinkinder lieben es die Welt zu entdecken. Mit einem **Motorikwürfel** trainieren Babys und Kleinkinder gleichzeitig die **Farb- und Formerkennung.** Die **verschiedensten Spielvariantenfördern außerdem die Grob- und Feinmotorik** Eurer Kleinen. Auch die **räumliche Wahrnehmung** können Eure Kinder auf spielerische Weise trainieren.
