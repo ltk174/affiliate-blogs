@@ -1406,6 +1406,31 @@
    "source": "/die-besten-babyphones-mit-kamera-app",
    "destination": "/babyphone/",
    "permanent": true
+  },
+  {
+   "source": "/wickelrucksack-vergleich",
+   "destination": "/wickelrucksack-und-wickeltaschen/",
+   "permanent": true
+  },
+  {
+   "source": "/wickelrucksaecke-fuer-unterwegs",
+   "destination": "/wickelrucksack-und-wickeltaschen/",
+   "permanent": true
+  },
+  {
+   "source": "/tiptoi_buecher",
+   "destination": "/tiptoi-buecher/",
+   "permanent": true
+  },
+  {
+   "source": "/babymatratze-auswaehlen-haertegrad-materialien-sicherheit-worauf-es-ankommt",
+   "destination": "/babymatratze/",
+   "permanent": true
+  },
+  {
+   "source": "/smoothie-maker-to-go",
+   "destination": "/smoothie-maker/",
+   "permanent": true
   }
  ]
 }
