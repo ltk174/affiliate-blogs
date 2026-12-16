@@ -1386,6 +1386,26 @@
    "source": "/elektrische-kinderzahnbuerste-ab-6-jahren-die-3-besten-modelle-im-ehrlichen-mama-test",
    "destination": "/zahnbuerste_kinder/",
    "permanent": true
+  },
+  {
+   "source": "/babyphone-mit-kamera-im-vergleich",
+   "destination": "/babyphone/",
+   "permanent": true
+  },
+  {
+   "source": "/babyphone_mit_kamera",
+   "destination": "/babyphone/",
+   "permanent": true
+  },
+  {
+   "source": "/babyphone-test",
+   "destination": "/babyphone/",
+   "permanent": true
+  },
+  {
+   "source": "/die-besten-babyphones-mit-kamera-app",
+   "destination": "/babyphone/",
+   "permanent": true
   }
  ]
 }

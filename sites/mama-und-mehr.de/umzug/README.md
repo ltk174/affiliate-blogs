@@ -80,3 +80,8 @@ Ein erneuter Lauf des Konverters überschreibt diese Änderungen; danach von Han
   `elektrische-kinderzahnbuerste-ab-6-jahren-die-3-besten-modelle-im-ehrlichen-mama-test` in `/zahnbuerste_kinder/`
   zusammengelegt (Artikel und ungenutzte Bilder gelöscht, 301 in `vercel.json`). Jahreszahlen aus 49 Titeln und
   `heroAlt`-Texten entfernt.
+- 16.12.2026: Babyphone-Artikel `babyphone-mit-kamera-im-vergleich`, `babyphone-mit-kamera` (`/babyphone_mit_kamera/`),
+  `babyphone-test` und `die-besten-babyphones-mit-kamera-app` in `/babyphone/` zusammengelegt (neu geschrieben,
+  neue Bilder; alte Artikel und ungenutzte Bilder gelöscht, 301 in `vercel.json`). Links darauf in
+  `stillkissen-im-test`, `baby-erstausstattung-checkliste`, `die-besten-nachtlichter-bewegungsmelder`,
+  `babybett-schlafumgebung` (unpassende Linktexte, Link entfernt) und `philips-avent-scd713-test` angepasst.

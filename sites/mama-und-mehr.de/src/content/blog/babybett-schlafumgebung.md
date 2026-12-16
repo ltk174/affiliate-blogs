@@ -245,7 +245,7 @@ Zwei bis drei Schlafsäcke ermöglichen einen problemlosen Wechsel beim Waschen.
 
 ## Optimale Raumtemperatur für sicheres Schlafen
 
-Die richtige Raumtemperatur schützt Babys vor [Überhitzung](/babyphone_mit_kamera/) und Unterkühlung während des Schlafs. Passende Nachtkleidung und das Erkennen von Warnsignalen helfen dabei, eine sichere Schlafumgebung zu schaffen.
+Die richtige Raumtemperatur schützt Babys vor Überhitzung und Unterkühlung während des Schlafs. Passende Nachtkleidung und das Erkennen von Warnsignalen helfen dabei, eine sichere Schlafumgebung zu schaffen.
 
 ### Die ideale Temperatur im Schlafzimmer
 

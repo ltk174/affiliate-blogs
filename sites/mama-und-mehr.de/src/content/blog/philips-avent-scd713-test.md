@@ -95,4 +95,4 @@ Mit der **Gegensprechfunktion** kannst du direkt aus der Küche oder vom Sofa be
 
 ## Alternativen: Wenn du mehr möchtest
 
-Wer zusätzlich **Video-Überwachung** per App möchte, sollte sich das [Philips AVENT SCD951](produkt:a-b0dqyr9rxz) ansehen. Einen vollständigen Überblick über alle Top-Modelle gibt unser [großer Babyphone Test 2025](/babyphone-test/).
+Wer zusätzlich **Video-Überwachung** per App möchte, sollte sich das [Philips AVENT SCD951](produkt:a-b0dqyr9rxz) ansehen. Einen vollständigen Überblick über alle Top-Modelle gibt unser [Babyphone-Ratgeber mit Testergebnissen](/babyphone/).

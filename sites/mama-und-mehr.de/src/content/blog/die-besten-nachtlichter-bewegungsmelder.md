@@ -114,7 +114,7 @@ Das feuerfeste V-0-Gehäuse und der Überstromschutz sorgen für Sicherheit. Die
 
 **Erkennungsbereich** ist ein zentraler Faktor. Die meisten Modelle erfassen Bewegungen zwischen 3-8 Metern Entfernung.
 
-**[Einstellbare Helligkeit](/babyphone_mit_kamera/)** ermöglicht individuelle Anpassung. Viele Geräte bieten mehrere Helligkeitsstufen für verschiedene Situationen.
+**Einstellbare Helligkeit** ermöglicht individuelle Anpassung. Viele Geräte bieten mehrere Helligkeitsstufen für verschiedene Situationen.
 
 Die **Leuchtdauer** lässt sich meist zwischen 10 Sekunden und mehreren Minuten einstellen.
 
