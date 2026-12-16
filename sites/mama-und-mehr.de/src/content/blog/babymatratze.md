@@ -1,5 +1,5 @@
 ---
-title: "Babymatratze: Test und Empfehlungen (2025)"
+title: "Babymatratze: Test und Empfehlungen"
 description: "Welche Babymatratze ist die beste fürs Babybett? Worauf müsst ihr beim Kauf achten? Hier findet ihr die besten Babymatratzen inkl. Vergleich."
 pubDate: "2026-08-30"
 updatedDate: "2026-08-30"
@@ -10,7 +10,7 @@ keyword: "babymatratze"
 pfad: "/babymatratze/"
 seoTitel: "Babymatratze: Test und Empfehlungen (2025) | von Mama und mehr"
 heroImage: "./bilder/matratze-1-0-20250708-153504.jpg"
-heroAlt: "Babymatratze: Test und Empfehlungen (2025)"
+heroAlt: "Babymatratze: Test und Empfehlungen"
 ---
 
 ## Mit der richtigen Babymatratze fühlen sich Eure Kleinsten wie auf Wolken

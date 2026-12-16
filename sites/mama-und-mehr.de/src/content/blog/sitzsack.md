@@ -1,5 +1,5 @@
 ---
-title: "Sitzsack für Kinder: Unsere Empfehlungen (2025)"
+title: "Sitzsack für Kinder: Unsere Empfehlungen"
 description: "Welches ist der beste Sitzsack für Kinder? Hier stellen wir Euch die besten Sitzsäcke vor und sagen Euch worauf man achten sollte."
 pubDate: "2026-08-30"
 updatedDate: "2026-08-30"
@@ -9,7 +9,7 @@ affiliate: true
 keyword: "Sitzsack kinder"
 pfad: "/sitzsack/"
 heroImage: "./bilder/sitzsack-scaled-2.jpg"
-heroAlt: "Sitzsack für Kinder: Unsere Empfehlungen (2025)"
+heroAlt: "Sitzsack für Kinder: Unsere Empfehlungen"
 ---
 
 In wohl kaum eine andere Sitzgelegenheit kann man sich so **gemütlich reinfallen lassen**, wie in einen **Sitzsack**. Außerdem sieht ein Sitzsack für Kinder meist auch noch niedlich aus und **passt daher ideal in jedes Kinderzimmer.**

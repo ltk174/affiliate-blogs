@@ -1,5 +1,5 @@
 ---
-title: "Philips AVENT SCD713 Test 2025: Unser ehrlicher Erfahrungsbericht"
+title: "Philips AVENT SCD713 Test: Unser ehrlicher Erfahrungsbericht"
 description: "![Philips AVENT SCD713 DECT Babyphone](produkt:a-b07f2czjt2)"
 pubDate: "2026-03-03"
 updatedDate: "2026-03-03"
@@ -9,7 +9,7 @@ affiliate: true
 keyword: "philips avent scd713 test"
 pfad: "/philips-avent-scd713-test/"
 heroImage: "./bilder/philips-avent-scd713-hauptbild.jpg"
-heroAlt: "Philips AVENT SCD713 Test 2025: Unser ehrlicher Erfahrungsbericht"
+heroAlt: "Philips AVENT SCD713 Test: Unser ehrlicher Erfahrungsbericht"
 ---
 
 [![Philips AVENT SCD713 DECT Babyphone](./bilder/71mwkyhxhml-sl600.jpg)](produkt:a-b07f2czjt2)

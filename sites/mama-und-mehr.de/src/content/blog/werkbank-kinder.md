@@ -1,5 +1,5 @@
 ---
-title: "Werkbank für Kinder: Tipps & Empfehlungen (2025)"
+title: "Werkbank für Kinder: Tipps & Empfehlungen"
 description: "Welche Werkbank für Kinder ist die beste? Und ab wann ist eine Werkbank sinnvoll? Wir verraten es euch in unserem großen Test."
 pubDate: "2026-08-31"
 updatedDate: "2026-08-31"
@@ -9,7 +9,7 @@ affiliate: true
 keyword: "werkbank kinder"
 pfad: "/werkbank_kinder/"
 heroImage: "./bilder/werkbank-kinder-20250708-153805.jpg"
-heroAlt: "Werkbank für Kinder: Tipps & Empfehlungen (2025)"
+heroAlt: "Werkbank für Kinder: Tipps & Empfehlungen"
 ---
 
 Mit einer Werkbank trainieren Kinder nicht nur ihre Geschicklichkeit sondern es bringt auch einfach eine Menge Spaß. Und es fördert ganz nebenbei die Entwicklung der Kinder: Das Werken, Schrauben und Hämmern schult die Motorik, das räumliche Vorstellungsvermögen und die Kreativität, wenn Neues erfunden wird. Außerdem ist es eine tolle Vorbereitung auf erste richtige Bauprojekte mit euren Kindern.

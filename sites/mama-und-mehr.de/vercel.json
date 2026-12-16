@@ -1361,6 +1361,31 @@
    "source": "/kinderkameras-im-vergleich-robust-altersgerecht-kreativ",
    "destination": "/kinderkamera/",
    "permanent": true
+  },
+  {
+   "source": "/elektrische-zahnbuerste-kinder-ab-3",
+   "destination": "/zahnbuerste_kinder/",
+   "permanent": true
+  },
+  {
+   "source": "/elektrische-zahnbuerste-kinder-ab-6",
+   "destination": "/zahnbuerste_kinder/",
+   "permanent": true
+  },
+  {
+   "source": "/elektrische-kinderzahnbuersten-ab-wann-sinnvoll-und-worauf-du-wirklich-achten-solltest",
+   "destination": "/zahnbuerste_kinder/",
+   "permanent": true
+  },
+  {
+   "source": "/elektrische-kinderzahnbuersten-im-vergleich-sanft-putzen-mit-timer-kurz-klar",
+   "destination": "/zahnbuerste_kinder/",
+   "permanent": true
+  },
+  {
+   "source": "/elektrische-kinderzahnbuerste-ab-6-jahren-die-3-besten-modelle-im-ehrlichen-mama-test",
+   "destination": "/zahnbuerste_kinder/",
+   "permanent": true
   }
  ]
 }
