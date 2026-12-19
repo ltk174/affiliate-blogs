@@ -2,16 +2,22 @@
 title: 'E-Auto an der Steckdose laden: Ladedauer, Verluste und Sicherheit'
 description: 'E-Auto an der Steckdose laden: wann die Schuko-Steckdose als Notlösung reicht, wie lange es dauert, wie viel Strom verloren geht und was der ADAC rät.'
 pubDate: 2026-12-09
-updatedDate: 2026-12-09
+updatedDate: 2026-12-19
 category: 'E-Auto laden'
 tags: ['E-Auto laden', 'Schuko-Steckdose', 'Notladekabel']
-affiliate: false
+affiliate: true
 keyword: 'e auto an steckdose laden'
 heroImage: './bilder/e-auto-an-steckdose-laden.jpg'
 heroAlt: 'Weißes E-Auto in einer hellen Garage, Ladekabel führt vom Fahrzeug zu einem Gerät an der Wand, links graphitfarbene Fläche'
 ---
 
 Ja, du kannst ein E-Auto an einer normalen Schuko-Steckdose laden, aber der ADAC sieht darin nur eine Notlösung. Das Notladekabel lädt meist mit rund 2,3 kW, eine Vollladung dauert deshalb oft zwölf Stunden und länger. In einer ADAC-Messung vom August 2026 gingen an der Steckdose zudem 12,7 bis 24,2 Prozent des Stroms verloren, an der Wallbox weniger als 7 Prozent.
+
+Hast du in der Garage eine rote CEE-Steckdose, kommen diese mobilen Wallboxen in Frage, die im ADAC-Test gut abschnitten:
+
+- **Für Reisen und viele Steckdosen:** [Juice Booster 3 air](produkt:juice-booster-3-air). Im ADAC-Test mit der besten Note (1,6), laut ADAC kompakt und mit vielen Wechseladaptern.
+- **Für Laden mit Solarstrom und bis 22 kW:** [NRGkick Pure 32 A](produkt:nrgkick-pure-32a). ADAC-Note 1,8, mit App und optionaler PV-Funktion.
+- **Für lange Wege vom Stecker zum Auto:** [Green Cell Habu](produkt:green-cell-habu). ADAC-Note 1,8, laut ADAC mit 7 m Kabel, aber ohne Wechseladapter.
 
 ## Kurz beantwortet: Wann die Steckdose reicht
 
@@ -119,6 +125,7 @@ Für den Akku ja. Laut ADAC reicht im Alltag meist eine Begrenzung auf 80 Prozen
 
 ## Quellen
 
+- ADAC: [Mobile Wallboxen im Test (04.07.2024)](https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/mobile-wallboxen-test/)
 - ADAC: [Elektroauto laden: Das sind die Voraussetzungen zu Hause und unterwegs (19.11.2024)](https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/faq-elektroauto-laden/)
 - firmenauto: [E-Auto-Ladeverluste: ADAC misst Unterschiede (15.08.2026)](https://www.firmenauto.de/management/fuhrparkmanagement/e-auto-ladeverluste-adac-vergleich-steckdose-wallbox-fuenf-elektroautos/)
 - InsideEVs: [ADAC misst AC-Ladeverluste bei fünf Elektroautos im Vergleich (August 2026)](https://insideevs.de/news/804052/adac-ladeverluste-haushaltssteckdose-wallbox-wechselstrom/)

@@ -12,7 +12,7 @@ import { toString } from 'mdast-util-to-string';
 import { frontmatter } from 'micromark-extension-frontmatter';
 import { gfm } from 'micromark-extension-gfm';
 import { mdxjs } from 'micromark-extension-mdxjs';
-import { visit } from 'unist-util-visit';
+import { EXIT, visit } from 'unist-util-visit';
 import { parse as parseYaml } from 'yaml';
 import {
 	AMAZON_PFLICHTSATZ,
@@ -37,6 +37,8 @@ export const MIN_INTERNE_LINKS = 2;
 /** Empfohlene Mindestkante des Autorenfotos in Pixeln. */
 export const MIN_AUTORENFOTO = 400;
 export const MAX_DESCRIPTION = 155;
+/** Erster produkt:-Link spätestens nach so vielen Wörtern (die Blogs sollen verdienen, Leitfaden-Ergänzung 19.12.2026). */
+export const MAX_WOERTER_BIS_PRODUKT = 150;
 export const PFLICHT_FRONTMATTER = ['title', 'description', 'pubDate', 'updatedDate', 'category', 'tags', 'affiliate', 'keyword'];
 
 /**
@@ -491,8 +493,31 @@ function pruefeArtikel(a, k) {
 	visit(baum, (knoten) => {
 		if (knoten.type === 'text' || knoten.type === 'inlineCode') texte.push(knoten.value);
 	});
-	const woerter = (texte.join(' ').match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) ?? []).length;
+	const woerter = zaehleWoerter(texte.join(' '));
 	if (woerter < MIN_WOERTER) neuRegel(`Nur ${woerter} Wörter (mindestens ${MIN_WOERTER}).`);
+
+	// Affiliate-Links früh platzieren: erster produkt:-Link in den ersten MAX_WOERTER_BIS_PRODUKT Wörtern
+	let woerterVorLink = 0;
+	/** @type {number | undefined} */
+	let ersterLink;
+	visit(baum, (knoten) => {
+		if (ersterLink !== undefined) return EXIT;
+		if (knoten.type === 'link' && knoten.url.startsWith(PRODUKT_PRAEFIX)) {
+			ersterLink = woerterVorLink;
+			return EXIT;
+		}
+		if (knoten.type === 'text' || knoten.type === 'inlineCode') woerterVorLink += zaehleWoerter(knoten.value);
+	});
+	if (ersterLink === undefined) {
+		k.warnung(`Kein Produkt-Link: auch Ratgeber sollen passende, lieferbare Produkte direkt nach der Einleitung verlinken (in den ersten ${MAX_WOERTER_BIS_PRODUKT} Wörtern).`);
+	} else if (ersterLink > MAX_WOERTER_BIS_PRODUKT) {
+		k.warnung(`Erster Produkt-Link erst nach ${ersterLink} Wörtern (Ziel: in den ersten ${MAX_WOERTER_BIS_PRODUKT}, direkt nach der Einleitung).`);
+	}
+}
+
+/** @param {string} text */
+function zaehleWoerter(text) {
+	return (text.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) ?? []).length;
 }
 
 /**

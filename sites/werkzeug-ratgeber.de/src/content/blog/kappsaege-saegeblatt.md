@@ -5,7 +5,7 @@ pubDate: 2026-12-19
 updatedDate: 2026-12-19
 category: 'Kappsägen'
 tags: ['Kappsäge', 'Sägeblatt', 'Holzbearbeitung']
-affiliate: false
+affiliate: true
 keyword: 'kappsäge sägeblatt'
 heroImage: './bilder/kappsaege-saegeblatt.jpg'
 heroAlt: 'Hartmetall-Kreissägeblatt auf einer Holz-Werkbank neben Holzleisten, links rostrote Fläche mit dem Titel'
@@ -19,6 +19,12 @@ Ein passendes Kappsäge-Sägeblatt muss zuerst im Durchmesser und in der Bohrung
 - **Schnelle Schnitte in Bauholz:** weniger Zähne (für 216 mm etwa 24), Wechselzahn
 - **Andere Werkstoffe wie Platten, Kunststoff oder Metall:** nur Blätter, die der Hersteller ausdrücklich für dieses Material und deine Säge freigibt
 - **Immer:** Durchmesser, Bohrung und Maschinenfreigabe aus der Anleitung deiner Säge übernehmen
+
+Passende Produkte:
+
+- **Ersatzblatt für 216-mm-Kappsägen:** [Metabo Sägeblatt „cordless cut wood – classic“ 216 × 30 mm, Z40 (628065000)](produkt:metabo-628065000). Laut Metabo 40 Zähne mit Wechselzahn, gelistet unter anderem für die KGS 18 LTX BL 216. Prüfe die Freigabe für deine Säge in der Liste beim Hersteller.
+- **Neue Kappsäge für breite Bretter:** [Scheppach HM305SL](produkt:scheppach-hm305sl), laut Scheppach mit 340 mm Schnittbreite.
+- **Neue Kappsäge als Mittelweg:** [Metabo KGS 254 M](produkt:metabo-kgs-254-m), laut Metabo mit 305 mm Schnittbreite und 92 mm Schnitthöhe. Weitere Modelle zeigt unser [Kappsäge-Vergleich](/blog/kappsaege-test/).
 
 > **Aus der Praxis:** Prüfe beim Ersatzblatt mehr als Durchmesser und Bohrung: auch Maschinenfreigabe, zulässige Drehzahl, Schnittbreite und Spanwinkel müssen passen. Für die Metabo KGS 18 LTX BL 216 gibt es beispielsweise ein ausdrücklich geeignetes Blatt mit 216 × 30 mm, 48 Zähnen und 5° negativem Spanwinkel. Mein Tipp: Notiere die vollständige Blattbezeichnung aus der Anleitung. Eine höhere Zähnezahl allein macht ein für eine andere Sägenart vorgesehenes Blatt nicht zur passenden Wahl.
 
@@ -129,6 +135,8 @@ Nur, wenn Durchmesser und Bohrung passen und der Hersteller das Blatt für deine
 - Bosch DIY: [Kreissägeblatt Special](https://www.bosch-diy.com/at/de/p/kreissaegeblatt-special-2763238)
 - Bosch Professional: [Kreissägeblätter](https://www.bosch-professional.com/de/de/kreissaegeblaetter-2865225-ocs-ac/)
 - ZEG: [Zahnformen (PDF)](https://zeg-holz.de/media/51/53/c2/1764639761/Zahnformen_4.pdf)
+- Scheppach: [Kapp-Zug-Gehrungssäge HM305SL, technische Daten](https://shop.scheppach.com/en-GB/sliding-cross-cut-mitre-saw-HM305SL-scheppach-DIY/5901223901)
+- Metabo: [Kappsäge KGS 254 M, technische Daten](https://www.metabo.com/de/de/maschinen/saegen/kappsaegen/kgs-254-m-kappsaege/613254000)
 - Festool: [Kreissägeblätter Übersicht (PDF, über Farben Morscher)](https://shop.farbenmorscher.at/pcsartikelobjekte/info/info_festool_kreissaegeblaetter.pdf)
 - hausjournal.net: [Sägeblatt-Winkel (03.11.2024)](https://hausjournal.net/saegeblatt-winkel)
 - hausjournal.net: [Sägeblatt-Arten](https://www.hausjournal.net/saegeblatt-arten)

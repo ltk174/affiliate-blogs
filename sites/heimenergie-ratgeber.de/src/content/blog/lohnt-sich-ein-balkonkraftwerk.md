@@ -2,16 +2,22 @@
 title: 'Lohnt sich ein Balkonkraftwerk? Rechenweg mit offenen Annahmen'
 description: 'Lohnt sich ein Balkonkraftwerk? Ertrag, Eigenverbrauch, Strompreis und Amortisation Schritt für Schritt gerechnet, dazu wann ein Speicher sinnvoll ist.'
 pubDate: 2026-12-03
-updatedDate: 2026-12-04
+updatedDate: 2026-12-19
 category: 'Balkonkraftwerk'
 tags: ['Balkonkraftwerk', 'Wirtschaftlichkeit', 'Eigenverbrauch']
-affiliate: false
+affiliate: true
 keyword: 'lohnt sich ein balkonkraftwerk'
 heroImage: './bilder/lohnt-sich-ein-balkonkraftwerk.jpg'
 heroAlt: 'Zwei Solarmodule am sonnigen Balkongeländer, links graphitfarbene Fläche mit der Frage, ob sich ein Balkonkraftwerk lohnt'
 ---
 
 Ein Balkonkraftwerk lohnt sich in den meisten Haushalten, wenn die Module unverschattet nach Süden, Osten oder Westen zeigen und du einen Teil des Stroms tagsüber selbst verbrauchst. Verbraucherzentrale und ADAC rechnen mit einer Amortisation nach drei bis fünf Jahren, bei einer Lebensdauer der Module von 20 bis 30 Jahren. Entscheidend sind vier Zahlen: Jahresertrag, selbst genutzter Anteil, dein Strompreis und der Kaufpreis.
+
+Wenn die Rechnung für dich aufgeht, passen diese Komplettsets für Balkon oder Garten:
+
+- **Mit Halterung fürs Balkongeländer:** [Solakon 1000W mit Balkonhalterung, 5 m Kabel](produkt:solakon-1000w-halterung). Zwei bifaziale Module mit je 500 Wp und ein 800-W-Wechselrichter; laut solartechnik-helfer.de liegt eine Balkonhalterung für 0 bis 30 Grad Neigung bei.
+- **Halterung schon vorhanden:** [Solakon 1000W ohne Halterung, 3 m Kabel](produkt:solakon-1000w). Gleiche Module und Wechselrichterleistung, ohne Halterung.
+- **Etwas kleinere Module:** [Solakon 900W](produkt:solakon-900w) mit zwei bifazialen Modulen à 450 Wp und 800-W-Wechselrichter.
 
 ## Kurz beantwortet: Wann es sich rechnet und wann nicht
 
@@ -146,6 +152,8 @@ Nur in manchen Fällen. Mit Speicher lässt sich laut ADAC oft ein Drittel mehr 
 
 ## Quellen
 
+- solartechnik-helfer.de: [Bestes Balkonkraftwerk-Set](https://www.solartechnik-helfer.de/beste-balkonkraftwerk-set/) (18.12.2026)
+- energiekiste.blog: [Balkonkraftwerk 800 Watt](https://balkonkraftwerk.energiekiste.blog/balkonkraftwerk-800-watt/) (12.11.2026)
 - Verbraucherzentrale: [Steckersolar: Solarstrom vom Balkon direkt in die Steckdose (Stand 24.07.2026)](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/steckersolar-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
 - Verbraucherzentrale Niedersachsen: [Lohnt sich ein Balkonkraftwerk? (Stand 24.08.2026)](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/lohnt-sich-ein-balkonkraftwerk-120164)
 - ADAC: [Balkonkraftwerk: Kosten, Ertrag, Anmeldung (18.08.2026)](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk/)

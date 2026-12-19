@@ -2,16 +2,22 @@
 title: 'Heimtrainer oder Ergometer: Wo liegt der Unterschied?'
 description: 'Unterschied Heimtrainer Ergometer: Bremse, Wattsteuerung, drehzahlunabhängiges Training und Genauigkeitsklassen einfach erklärt, mit Rechenbeispielen.'
 pubDate: 2026-12-07
-updatedDate: 2026-12-07
+updatedDate: 2026-12-19
 category: 'Heimtrainer'
 tags: ['Heimtrainer', 'Ergometer', 'Wattsteuerung']
-affiliate: false
+affiliate: true
 keyword: 'unterschied heimtrainer ergometer'
 heroImage: './bilder/unterschied-heimtrainer-ergometer.jpg'
 heroAlt: 'Heimtrainer-Fahrrad mit Sattel, Lenker und Schwungrad vor petrolfarbenem Hintergrund, links der Titel'
 ---
 
 Ein Ergometer ist ein Heimtrainer, bei dem du eine Leistung in Watt vorgibst und das Gerät den Widerstand elektronisch darauf einregelt. Ein einfacher Heimtrainer hat meist nur eine Magnetbremse mit Stellrad und Widerstandsstufen, für ihn gibt es keine genaue Definition. Wer gezielt und vergleichbar trainieren will, braucht ein Ergometer, für gelegentliches Radeln reicht ein Heimtrainer.
+
+Passende Geräte für beide Fälle:
+
+- **Ergometer mit Wattvorgabe:** [Kettler Ergometer Tour 600](produkt:kettler-tour-600). Laut Kettler Induktionsbremse, 32 Widerstandsstufen, wattgesteuertes Training unabhängig von der Trittfrequenz und bis 160 kg belastbar.
+- **Heimtrainer für wenig Platz:** [Tretmann Home](produkt:tretmann-home). Laut Tretmann Magnetbremse mit 16 Stufen über einen Drehregler und bis 150 kg belastbar.
+- **Heimtrainer zum Wegräumen:** [Ultrasport F-Bike](produkt:ultrasport-f-bike). Laut Test von fitzuhause.net klappbar und 15,5 kg leicht, aber ohne Wattsteuerung.
 
 ## Der Unterschied auf einen Blick
 
@@ -22,7 +28,7 @@ Ein Ergometer ist ein Heimtrainer, bei dem du eine Leistung in Watt vorgibst und
 
 > **Aus der Praxis:** Lass dir beim Ergometer zeigen, ob du eine Zielleistung in Watt vorgeben kannst oder ob das Display lediglich eine errechnete Wattzahl anzeigt. Bei einer drehzahlunabhängigen Regelung passt das Gerät innerhalb seines vorgesehenen Trittfrequenzbereichs den Bremswiderstand an die gewählte Leistung an. Mein Tipp: Prüfe diesen Modus direkt am Gerät und lies die Grenzen in der Anleitung. Die Bezeichnung Ergometer oder eine Watt-Anzeige allein ersetzt keinen Blick auf die konkrete Regelungsfunktion.
 
-Drei konkrete Geräte, zwei Ergometer und einen klappbaren Heimtrainer, vergleichen wir im [Heimtrainer-Test](/blog/heimtrainer-test/). Wer lieber den ganzen Körper trainiert, findet platzsparende Alternativen bei den [klappbaren Rudergeräten](/blog/rudergeraet-klappbar/).
+Mehr Details zu diesen Geräten stehen im [Heimtrainer-Test](/blog/heimtrainer-test/). Wer lieber den ganzen Körper trainiert, findet platzsparende Alternativen bei den [klappbaren Rudergeräten](/blog/rudergeraet-klappbar/).
 
 ![Schaubild: Heimtrainer und Ergometer im Vergleich nach Bremse, Einstellung, Trittfrequenz und Norm](./bilder/unterschied-heimtrainer-ergometer-schaubild.jpg)
 
@@ -96,6 +102,7 @@ Das hängt von der Genauigkeitsklasse und vom Gerät ab. Christopeit nennt für 
 
 ## Quellen
 
+- Tretmann: [Tretmann Home](https://tretmann.com/products/tretmann-home)
 - MediaMarkt: [Unterschied zwischen Ergometer und Heimtrainer](https://www.mediamarkt.de/de/content/fit-gesund/fitnessgeraete/unterschied-ergometer-heimtrainer)
 - Stiftung Warentest: [Ergometer im Test: Heimtrainer mit deutlichen Schwächen (28.09.2023)](https://www.test.de/Ergometer-im-Test-Heimtrainer-mit-deutlichen-Schwaechen-6045811-0/)
 - Kettler: [Ergometer Tour 600, technische Daten](https://kettlersport.com/de-de/ergometer/tour-600-k-em2003/)

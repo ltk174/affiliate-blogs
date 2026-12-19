@@ -93,7 +93,8 @@ Regeln aus dem Sheet und dem Leitfaden:
     aus `amazonTag`, damit gilt die neue ID für alle bestehenden und künftigen Artikel; Artikeltexte bleiben unverändert.
 - **Freigegebenes Produkt:** Geprüft = „ja“, oder API-Check = „ok“, wenn im Tab Blogs „Produkte automatisch freigeben“ = ja.
   Nur freigegebene Produkte kommen in Artikel.
-- **Mindestzahl Produkte:** Kaufberatung und Vergleich starten erst ab 3 freigegebenen Produkten, Ratgeber brauchen keine.
+- **Mindestzahl Produkte:** Kaufberatung und Vergleich starten erst ab 3 freigegebenen Produkten. Ratgeber starten auch ohne
+  eigene Produkte, verlinken aber passende freigegebene Produkte des Blogs früh (siehe „Affiliate-Links früh“).
 - **ASINs:** nur eintragen, wenn sie in einer gefundenen Quelle als `amazon.de/dp/…`-Link stehen, sonst leer lassen und den Suchbegriff in die Notiz.
 - **Score** = Suchvolumen × (100 − Konkurrenz) / 100 × Faktor (hoch 1,0 · mittel 0,5 · niedrig 0,1). Das Sheet rechnet selbst.
 - **Übernahme in `affiliate/produkte.json`:**
@@ -118,6 +119,13 @@ Regeln aus dem Sheet und dem Leitfaden:
 - 1.200 bis 2.000 Wörter. Die Einleitung beantwortet die Suchfrage in 3 Sätzen.
 - Aufbau: Empfehlung früh, Auswahlkriterien, Vergleichstabelle, Pro/Contra, für wen geeignet,
   FAQ (3–5 Fragen, aus Sistrix-Fragen), Quellenliste mit Links.
+- **Affiliate-Links früh (Entscheidung des Nutzers, wichtigste Regel: die Blogs sollen Geld verdienen):**
+  - Jeder Artikel, auch Ratgeber, verlinkt direkt nach der Einleitung (spätestens in den ersten 150 Wörtern)
+    2–4 passende, lieferbare Produkte als Liste: `- **Situation:** [Name](produkt:schluessel). Eckdaten laut Hersteller/Quelle.`
+  - Nur freigegebene Produkte mit API-Check „ok“ bzw. heute lieferbar (Creators API); Eckdaten nur aus Quellen,
+    die dann auch unter „Quellen“ stehen.
+  - Für Ratgeber passende Produkte aus den Kaufberatungen desselben Blogs nehmen; fehlen sie, mit ASIN-Quelle neu
+    vorschlagen (Tab Produkte, `/produkte-pruefen`). Das Prüfskript warnt bei fehlendem oder spätem Produkt-Link.
 - FAQ immer in diesem Format (daraus entsteht automatisch das FAQ-Markup):
 
   ```markdown
@@ -257,6 +265,7 @@ Warnungen (kein Abbruch):
 - Logo fehlt (solange der Blog keine Artikel hat).
 - ERGÄNZEN in `STIL.md` oder `src/inhalte/`.
 - Praxis-Notiz fehlt.
+- Kein Produkt-Link oder erster Produkt-Link nach mehr als 150 Wörtern.
 - Canva-Vorlage (`canva.vorlageId`) fehlt.
 - `heroAlt` länger als 125 Zeichen.
 - Farbkontrast unter 4,5:1.

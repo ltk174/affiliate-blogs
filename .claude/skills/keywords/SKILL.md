@@ -29,7 +29,9 @@ Argumente: $ARGUMENTS (Blog-ID; Anzahl, Standard 20; optionale Seed-Themen).
    Den Score dafür selbst ausrechnen (Formel in CLAUDE.md); die Spalte Score
    (I) und Geprüfte Produkte (N) NICHT beschreiben: abschnittsweise schreiben
    (A:H, J:M, O:T).
-8. Für Kaufberatung/Vergleich 3-6 Produkte im Tab Produkte vorschlagen
+8. Für Kaufberatung/Vergleich 3-6 Produkte im Tab Produkte vorschlagen, für Ratgeber
+   2-3 (sofern nicht schon passende Produkte des Blogs freigegeben sind; jeder Artikel
+   verlinkt früh Produkte, siehe CLAUDE.md „Affiliate-Links früh“)
    (Keyword-ID, Blog-ID, Produktname, ASIN, Quelle "Claude-Vorschlag",
    Produkt-Schlüssel in Kleinbuchstaben mit Bindestrichen, z. B. gaskocher-2-flammig).
    ASIN nur eintragen, wenn sie in einer gefundenen Quelle als amazon.de/dp/-Link

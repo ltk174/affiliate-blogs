@@ -2,16 +2,24 @@
 title: 'Bandeja beim Padel: Technik, Ziel und Unterschied zu Víbora und Smash'
 description: 'Bandeja beim Padel: So spielst du den kontrollierten Überkopfschlag Schritt für Schritt, wohin er gehört und wann Víbora oder Smash die bessere Wahl sind.'
 pubDate: 2026-12-07
-updatedDate: 2026-12-07
+updatedDate: 2026-12-19
 category: 'Technik'
 tags: ['Bandeja', 'Technik', 'Überkopf', 'Víbora', 'Smash']
-affiliate: false
+affiliate: true
 keyword: 'bandeja padel'
 heroImage: './bilder/bandeja-padel.jpg'
 heroAlt: 'Padelspieler von hinten in dunkler Sportkleidung beim Überkopfschlag, links violette Fläche mit dem Titel'
 ---
 
 Die Bandeja ist ein kontrollierter Überkopfschlag mit Unterschnitt, mit dem du auf einen gegnerischen Lob antwortest, ohne deine Position am Netz aufzugeben. Du stehst seitlich, triffst den Ball etwa auf Augenhöhe und schwingst von hoch nach tief, sodass der Ball tief und flach im gegnerischen Feld landet. Anders als der Smash soll die Bandeja den Punkt nicht sofort beenden, sondern dir die Kontrolle über den Ballwechsel sichern.
+
+**Schläger für die Bandeja:** Für Überkopfschläge mit Kontrolle passt eine Tropfenform oder ein Hybrid mit mittlerer Balance:
+
+- **Allround-Tropfen:** [Nox AT10 Genius 12K Alum Xtrem Lite 2026](produkt:nox-at10-genius-12k-xtrem-lite). Laut Tennis Warehouse Europe 355 bis 365 g, mittige Balance und weicher Kern HR3 White EVA.
+- **Leichter Tropfen für den Einstieg:** [HEAD Evo Extreme 2025](produkt:head-evo-extreme-2025). Laut HEAD 350 g, Fläche aus Glasfaser und weicher Schaumkern.
+- **Komfort mit etwas mehr Druck:** [Dunlop Lumina](produkt:dunlop-lumina), Hybridform zwischen Tropfen und Rund, laut padelvergleich.de mit großem Sweet Spot.
+
+Mehr zur Form liest du im Ratgeber [Padelschläger in Tropfenform](/blog/padel-schlaeger-tropfenform/).
 
 ## Was die Bandeja ist und wozu sie dient
 
@@ -121,6 +129,9 @@ Tienda Padelpoint empfiehlt außerdem den Kontinentalgriff und einen lockeren Ar
 
 ## Quellen
 
+- Tennis Warehouse Europe: [Nox AT10 Genius 12K Alum Xtrem Lite 2026](https://www.tenniswarehouse-europe.com/descpageRCNOXPAD-NXG12KAGTL-EN.html)
+- HEAD: [Evo Extreme 2025](https://www.head.com/en_GB/product/evo-extreme-2025-226415)
+- padelvergleich.de: [Dunlop Lumina im Test](https://padelvergleich.de/tests/padelschlaeger/dunlop/dunlop-padel-schlaeger-lumina-amazon-exclusive)
 - Babolat: [Padel-Schläge: Bandeja, Víbora, Smash und mehr](https://www.babolat.com/de/news-articles-blog-padel-shots/padel-shots.html) (03.11.2025)
 - Lawn Tennis Association (LTA): [Overheads: bandeja and the smash](https://ltapadel.org.uk/play/padel-tips-and-techniques/overheads-bandeja-and-the-smash/)
 - Tienda Padelpoint: [Leitfaden Bandeja](https://www.tiendapadelpoint.com/de/leitfaden-bandeja-padel-de)

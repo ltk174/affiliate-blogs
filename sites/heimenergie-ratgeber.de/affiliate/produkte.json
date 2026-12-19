@@ -1,5 +1,38 @@
 {
-  "juice-booster-3-air": {"name": "Juice Booster 3 air", "asin": "B0BLFJXSRG", "geprueft": "2026-12-03", "keywordId": "K-0065"},
-  "nrgkick-pure-32a": {"name": "NRGkick Pure 32 A 5 m (WLAN/Bluetooth)", "asin": "B07Q8X3QVL", "geprueft": "2026-12-03", "keywordId": "K-0065"},
-  "green-cell-habu": {"name": "Green Cell Habu 11 kW", "asin": "B0C3J3DCMH", "geprueft": "2026-12-03", "keywordId": "K-0065"}
+  "juice-booster-3-air": {
+    "name": "Juice Booster 3 air",
+    "asin": "B0BLFJXSRG",
+    "geprueft": "2026-12-03",
+    "keywordId": "K-0065"
+  },
+  "nrgkick-pure-32a": {
+    "name": "NRGkick Pure 32 A 5 m (WLAN/Bluetooth)",
+    "asin": "B07Q8X3QVL",
+    "geprueft": "2026-12-03",
+    "keywordId": "K-0065"
+  },
+  "green-cell-habu": {
+    "name": "Green Cell Habu 11 kW",
+    "asin": "B0C3J3DCMH",
+    "geprueft": "2026-12-03",
+    "keywordId": "K-0065"
+  },
+  "solakon-1000w-halterung": {
+    "name": "Solakon 1000W Balkonkraftwerk mit Balkonhalterung, 5 m Kabel",
+    "asin": "B0HD95SG1V",
+    "geprueft": "2026-12-19",
+    "keywordId": "K-0066"
+  },
+  "solakon-1000w": {
+    "name": "Solakon 1000W Balkonkraftwerk ohne Halterung, 3 m Kabel",
+    "asin": "B0H6BYLRV1",
+    "geprueft": "2026-12-19",
+    "keywordId": "K-0066"
+  },
+  "solakon-900w": {
+    "name": "Solakon 900W Balkonkraftwerk, 3 m Kabel",
+    "asin": "B0H6QRY3SK",
+    "geprueft": "2026-12-19",
+    "keywordId": "K-0066"
+  }
 }

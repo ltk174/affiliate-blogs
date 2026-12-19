@@ -5,7 +5,7 @@ pubDate: 2026-12-19
 updatedDate: 2026-12-19
 category: 'Rudergeräte'
 tags: ['Rudergerät', 'Wasser', 'Magnet', 'Kaufberatung']
-affiliate: false
+affiliate: true
 keyword: 'rudergerät wasser oder magnet'
 heroImage: './bilder/rudergeraet-wasser-oder-magnet.jpg'
 heroAlt: 'Rudergerät mit Schwungrad auf Holzboden in einem hellen Wohnzimmer, links petrolfarbene Fläche mit dem Titel'
@@ -13,11 +13,18 @@ heroAlt: 'Rudergerät mit Schwungrad auf Holzboden in einem hellen Wohnzimmer, l
 
 Ein Magnet-Rudergerät ist die bessere Wahl, wenn du leise trainieren willst, wenig Platz hast und den Widerstand per Knopfdruck einstellen möchtest. Ein Wasser-Rudergerät passt besser zu dir, wenn du ein gleichmäßiges, natürliches Zuggefühl suchst, bei dem der Widerstand mit deiner Kraft steigt, und wenn dich ein schwerer Tank und etwas Wartung nicht stören. Laut Stiftung Warentest sind die günstigeren Geräte meist Magnet-Rudergeräte, und die beiden leisesten Modelle im Test hatten Magnetwiderstand.
 
+Passende Geräte für Wasser und Luft:
+
+- **Wasserwiderstand, kompakt geklappt:** [Wenoker RW10](produkt:wenoker-rw10). Laut Test von rudergeraete-tests.com um 180° klappbar, gelagert nur 65 × 45 × 97 cm und 23 kg leicht.
+- **Robust, auch für viel Training:** [Concept2 RowErg](produkt:concept2-rowerg). Luftwiderstand, laut Concept2 in zwei Teile zerlegbar und nach europäischer Norm bis 135 kg belastbar.
+
 ## Kurz beantwortet: Wasser oder Magnet?
 
 - **Magnet, wenn:** du in einer hellhörigen Wohnung abends trainierst, das Gerät oft wegräumst oder in festen Stufen trainieren willst.
 - **Wasser, wenn:** dir das Zuggefühl wichtiger ist als die Lautstärke, du einen festen Platz für das Gerät hast und das Rauschen des Wassers nicht als Störung empfindest.
 - **Luft, wenn:** du ein robustes Gerät für intensives Training suchst und Lautstärke keine Rolle spielt. Luft-Rudergeräte gelten bei Runner's World, Decathlon und t-online als die lautesten.
+
+Weitere Modelle, auch mit Magnetwiderstand, vergleichen wir unter [Rudergerät klappbar](/blog/rudergeraet-klappbar/).
 
 > **Aus der Praxis:** Vergleiche Wasser-, Magnet- und Luftgeräte über das Zuggefühl am Anfang, in der Mitte und am Ende des Ruderschlags. Probiere zunächst ruhige Züge und anschließend eine etwas kräftigere, kontrollierte Beschleunigung. Mein Tipp: Notiere für jedes Modell, wie sich der Widerstand einstellen lässt und ob du ihn direkt am Griff oder nur am Gerät verändern kannst. Eine Stufe 5 ist zwischen verschiedenen Geräten kein einheitlicher Belastungswert; vergleiche deshalb nicht nur die Zahl der Widerstandsstufen.
 
@@ -111,6 +118,8 @@ Laut Stiftung Warentest reicht ein Wasserwechsel einmal im Jahr bis alle zwei Ja
 
 ## Quellen
 
+- Concept2: [RowErg, technische Daten, Platzbedarf und Lagerung](https://www.concept2.de/ergs/rowerg)
+- rudergeraete-tests.com: [Wenoker RW10 (RW623) im Test](https://rudergeraete-tests.com/produkt/wenoker/wenoker-rw623-wasser-rudergeraet-test/)
 - Stiftung Warentest: [Rudergeräte im Test (10.12.2024, test 1/2025)](https://www.test.de/Rudergeraete-im-Test-5987710-0/)
 - Stiftung Warentest: [Rudergeräte: Widerstand, Bauarten und Pflege](https://www.test.de/Rudergeraete-im-Test-5987710-6167534/)
 - WaterRower: [WaterFlywheel Technology](https://www.waterrower.com/pages/waterflywheel-technology)

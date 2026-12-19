@@ -2,16 +2,21 @@
 title: 'Ist ein Walking Pad sinnvoll? Entscheidungshilfe fürs Homeoffice'
 description: 'Ist ein Walking Pad sinnvoll? Was es am Schreibtisch leistet, wo seine Grenzen liegen und wann ein Laufband die bessere Wahl ist, mit Studien und Tests.'
 pubDate: 2026-12-07
-updatedDate: 2026-12-07
+updatedDate: 2026-12-19
 category: 'Walking Pads'
 tags: ['Walking Pad', 'Homeoffice', 'Laufband']
-affiliate: false
+affiliate: true
 keyword: 'walking pad sinnvoll'
 heroImage: './bilder/walking-pad-sinnvoll.jpg'
 heroAlt: 'Beine in Turnschuhen auf einem flachen Walking Pad unter einem Stehschreibtisch, links petrolfarbene Titelfläche'
 ---
 
 Ein Walking Pad ist sinnvoll, wenn du beim Lesen, Telefonieren oder in Videokonferenzen langsam gehen willst und einen höhenverstellbaren Schreibtisch hast. Für Laufen im Laufschritt ist es nicht gedacht, dafür fehlen Handlauf, Not-Stopp und Tempo. Beim Tippen und Arbeiten mit der Maus wirst du laut mehreren Studien beim Gehen langsamer, beim Denken und Lesen dagegen kaum.
+
+Zwei Modelle, die zu typischen Büros passen:
+
+- **Klappbar, für große Menschen:** [Tretmann Walking Pad Pro](produkt:tretmann-walking-pad-pro). Laut Tretmann bis 150 kg belastbar, empfohlen bis 2,00 m Körpergröße, mit 10 % Steigung über ausklappbare Füße.
+- **Fester Platz unter dem Schreibtisch, mit Steigung:** [UREVO CyberPad](produkt:urevo-cyberpad). Laut UREVO automatische Steigung von 0 bis 14 %, bis 181 kg belastbar, nicht klappbar.
 
 ## Kurz beantwortet: Für wen sich ein Walking Pad lohnt
 
@@ -21,7 +26,7 @@ Ein Walking Pad ist sinnvoll, wenn du beim Lesen, Telefonieren oder in Videokonf
 
 > **Aus der Praxis:** Ordne einem Walking Pad zuerst konkrete Büroaufgaben zu, etwa Telefonieren, Lesen und längere Texte schreiben. Prüfe bei einer Vorführung, ob du diese Aufgaben bei niedriger, gut kontrollierbarer Geschwindigkeit erledigen kannst und die Bedienung sicher erreichst. Mein Tipp: Beurteile auch das tägliche Hervorholen, den Platz für Kabel und die nötige Anpassung von Tisch und Bildschirm. Für die Kaufentscheidung zählt, ob das Gerät in deinen Arbeitsablauf passt; zusätzliche Schritte auf dem Display beantworten diese Frage allein nicht.
 
-Konkrete Modelle mit Lauffläche, Belastbarkeit und Platzbedarf vergleichen wir im [Walking-Pad-Test](/blog/walking-pad-test/). Wer bergauf gehen möchte, findet Modelle mit verstellbarer Neigung in der Kaufberatung [Walking Pad mit Steigung](/blog/walking-pad-mit-steigung/).
+Weitere Modelle mit Lauffläche, Belastbarkeit und Platzbedarf vergleichen wir im [Walking-Pad-Test](/blog/walking-pad-test/). Wer bergauf gehen möchte, findet Modelle mit verstellbarer Neigung in der Kaufberatung [Walking Pad mit Steigung](/blog/walking-pad-mit-steigung/).
 
 ## Walking Pad oder Laufband: der Unterschied
 
@@ -108,6 +113,8 @@ Bei Schreibtischtempo ziehen Walking Pads laut Runner's World meist nur 200 bis 
 
 ## Quellen
 
+- Tretmann: [Walking Pad PRO, technische Details](https://tretmann.com/products/tretmann-walking-pad-pro)
+- UREVO: [CyberPad for Office, technische Daten](https://de.urevo.com/products/urevo-cyberpad-for-office-smart-treadmill)
 - Stiftung Warentest: [Laufbänder: Mehr Bewegung zu Hause (Pressemitteilung, 11.12.2025)](https://www.test.de/presse/pressemitteilungen/Laufbaender-Mehr-Bewegung-zu-Hause-6266763-0/)
 - Stiftung Warentest: [Laufbänder im Test](https://www.test.de/Laufbaender-im-Test-6190767-0/)
 - Runner's World: [Walking-Pad: Bewegung am Schreibtisch](https://www.runnersworld.de/laufzubehoer/walking-pad-bewegung-am-schreibtisch/)

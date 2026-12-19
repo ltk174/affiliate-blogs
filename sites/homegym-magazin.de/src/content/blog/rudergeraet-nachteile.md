@@ -2,16 +2,21 @@
 title: 'Rudergerät Nachteile: Was vor dem Kauf dagegen spricht'
 description: 'Rudergerät Nachteile im Überblick: Platzbedarf, Lautstärke, Technik, Kippgefahr und Belastbarkeit, mit Zahlen aus Tests und Herstellerangaben.'
 pubDate: 2026-12-09
-updatedDate: 2026-12-09
+updatedDate: 2026-12-19
 category: 'Rudergeräte'
 tags: ['Rudergerät', 'Kaufberatung', 'Platzsparend']
-affiliate: false
+affiliate: true
 keyword: 'rudergerät nachteile'
 heroImage: './bilder/rudergeraet-nachteile.jpg'
 heroAlt: 'Schwarzes Luft-Rudergerät auf Holzboden in einem hellen Wohnzimmer, links petrolfarbene Fläche mit dem Titel'
 ---
 
 Die größten Nachteile eines Rudergeräts für zu Hause sind der Platzbedarf, die Technik, die du erst lernen musst, und je nach Widerstandsart die Lautstärke. Dazu kommt, dass manche Geräte laut Stiftung Warentest beim aufrechten Verstauen leicht umkippen. Wer diese vier Punkte vor dem Kauf prüft, bekommt dafür ein Ganzkörpertraining, das laut AOK nahezu alle Muskelgruppen beansprucht.
+
+Zwei Geräte, die den größten Nachteil, den Platzbedarf, abmildern:
+
+- **Wasserwiderstand, kompakt geklappt:** [Wenoker RW10](produkt:wenoker-rw10). Laut Test von rudergeraete-tests.com um 180° klappbar, gelagert nur 65 × 45 × 97 cm und 23 kg leicht.
+- **Robust, auch für viel Training:** [Concept2 RowErg](produkt:concept2-rowerg). Luftwiderstand, laut Concept2 in zwei Teile zerlegbar und nach europäischer Norm bis 135 kg belastbar.
 
 ## Kurz beantwortet: Für wen sich ein Rudergerät trotzdem lohnt
 

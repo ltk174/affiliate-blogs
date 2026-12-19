@@ -5,13 +5,19 @@ pubDate: 2026-12-19
 updatedDate: 2026-12-19
 category: 'Balkonkraftwerk'
 tags: ['Balkonkraftwerk', 'Ertrag', 'PVGIS', '800 Watt']
-affiliate: false
+affiliate: true
 keyword: 'balkonkraftwerk ertrag'
 heroImage: './bilder/balkonkraftwerk-ertrag.jpg'
 heroAlt: 'Solarmodule an einem Balkon in der Sonne, links der Titel zum Ertrag eines Balkonkraftwerks auf dunkler Fläche'
 ---
 
 Ein Balkonkraftwerk mit 800 Watt Modulleistung erzeugt in Deutschland je nach Standort und Ausrichtung etwa 400 bis 900 Kilowattstunden im Jahr. Am Beispiel Berlin, 30 Grad nach Süden geneigt, rechnet der EU-Rechner PVGIS mit rund 830 kWh: im Juni gut 3,5 kWh pro Tag, im Dezember nur etwa 0,7 kWh. Senkrecht am Geländer sind es rund 600 kWh, dafür im Winter sogar etwas mehr als bei schräger Montage.
+
+Mehr Modulleistung als 800 Wp hebt vor allem den Ertrag in den Morgen- und Abendstunden sowie im Winter, der Wechselrichter begrenzt auf 800 W. Sets mit 900 bis 1.000 Wp:
+
+- **Mit Halterung fürs Balkongeländer:** [Solakon 1000W mit Balkonhalterung, 5 m Kabel](produkt:solakon-1000w-halterung). Zwei bifaziale Module mit je 500 Wp und ein 800-W-Wechselrichter; laut solartechnik-helfer.de liegt eine Balkonhalterung für 0 bis 30 Grad Neigung bei.
+- **Halterung schon vorhanden:** [Solakon 1000W ohne Halterung, 3 m Kabel](produkt:solakon-1000w). Gleiche Module und Wechselrichterleistung, ohne Halterung.
+- **Etwas kleinere Module:** [Solakon 900W](produkt:solakon-900w) mit zwei bifazialen Modulen à 450 Wp und 800-W-Wechselrichter.
 
 ## Kurz beantwortet
 
@@ -131,6 +137,8 @@ Mit 800 Watt Modulleistung an einem guten Südstandort ohne Schatten 600 bis 900
 
 ## Quellen
 
+- solartechnik-helfer.de: [Bestes Balkonkraftwerk-Set](https://www.solartechnik-helfer.de/beste-balkonkraftwerk-set/) (18.12.2026)
+- energiekiste.blog: [Balkonkraftwerk 800 Watt](https://balkonkraftwerk.energiekiste.blog/balkonkraftwerk-800-watt/) (12.11.2026)
 - Europäische Kommission, Gemeinsame Forschungsstelle: [PVGIS-Rechner](https://re.jrc.ec.europa.eu/pvg_tools/de/) (Berechnung am 19.12.2026, Version 5.3) und [PVGIS-Handbuch](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/getting-started-pvgis/pvgis-user-manual_en)
 - Verbraucherzentrale: [Steckersolar: Solarstrom vom Balkon direkt in die Steckdose (Stand 24.07.2026)](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/steckersolar-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
 - ADAC: [Balkonkraftwerk: Kosten, Ertrag, Anmeldung (18.08.2026)](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk/)

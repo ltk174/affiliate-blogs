@@ -2,16 +2,22 @@
 title: 'Wallbox anmelden: Meldepflicht, Genehmigung und § 14a erklärt'
 description: 'Wallbox anmelden: Wann die Meldung beim Netzbetreiber reicht, ab wann er zustimmen muss, was für mobile Wallboxen gilt und was § 14a EnWG bedeutet.'
 pubDate: 2026-12-03
-updatedDate: 2026-12-04
+updatedDate: 2026-12-19
 category: 'Wallbox'
 tags: ['Wallbox', 'Netzbetreiber', 'Anmeldung', '§ 14a EnWG']
-affiliate: false
+affiliate: true
 keyword: 'wallbox anmelden'
 heroImage: './bilder/wallbox-anmelden.jpg'
 heroAlt: 'Wallbox mit Ladekabel an der Garagenwand neben einem weißen Auto, links graphitfarbene Fläche mit dem Titel Wallbox anmelden'
 ---
 
 Jede Wallbox muss vor der Inbetriebnahme beim zuständigen Netzbetreiber gemeldet werden, unabhängig von ihrer Leistung. Liegt die Summe aller Ladepunkte an deinem Anschluss über 12 Kilovoltampere, also über rund 11 kW, braucht der Netzbetreiber vorher zusätzlich zuzustimmen. Für Wallboxen über 4,2 kW gilt außerdem § 14a EnWG: Der Netzbetreiber darf sie im Notfall drosseln, dafür zahlst du weniger Netzentgelt.
+
+Auch eine mobile Wallbox mit Adapter ist laut ADAC meldepflichtig. Diese Modelle schnitten im ADAC-Test gut ab:
+
+- **Für Reisen und viele Steckdosen:** [Juice Booster 3 air](produkt:juice-booster-3-air). Im ADAC-Test mit der besten Note (1,6), laut ADAC kompakt und mit vielen Wechseladaptern.
+- **Für Laden mit Solarstrom und bis 22 kW:** [NRGkick Pure 32 A](produkt:nrgkick-pure-32a). ADAC-Note 1,8, mit App und optionaler PV-Funktion.
+- **Für lange Wege vom Stecker zum Auto:** [Green Cell Habu](produkt:green-cell-habu). ADAC-Note 1,8, laut ADAC mit 7 m Kabel, aber ohne Wechseladapter.
 
 ## Das Wichtigste in Kürze
 
