@@ -17,7 +17,7 @@ Die beste Ausrichtung für ein Balkonkraftwerk ist Süden mit etwa 30 Grad Neigu
 
 - **Am besten:** Süd, Südost oder Südwest bei 30 bis 40 Grad Neigung (Verbraucherzentrale, Vattenfall).
 - **Gut:** Ost oder West. Je nach Neigung etwa 10 bis 25 % weniger als Süd, dafür Strom morgens oder abends.
-- **Senkrecht am Geländer:** rund 30 % weniger Jahresertrag als 20 Grad Neigung, aber mehr Ertrag im Winter.
+- **Senkrecht am Geländer:** rund 30 % weniger Jahresertrag als 20 Grad Neigung, aber mehr Ertrag im Winter. Die Werte Monat für Monat zeigt unser Ratgeber [Balkonkraftwerk Ertrag](/blog/balkonkraftwerk-ertrag/).
 - **Ungeeignet:** Nordost bis Nordwest laut Verbraucherzentrale.
 - **Wichtiger als die Richtung:** Schatten. Schon wenige Prozent Verschattung können die Leistung laut Verbraucherzentrale um mehr als die Hälfte senken.
 
