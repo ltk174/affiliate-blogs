@@ -2,10 +2,10 @@
 title: 'Mähroboter Nachteile: Was gegen einen Mähroboter spricht'
 description: 'Mähroboter Nachteile ehrlich erklärt: Rasenkanten, Igel und Nachtfahrverbot, Kinder, Platz, Wartung, Strom und Lautstärke, mit Zahlen aus Tests.'
 pubDate: 2026-12-09
-updatedDate: 2026-12-09
+updatedDate: 2026-12-19
 category: 'Kaufberatung'
 tags: ['Mähroboter', 'Igel', 'Stromverbrauch']
-affiliate: false
+affiliate: true
 keyword: 'mähroboter nachteile'
 heroImage: './bilder/maehroboter-nachteile.jpg'
 heroAlt: 'Grauer Mähroboter auf einem gepflegten Rasen neben einem Blumenbeet, links grüne Fläche mit dem Titel'
@@ -13,11 +13,19 @@ heroAlt: 'Grauer Mähroboter auf einem gepflegten Rasen neben einem Blumenbeet, 
 
 Ein Mähroboter nimmt dir das regelmäßige Mähen ab, aber nicht die ganze Rasenarbeit. Die wichtigsten Nachteile sind ungemähte Ränder von bis zu 20 cm, die Gefahr für Igel bei nächtlichem Betrieb und die Pflicht, Kinder und Haustiere nicht unbeaufsichtigt in die Nähe zu lassen. Dazu kommen Platz für die Ladestation, Wartung und Einrichtung, während Strom und Lautstärke kaum ins Gewicht fallen.
 
+Einen Teil der Einrichtung sparst du dir bei Modellen ohne Begrenzungskabel: Der Draht entfällt, bei Netz-RTK oder Kamera auch die Antenne im Garten. Diese Geräte passen zu typischen Gärten:
+
+- **Offener Garten bis 500 m², auch mit Hang:** [Segway Navimow i205 AWD](produkt:segway-navimow-i205-awd). Laut Segway schafft er 45 % Steigung und nutzt Netz-RTK, sodass keine eigene Antenne im Garten steht.
+- **Kleiner, eher ebener Garten:** [Worx Landroid Vision WR206E.1](produkt:worx-landroid-vision-wr206e). Er orientiert sich nur per Kamera und ist laut Worx für bis zu 600 m² und 30 % Steigung ausgelegt.
+- **Sehr kleiner Rasen bis 100 m², kein Platz für eine Ladestation:** [Bosch VISIMOW18V-100](produkt:bosch-visimow-18v-100). Laut Bosch braucht er weder Begrenzungskabel noch Ladestation, der 18-V-Akku wird gewechselt und extern geladen.
+
 ## Kurz beantwortet: Für wen die Nachteile schwer wiegen
 
 - **Weniger geeignet, wenn:** dein Rasen viele Beete, Mauern und Kanten hat, du nachts mähen lassen willst oder kleine Kinder häufig unbeaufsichtigt im Garten spielen.
 - **Gut geeignet, wenn:** du eine zusammenhängende Rasenfläche hast, der Roboter tagsüber fahren kann und du bereit bist, die Kanten gelegentlich nachzuschneiden.
 - **Entscheidend:** Plane die Nacharbeit ein. Ein Mähroboter ersetzt laut Stiftung Warentest den Rasenmäher oder Trimmer nicht vollständig.
+
+Weitere Modelle mit Daten zu Navigation und Steigung findest du in unserem [Vergleich der Mähroboter ohne Begrenzungskabel](/blog/maehroboter-ohne-begrenzungskabel-test/).
 
 Welche Modelle in unabhängigen Tests gut abschneiden, fassen wir in unserem [Mähroboter-Test](/blog/maehroboter-test/) zusammen.
 
@@ -126,4 +134,7 @@ Gardena nennt für seine Mähroboter rund 60 dB(A), herkömmliche Rasenmäher li
 - NABU: [Mähroboter im Garten: Gefahr für Igel](https://www.nabu.de/natur-und-artenwissen/lebensraeume/naturgarten/maehroboter-im-garten)
 - netzwelt: [Sind Mähroboter Stromfresser? (19.04.2025)](https://www.netzwelt.de/news/240946-maehroboter-stromfresser-diesen-bedingungen-teuer.html)
 - inside-digital: [Stromverbrauch von Mährobotern: Mit diesen Kosten musst du rechnen (26.05.2026)](https://www.inside-digital.de/news/stromverbrauch-von-maehrobotern-mit-diesen-kosten-musst-du-rechnen)
+- Segway: [Navimow i-Serie](https://navimow.segway.com/pages/navimow-i-video)
+- Worx: [Landroid Vision M600 WR206E](https://eu.worx.com/en/worx-landroid-vision-m600-wr206e)
+- Bosch: [VISIMOW18V-100 mit Akku](https://www.bosch-diy.com/de/de/p/visimow18v-100-06008e1000)
 - Gardena: [Ist der GARDENA Mähroboter laut?](https://help.gardena.com/hc/de/articles/4450576638108-Ist-der-GARDENA-M%C3%A4hroboter-laut)

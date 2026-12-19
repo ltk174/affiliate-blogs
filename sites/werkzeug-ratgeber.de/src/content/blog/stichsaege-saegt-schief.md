@@ -2,16 +2,22 @@
 title: 'Stichsäge sägt schief: Ursachen und Lösungen für gerade Schnitte'
 description: 'Stichsäge sägt schief? Die häufigsten Ursachen von stumpfem Blatt bis Pendelhub, welche Seite ausreißt und wie du mit Führung gerade sägst.'
 pubDate: 2026-12-14
-updatedDate: 2026-12-14
+updatedDate: 2026-12-19
 category: 'Stichsägen'
 tags: ['Stichsäge', 'Sägeblatt', 'Pendelhub', 'Gerade Schnitte']
-affiliate: false
+affiliate: true
 keyword: 'stichsäge sägt schief'
 heroImage: './bilder/stichsaege-saegt-schief.jpg'
 heroAlt: 'Stichsäge neben einer Holzplatte mit angezeichneter Linie auf einer Werkbank, links rostrote Fläche mit dem Titel'
 ---
 
 Eine Stichsäge sägt meist schief, weil das Sägeblatt stumpf oder ungeeignet ist, weil du zu stark schiebst oder weil der Pendelhub für einen sauberen Schnitt zu hoch eingestellt ist. Das Blatt ist nur oben in der Maschine gehalten und weicht unten im Holz zur Seite aus, wenn es überlastet wird. Mit frischem, passendem Blatt, wenig Vorschub, ausgeschaltetem Pendelhub und einer festgeklemmten Führungslatte werden die Schnitte deutlich gerader.
+
+Sägt deine alte Stichsäge trotz neuem Blatt schief, etwa weil die Blattführung ausgeschlagen ist, lohnt der Blick auf ein neues Gerät:
+
+- **Für gelegentliche Arbeiten im Haus:** [Bosch PST 900 PEL](produkt:bosch-pst-900-pel). Laut Bosch 90 mm Schnitttiefe in Holz, 2,2 kg und CutControl-Sichthilfe für die Schnittlinie.
+- **Für dicke Hölzer und häufigen Einsatz:** [Bosch Professional GST 150 CE](produkt:bosch-gst-150-ce). Laut Bosch 150 mm Schnitttiefe und 780 W.
+- **Mit Akku:** [Bosch Professional GST 18V-125 S](produkt:bosch-gst-18v-125-s) oder [Makita DJV181Z](produkt:makita-djv181z), beide in unserem [Akku-Stichsäge-Test](/blog/akku-stichsaege-test/) beschrieben.
 
 ## Die schnelle Lösung
 
@@ -25,7 +31,7 @@ Wenn dein Schnitt verläuft, gehst du diese Punkte in dieser Reihenfolge durch:
 
 > **Aus der Praxis:** Wenn die Stichsäge oben der Linie folgt, der Schnitt unten aber seitlich abweicht, prüfe zuerst Blattzustand, passenden Blatttyp und Vorschub. Kontrolliere Fußplatte und Blattsitz nur bei gezogenem Netzstecker beziehungsweise entnommenem Akku. Mein Tipp: Wiederhole den Schnitt an einem fixierten Reststück mit frischem, geeignetem Blatt und geringerem Vorschub. Eine Führungsschiene führt die Maschine, verhindert aber nicht zuverlässig, dass sich ein ungeeignetes oder überlastetes Blatt im Material seitlich wegbiegt.
 
-Wenn du gerade erst eine Stichsäge suchst, findest du Modelle mit Pendelhub, regelbarer Hubzahl und Spanreißschutz in unserem [Stichsäge Test](/blog/stichsaege-test/).
+Weitere Modelle mit Pendelhub, regelbarer Hubzahl und Spanreißschutz findest du in unserem [Stichsäge Test](/blog/stichsaege-test/).
 
 ## Warum die Stichsäge schief sägt
 
@@ -126,6 +132,9 @@ Mit einem scharfen, breiten Blatt für gerade Schnitte, ausgeschaltetem Pendelhu
 
 ## Quellen
 
+- Bosch DIY: [Stichsäge PST 900 PEL, technische Daten](https://www.bosch-diy.com/de/de/p/pst-900-pel-06033a0200)
+- Bosch Professional: [Stichsäge GST 150 CE, technische Daten](https://www.bosch-professional.com/de/de/products/gst-150-ce-0601512000)
+- Makita: [Akku-Pendelhubstichsäge DJV181Z, technische Daten](https://www.makita.de/product/djv181z.html)
 - Stiftung Warentest: [Stichsägen: 19 Sägen im Test, Abschnitt Schnittqualität (03/2016)](https://www.test.de/Stichsaegen-19-Saegen-im-Test-zweimal-top-sechsmal-flop-4980617-4980626/)
 - Stiftung Warentest: [Stichsägen: Tipps für saubere Schnitte (03/2016)](https://www.test.de/Stichsaegen-19-Saegen-im-Test-zweimal-top-sechsmal-flop-4980617-4980621/)
 - Bosch DIY: [Stichsäge benutzen](https://www.bosch-diy.com/de/de/all-about-diy/stichsaege-benutzen)

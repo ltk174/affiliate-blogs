@@ -2,16 +2,22 @@
 title: 'Balkonkraftwerk Ausrichtung: Himmelsrichtung und Neigung richtig wählen'
 description: 'Balkonkraftwerk Ausrichtung und Neigung: wie viel Ertrag Süd, Ost, West, Nord und senkrechte Module bringen, mit Werten der HTW Berlin und Rechenwegen.'
 pubDate: 2026-12-14
-updatedDate: 2026-12-14
+updatedDate: 2026-12-19
 category: 'Balkonkraftwerk'
 tags: ['Balkonkraftwerk', 'Ausrichtung', 'Neigungswinkel', 'Ertrag']
-affiliate: false
+affiliate: true
 keyword: 'balkonkraftwerk ausrichtung'
 heroImage: './bilder/balkonkraftwerk-ausrichtung.jpg'
 heroAlt: 'Zwei schräg aufgestellte Solarmodule an einem Balkongeländer unter blauem Himmel, links der Titel auf dunkler Fläche'
 ---
 
 Die beste Ausrichtung für ein Balkonkraftwerk ist Süden mit etwa 30 Grad Neigung, denn dort ist der Jahresertrag laut Verbraucherzentrale am höchsten. Ost, West und senkrecht hängende Module bringen weniger, aber oft immer noch genug: Ein senkrechtes Modul am Südbalkon liefert laut Stecker-Solar-Simulator der HTW Berlin rund 70 % des Ertrags eines schräg gestellten. Nur Richtung Norden und bei Verschattung lohnt sich die Anlage meist nicht.
+
+Passende Sets, wenn du die Neigung am Geländer selbst einstellen willst:
+
+- **Mit Halterung fürs Balkongeländer:** [Solakon 1000W mit Balkonhalterung, 5 m Kabel](produkt:solakon-1000w-halterung). Zwei bifaziale Module mit je 500 Wp und ein 800-W-Wechselrichter; laut solartechnik-helfer.de liegt eine Balkonhalterung für 0 bis 30 Grad Neigung bei.
+- **Halterung schon vorhanden:** [Solakon 1000W ohne Halterung, 3 m Kabel](produkt:solakon-1000w). Gleiche Module und Wechselrichterleistung, ohne Halterung.
+- **Etwas kleinere Module:** [Solakon 900W](produkt:solakon-900w) mit zwei bifazialen Modulen à 450 Wp und 800-W-Wechselrichter.
 
 ## Kurz beantwortet: Was die Ausrichtung ausmacht
 
@@ -111,6 +117,8 @@ Beide bringen ähnlich viel: Laut HTW-Simulator liefert ein 300-Watt-Modul bei 2
 
 ## Quellen
 
+- solartechnik-helfer.de: [Bestes Balkonkraftwerk-Set](https://www.solartechnik-helfer.de/beste-balkonkraftwerk-set/) (18.12.2026)
+- energiekiste.blog: [Balkonkraftwerk 800 Watt](https://balkonkraftwerk.energiekiste.blog/balkonkraftwerk-800-watt/) (12.11.2026)
 - Verbraucherzentrale: [Steckersolar: Solarstrom vom Balkon direkt in die Steckdose (Stand 24.07.2026)](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/steckersolar-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
 - Vattenfall: [Balkonkraftwerk richtig ausrichten](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-ausrichtung)
 - Stiftung Warentest: [Strom selbst erzeugen: In 9 Schritten zum eigenen Balkonkraftwerk (17.09.2026)](https://www.test.de/Strom-selbst-erzeugen-In-9-Schritten-zum-eigenen-Balkonkraftwerk-6335712-0/)

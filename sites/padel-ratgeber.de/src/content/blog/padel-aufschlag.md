@@ -2,16 +2,24 @@
 title: 'Padel Aufschlag: Regeln, Technik und Taktik für sichere Aufschläge'
 description: 'Padel Aufschlag erklärt: Position, Aufprellen, Hüfthöhe, Fehler und Let laut FIP-Regelwerk, dazu Technik und Taktik für sichere, platzierte Aufschläge.'
 pubDate: 2026-12-09
-updatedDate: 2026-12-09
+updatedDate: 2026-12-19
 category: 'Technik'
 tags: ['Aufschlag', 'Technik', 'Taktik', 'Regeln', 'Einsteiger']
-affiliate: false
+affiliate: true
 keyword: 'padel aufschlag'
 heroImage: './bilder/padel-aufschlag.jpg'
 heroAlt: 'Padelspieler auf Kunstrasen beim Aufschlag von unten, gelber Ball knapp über dem Boden, links violette Fläche mit Titel'
 ---
 
 Beim Padel-Aufschlag lässt du den Ball hinter der Aufschlaglinie einmal aufspringen und schlägst ihn von unten, auf oder unter Hüfthöhe, diagonal ins gegnerische Aufschlagfeld. Du hast pro Punkt zwei Versuche; eine Netzberührung mit korrekter Landung wird wiederholt. Entscheidend ist nicht das Tempo, sondern die Platzierung: tief ins Feld oder ans Seitenglas, damit du danach ans Netz vorrücken kannst.
+
+**Schläger für den Einstieg:** Für die ersten Monate empfehlen die meisten Quellen eine runde Form mit großem Sweet Spot. Diese Modelle passen dazu:
+
+- **Größtmögliche Kontrolle:** [Wilson Optix V1](produkt:wilson-optix-v1). Laut Wilson runde Form, 516 cm² Schlagfläche, weicher EVA-Kern und 26,5 cm Balance.
+- **Leichter Einstieg:** [HEAD Evo Extreme 2025](produkt:head-evo-extreme-2025). Laut HEAD 350 g, Fläche aus Glasfaser und weicher Schaumkern, gedacht für neue Spieler.
+- **Komfort mit etwas mehr Druck:** [Dunlop Lumina](produkt:dunlop-lumina). Hybridform zwischen Tropfen und Rund, laut Test von padelvergleich.de mit großem Sweet Spot.
+
+Worauf es bei der Wahl ankommt, erklärt unser Ratgeber [Padelschläger für Anfänger](/blog/padelschlaeger-anfaenger/).
 
 ## Das Wichtigste in Kürze
 
@@ -143,6 +151,9 @@ Nein. Der Aufschlag wird von unten geschlagen, der Ball muss vorher einmal aufsp
 
 ## Quellen
 
+- Wilson: [Optix V1 Padel Racket](https://www.wilson.com/en-gb/products/optix-v1-padel-racket-wr18160)
+- HEAD: [Evo Extreme 2025](https://www.head.com/en_GB/product/evo-extreme-2025-226415)
+- padelvergleich.de: [Dunlop Lumina im Test](https://padelvergleich.de/tests/padelschlaeger/dunlop/dunlop-padel-schlaeger-lumina-amazon-exclusive)
 - Internationale Padel-Föderation (FIP/IPF): [Regulations of the Padel Game, Fassung 01.01.2017](https://www.afpadel.be/wp-content/uploads/2024/06/Reglement-FIP-en.pdf) (Kopie der Association Francophone de Padel), Regeln 2 bis 9
 - FIP: [Rules of Padel, aktuelles vollständiges Regelwerk](https://www.padelfip.com/wp-content/uploads/2025/12/FIP_Rules-of-Padel.pdf)
 - Deutscher Padel Verband (DPV): [Regeln](https://www.dpv-padel.de/padel/strukturelles/regeln)

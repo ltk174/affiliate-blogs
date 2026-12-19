@@ -38,6 +38,9 @@ mergen, Status "Review" wie bei naechste-artikel).
       neues Titelbild nach .claude/skills/titelbild/SKILL.md (Dateiname bleibt <slug>.jpg).
       Fehlt die Grafik im Text oder stimmen ihre Angaben nicht mehr: neu nach
       Teil C derselben Datei (Vergleichsgrafik, Schaubild oder Steckbrief).
+      Affiliate-Links früh (CLAUDE.md): direkt nach der Einleitung 2-4 passende,
+      lieferbare Produkte verlinken, auch in Ratgebern; nicht mehr lieferbare
+      Produkte durch lieferbare ersetzen.
       Slug und URL nie ändern. updatedDate = heute.
    f. npm run check -w sites/<domain> und npm run build -w sites/<domain>;
       Fehler beheben, max. 3 Versuche, sonst Notiz mit Grund und Artikel auslassen.

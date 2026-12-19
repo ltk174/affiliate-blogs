@@ -2,16 +2,22 @@
 title: 'Balkonkraftwerk anmelden: So geht die Registrierung 2026'
 description: 'Balkonkraftwerk anmelden: Wo die Registrierung nötig ist, welche Daten du brauchst, welche Frist gilt und was mit Zähler und Speicher passiert.'
 pubDate: 2026-12-03
-updatedDate: 2026-12-04
+updatedDate: 2026-12-19
 category: 'Balkonkraftwerk'
 tags: ['Balkonkraftwerk', 'Marktstammdatenregister', 'Anmeldung']
-affiliate: false
+affiliate: true
 keyword: 'balkonkraftwerk anmelden'
 heroImage: './bilder/balkonkraftwerk-anmelden.jpg'
 heroAlt: 'Solarmodule an einem Balkongeländer, links graphitfarbene Fläche mit dem Titel Balkonkraftwerk anmelden'
 ---
 
 Ein Balkonkraftwerk meldest du 2026 an genau einer Stelle an: im Marktstammdatenregister der Bundesnetzagentur. Eine eigene Anmeldung beim Netzbetreiber ist laut Bundeswirtschaftsministerium nicht mehr nötig, solange der Wechselrichter höchstens 800 Voltampere leistet und die Module zusammen höchstens 2.000 Watt haben. Für die Registrierung hast du einen Monat ab Inbetriebnahme Zeit, sie ist online und kostenlos.
+
+Diese Komplettsets liegen mit 1.000 bzw. 900 Wp Modulleistung und 800-W-Wechselrichter innerhalb der Grenzen und lassen sich damit nur im Marktstammdatenregister anmelden:
+
+- **Mit Halterung fürs Balkongeländer:** [Solakon 1000W mit Balkonhalterung, 5 m Kabel](produkt:solakon-1000w-halterung). Zwei bifaziale Module mit je 500 Wp und ein 800-W-Wechselrichter; laut solartechnik-helfer.de liegt eine Balkonhalterung für 0 bis 30 Grad Neigung bei.
+- **Halterung schon vorhanden:** [Solakon 1000W ohne Halterung, 3 m Kabel](produkt:solakon-1000w). Gleiche Module und Wechselrichterleistung, ohne Halterung.
+- **Etwas kleinere Module:** [Solakon 900W](produkt:solakon-900w) mit zwei bifazialen Modulen à 450 Wp und 800-W-Wechselrichter.
 
 ## Das Wichtigste in Kürze
 
@@ -151,6 +157,8 @@ Nein. Nach der Registrierung prüft der Messstellenbetreiber, meist der Netzbetr
 
 ## Quellen
 
+- solartechnik-helfer.de: [Bestes Balkonkraftwerk-Set](https://www.solartechnik-helfer.de/beste-balkonkraftwerk-set/) (18.12.2026)
+- energiekiste.blog: [Balkonkraftwerk 800 Watt](https://balkonkraftwerk.energiekiste.blog/balkonkraftwerk-800-watt/) (12.11.2026)
 - Bundesministerium für Wirtschaft und Energie: [Kurzinformation zu Steckersolargeräten (Stand März 2026, PDF)](https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/J-L/kurzinformation-zu-steckersolargeraeten.pdf?__blob=publicationFile&v=11)
 - VDE FNN: [Steckerfertige PV-Anlagen: Anschluss und Anmeldung (03.03.2026)](https://www.vde.com/fnn-pv-stecker)
 - Deutsche Gesellschaft für Sonnenenergie: [Steckersolargeräte – Anmeldung](https://www.dgs.de/beratung-und-kompetenz/themenseite-steckersolargeraete/anmeldung/)

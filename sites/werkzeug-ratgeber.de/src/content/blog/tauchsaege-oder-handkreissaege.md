@@ -2,16 +2,22 @@
 title: 'Tauchsäge oder Handkreissäge: Welche Säge brauchst du?'
 description: 'Tauchsäge oder Handkreissäge? Unterschiede bei Schutzhaube, Eintauchschnitt, Führungsschiene und Schnitttiefe, mit Entscheidungshilfe für dein Projekt.'
 pubDate: 2026-12-09
-updatedDate: 2026-12-09
+updatedDate: 2026-12-19
 category: 'Ratgeber'
 tags: ['Tauchsäge', 'Handkreissäge', 'Führungsschiene']
-affiliate: false
+affiliate: true
 keyword: 'tauchsäge oder handkreissäge'
 heroImage: './bilder/tauchsaege-oder-handkreissaege.jpg'
 heroAlt: 'Kreissäge auf einer Führungsschiene über einer Holzplatte in einer hellen Werkstatt, links rostrote Fläche mit dem Titel'
 ---
 
 Eine Tauchsäge brauchst du, wenn du Schnitte mitten in einer Platte beginnen willst, etwa für den Ausschnitt einer Spüle in der Arbeitsplatte, und wenn du viele lange, gerade Plattenschnitte an der Führungsschiene planst. Für das Ablängen von Brettern, Kanthölzern und Bauholz vom Rand aus reicht eine Handkreissäge, die meist auch tiefer schneidet. Der Kernunterschied liegt in der Schutzhaube: Bei der Tauchsäge senkst du das Sägeblatt aus dem Gehäuse ab, bei der Handkreissäge klappt eine Pendelhaube beim Ansetzen am Werkstück zurück.
+
+Konkrete Handkreissägen für diese Fälle:
+
+- **Netzsäge für Bohlen und Kanthölzer:** [Bosch Professional GKS 190](produkt:bosch-gks-190). Laut Bosch 1.400 W und Schnitte bis 70 mm, aber nicht führungsschienenkompatibel.
+- **Akku mit voller Schnitttiefe:** [Bosch Professional GKS 18V-68 C](produkt:bosch-gks-18v-68-c) mit 70 mm Schnitttiefe laut meistersäge.de, ebenfalls nicht für die Schiene.
+- **Akku mit Schienenadapter:** [Makita DHS680ZJ](produkt:makita-dhs680). Laut Makita 57 mm Schnitttiefe und 3,0 bis 3,3 kg mit Akku.
 
 ## Unsere Empfehlung nach Projekt
 
@@ -126,6 +132,8 @@ Die BGHM empfiehlt für Tauchschnitte eine Tauchsäge mit Rückschlagsicherung a
 
 ## Quellen
 
+- Makita: [Akku-Handkreissäge DHS680, technische Daten](https://www.makita.de/product/dhs680z.html)
+- meistersäge.de: [Handkreissäge Test](https://www.xn--meistersge-x5a.de/handkreissaege-test/)
 - BGHM: [Arbeitsschutz Kompakt Nr. 028 – Arbeiten mit der Handkreissägemaschine (Stand 05/2024)](https://www.bghm.de/arbeitsschuetzer/praxishilfen/arbeitsschutz-kompakt/028-arbeiten-mit-der-handkreissaegemaschine)
 - Bosch Professional: [Tauchsäge GKT 55 GCE, technische Daten](https://www.bosch-professional.com/at/de/products/gkt-55-gce-0601675001)
 - Bosch Professional: [Handkreissäge GKS 190, technische Daten](https://www.bosch-professional.com/de/de/products/gks-190-0601623000)

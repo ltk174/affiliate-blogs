@@ -2,7 +2,7 @@
 title: 'Kappsäge oder Tischkreissäge: Welche Säge brauchst du wirklich?'
 description: 'Kappsäge oder Tischkreissäge? Welche Säge zu Ablängen, Gehrung, Längsschnitt und Plattenzuschnitt passt, mit Platzbedarf und Entscheidungshilfe.'
 pubDate: 2026-12-01
-updatedDate: 2026-12-01
+updatedDate: 2026-12-19
 category: 'Ratgeber'
 tags: ['Kappsäge', 'Tischkreissäge', 'Werkstatt']
 affiliate: true
@@ -17,6 +17,11 @@ Eine Kappsäge brauchst du, wenn du vor allem Latten, Leisten und Bretter quer a
 
 Schreib zuerst deine Schnitte auf, dann wähle die Säge: Querschnitte und Winkel sprechen für die Kappsäge, Längsschnitte für die Tischkreissäge.
 
+- **Kappsäge für breite Bretter und wenig Platz dahinter:** [Scheppach HM305SL](produkt:scheppach-hm305sl). Laut Scheppach 340 mm Schnittbreite, der Posaunenauszug braucht keinen Raum hinter der Maschine.
+- **Kappsäge als Mittelweg:** [Metabo KGS 254 M](produkt:metabo-kgs-254-m). Laut Metabo 305 mm Schnittbreite und 92 mm Schnitthöhe bei 16,1 kg.
+- **Tischkreissäge für wenig Platz:** [Bosch Professional GTS 635-216](produkt:bosch-gts-635-216). Laut Bosch 22 kg und 635 mm Schnittkapazität rechts vom Blatt.
+- **Tischkreissäge mit Untergestell:** [Scheppach HS100S](produkt:scheppach-hs100s). Laut Scheppach 85 mm Schnitthöhe, Untergestell und Tischverbreiterungen inklusive.
+
 > **Aus der Praxis:** Schreibe für deine nächsten drei Projekte die benötigten Schnitte auf: etwa 20 Latten ablängen, schmale Leisten längs schneiden oder eine große Möbelplatte aufteilen. Für wiederholtes Ablängen und Gehrungen spricht eine Kappsäge, für wiederholbare Längsschnitte eine Tischkreissäge; bei großen Platten lohnt zusätzlich der Blick auf eine Tauchsäge mit Schiene. Mein Tipp: Miss auch den Platz für Werkstückzuführung und Abnahme. Die Stellfläche der Maschine allein reicht zur Werkstattplanung nicht aus.
 
 ## So unterscheiden sich die beiden Sägen
@@ -25,7 +30,7 @@ Schreib zuerst deine Schnitte auf, dann wähle die Säge: Querschnitte und Winke
 
 Bei der Kapp- und Gehrungssäge liegt das Werkstück fest am Anschlag, und du führst den Sägekopf von oben durch. heimwerker.de beschreibt es so: Der Sägekopf wird geschwenkt, während das Werkstück sicher fixiert ist. Laut kappsaege-ratgeber.de hat die Kappsäge beim Winkelschneiden deutlich die Nase vorn. Gehrungen für Bilderrahmen, Fußleisten oder Verbindungsstücke sind ihre Stärke.
 
-Mit Zugfunktion schneidet sie auch breite Bretter. Die [Bosch Professional GCM 8 SJL](produkt:bosch-gcm-8-sjl) kommt laut Bosch mit einem 216-mm-Blatt auf 312 mm Schnittbreite. Mehr Modelle findest du in unserem [Kappsäge-Vergleich](/blog/kappsaege-test/).
+Mit Zugfunktion schneidet sie auch breite Bretter. Die Bosch Professional GCM 8 SJL kommt laut Bosch mit einem 216-mm-Blatt auf 312 mm Schnittbreite. Mehr Modelle findest du in unserem [Kappsäge-Vergleich](/blog/kappsaege-test/).
 
 ### Die Tischkreissäge: Säge steht, das Werkstück bewegt sich
 
@@ -100,6 +105,9 @@ Nicht unbedingt. Für den Einstieg reicht die Säge, die zu deinen häufigsten S
 
 ## Quellen
 
+- Scheppach: [Kapp-Zug-Gehrungssäge HM305SL, technische Daten](https://shop.scheppach.com/en-GB/sliding-cross-cut-mitre-saw-HM305SL-scheppach-DIY/5901223901)
+- Metabo: [Kappsäge KGS 254 M, technische Daten](https://www.metabo.com/de/de/maschinen/saegen/kappsaegen/kgs-254-m-kappsaege/613254000)
+- Scheppach: [Tischkreissäge HS100S, Produkteintrag](https://shop.scheppach.com/Tischkreissaege-HS100S-scheppach-220-240V-50Hz-2000W-250mm/5901310901-50)
 - kappsaege-ratgeber.de: [Kappsäge oder Tischkreissäge? Was sind die Unterschiede?](https://www.kappsaege-ratgeber.de/kappsaege-oder-tischkreissaege/)
 - heimwerker.de: [Tischkreissäge Vergleich](https://www.heimwerker.de/tischkreissaege-test/)
 - LET'S DOIT: [Handkreissäge und Tauchsäge im Vergleich](https://www.lets-doit.at/de/ratgeber/handkreissaege-und-tauchsaege-im-vergleich)

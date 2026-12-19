@@ -2,7 +2,7 @@
 title: 'Mähroboter-Garage selber bauen: Maße, Material und Anleitung'
 description: 'Mähroboter-Garage selber bauen: Welche Maße und welches Material passen, worauf du bei RTK-Antenne und Einfahrt achten musst, plus Bauanleitung.'
 pubDate: 2026-11-30
-updatedDate: 2026-11-30
+updatedDate: 2026-12-19
 category: 'Zubehör'
 tags: ['Mähroboter-Garage', 'Selber bauen', 'Zubehör']
 affiliate: true
@@ -12,6 +12,8 @@ heroAlt: 'Offener Unterstand aus Holz mit Satteldach auf einem Rasen, davor ein 
 ---
 
 Eine Mähroboter-Garage kannst du mit etwas Holz, Dachpappe und einem Nachmittag Zeit selbst bauen. Entscheidend sind drei Punkte: genug Höhe über dem Roboter, ein leicht geneigtes Dach und eine offene, gerade Einfahrt zur Ladestation. Wer einen Mähroboter mit RTK-Antenne hat, darf die Antenne außerdem nicht unter das Dach stellen.
+
+**Keine Zeit zum Bauen?** Fertige Garagen gibt es in mehreren Bauformen, zum Beispiel die [GARDEBRUK Mährobotergarage klappbar](produkt:gardebruk-garage-klappbar), die [Juskys Mähroboter-Garage mit Satteldach](produkt:juskys-garage-satteldach) oder die [dobar Mähroboter-Garage aus Holz](produkt:dobar-garage-holz). Vergleiche vor dem Kauf die Innenmaße mit deinem Roboter plus 10 cm Höhe, mehr dazu im Abschnitt [Fertige Garage als Alternative](#fertige-garage-als-alternative).
 
 ## Lohnt sich eine Garage überhaupt?
 

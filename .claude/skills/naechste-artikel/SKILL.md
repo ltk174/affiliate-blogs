@@ -30,6 +30,9 @@ wenn der Nutzer es ausdrücklich verlangt; "schreibe die Artikel" heißt veröff
    e. Artikel schreiben nach CLAUDE.md und STIL.md, Datei
       sites/<domain>/src/content/blog/<slug>.md. Slug aus dem Haupt-Keyword
       (Kleinbuchstaben, Bindestriche, Umlaute ausgeschrieben).
+      Affiliate-Links früh (wichtigste Regel, CLAUDE.md): direkt nach der
+      Einleitung 2-4 passende, lieferbare Produkte als Liste verlinken, auch in
+      Ratgebern (Produkte aus den Kaufberatungen des Blogs, Eckdaten mit Quelle).
       Praxis-Notiz: Absatz mit "Praxis:" aus der Spalte Notiz wörtlich als
       "> **Aus der Praxis:** …" einbauen (Regeln in CLAUDE.md). Fehlt er: Artikel
       trotzdem schreiben, in der Notiz "Praxis-Notiz fehlt" ergänzen.

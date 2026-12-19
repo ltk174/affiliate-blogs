@@ -2,16 +2,22 @@
 title: 'Wallbox-Förderung 2026: Welche Zuschüsse es noch gibt'
 description: 'Wallbox-Förderung 2026: Was Bund, Länder und Kommunen noch zahlen, wie du über § 14a EnWG und die Steuer sparst und was im Einfamilienhaus bleibt.'
 pubDate: 2026-12-03
-updatedDate: 2026-12-04
+updatedDate: 2026-12-19
 category: 'Wallbox'
 tags: ['Wallbox', 'Förderung', 'Zuschuss', 'Steuer']
-affiliate: false
+affiliate: true
 keyword: 'wallbox förderung'
 heroImage: './bilder/wallbox-foerderung.jpg'
 heroAlt: 'Weißes E-Auto in einer hellen Garage, links graphitfarbene Fläche mit dem Titel Wallbox-Förderung 2026'
 ---
 
 Eine bundesweite Förderung für die private Wallbox im Einfamilienhaus gibt es Ende 2026 nicht. Das KfW-Programm für private Ladestationen wurde 2024 eingestellt, und das neue Bundesprogramm für Mehrparteienhäuser nimmt seit dem 10. November 2026 keine Anträge mehr an. Übrig bleiben einzelne Programme von Ländern, Städten und Stadtwerken, das reduzierte Netzentgelt nach § 14a EnWG und die Steuerermäßigung für Handwerkerleistungen.
+
+Ohne Zuschuss lohnt der Vergleich mit einer mobilen Wallbox, die an einer vorhandenen CEE-Steckdose betrieben wird. Diese Modelle schnitten im ADAC-Test gut ab:
+
+- **Für Reisen und viele Steckdosen:** [Juice Booster 3 air](produkt:juice-booster-3-air). Im ADAC-Test mit der besten Note (1,6), laut ADAC kompakt und mit vielen Wechseladaptern.
+- **Für Laden mit Solarstrom und bis 22 kW:** [NRGkick Pure 32 A](produkt:nrgkick-pure-32a). ADAC-Note 1,8, mit App und optionaler PV-Funktion.
+- **Für lange Wege vom Stecker zum Auto:** [Green Cell Habu](produkt:green-cell-habu). ADAC-Note 1,8, laut ADAC mit 7 m Kabel, aber ohne Wechseladapter.
 
 ## Überblick: Was es Ende 2026 noch gibt
 
@@ -26,6 +32,8 @@ Eine bundesweite Förderung für die private Wallbox im Einfamilienhaus gibt es 
 | Steuer | § 35a EStG, Handwerkerleistungen | Installation im eigenen Haushalt | dauerhaft |
 
 Alle Angaben zu den Programmen beruhen auf der ADAC-Übersicht vom 17.11.2026. Förderprogramme ändern sich oft kurzfristig. Prüfe vor jedem Auftrag die aktuelle Richtlinie beim jeweiligen Geldgeber.
+
+Was die Geräte im Detail können, steht in unserem [Mobile-Wallbox-Test](/blog/mobile-wallbox-test/).
 
 ## Bund: KfW-Förderung ausgelaufen, Mehrparteienhaus-Programm beendet
 
@@ -119,6 +127,7 @@ Beim jeweiligen Geldgeber: In NRW bei der Bezirksregierung Arnsberg über progre
 
 ## Quellen
 
+- ADAC: [Mobile Wallboxen im Test (04.07.2024)](https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/mobile-wallboxen-test/)
 - ADAC: [Wallbox-Förderung 2026: Wo es Zuschüsse für Ladestationen gibt (17.11.2026)](https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/foerderung-wallbox/)
 - Finanztip: [Wallbox-Förderung 2026 (Stand 03.09.2026)](https://www.finanztip.de/wallbox/wallbox-foerderung/)
 - Bundesnetzagentur: [Steuerbare Verbrauchseinrichtungen nach § 14a EnWG](https://www.bundesnetzagentur.de/DE/Vportal/Energie/SteuerbareVBE/start.html)

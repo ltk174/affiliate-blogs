@@ -219,6 +219,21 @@ describe('pruefeBlog', () => {
 		assert.ok(ohne.warnungen.some((w) => /Praxis-Notiz fehlt/.test(w.meldung)));
 	});
 
+	test('Produkt-Link früh: fehlt oder zu spät nur Warnung, direkt nach der Einleitung ohne Warnung', () => {
+		const frueh = /Produkt-Link/;
+		const gut = pruefeBlog(blog(dreiArtikel({ daten: { affiliate: true }, text: `${LINKS_AB}\n\nEmpfehlung: [Gaskocher](produkt:gaskocher).` })));
+		assert.equal(gut.fehler.length, 0, meldungen(gut));
+		assert.ok(!gut.warnungen.some((w) => w.datei.endsWith('haupt.md') && frueh.test(w.meldung)));
+		const spaet = pruefeBlog(
+			blog(dreiArtikel({ daten: { affiliate: true }, text: `${LINKS_AB}\n\n${fuelltext(200)}\n\nEmpfehlung: [Gaskocher](produkt:gaskocher).` })),
+		);
+		assert.equal(spaet.fehler.length, 0, meldungen(spaet));
+		assert.ok(spaet.warnungen.some((w) => w.datei.endsWith('haupt.md') && /Erster Produkt-Link erst nach \d+ Wörtern/.test(w.meldung)));
+		const ohne = pruefeBlog(blog(dreiArtikel({})));
+		assert.equal(ohne.fehler.length, 0, meldungen(ohne));
+		assert.ok(ohne.warnungen.some((w) => w.datei.endsWith('haupt.md') && /Kein Produkt-Link/.test(w.meldung)));
+	});
+
 	test('Praxis-Notiz: Test-Wortfilter gilt außerhalb des Kastens weiter, Preise auch im Kasten', () => {
 		erwarteFehler({ text: `${LINKS_AB}\n\n> Wir haben den Kocher getestet.` }, /täuscht einen eigenen Test vor/);
 		erwarteFehler({ text: `${LINKS_AB}\n\n> **Aus der Praxis:** Gekauft für 49,99 €.` }, /Preisangabe/);

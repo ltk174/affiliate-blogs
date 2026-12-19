@@ -2,16 +2,24 @@
 title: 'Was ist Padel? Herkunft, Court und Spielablauf einfach erklärt'
 description: 'Was ist Padel? Der Sport aus Tennis und Squash im Überblick: Herkunft, Court mit Glaswänden, Spielablauf im Doppel, Ausrüstung und erste Schritte.'
 pubDate: 2026-12-07
-updatedDate: 2026-12-07
+updatedDate: 2026-12-19
 category: 'Grundlagen'
 tags: ['Einsteiger', 'Regeln', 'Court', 'Geschichte']
-affiliate: false
+affiliate: true
 keyword: 'was ist padel'
 heroImage: './bilder/was-ist-padel.jpg'
 heroAlt: 'Padelspieler in Bewegung vor violettem Hintergrund, links eine violette Fläche mit dem Titel und eine Court-Skizze'
 ---
 
 Padel ist ein Rückschlagspiel, das im Doppel auf einem 20 × 10 Meter großen Platz gespielt wird, der von Glas- und Gitterwänden umschlossen ist. Gespielt wird mit einem gelochten Schläger ohne Saiten und einem Ball, der etwas weniger Druck hat als ein Tennisball; gezählt wird wie beim Tennis. Das Besondere: Die Wände gehören zum Spiel, ein Ball darf nach dem Aufprall im Feld von der Wand zurückspringen und bleibt im Spiel.
+
+**Schläger für den Einstieg:** Für die ersten Monate empfehlen die meisten Quellen eine runde Form mit großem Sweet Spot. Diese Modelle passen dazu:
+
+- **Größtmögliche Kontrolle:** [Wilson Optix V1](produkt:wilson-optix-v1). Laut Wilson runde Form, 516 cm² Schlagfläche, weicher EVA-Kern und 26,5 cm Balance.
+- **Leichter Einstieg:** [HEAD Evo Extreme 2025](produkt:head-evo-extreme-2025). Laut HEAD 350 g, Fläche aus Glasfaser und weicher Schaumkern, gedacht für neue Spieler.
+- **Komfort mit etwas mehr Druck:** [Dunlop Lumina](produkt:dunlop-lumina). Hybridform zwischen Tropfen und Rund, laut Test von padelvergleich.de mit großem Sweet Spot.
+
+Worauf es bei der Wahl ankommt, erklärt unser Ratgeber [Padelschläger für Anfänger](/blog/padelschlaeger-anfaenger/).
 
 ## Padel in Kürze
 
@@ -118,6 +126,9 @@ Padel wurde 1969 in Acapulco in Mexiko von Enrique Corcuera erfunden. In den 197
 
 ## Quellen
 
+- Wilson: [Optix V1 Padel Racket](https://www.wilson.com/en-gb/products/optix-v1-padel-racket-wr18160)
+- HEAD: [Evo Extreme 2025](https://www.head.com/en_GB/product/evo-extreme-2025-226415)
+- padelvergleich.de: [Dunlop Lumina im Test](https://padelvergleich.de/tests/padelschlaeger/dunlop/dunlop-padel-schlaeger-lumina-amazon-exclusive)
 - Red Bull: [Padel-Geschichte: Wie der Sport entstand](https://www.redbull.com/de-de/padel-geschichte) (aktualisiert am 27.10.2026)
 - Lawn Tennis Association (LTA): [History of padel](https://ltapadel.org.uk/what-we-do/about-padel/history-of-padel)
 - Deutscher Padel Verband (DPV): [Regeln](https://www.dpv-padel.de/padel/strukturelles/regeln)
