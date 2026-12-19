@@ -30,7 +30,7 @@ Die Stiftung Warentest hat im Dezember 2024 acht Rudergeräte mit Wasser-, Magne
 
 - **180° klappbar:** Die Schiene klappt am Gelenk hoch und das Gerät steht auf kleiner Grundfläche. So beschreibt rudergeraete-tests.com etwa das Wenoker RW10 und das Merach R23.
 - **Zerlegbar:** Das Concept2 RowErg lässt sich laut Hersteller in zwei Teile trennen. Die Teile stellst du getrennt ab.
-- **Aufrecht stellen, ohne Klappgelenk:** Viele Wasser-Rudergeräte aus Holz werden als Ganzes hochkant an die Wand gestellt. Das braucht wenig Grundfläche, aber Raumhöhe.
+- **Aufrecht stellen, ohne Klappgelenk:** Viele Wasser-Rudergeräte aus Holz werden als Ganzes hochkant an die Wand gestellt. Das braucht wenig Grundfläche, aber Raumhöhe. Ob Wasser oder Magnet besser zu dir passt, klärt unser Ratgeber [Rudergerät Wasser oder Magnet](/blog/rudergeraet-wasser-oder-magnet/).
 
 **Wichtig für Haushalte mit Kindern:** Die Stiftung Warentest warnt, dass einige Rudergeräte zu schnell umkippen, wenn sie aufrecht stehen. Sichere ein hochkant abgestelltes Gerät nach Anleitung des Herstellers.
 

@@ -20,7 +20,7 @@ Padel ist ein Rückschlagspiel, das im Doppel auf einem 20 × 10 Meter großen P
 - **Schläger:** kompakt, ohne Saiten, mit Löchern in der Schlagfläche; laut DPV muss die Handschlaufe am Handgelenk befestigt sein.
 - **Ball:** ähnlich einem Tennisball, laut DPV mit etwas weniger Druck.
 - **Aufschlag:** von unten, auf oder unter Hüfthöhe, diagonal ins gegnerische Aufschlagfeld.
-- **Zählweise:** wie beim Tennis: 15, 30, 40, Spiel; sechs Spiele gewinnen einen Satz, zwei Sätze das Match.
+- **Zählweise:** wie beim Tennis: 15, 30, 40, Spiel; sechs Spiele gewinnen einen Satz, zwei Sätze das Match. Alle Unterschiede zum Tennis zeigt unser Ratgeber [Padel und Tennis](/blog/padel-tennis-unterschied/).
 
 Die Regeln im Detail erklärt unser Ratgeber [Padel Regeln](/blog/padel-regeln/).
 

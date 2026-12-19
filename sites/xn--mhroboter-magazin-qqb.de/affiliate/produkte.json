@@ -25,5 +25,7 @@
   "segway-navimow-i105": { "name": "Segway Navimow i105 (mit Garage)", "asin": "B0FJL5RFPQ", "geprueft": "2026-11-30", "keywordId": "K-0004" },
   "terramow-mini-500": { "name": "TerraMow Mini 500 (mit Garage)", "asin": "B0HF57X4LH", "geprueft": "2026-11-30", "keywordId": "K-0005" },
   "neobitat-n500-vision": { "name": "Neobitat N500 Vision", "asin": "B0GX1341PB", "geprueft": "2026-12-14", "keywordId": "K-0006" },
-  "ecovacs-goat-o800-rtk": { "name": "Ecovacs GOAT O800 RTK", "asin": "B0DQ8KYLYR", "geprueft": "2026-12-14", "keywordId": "K-0006" }
+  "ecovacs-goat-o800-rtk": { "name": "Ecovacs GOAT O800 RTK", "asin": "B0DQ8KYLYR", "geprueft": "2026-12-14", "keywordId": "K-0006" },
+  "segway-navimow-i210-lidar-pro": { "name": "Segway Navimow i210 LiDAR Pro (mit Garage M)", "asin": "B0GQ98WCTF", "geprueft": "2026-12-19", "keywordId": "K-0007" },
+  "segway-navimow-x420": { "name": "Segway Navimow X420", "asin": "B0GQ9CF7KV", "geprueft": "2026-12-19", "keywordId": "K-0007" }
 }

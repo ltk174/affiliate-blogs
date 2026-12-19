@@ -15,7 +15,7 @@ Ein Mähroboter ohne Begrenzungskabel lohnt sich, wenn du dir das Verlegen des D
 
 ## Unsere Empfehlung in Kürze
 
-- **Offener Garten bis 500 m², auch mit Hang:** [Segway Navimow i205 AWD](produkt:segway-navimow-i205-awd). Laut Segway schafft er 45 % Steigung und nutzt Netz-RTK, sodass keine eigene Antenne im Garten stehen muss.
+- **Offener Garten bis 500 m², auch mit Hang:** [Segway Navimow i205 AWD](produkt:segway-navimow-i205-awd). Laut Segway schafft er 45 % Steigung und nutzt Netz-RTK, sodass keine eigene Antenne im Garten stehen muss. Was Tests über die Navimow-Reihe berichten, liest du in [Segway Navimow Erfahrungen](/blog/segway-navimow-erfahrungen/).
 - **Viele Bäume, große Fläche bis 1.200 m²:** [Dreame A2 1200](produkt:dreame-a2-1200) mit 3D-LiDAR und Kamera. Er braucht laut Notebookcheck weder RTK-Antenne noch Satellitensignal und ist mit 50 % Steigung angegeben.
 - **Kleiner, eher ebener Garten:** [Worx Landroid Vision WR206E.1](produkt:worx-landroid-vision-wr206e). Er orientiert sich nur per Kamera, ist laut Worx für bis zu 600 m² und 30 % Steigung ausgelegt.
 

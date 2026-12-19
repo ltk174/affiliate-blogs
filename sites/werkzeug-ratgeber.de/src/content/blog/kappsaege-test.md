@@ -11,7 +11,7 @@ heroImage: './bilder/kappsaege-test.jpg'
 heroAlt: 'Kapp- und Gehrungssäge in einer hellen Werkstatt, links rostrote Fläche mit dem Titel „Kappsägen im Vergleich“'
 ---
 
-Welche Kappsäge passt, entscheiden zwei Maße: wie breit deine Bretter sind und wie dick dein dickstes Holz ist. Für Regalböden bis 30 cm Breite brauchst du eine Kappsäge mit Zugfunktion. Kanthölzer ab 10 cm schaffst du nur mit einem großen 305-mm-Sägeblatt.
+Welche Kappsäge passt, entscheiden zwei Maße: wie breit deine Bretter sind und wie dick dein dickstes Holz ist. Für Regalböden bis 30 cm Breite brauchst du eine Kappsäge mit Zugfunktion. Kanthölzer ab 10 cm schaffst du nur mit einem großen 305-mm-Sägeblatt. Welches Ersatzblatt zu deiner Säge passt, erklärt unser Ratgeber [Kappsäge Sägeblatt](/blog/kappsaege-saegeblatt/).
 
 ## Unsere Empfehlung nach Einsatz
 
