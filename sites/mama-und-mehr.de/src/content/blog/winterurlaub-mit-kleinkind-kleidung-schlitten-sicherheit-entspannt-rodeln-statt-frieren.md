@@ -2,10 +2,10 @@
 title: "Winterurlaub mit Kleinkind: Kleidung, Schlitten, Sicherheit – entspannt rodeln statt frieren"
 description: "Winterurlaub mit Kleinkind leicht gemacht: Schichtenprinzip bei Kleidung, der passende Schlitten, Sicherheit am Hang, Packliste und persönliche Mama-Tipps."
 pubDate: "2026-09-16"
-updatedDate: "2026-09-16"
+updatedDate: "2026-12-21"
 category: "Unterwegs mit Kindern"
 tags: ["Unterwegs mit Kindern"]
-affiliate: false
+affiliate: true
 keyword: "winterurlaub mit kleinkind kleidung schlitten sicherheit entspannt rodeln statt frieren"
 pfad: "/winterurlaub-mit-kleinkind-kleidung-schlitten-sicherheit-entspannt-rodeln-statt-frieren/"
 heroImage: "./bilder/winterurlaub-mit-kleinkind-kleidung-schlitten-sicherheit-entspannt-rodeln-statt-frieren.jpg"
@@ -19,6 +19,11 @@ Ich verspreche dir: Mit ein paar klugen Entscheidungen wird es wunderschön. War
 Ich nehme dich mit durch unsere liebsten Wintertipps. Wir sprechen über Kleidung. Über Schlitten. Und über Sicherheit. Ehrlich, nahbar und praxistauglich. So wie du es von einer Mama erwarten darfst.
 
 [amazon box=\"B0BFB1B315,B082J41P5G,B08446GSY6\"]
+
+**Passende Produkte auf einen Blick:**
+
+- [Prosperplast Schlitten Race](produkt:a-b004i9p3jm), mehr dazu in [Kinder-Schlitten Vergleich](/blog/kinder-schlitten-vergleich-leicht-stabil-kippsicher/)
+- [X-Trail Cortina Skianzug für Kinder](produkt:a-b0fx53gt4r), mehr dazu in [Kinder Schneeanzug im Vergleich](/blog/kinder-schneeanzug-im-vergleich-warm-wasserdicht-robust-fuer-aktive-winterkinder/)
 
 ## Kleidung: Schichten, die wirklich wärmen
 

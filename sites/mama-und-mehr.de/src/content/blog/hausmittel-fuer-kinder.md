@@ -2,7 +2,7 @@
 title: "Hausmittel für Kinder - Natürlich gesund durch den Winter"
 description: "Hausmittel sind seit Generationen bewährte Helfer bei kleineren Beschwerden, vor allem bei Kindern. Sie sind nicht nur sanft und natürlich, sondern oft auch schnell zur Hand."
 pubDate: "2026-09-04"
-updatedDate: "2026-09-04"
+updatedDate: "2026-12-21"
 category: "Kinderbücher"
 tags: ["Kinderbücher"]
 affiliate: true
@@ -15,6 +15,11 @@ heroAlt: "Hausmittel für Kinder - Natürlich gesund durch den Winter"
 Hausmittel sind seit Generationen bewährte Helfer bei kleineren Beschwerden, vor allem bei Kindern. Sie sind nicht nur sanft und natürlich, sondern oft auch schnell zur Hand. Ob bei Erkältungen, Bauchschmerzen oder kleinen Verletzungen – mit den richtigen Hausmitteln kannst du deinem Kind liebevoll und sicher helfen. In diesem Beitrag zeigen wir dir, welche Hausmittel besonders gut für Kinder geeignet sind und wie du sie richtig anwendest.
 
 ---
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Die einfachsten Hausmittel für Kinder](produkt:a-3432112238), mehr dazu unter „Wichtige Grundsätze bei Hausmitteln für Kinder“
+- [So bleibt dein Baby gesund](produkt:a-391050910x), mehr dazu unter „7. Apfelessig-Wasser bei Insektenstichen“
 
 ## Warum Hausmittel?
 

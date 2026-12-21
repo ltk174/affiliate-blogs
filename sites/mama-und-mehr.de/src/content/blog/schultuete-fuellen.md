@@ -2,7 +2,7 @@
 title: 'Schultüte füllen: Ideen und was nicht hineingehört'
 description: 'Schultüte füllen mit System: was in Spitze, Mitte und nach oben kommt, Ideen ohne viel Süßes und was nicht in die Schultüte gehört.'
 pubDate: 2026-12-09
-updatedDate: 2026-12-09
+updatedDate: "2026-12-21"
 category: 'Ratgeber'
 tags: ['Schultüte', 'Einschulung', 'Schulstart']
 affiliate: true
@@ -12,6 +12,12 @@ heroAlt: 'Bunte Schultüte auf einem Holztisch, daneben Buntstifte, Brotdose und
 ---
 
 Beim Schultüte-Füllen gilt: kleine, feste Dinge wie Stifte in die Spitze, größere und schwerere Geschenke in die Mitte und leichte Überraschungen nach oben. Die Tüte sollte nicht zu voll und nicht zu schwer sein, denn dein Kind trägt sie am Einschulungstag selbst und oft lange. Eine gute Mischung sind ein bis zwei nützliche Dinge für den Schulalltag, etwas zum Spielen oder Lesen und eine kleine Portion Süßes.
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [LÄSSIG Kinder-Brotdose aus Edelstahl](produkt:a-b081rx5sy6), mehr dazu unter „Was darf in keiner Schultüte fehlen?“
+- [LÄSSIG Kinder-Trinkflasche aus Edelstahl (500 ml)](produkt:a-b0dfydw5vw), mehr dazu unter „Was darf in keiner Schultüte fehlen?“
+- [tiptoi Uhr und Zeit](produkt:a-3473492884), mehr dazu unter „Zum Lesen und Lernen“
 
 ## Schultüte füllen: die richtige Reihenfolge
 

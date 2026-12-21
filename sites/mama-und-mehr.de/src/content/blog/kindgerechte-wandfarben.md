@@ -2,7 +2,7 @@
 title: "Kindgerechte Wandfarben: Wohngesund und schadstofffrei"
 description: "Kindgerechte Wandfarben einfach erklärt: wohngesund, schadstoffarm, ohne unnötige Konservierer. Mit Gütesiegeln, Farbpsychologie, Praxis-Tipps und Checkliste für dein Kinderzimmer-Projekt."
 pubDate: "2026-09-06"
-updatedDate: "2026-09-06"
+updatedDate: "2026-12-21"
 category: "Kinderzimmer"
 tags: ["Kinderzimmer"]
 affiliate: true
@@ -14,13 +14,15 @@ heroAlt: "Kindgerechte Wandfarben: Wohngesund und schadstofffrei"
 
 Als wir das Kinderzimmer neu gestrichen haben, war ich erst euphorisch. Neue Farbe, frischer Look, endlich weg mit den abgegriffenen Wänden. Dann kam der Geruch. Und mit ihm die Frage: Atmet mein Kind das jetzt ein? Ich habe mich reingefuchst, gelesen, getestet und mit Herstellern telefoniert. Heute weiß ich: Es gibt echte Unterschiede. Und es ist gar nicht so schwer, wohngesunde, kindgerechte Wandfarben zu finden. Ich nehme dich mit durch den Dschungel aus Etiketten, Siegeln und Fachbegriffen. Verständlich, praktisch und mit ganz viel Alltagserfahrung.
 
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Lignocolor Wandfarbe Innenfarbe Deckenfarbe ultramatt](produkt:a-b07nbnshq4), mehr dazu unter „Gut planen“
+- [Alpina Farbenfreunde](produkt:a-b06x9g59c6), mehr dazu unter „Gut planen“
+- [MissPompadour abwaschbare Wandfarbe Orange mit Rost](produkt:a-b0bb2ybpj5), mehr dazu unter „Gut planen“
+
 Warum das wichtig ist? Kinder atmen schneller, schlafen länger und spielen näher an Wänden als wir. Sie stecken die Nase in Kuschelecken. Sie malen im Sitzen auf dem Fußboden. Sie krabbeln an Leisten entlang. All das passiert in der Luftschicht direkt an der Wand. Wenn dort Lösungsmittel, Weichmacher oder Konservierer ausdünsten, landen sie genau da, wo kleine Lungen arbeiten. Darum lohnt es sich, bei Wandfarben genauer hinzusehen.
 
 Was macht eine Wandfarbe wohngesund? Sie enthält wenig bis keine flüchtigen organischen Verbindungen (VOC). Sie verzichtet auf aggressive Lösemittel, Weichmacher, Formaldehydabspalter und problematische Konservierer wie Isothiazolinone, soweit möglich. Sie riecht unaufdringlich und verfliegt schnell. Sie trägt ehrliche Deklarationen und aussagekräftige Siegel. Und sie funktioniert im Alltag: gute Deckkraft, leichte Verarbeitung, stabile Oberfläche. All das zusammen ergibt am Ende ein Kinderzimmer, in dem ihr gern atmet.
-
-- **[Lignocolor Wandfarbe Innenfarbe Deckenfarbe ultramatt](produkt:a-b07nbnshq4)**
-- **[Alpina Farbenfreunde](produkt:a-b06x9g59c6)**
-- **[MissPompadour abwaschbare Wandfarbe Orange mit Rost](produkt:a-b0bb2ybpj5)**
 
 ## Farbenarten im Überblick: Was steckt an der Wand?
 

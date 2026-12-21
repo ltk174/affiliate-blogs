@@ -2,7 +2,7 @@
 title: "Einschlafbegleitung: Was wirklich hilft, wenn dein Kind nicht zur Ruhe kommt"
 description: "Dein Kind findet abends keine Ruhe? Erfahre in meinem persönlichen Blogartikel, was bei der Einschlafbegleitung wirklich hilft, inklusive erprobter Tipps, liebevoller Rituale und ehrlicher Einblicke aus dem Familienalltag."
 pubDate: "2026-09-07"
-updatedDate: "2026-09-07"
+updatedDate: "2026-12-21"
 category: "Ratgeber"
 tags: ["Ratgeber"]
 affiliate: true
@@ -11,6 +11,10 @@ pfad: "/einschlafbegleitung/"
 heroImage: "./bilder/einschlafbegleitung-was-wirklich-hilft-wenn-dein-kind-nicht-zur-ruhe-kommt.jpg"
 heroAlt: "Einschlafbegleitung: Was wirklich hilft, wenn dein Kind nicht zur Ruhe kommt"
 ---
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Hotmoon White Noise Machine](produkt:a-b0cjcbhncj), mehr dazu unter „Warum Einschlafbegleitung so wichtig ist“
 
 ## Warum Einschlafbegleitung so wichtig ist
 

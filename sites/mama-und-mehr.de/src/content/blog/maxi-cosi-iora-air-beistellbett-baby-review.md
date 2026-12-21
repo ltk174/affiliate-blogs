@@ -2,10 +2,10 @@
 title: "Maxi-Cosi Iora Air Beistellbett Baby Review – Die beste Wahl fürs erste Halbjahr?"
 description: "Schon nach den ersten Nächten mit dem Iora Air fiel uns auf, wie angenehm nah das Baby am Bett steht. Trotzdem mussten wir nicht beengt schlafen."
 pubDate: "2026-09-06"
-updatedDate: "2026-09-06"
+updatedDate: "2026-12-21"
 category: "Baby- und Kinderbetten"
 tags: ["Baby- und Kinderbetten"]
-affiliate: false
+affiliate: true
 keyword: "maxi cosi iora air beistellbett baby review"
 pfad: "/maxi-cosi-iora-air-beistellbett-baby-review/"
 heroImage: "./bilder/71nahlmmrbl.jpg"
@@ -23,6 +23,10 @@ Das rundum Netzgewebe fanden wir besonders praktisch. Die Luft im [Schlafbereich
 Die Schaukelfunktion hat uns überrascht – sie hilft wirklich, das Baby sanft zu beruhigen. Wir konnten das Bett dank Rollen problemlos direkt ans Elternbett schieben.
 
 Ein Nachteil: Das Gewicht ist nicht ohne, aber für gelegentliches Umstellen reichen die Rollen aus.
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Maxi-Cosi Iora Air Beistellbett](produkt:a-b0b93xb6ry)
 
 ## Überblick Maxi-Cosi Iora Air Beistellbett
 

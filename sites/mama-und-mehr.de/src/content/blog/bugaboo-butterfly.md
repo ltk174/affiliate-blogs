@@ -2,10 +2,10 @@
 title: "Review: Bugaboo Butterfly - ultrakompakter Reise-Kinderwagen"
 description: "Entdecke meinen persönlichen Testbericht zum Bugaboo Butterfly Reise-Kinderwagen: ultrakompakt, praktisch und durchdacht. Alle Vor- und Nachteile, Erfahrungen, Zubehör-Tipps und echte Nutzerstimmen findest du hier."
 pubDate: "2026-09-12"
-updatedDate: "2026-09-12"
+updatedDate: "2026-12-21"
 category: "Buggy & Kinderwagen"
 tags: ["Buggy & Kinderwagen"]
-affiliate: false
+affiliate: true
 keyword: "bugaboo butterfly"
 pfad: "/bugaboo-butterfly/"
 heroImage: "./bilder/review-bugaboo-butterfly-ultrakompakter-reise-kinderwagen.jpg"
@@ -19,6 +19,10 @@ Eltern wissen: Ein guter Kinderwagen macht das Leben leichter. Gerade auf Reisen
 | Bugaboo Butterfly Ultra Compact Reisebuggy |
 | |
 | --- |
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Bugaboo Butterfly 2 Reisebuggy-Set](produkt:a-b0gh2dfxpq)
 
 ## Erster Eindruck: Kompakt, schick und super praktisch
 

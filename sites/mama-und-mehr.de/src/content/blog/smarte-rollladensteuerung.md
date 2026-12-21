@@ -2,7 +2,7 @@
 title: "Smarte Rollladensteuerung im Vergleich: App, Zeitpläne & Alltag"
 description: "Smarte Rollladensteuerung im ehrlichen Praxistest: App-Steuerung, Zeitpläne, Installation, Vor- und Nachteile von HOMEPILOT, Selve & MOES. Mit Kaufberatung, Tipps und FAQ."
 pubDate: "2026-09-05"
-updatedDate: "2026-09-05"
+updatedDate: "2026-12-21"
 category: "Smart Home"
 tags: ["Smart Home"]
 affiliate: true
@@ -24,6 +24,10 @@ heroAlt: "Smarte Rollladensteuerung im Vergleich: App, Zeitpläne & Alltag"
 | *Der HOMEPILOT RolloTron classic smart Power punktet mit starker Leistung, leiser Bedienung und stabilen Zeitplänen. Wer eine stressfreie, familienfreundliche Lösung zum Nachrüsten sucht, liegt hier goldrichtig.* | |
 
 Als Mama weiß ich, wie schnell ein Morgen kippt: ein verschlafener Wecker, unentdeckte Socke, Sonnenstrahlen im Kinderzimmer. Wenn die Rollläden dann automatisch mitspielen, startet der Tag deutlich ruhiger. Genau das leistet eine smarte Rollladensteuerung – per App, per Zeitplan oder auf Zuruf.
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Selve commeo Timer BT](produkt:a-b0824rlrfv), mehr dazu unter „Selve Bluetooth-Rollladen-Zeitschaltuhr commeo Timer BT“
 
 Ich habe drei sehr unterschiedliche Lösungen im Alltag getestet. Im Fokus: App-Bedienung, Zuverlässigkeit der Zeitpläne, Installation, Lautstärke und Sicherheit. Dazu mein persönlicher Blick als Familienmensch, der gerne abends die Hände frei hat – und mittags den Raum schnell abdunkeln will, wenn das Baby schläft.
 
