@@ -21,5 +21,6 @@ export {
 	PRODUKTKASTEN_BUTTON,
 	PRODUKTKASTEN_TITEL,
 	istProduktListe,
+	remarkProduktAbschnitte,
 	default as remarkProduktkasten,
 } from './produktkasten.js';

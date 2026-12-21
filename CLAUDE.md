@@ -336,6 +336,13 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
 - **Produktkasten** (`packages/affiliate/src/produktkasten.js`): erste Liste im Artikel, in der jeder Punkt einen
   `produkt:`-Link hat, wird zu `<aside class="produktkasten" data-produktkasten>`; der Name bleibt fett im Text, der Link
   wandert in den Button (weiter ein Link je Produkt). Aussehen in `src/styles/global.css` jedes Blogs (Blogfarben).
+  - Produktabschnitte (`remarkProduktAbschnitte`): Ein `##`/`###`-Abschnitt, dessen Überschrift genau ein Produkt des
+    Artikels nennt, endet mit dem Button „Bei Amazon ansehen“ (`div.produkt-aktion-abschnitt`). Verlinkt der Abschnitt
+    nur dieses Produkt, ersetzt der Button die Links im Text (weiter ein Link je Produkt und Abschnitt). Abschnitte mit
+    mehreren Produkten, „Häufige Fragen“ und „Quellen“ bleiben unverändert. Beim Schreiben deshalb Produktabschnitte
+    mit dem Produktnamen in der Überschrift anlegen (z. B. `### Worx Landroid Vision WR206E.1`).
+  - Astro speichert gerenderte Artikel zwischen; `codeStand()` in `integration.js` leert den Speicher bei jeder
+    Änderung am Paketcode (auch im Vercel-Build-Cache).
 - **Strukturierte Daten (JSON-LD):** kommen aus `packages/affiliate/src/schema.js`, nicht von Hand in Artikel schreiben.
   - Artikelseiten: Organization, Person (Autor), BlogPosting (`author` = Person), BreadcrumbList
     (Start › Kategorie › Artikel), FAQPage.
