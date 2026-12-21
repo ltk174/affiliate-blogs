@@ -94,7 +94,7 @@ Toll ist auch, dass zwei Kinder hintereinander wirklich ausreichend Platz auf fe
 
 ferdi das Spielzeugpferd wird zum Großteil aus beschichteten **Birkensperrholz** (FSC-zertifiziert) hergestellt. An den Füßen hat ferdi einen **Fußbodenschutz aus Leder**, der auch optisch toll zu der dunklen Farbe passt. ferdi ist wie wir finden **sehr stabil** und wir hatten nie Sorgen, dass er umkippen könnte.
 
-ferdi kostet **379 Euro** (Stand: November 2023). Das ist auf den ersten Blick sicher ein stolzer Preis, der viele Eltern abschreckt. Man muss aber bedenken, dass Kinder sicher **viele Jahre Freude** mit so einem tollen Holzpferd haben.
+ferdi ist keine kleine Anschaffung. Das schreckt auf den ersten Blick sicher viele Eltern ab. Man muss aber bedenken, dass Kinder sicher **viele Jahre Freude** mit so einem tollen Holzpferd haben.
 
 ![ferdi Holzpferd](./bilder/img-0519-768x1024.jpg)
 
@@ -104,7 +104,7 @@ ferdi kostet **379 Euro** (Stand: November 2023). Das ist auf den ersten Blick s
 
 Aufgrund der guten und **hochwertigen Verarbeitung** und **Materialqualität** gehen wir davon aus, dass ferdi **sehr langlebig** ist und auch Geschwister und/oder Enkelkinder sicher noch Freude daran haben werden.
 
-Das alles relativiert den Preis aus unserer Sicht. 379 Euro sind ohne Frage sehr viel Geld, aber man bekommt hier auch eine **entsprechende Gegenleistung.** Das **Preis-Leistungs-Verhältnis** ist aus unserer Sicht **sehr gut.**
+Das alles relativiert den Preis aus unserer Sicht. Ein ferdi ist ohne Frage eine größere Anschaffung, aber man bekommt hier auch eine **entsprechende Gegenleistung.** Das **Preis-Leistungs-Verhältnis** ist aus unserer Sicht **sehr gut.**
 
 ***Und für die Entwicklung eurer Kinder ist das Geld in ein ferdi sicher besser investiert, als hunderte Euro für Plastikspielzeug aus Fernost auszugeben, dass die Kleinen schon oft nach ein paar Monaten nicht mehr interessiert.***
 
@@ -132,6 +132,6 @@ kitito steht für **Ki** nder **Ti** mber **To** ys. kitito konzentrieren sich a
 
 ***Es macht uns als Eltern eine große Freude zu sehen, wenn unsere Kinder mit echter Hingabe, Freude und Kreativität mit etwas spielen. Für uns Erwachsene wirkt so ein Holzpferd oft nur wie "ein Stück Holz in Pferdeform". Aber Kinder erfinden ihre eigenen Geschichten und Spiele um das Pferd herum und erwecken es so durch ihre Fantasie und Kreativität zum Leben. Und genau das ist für uns der schönste Beweis, dass die Kleinen wirklich Freude mit ferdi haben.***
 
-***379 Euro (Stand: November 2023) sind für ein Holzpferd sicherlich viel Geld. Wir finden aber, dass die gute Qualität und einwandfreie Verarbeitung den Preis rechtfertigen. Aber das Wichtigste: unsere Kinder lieben ferdi und es ist schön mit anzusehen, wie vertieft und fantasievoll sie mit ferdi spielen. Und das ist für uns sowieso unbezahlbar.***
+***Ein ferdi ist für ein Holzpferd sicherlich eine größere Anschaffung. Wir finden aber, dass die gute Qualität und einwandfreie Verarbeitung den Preis rechtfertigen. Aber das Wichtigste: unsere Kinder lieben ferdi und es ist schön mit anzusehen, wie vertieft und fantasievoll sie mit ferdi spielen. Und das ist für uns sowieso unbezahlbar.***
 
 Unbezahlter Produkttest. Der Artikel wurde uns zu Testzwecken zur Verfügung gestellt.

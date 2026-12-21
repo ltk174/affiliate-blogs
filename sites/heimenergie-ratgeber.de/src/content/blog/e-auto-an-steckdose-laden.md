@@ -95,7 +95,7 @@ Für die Steckdose heißt das: Kurze, häufige Ladungen schonen den Akku, belast
 
 ## Worauf du beim Laden an der Steckdose achten solltest
 
-Die folgenden Punkte stammen aus den Empfehlungen von ADAC und AUTO BILD sowie der Praxis-Notiz oben:
+Die folgenden Punkte stammen aus den Empfehlungen von ADAC und AUTO BILD sowie unserem Praxistipp oben:
 
 1. **Steckdose prüfen lassen:** vor dem ersten Laden durch eine Elektrofachkraft, so empfehlen es GDV und AUTO BILD.
 2. **Ladestrom begrenzen:** auf 10 A oder weniger, rät der ADAC. Viele Fahrzeuge erlauben das im Menü oder am Notladekabel.

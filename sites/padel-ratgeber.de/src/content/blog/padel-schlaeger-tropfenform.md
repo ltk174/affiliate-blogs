@@ -59,7 +59,7 @@ Das Schaubild zeigt die drei Umrisse mit der Lage des Sweet Spots: groß und mit
 
 ## Form ist nicht alles: Balance, Gewicht und Kern
 
-Die Form gibt eine Richtung vor, entscheidet aber nicht allein. Wie die Praxis-Notiz oben sagt, zählt der konkrete Balancepunkt.
+Die Form gibt eine Richtung vor, entscheidet aber nicht allein. Wie im Praxistipp oben beschrieben, zählt der konkrete Balancepunkt.
 
 ### Balance in Millimetern
 

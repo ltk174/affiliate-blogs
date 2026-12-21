@@ -392,7 +392,7 @@ Nach dem Vergleich der drei Modelle bleibt für mich ein klarer Eindruck: Alle d
 - **Smoby Life - GM Rutsche** – robust, mit Wasseranschluss und längerer Rutschfläche. Perfekt, wenn ihr einen Garten habt und eine langlebige Outdoor-Rutsche sucht.
 - **Gupamiga Rutsche** – stabil, kippsicher, mit extra langem Rutschgefälle und rutschfesten Stufen. Faltbar und für Indoor wie Outdoor geeignet.
 
-**Mein persönlicher Testsieger ist die Gupamiga Rutsche (ASIN B0C8TCVVWC).**
+**Mein persönlicher Testsieger ist die Gupamiga Rutsche.**
 
 Sie vereint für mich das Wichtigste, was eine **Rutsche für Kleinkinder** mitbringen sollte: Sie steht stabil, sie wächst mit, sie passt in die Wohnung und kann trotzdem draußen genutzt werden. Dazu kommt das schlichte Design, das sich gut ins Zuhause einfügt.
 

@@ -74,7 +74,7 @@ Lichtprojektor, Nachtlicht und Schlaflieder bringen viele Geräte mit. Brauchst 
 
 ## Vier Babyphones im Vergleich
 
-Die folgenden Modelle stammen aus unserer Produktliste und sind bei Amazon verfügbar (Stand: 16.12.2026). Die Angaben stammen von Herstellern und Testinstituten, nicht aus eigenen Tests.
+Die folgenden Modelle sind bei Amazon erhältlich (Stand: 16.12.2026). Die Angaben stammen von Herstellern und Testinstituten, nicht aus eigenen Tests.
 
 | Modell | Typ | Übertragung | Reichweite laut Hersteller | Akku Elterneinheit | App |
 |---|---|---|---|---|---|

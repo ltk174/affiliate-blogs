@@ -29,7 +29,7 @@ Wie sich Mähroboter in unabhängigen Tests schlagen, fasst unsere [Übersicht �
 
 Die große Zahl auf der Verpackung sagt, wie viel Rasen ein Roboter unter guten Bedingungen in einer Woche schafft. Aussagekräftiger ist die Fläche pro Akkuladung. Laut Mammotion mäht der Luba mini 2 AWD 1500 bis zu 500 m² pro Ladung, Segway nennt für den i220 LiDAR Pro 470 m² pro Ladung.
 
-**Rechenbeispiel:** Für einen vollständigen Durchgang über 1.500 m² braucht der Luba mini 2 AWD 1500 also mindestens drei Akkuladungen, der i220 LiDAR Pro für 2.000 m² gut vier. Dazwischen liegen jeweils die Ladezeiten. Plane deshalb einen Mähplan über mehrere Tage und rechne wie in der Praxis-Notiz oben vom verfügbaren Zeitfenster rückwärts.
+**Rechenbeispiel:** Für einen vollständigen Durchgang über 1.500 m² braucht der Luba mini 2 AWD 1500 also mindestens drei Akkuladungen, der i220 LiDAR Pro für 2.000 m² gut vier. Dazwischen liegen jeweils die Ladezeiten. Plane deshalb einen Mähplan über mehrere Tage und rechne wie im Praxistipp oben vom verfügbaren Zeitfenster rückwärts.
 
 ### Navigation ohne Antenne
 
@@ -37,7 +37,7 @@ Auf großen Grundstücken stehen oft alte Bäume, Hecken und Gebäude. Dort wird
 
 ### Zonen und Engstellen
 
-Große Gärten bestehen oft aus mehreren Teilflächen: Vorgarten, Hauptrasen, Streifen hinter dem Haus. Achte darauf, wie viele Zonen ein Modell verwalten kann. Beim Luba mini 2 AWD 1500 sind es laut Mammotion bis zu 20. Jede Engstelle zwischen zwei Zonen kostet Fahrzeit, deshalb rechnet die Praxis-Notiz zu Recht mit Suchfahrten.
+Große Gärten bestehen oft aus mehreren Teilflächen: Vorgarten, Hauptrasen, Streifen hinter dem Haus. Achte darauf, wie viele Zonen ein Modell verwalten kann. Beim Luba mini 2 AWD 1500 sind es laut Mammotion bis zu 20. Jede Engstelle zwischen zwei Zonen kostet Fahrzeit, deshalb rechnet der Praxistipp oben zu Recht mit Suchfahrten.
 
 ### Hang und Antrieb
 

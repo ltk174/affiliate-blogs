@@ -202,6 +202,22 @@ describe('pruefeBlog', () => {
 		assert.doesNotMatch(meldungen(ok), /Platzhalter/);
 	});
 
+	test('interne Notizen und Schreibanweisungen sind Fehler', () => {
+		for (const [satz, treffer] of [
+			['Ein Hinweis zur Praxis-Notiz: Metabo listet ein anderes Blatt.', 'Praxis-Notiz'],
+			['Das Haupt-Keyword „Kindersitzsack“ begleitet uns.', 'Haupt-Keyword'],
+			['Kleiner SEO-Tipp für Bloggerinnen: Nutze Alt-Texte.', 'SEO-Tipp'],
+			['Mehr dazu in unserem Artikel XXXX.', 'XXXX'],
+			['Unser Favorit (ASIN: B0CTKP25GM) ist robust.', 'ASIN'],
+			['Die Modelle stammen aus unserer Produktliste.', 'unserer Produktliste'],
+		]) {
+			erwarteFehler({ text: `${LINKS_AB} ${satz}` }, new RegExp(`Interne Notiz oder Schreibanweisung im Text \\(„${treffer}“\\)`));
+		}
+		erwarteFehler({ text: `${LINKS_AB}\n\n[Produktbild: Stokke Tripp Trapp]` }, /Interne Notiz.*\[Produktbild/);
+		const ok = pruefeBlog(blog(dreiArtikel({ text: `${LINKS_AB} Der Praxistipp oben zeigt es: Größe XXL passt.` })));
+		assert.doesNotMatch(meldungen(ok), /Interne Notiz/);
+	});
+
 	test('zu wenige Wörter', () => {
 		const dateien = dreiArtikel({});
 		dateien['haupt.md'] = `---\ntitle: "Kurz"\ndescription: "Kurz"\npubDate: 2026-11-01\nupdatedDate: 2026-11-01\ncategory: "K"\ntags: ["t"]\naffiliate: false\nkeyword: "k"\n---\n\n${LINKS_AB} Nur wenige Wörter.\n`;
@@ -313,11 +329,12 @@ describe('pruefeBlog', () => {
 		});
 
 		test('Amazon-Links und Platzhalter bleiben Fehler, Preise sind Warnungen', () => {
-			const text = 'Hier [kaufen](https://www.amazon.de/dp/B0ABCDEF12?tag=x-21) für 19,99 €. TODO';
+			const text = 'Hier [kaufen](https://www.amazon.de/dp/B0ABCDEF12?tag=x-21) für 19,99 €. TODO. Das Haupt-Keyword ist klar.';
 			const ergebnis = pruefeBlog(blog({ 'babymatratze.md': alt({}, text), ...dreiArtikel() }));
 			const f = meldungen(ergebnis);
 			assert.match(f, /Handgeschriebener Amazon-Link/);
 			assert.match(f, /Platzhalter/);
+			assert.match(f, /Interne Notiz oder Schreibanweisung/);
 			assert.doesNotMatch(f, /Preisangabe/);
 			assert.ok(ergebnis.warnungen.some((w) => /Bestandsartikel: Preisangabe/.test(w.meldung)));
 		});

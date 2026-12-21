@@ -216,8 +216,6 @@ Eltern möchten Sicherheit – ohne Chemie-Geruch, ohne Rutschpartie. Hier sind 
 - Spielteppich-Fans: Straßen-/Tiermotive, gern mit zusätzlicher Anti-Rutsch-Matte.
 - Kleine Räume: kompakte Größe, pflegeleicht, rutschfest.
 
-Kleiner SEO-Tipp für Bilder: Nutzt Alt-Texte mit Begriffen wie „schadstoffarmer Kinderteppich“, „rutschfester Spielteppich“ oder „Kinderzimmer Teppich pflegeleicht“. So verstehen auch Suchmaschinen, worum es geht.
-
 ## FAQ: Häufige Fragen zu schadstoffarmen Kinderteppichen
 
 ### Wie erkenne ich einen schadstoffarmen Kinderteppich?

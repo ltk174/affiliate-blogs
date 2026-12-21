@@ -135,7 +135,7 @@ Ich wünsche dir eine wunderbare Geburtserfahrung und eine schöne, aufregende Z
 
 ---
 
-## FAQ: Die häufigsten Fragen zur Kliniktasche (Google FAQ-optimiert)
+## FAQ: Die häufigsten Fragen zur Kliniktasche
 
 ### Wann sollte man die Kliniktasche für die Geburt packen?
 

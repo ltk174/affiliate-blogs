@@ -169,6 +169,12 @@ Regeln aus dem Sheet und dem Leitfaden:
   - Fehlt sie, den Artikel trotzdem schreiben. Im Bericht und in der „Notiz“ vermerken: „Praxis-Notiz fehlt“.
     Liefert der Nutzer sie nach, beim nächsten Lauf (`/naechste-artikel` oder `/artikel-aktualisieren`) einbauen.
   - Nur innerhalb dieses Kastens sind Ich- oder Wir-Erfahrungen erlaubt; das Prüfskript nimmt ihn vom Test-Wortfilter aus.
+  - Der Artikeltext erwähnt die Praxis-Notiz nie als solche („Praxis-Notiz“ ist ein interner Begriff; im Text höchstens
+    „der Praxistipp oben“). Widerspricht die Notiz einer Quelle, nichts dazu in den Artikel schreiben: den Nutzer im
+    Bericht fragen und den Punkt in der „Notiz“ vermerken.
+- **Nie interne Notizen oder Schreibanweisungen veröffentlichen:** keine Hinweise an die Redaktion, keine Keyword- oder
+  SEO-Anweisungen („Das Haupt-Keyword …“, „Nutze Alt-Texte …“), keine Platzhalter („XXXX“, „[Produktbild: …]“),
+  keine ASINs und keine Begriffe aus dem Arbeitsablauf (Content-Plan, Produktliste, Faktencheck, Prüfskript).
 - Frontmatter:
 
   ```yaml
@@ -232,6 +238,8 @@ Fehler (Abbruch, Exit-Code 1):
   - Keine Preise.
   - Keine vorgetäuschten Tests.
   - Keine Platzhalter (TODO, Lorem, ERGÄNZEN).
+  - Keine internen Notizen oder Schreibanweisungen (`INTERN_MUSTER`: Praxis-Notiz, Content-Plan, Keyword, SEO-Tipp,
+    Alt-Text, XXX, [Produktbild, ASIN, „unserer Produktliste“ …), auch in Bestandsartikeln.
   - Mindestens 1.000 Wörter.
 - **FAQ:** Abschnitt „Häufige Fragen“ mit 3–5 Fragen (`###`, mit „?“), jede mit Antwort.
 - **Praxis-Notiz:** höchstens eine je Artikel, nicht leer.

@@ -402,7 +402,7 @@ Sie fühlen sich für dein Kind trotzdem wie Unterwäsche an, bieten aber deutli
 Nach dem Vergleich der drei vorgestellten **Trainerhosen fürs Töpfchentraining** bleibt für mich ein klarer Favorit.
 
 Der **Testsieger** ist der:
-**Flyish Packung mit 6 Baby Trainingshosen Töpfchen Unterwäsche Kleinkinder Windelhosen Toilettentraining Unterwäsche Entzückende Tiermuster Trainingshose Jungen 3 Jahre** (ASIN: B087J9FBQN).
+**Flyish Packung mit 6 Baby Trainingshosen Töpfchen Unterwäsche Kleinkinder Windelhosen Toilettentraining Unterwäsche Entzückende Tiermuster Trainingshose Jungen 3 Jahre**.
 
 Warum?
 

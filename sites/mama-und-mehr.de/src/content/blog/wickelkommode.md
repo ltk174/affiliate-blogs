@@ -173,10 +173,6 @@ Es gibt verschiedene Zeitpunkte, zu denen es sinnvoll sein kann, eine Wickelkomm
 **Während der Schwangerschaft:** Manche Eltern nutzen die Schwangerschaftszeit, um nach Angeboten und Sonderaktionen Ausschau zu halten und eine Wickelkommode zu einem günstigeren Preis zu erwerben. Dies erfordert jedoch Planung und Voraussicht, da Sie möglicherweise nicht genau wissen, welches Geschlecht das Baby haben wird oder welchen Stil Sie bevorzugen.
 **Nach der Geburt:** Einige Eltern warten lieber, bis das Baby geboren ist, bevor sie eine Wickelkommode kaufen. Dies ermöglicht es Ihnen, die genaue Raumgröße und die vorhandene Einrichtung zu berücksichtigen. Es kann auch hilfreich sein, die Bedürfnisse und Gewohnheiten Ihres Babys besser zu verstehen und dann eine Wickelkommode auszuwählen, die Ihren Anforderungen entspricht.
 
-### Welche Wickelkommode ist die beste?
-
-xxx
-
 ### Wie groß muss die Wickelfläche sein?
 
 Die Größe der Wickelfläche ist ein wichtiger Faktor bei der Auswahl einer Wickelkommode. Sie sollte ausreichend Platz bieten, um Ihr Baby sicher und bequem zu wickeln. Eine **gute Richtlinie** für die Größe der Wickelfläche ist eine **Breite von etwa 70 bis 80 Zentimeter** n und eine **Tiefe von etwa 45 bis 60 Zentimetern.**

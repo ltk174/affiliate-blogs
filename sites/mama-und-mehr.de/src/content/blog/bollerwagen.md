@@ -108,7 +108,6 @@ Wir empfehlen wir den **FUXTEC faltbarer Bollerwagen FX-CT350.** Er ist mit eine
 ### Welche Reifen sollte ein Bollerwagen für den Strand haben?
 
 Einige Bollerwagen sind speziell mit **Strandreifen** ausgestattet. Diese Reifen haben eine breitere Lauffläche und ein spezielles Profil, das für den Sand geeignet ist. Sie bieten eine bessere Traktion und ermöglichen es, leichter über den Strand zu rollen.
-**Einen Überblick über die besten Bollerwagen für den Strand findet ihr in unserem Artikel XXXX**
 
 ### Welcher Bollerwagen für zwei Kinder?
 

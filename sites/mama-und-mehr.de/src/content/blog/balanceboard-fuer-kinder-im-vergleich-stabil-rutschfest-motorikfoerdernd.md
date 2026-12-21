@@ -250,8 +250,6 @@ Beim Kauf kommt es nicht nur auf das Design an. Entscheidend ist, wie das Board 
 - **Klassiker & Look:** Schildkröt WoodenBalance – schlicht, robust, schön.
 - **Spielerisch & fokussiert:** Schildkröt mit Kugellabyrinth – motiviert mit sichtbarem Fortschritt.
 
-Kleiner SEO-Tipp für alle, die Bilder einbinden: Nutze Alt-Texte wie „balanceboard-fuer-kinder-holz-rutschfest“ oder „balancierbrett-mit-filz-bodenschutz“. So hilfst du Suchmaschinen und deinen Leserinnen gleichzeitig.
-
 ## FAQ: Häufige Fragen zum Balanceboard für Kinder
 
 ### Ab welchem Alter ist ein Balanceboard für Kinder sinnvoll?

@@ -83,7 +83,7 @@ Nach einem Sturz empfiehlt ÖKO-TEST, den Bürstenkopf vorsorglich zu tauschen. 
 
 ## Drei elektrische Kinderzahnbürsten im Vergleich
 
-Die folgenden Modelle stammen aus unserer Produktliste und sind bei Amazon verfügbar (Stand: 15.12.2026). Die Angaben stammen von Herstellern und Händlern, nicht aus eigenen Tests.
+Die folgenden Modelle sind bei Amazon erhältlich (Stand: 15.12.2026). Die Angaben stammen von Herstellern und Händlern, nicht aus eigenen Tests.
 
 | Modell | Alter laut Hersteller/Händler | Timer | Andruckkontrolle | Besonderheit |
 |---|---|---|---|---|

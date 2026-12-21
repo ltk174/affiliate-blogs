@@ -92,7 +92,7 @@ Süd mit etwa 30 Grad Neigung bringt laut Verbraucherzentrale den höchsten Jahr
 
 ### Schatten
 
-Schatten kostet am meisten. Die Verbraucherzentrale warnt, dass schon wenige Prozent Verschattung die Leistung um mehr als die Hälfte senken können. PVGIS berücksichtigt nur den Horizont aus Geländedaten, also Berge und Hügel, nicht aber Balkonplatten, Brüstungen, Bäume oder Nachbarhäuser. Deshalb ist die Praxis-Notiz oben so wichtig: Schatten am eigenen Balkon musst du selbst erfassen.
+Schatten kostet am meisten. Die Verbraucherzentrale warnt, dass schon wenige Prozent Verschattung die Leistung um mehr als die Hälfte senken können. PVGIS berücksichtigt nur den Horizont aus Geländedaten, also Berge und Hügel, nicht aber Balkonplatten, Brüstungen, Bäume oder Nachbarhäuser. Deshalb ist der Praxistipp oben so wichtig: Schatten am eigenen Balkon musst du selbst erfassen.
 
 ### Modulleistung und Wechselrichter
 

@@ -452,7 +452,7 @@ Ja, gerade für ältere Menschen sind rutschfeste Dusch- und Badewannenmatten ei
 ## Fazit: Welche rutschfeste Duschmatte überzeugt im Test?
 
 Nach mehreren Wochen im Alltagstest – mit Kindern, viel Duschgel, abendlichen Schnell-Duschen und gemütlichen Sonntagsbädern – hat sich ein klares Bild ergeben.
-**Mein Testsieger ist die HITSLAM Badewannenmatte Rutschfest, 101 x 40cm, Transparent (ASIN: B09YY6J1VR).**
+**Mein Testsieger ist die HITSLAM Badewannenmatte Rutschfest, 101 x 40cm, Transparent.**
 Warum?
 
 - Sie bietet die größte Sicherheitsfläche und deckt fast die komplette Wanne ab.

@@ -95,7 +95,7 @@ Die Stiftung Warentest beschreibt einen einfachen Trick: Du klemmst eine gerade 
 
 ### Mit Parallelanschlag oder Führungsschiene
 
-Den Parallelanschlag, der vielen Sägen beiliegt, nennt die Stiftung Warentest nur eingeschränkt nützlich. Präziser sind laut Test Schienensysteme, die als Sonderzubehör erhältlich sind: Der Sägefuß gleitet dabei wie auf Schienen geradeaus. Wie die Praxis-Notiz oben zeigt, ersetzt die Schiene aber kein passendes Blatt. Die Maschine wird geführt, das Blatt im Holz nicht.
+Den Parallelanschlag, der vielen Sägen beiliegt, nennt die Stiftung Warentest nur eingeschränkt nützlich. Präziser sind laut Test Schienensysteme, die als Sonderzubehör erhältlich sind: Der Sägefuß gleitet dabei wie auf Schienen geradeaus. Wie der Praxistipp oben zeigt, ersetzt die Schiene aber kein passendes Blatt. Die Maschine wird geführt, das Blatt im Holz nicht.
 
 ### Wann eine andere Säge besser ist
 

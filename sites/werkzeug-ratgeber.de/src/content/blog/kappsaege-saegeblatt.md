@@ -28,8 +28,6 @@ Passende Produkte:
 
 > **Aus der Praxis:** Prüfe beim Ersatzblatt mehr als Durchmesser und Bohrung: auch Maschinenfreigabe, zulässige Drehzahl, Schnittbreite und Spanwinkel müssen passen. Für die Metabo KGS 18 LTX BL 216 gibt es beispielsweise ein ausdrücklich geeignetes Blatt mit 216 × 30 mm, 48 Zähnen und 5° negativem Spanwinkel. Mein Tipp: Notiere die vollständige Blattbezeichnung aus der Anleitung. Eine höhere Zähnezahl allein macht ein für eine andere Sägenart vorgesehenes Blatt nicht zur passenden Wahl.
 
-Ein Hinweis zur Praxis-Notiz: Auf seiner britischen Produktseite listet Metabo das Blatt „Cordless Cut Wood Professional“ 216 × 30 mm mit 48 Zähnen und 5° negativem Spanwinkel (628445000) für die KS 18 LTX 216 und KGS 18 LTX 216. Für die bürstenlose KGS 18 LTX BL 216 nennt dieselbe Website das Blatt „Classic“ 216 × 30 mm mit 40 Zähnen (628065000). Prüfe deshalb immer die Liste der geeigneten Maschinen beim Hersteller.
-
 ## Die Angaben auf dem Sägeblatt
 
 Ein Kreissägeblatt trägt eine Reihe von Angaben. Am Beispiel des Metabo-Blatts 628445000 sieht die Bezeichnung so aus: **216 × 1,8 × 30 mm, HW/CT, Z48, WZ, 5° neg.** Das bedeutet:

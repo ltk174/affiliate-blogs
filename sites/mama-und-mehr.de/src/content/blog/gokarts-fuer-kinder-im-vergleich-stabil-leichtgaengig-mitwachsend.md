@@ -474,7 +474,7 @@ Für kleine und zierliche Kinder ist ein leichtgängiges und stabiles Gokart wie
 
 Alle drei vorgestellten **Gokarts für Kinder** haben ihre Stärken.
 Das AIYAPLAY Elektro Gokart punktet mit Action und Drift, das AIYAPLAY Tretauto mit klassischem Fahrspaß.
-Mein persönlicher **Testsieger** ist aber der **BERG Buzzy Retro Green Pedal Gokart** (ASIN: B08LDPLZ5Z).
+Mein persönlicher **Testsieger** ist aber der **BERG Buzzy Retro Green Pedal Gokart**.
 Warum?
 
 - Er ist extrem stabil und kippsicher – gerade für kleine Kinder ein riesiger Pluspunkt.

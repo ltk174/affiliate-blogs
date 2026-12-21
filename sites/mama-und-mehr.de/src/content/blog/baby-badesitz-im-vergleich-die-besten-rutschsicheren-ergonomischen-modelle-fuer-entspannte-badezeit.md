@@ -424,7 +424,7 @@ Wenn du dein Baby nie unbeaufsichtigt lässt und die Wassertiefe richtig wählst
 ## Fazit: Welcher Baby Badesitz ist der beste?
 
 Nach dem Vergleich der drei Modelle bleibt die Frage: Welcher Baby Badesitz überzeugt am meisten?
-**Mein persönlicher Testsieger ist der Angelcare ergonomischer Badesitz (ASIN: B09R518SN1).**
+**Mein persönlicher Testsieger ist der Angelcare ergonomischer Badesitz.**
 Warum?
 
 - Er bietet eine sehr ergonomische Liegeposition für Neugeborene und junge Babys.

@@ -35,8 +35,6 @@ Mein Fokus: ferngläser für kinder, die **robust**, **leicht** und mit **guter 
 
 Neugierig, welches Modell im Test überzeugt? Dann lies weiter – der Unterschied zeigt sich oft in kleinen Details.
 
-*Tipp: Alt-Texte mit Keywords wie „Ferngläser für Kinder“ helfen auch bei der Bildersuche.*
-
 ## Kurzüberblick: Die drei getesteten Kinder-Ferngläser
 
 - **Simba 109452671 - Scout Kinder-Fernglas ab 5 Jahre (11 cm)**

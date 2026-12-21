@@ -261,5 +261,3 @@ Wenn du nur ein Modell suchst, nimm diesen Allrounder. Er wächst mit, hält was
 Jetzt KESSER® Davoser ansehen und Winterglück sichern
 
 ---
-
-Hinweis: Produktbilder und Vergleichsgrafiken sollten mit sprechenden Alt-Texten versehen werden, z. B. "Kinder-Schlitten Vergleich – klappbarer Holzschlitten, Kunststoffschlitten, Puppenschlitten". So finden dich auch Eltern, die gezielt nach kippsicheren, leichten Schlitten suchen.

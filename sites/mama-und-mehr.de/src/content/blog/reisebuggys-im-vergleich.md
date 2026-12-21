@@ -60,8 +60,6 @@ Jetzt geht’s zu den vier Modellen. Ich stelle sie dir in der Praxis vor. Mit e
 
 ## Maxi-Cosi Lara2 Baby Kinderwagen, 0–4 Jahre, 0–22 kg, federleichter, kompakter Buggy, 3 Liegepositionen, flache Liegeposition, klein zusammenklappbar, Schultergurt, Essential Black
 
-Affiliate-Link: Zum Maxi-Cosi Lara2 auf Amazon
-
 Der **Lara2** fühlt sich an, als wäre er fürs Unterwegssein gemacht. Er ist leicht, klappt extrem klein zusammen und hat einen Tragegurt. Ich habe ihn mit in die Bahn genommen, eine Altstadt mit Kopfsteinpflaster erobert und bin sogar ins Flugzeug. Das Handling mit einer Hand klappt gut. Der Faltmechanismus ist intuitiv. Klick, zack, fertig.
 
 Die **flache Liegeposition** ist Gold wert. Gerade wenn Kinder im Urlaub später schlafen. Rückenlehne runter, Fußstütze hoch – und das Nickerchen kann starten. Die Polsterung fühlt sich angenehm an, und das Verdeck schützt ordentlich vor Sonne. Ich mag besonders, wie kompakt der Lara2 im Kofferraum verschwindet. Oder über der Schulter hängt, wenn das Kind laufen will.
@@ -73,8 +71,6 @@ Ein Punkt, den man wissen sollte: Die Räder sind eher klein. Für groben Schott
 - **Für wen?** Für Stadtfamilien, Vielreisende, Pendler und alle, die gern minimalistisch packen.
 
 ## Hauck Runner 2, Tricycle Jogger Buggy, up to 25 kg with Reclining Function, suitable from Birth, UPF 50+, Large Pneumatic Wheels for every Terrain, Height-Adjustable Handle, Compact, Collapsible, black, 274200
-
-Affiliate-Link: Zum Hauck Runner 2 auf Amazon
 
 Der **Runner 2** ist ein ganz anderer Typ. Ein Dreirad-Jogger mit großen luftgefüllten Rädern. Er rollt butterweich über Wiesen, Feldwege und Schotter. Wenn ihr oft draußen seid, ist das ein Traum. Das Fahrgefühl ist stabil und ruhig. Und der höhenverstellbare Schieber ist angenehm, wenn Mama und Papa unterschiedlich groß sind.
 
@@ -88,8 +84,6 @@ Mir gefällt die **Liegefunktion** und das große UPF 50+ Verdeck. Kinder sitzen
 
 ## Graco TraveLite Buggy, leicht, klein zusammenklappbar, mit Liegeposition, stufenlos verstellbare Rückenlehne, Tragegriff, ideal als Reisebuggy, ab Geburt bis 15 kg, Kinderwagen Buggy rot, Chilli
 
-Affiliate-Link: Zum Graco TraveLite auf Amazon
-
 Der **TraveLite** hat mich positiv überrascht. Er ist ein günstiger, leichter Reisebuggy, der stabil wirkt. Das **Faltmaß** ist klein, der Tragegriff praktisch. Für Bahn und Bus ist er super. Die Rückenlehne lässt sich stufenlos neigen. So lässt sich für jedes Kind schnell die Wohlfühl-Position finden.
 
 Die Fahreigenschaften gehen in Ordnung. Er lenkt wendig und rollt auf Asphalt gut. Für Kopfsteinpflaster und Rasen reicht’s, aber Wunder darf man nicht erwarten. In Sachen Komfort bietet er das, was man im Alltag braucht. Ich mag ihn als **Preis-Leistungs-Tipp**, wenn das Budget keine großen Sprünge erlaubt, ihr aber einen verlässlichen Begleiter sucht.
@@ -99,8 +93,6 @@ Die Fahreigenschaften gehen in Ordnung. Er lenkt wendig und rollt auf Asphalt gu
 - **Für wen?** Gelegenheitsreisende, Stadtfamilien mit kleinem Budget, Großeltern als Zweitbuggy.
 
 ## ZIZITO Luka Buggy, ultraleicht, klein zusammenklappbar, verstellbare Rückenlehne, 5-Punkt-Gurt, bis 15 kg
-
-Affiliate-Link: Zum ZIZITO Luka auf Amazon
 
 Der **Luka** von ZIZITO setzt auf Minimalismus. Er ist ultraleicht und sehr schnell gefaltet. Für kurze Wege und spontane Ausflüge ist er ideal. Gerade wenn man viel Treppen steigen muss oder oft das Auto wechselt, schont das Gewicht Schultern und Nerven.
 
