@@ -166,6 +166,73 @@ th {
 	margin-bottom: 0;
 }
 
+/* Produktkasten: frühe Produktliste mit Buttons (Remark-Plugin remarkProduktkasten). */
+.produktkasten {
+	margin: 1.5rem 0 1.75rem;
+	padding: 1rem 1.1rem 1.1rem;
+	border: 1px solid color-mix(in srgb, var(--farbe-akzent) 45%, transparent);
+	border-top: 4px solid var(--farbe-akzent);
+	border-radius: 6px;
+	background: var(--farbe-flaeche);
+}
+.produktkasten-titel {
+	margin: 0 0 0.75rem;
+	color: var(--farbe-primaer);
+	font-size: 0.8rem;
+	font-weight: 700;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+.produktkasten ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.produktkasten li {
+	margin: 0;
+	padding: 0.85rem 0;
+	border-top: 1px solid var(--linie);
+}
+.produktkasten li:first-child {
+	padding-top: 0;
+	border-top: 0;
+}
+.produktkasten li:last-child {
+	padding-bottom: 0;
+}
+.produkt-aktion {
+	margin-top: 0.6rem;
+}
+a.produkt-button {
+	display: inline-block;
+	max-width: 100%;
+	padding: 0.7rem 1.25rem;
+	border-radius: 6px;
+	background: var(--farbe-primaer);
+	color: #fff;
+	font-weight: 700;
+	line-height: 1.35;
+	text-decoration: none;
+}
+a.produkt-button::after {
+	content: ' →';
+}
+a.produkt-button:hover,
+a.produkt-button:focus-visible {
+	background: color-mix(in srgb, var(--farbe-primaer) 82%, #000);
+	color: #fff;
+}
+a.produkt-button:focus-visible {
+	outline: 3px solid var(--farbe-akzent);
+	outline-offset: 2px;
+}
+@media (max-width: 40rem) {
+	a.produkt-button {
+		display: block;
+		text-align: center;
+	}
+}
+
 /* Affiliate-Links: Sternchen hängt das Remark-Plugin an den Linktext. */
 a[data-affiliate] {
 	font-weight: 600;
