@@ -195,8 +195,6 @@ Ein guter Malkoffer sollte zwei Dinge schaffen: Er macht Lust auf Farbe. Und er 
 - **Grundschule bis Teen, vielseitig:** *SOBEAU 144-teilig*. Viele Techniken in einem Koffer – mein Allrounder.
 - **Geschenk, gute Mitte:** *Strehknewen 86-teilig*. Solide Mischung, auch zum Ausprobieren von Aquarell.
 
-Tipp für SEO und Ordnung im eigenen Blog oder Familienalbum: Wenn du Fotos von den Kunstwerken machst, nutze Alt-Texte wie "ungiftiger Malkoffer Vergleich – Kinderkunst in Primärfarben" oder "Malkoffer ohne Schadstoffe – Aquarelltest auf glattem Papier". So findest du Bilder später leichter wieder.
-
 ## FAQ: Häufige Fragen zu ungiftigen Malkoffern
 
 ### Ab welchem Alter eignet sich ein Malkoffer?

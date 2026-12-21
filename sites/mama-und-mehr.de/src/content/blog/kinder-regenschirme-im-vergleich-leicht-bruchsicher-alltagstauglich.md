@@ -376,7 +376,7 @@ Für den Schulweg eignet sich ein kompakter Taschenschirm, der in den Ranzen pas
 
 Alle drei getesteten Kinder Regenschirme haben ihre Stärken – und sie passen zu unterschiedlichen Familien und Altersgruppen. Trotzdem gibt es einen klaren Favoriten, wenn ich an Alltagstauglichkeit, Sicherheit und Kinderfreundlichkeit denke.
 
-**Mein Testsieger ist der Sterntaler Regenschirm, Bär Ben (ASIN: B08N53P71N).**
+**Mein Testsieger ist der Sterntaler Regenschirm, Bär Ben.**
 
 Er ist leicht, übersichtlich, sicher und genau auf die Bedürfnisse von Kindergartenkindern zugeschnitten. Das liebevolle Design motiviert Kinder, den Schirm wirklich zu benutzen, und der einfache Mechanismus verhindert Frustmomente an der Haustür.
 

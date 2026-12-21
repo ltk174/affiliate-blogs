@@ -260,5 +260,3 @@ Mein **Testsieger**: [Canon SELPHY CP1500](produkt:a-b0bbmzr2qf).
 **Preis-Leistungs-Sieger**: [Liene Pearl K100](produkt:a-b0bhpn3cdq) – starkes Paket für den Einstieg mit 50 Blatt. **Ultramobil-Tipp**: Canon Zoemini 2 – winzig, schnell, spaßig.
 
 Jetzt kaufen und Erinnerungen in echte Bilder verwandeln: Zum Canon SELPHY CP1500.
-
-Kleiner SEO-Tipp am Rande: Wenn du Produktfotos oder Vergleichsgrafiken nutzt, setze Alt-Texte wie „Handy Fotodrucker Vergleich“, „mobiler Fotodrucker kabellos“, „Sofortbilddrucker für Smartphone“ – das hilft Suchmaschinen und macht deinen Content zugänglicher.

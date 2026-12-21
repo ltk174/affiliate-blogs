@@ -442,7 +442,7 @@ Achte auf stabile Materialien, ein robustes Netz und ehrliche Erfahrungsberichte
 
 Nach vielen Spielen im Garten, einigen windigen Tagen und ehrlichen Kinder-Tests steht unser Ergebnis fest.
 
-**Unser Testsieger ist das HUDORA Fußballtor Advanced (ASIN: B0CTKP25GM).**
+**Unser Testsieger ist das HUDORA Fußballtor Advanced.**
 
 Warum?
 

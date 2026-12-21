@@ -62,7 +62,7 @@ Für weiche Früchte und Milch reicht ein Akku-Mixer, für Tiefkühlobst oder ha
 
 ## Zwei Smoothie Maker im Vergleich
 
-Beide Geräte stammen aus unserer Produktliste, sind bei Amazon verfügbar (Stand: 16.12.2026) und waren 2024 im Test der Stiftung Warentest dabei. Die technischen Angaben stammen von Hersteller und Handel.
+Beide Geräte sind bei Amazon erhältlich (Stand: 16.12.2026) und waren 2024 im Test der Stiftung Warentest dabei. Die technischen Angaben stammen von Hersteller und Handel.
 
 | Modell | Leistung | Flasche | Material | Messer |
 |---|---|---|---|---|

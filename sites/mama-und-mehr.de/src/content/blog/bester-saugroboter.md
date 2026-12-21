@@ -61,8 +61,6 @@ Wenn du sofort wissen willst, wer für Tierhaare am meisten liefert: Der ECOVACS
 
 - **[ECOVACS DEEBOT T30 Omni Saugroboter mit Wischfunktion](produkt:a-b0ctsv7pjl)**
 
-Affiliate-Link: Zum ECOVACS DEEBOT T30 Omni auf Amazon
-
 Der Name ist lang, die Liste an Features auch. In meinem Alltag war vor allem eins entscheidend: Er sammelt Fell extrem zuverlässig ein. Die 11.000 Pa sind kein Marketing-Gag. Auf unserem Wohnzimmerteppich sah ich den Unterschied beim ersten Durchgang. Die Haare saßen nicht mehr in den Fasern, sondern landeten sauber im Behälter.
 
 Sein ZeroTangle-Design hat mir Arbeit abgenommen. Ich musste die Bürste deutlich seltener enthaaren. Natürlich wickelt sich bei sehr langem Haar mal etwas auf. Aber nicht in Büscheln. Nach mehreren Tagen mit Hund im Fellwechsel blieb die Bürste gut nutzbar.
@@ -76,8 +74,6 @@ Die Mini-Station hat alles drin, was den Alltag leicht macht: Absaugen des Staub
 
 ## Roborock S7 Saugroboter mit Wischfunktion, 2500PA starke Saugleistung, Mehrebenen-Mapping, Alexa und App-Sprachsteuerung,2-in-1 Sauger & Wischmopp Roboterstaubsauger für Teppich und Hartboden(Schwarz)
 
-Affiliate-Link: Zum Roborock S7 auf Amazon
-
 Der Roborock S7 ist so etwas wie ein Allrounder. Er saugt zuverlässig, navigiert sauber und wischt mit spürbarer Wirkung. Auf Hartboden nahm er Tierhaare vollständig auf. Auf Teppich brauchte er teils eine zweite Runde, lag aber insgesamt auf gutem Niveau.
 
 Sein Wischmodul ist für Pfotenabdrücke top. Sonic-Vibration und automatisch anhebbares Wischpad (auf Teppich) sind praktisch. Dadurch bleiben Teppiche trocken, während Flächen mit kleinen Dreckspuren wieder sauber werden.
@@ -88,8 +84,6 @@ Bei Haaren in der Bürste musste ich etwas öfter nachsehen als beim ECOVACS. Da
 - Schwächen: weniger Saugkraft als High-End-Modelle, ohne Station häufigeres Entleeren, etwas mehr Haar in der Bürste.
 
 ## iRobot Roomba i7+ (i7556) App-steuerbarer Saugroboter mit Absaugstation mit Kartierung, Reinigung nach Räumen und Objekten, Sprachassistent-kompatibel im Set mit 1 Satz mit 2 Stück Ersatz-Gummibürsten
-
-Affiliate-Link: Zum iRobot Roomba i7+ auf Amazon
 
 Der Roomba i7+ kommt mit der legendären Clean Base. Das ist für Tierhaare genial, denn der Beutel in der Station verschluckt alles, was an Fell zusammenkommt. Seine Doppel-Gummiwalzen haben mir schon früher den Alltag gerettet. Haare verfangen sich deutlich seltener und lassen sich zackig entfernen.
 

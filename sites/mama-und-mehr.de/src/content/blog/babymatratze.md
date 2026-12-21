@@ -80,7 +80,7 @@ Worauf es beim passenden Schlafsack ankommt, steht in unserem [Babyschlafsack-Ve
 
 ## Zwei Babymatratzen im Vergleich
 
-Die beiden Modelle stammen aus unserer Produktliste und sind bei Amazon verfügbar (Stand: 16.12.2026). Die Angaben stammen von den Herstellern.
+Die beiden Modelle sind bei Amazon erhältlich (Stand: 16.12.2026). Die Angaben stammen von den Herstellern.
 
 | Modell | Größen | Höhe | Kern | Bezug | Prüfung laut Hersteller |
 |---|---|---|---|---|---|

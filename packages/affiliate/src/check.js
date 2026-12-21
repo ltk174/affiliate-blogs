@@ -67,6 +67,12 @@ export const TEST_MUSTER = [
 
 /** Platzhalter und Reste. */
 export const PLATZHALTER_MUSTER = /\b(?:TODO|FIXME|TBD)\b|lorem ipsum|dolor sit amet|\bB0X{8}\b|\{\{[^}]*\}\}/i;
+/**
+ * Interne Arbeitsnotizen und Schreibanweisungen, die nie veröffentlicht werden dürfen
+ * (Hinweise zur Praxis-Notiz, Keyword- und SEO-Anweisungen, Bild-Platzhalter, ASINs im Text).
+ */
+export const INTERN_MUSTER =
+	/Praxis-?Notiz|Content-?Plan|\bSistrix\b|\bClaude\b|Faktencheck|Prüfskript|Haupt-?keyword|\bKeywords?\b|\bSEO-(?:Tipp|Hinweis)|\bAlt-Texte?\b|Platzhalter\]|\[Produktbild|\bx{3,5}\b|\bASIN\b|unserer Produktliste|Google[- ]FAQ|^Affiliate-Link:/i;
 /** Platzhalter der Vorlage, nur in Versalien (sonst träfe es das Wort „ergänzend“ im Fließtext). */
 export const ERGAENZEN_MUSTER = /ERGÄNZEN/;
 
@@ -445,6 +451,8 @@ function pruefeArtikel(a, k) {
 		}
 	});
 	for (const { text, zeile: z, praxis } of bloecke) {
+		const intern = text.match(INTERN_MUSTER);
+		if (intern) k.fehler(`Interne Notiz oder Schreibanweisung im Text („${intern[0]}“): Leser sehen das. Entfernen oder umformulieren.`, z);
 		const preis = text.match(PREIS_MUSTER);
 		if (preis) neuRegel(`Preisangabe „${preis[0].trim()}“ (keine Preise im Text, sie veralten).`, z);
 		if (praxis) continue;

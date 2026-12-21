@@ -338,7 +338,7 @@ Für unterwegs oder die Kita brauchst du ein leichtes, waschbares und nicht zu g
 ## Fazit: Welches Kinderkopfkissen ist der Testsieger?
 
 Alle drei getesteten Kinderkopfkissen haben ihre Stärken – und ich würde keines davon als „Fehlkauf“ bezeichnen. Aber wenn ich mich entscheiden muss, gibt es einen klaren Favoriten.
-**Mein Testsieger ist das Julius Zöllner Kissen Hygiena (ASIN: B000U2YIYW).**
+**Mein Testsieger ist das Julius Zöllner Kissen Hygiena.**
 Warum? Weil es für die meisten Familien die beste Mischung aus Hygiene, Ergonomie und Alltagstauglichkeit bietet:
 
 - Es ist flach und unterstützt den empfindlichen Kinderrücken.

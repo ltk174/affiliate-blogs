@@ -46,7 +46,7 @@ Eine Kamera für Kinder ab 4 Jahren sollte laut [kita.de](https://www.kita.de/ra
 
 ## Drei Kinderkameras im Vergleich
 
-Die folgenden Modelle stammen aus unserer Produktliste und sind bei Amazon verfügbar (Stand: 15.12.2026). Alle Angaben stammen aus Herstellerangaben und Händlerdaten, nicht aus eigenen Tests.
+Die folgenden Modelle sind bei Amazon erhältlich (Stand: 15.12.2026). Alle Angaben stammen aus Herstellerangaben und Händlerdaten, nicht aus eigenen Tests.
 
 | Modell | Alter | Auflösung Foto/Video | Display | Strom | Speicher | Gewicht |
 |---|---|---|---|---|---|---|

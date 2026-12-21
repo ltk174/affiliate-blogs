@@ -77,9 +77,7 @@ Es ist wichtig reichlich in Verbindung und Kommunikation bereits mit dem Ungebor
 
 ### Zur Person
 
-Daniela Prem xxxx
-
-xxx
+Daniela Prem
 
 [https://www.inhebammenhand.at](https://www.inhebammenhand.at)
 

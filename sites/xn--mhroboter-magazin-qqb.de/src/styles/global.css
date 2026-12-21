@@ -203,6 +203,9 @@ th {
 .produkt-aktion {
 	margin-top: 0.6rem;
 }
+.produkt-aktion-abschnitt {
+	margin: 1.1rem 0 1.6rem;
+}
 a.produkt-button {
 	display: inline-block;
 	max-width: 100%;

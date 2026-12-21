@@ -27,7 +27,7 @@ Welche Bauarten es gibt und was unabhängige Tests zeigen, fasst unsere [Übersi
 
 ### Drei Maße vor dem Kauf
 
-Wie in der Praxis-Notiz beschrieben, brauchst du drei Zahlen:
+Wie im Praxistipp oben beschrieben, brauchst du drei Zahlen:
 
 1. **Rasenfläche:** Teile den Rasen in Rechtecke, multipliziere Länge mal Breite und ziehe Beete ab.
 2. **Engste Passage:** die schmalste Stelle, durch die der Roboter fahren muss, etwa zwischen Haus und Hecke.

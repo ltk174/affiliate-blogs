@@ -47,7 +47,7 @@ Bosch empfiehlt für den VISIMOW18V, bei anhaltendem Regen und Gewitter nicht zu
 
 ### Igel und kleine Tiere
 
-Die Stiftung Warentest prüft, ob Mähroboter ein Igel-Hindernis erkennen, und stellt fest: Nicht alle Roboter erkennen es zuverlässig. Viele Modelle ohne Begrenzungsdraht lassen sich aber so einstellen, dass sie nur tagsüber fahren. Genau das empfiehlt auch die Praxis-Notiz oben: Mähzeiten nur bei Tageslicht und die Fläche vorher kontrollieren. Eine Kamera ist kein Ersatz für ein Nachtfahrverbot.
+Die Stiftung Warentest prüft, ob Mähroboter ein Igel-Hindernis erkennen, und stellt fest: Nicht alle Roboter erkennen es zuverlässig. Viele Modelle ohne Begrenzungsdraht lassen sich aber so einstellen, dass sie nur tagsüber fahren. Genau das empfiehlt auch unser Praxistipp oben: Mähzeiten nur bei Tageslicht und die Fläche vorher kontrollieren. Eine Kamera ist kein Ersatz für ein Nachtfahrverbot.
 
 ### Was passiert, wenn die Kamera nichts erkennt?
 

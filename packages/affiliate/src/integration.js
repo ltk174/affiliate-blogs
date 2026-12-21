@@ -6,13 +6,15 @@
 // unified-Prozessor aus @astrojs/markdown-remark. Die Integration setzt ihn deshalb selbst
 // (bzw. ergänzt einen bereits konfigurierten unified-Prozessor).
 
+import { createHash } from 'node:crypto';
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isUnifiedProcessor, unified } from '@astrojs/markdown-remark';
 import { findeBetreiberDatei, ladeProdukte, ladeSiteConfig } from './config.js';
 import remarkFaq from './faq.js';
 import remarkPraxisNotiz from './praxis.js';
-import remarkProduktkasten from './produktkasten.js';
+import remarkProduktkasten, { remarkProduktAbschnitte } from './produktkasten.js';
 import remarkProduktLinks from './remark-produkt-links.js';
 
 /** Deutsche Anführungszeichen für SmartyPants: „doppelt“ und ‚einfach‘. */
@@ -23,6 +25,21 @@ export const DEUTSCHE_ANFUEHRUNGSZEICHEN = {
 
 /** Virtuelles Modul mit der geprüften Konfiguration (site.config.json + betreiber.json). */
 export const CONFIG_MODUL = 'virtual:blog-config';
+
+/**
+ * Hash über den Quellcode dieses Pakets. Astro speichert gerenderte Artikel zwischen
+ * (node_modules/.astro, bei Vercel im Build-Cache) und leert den Speicher nur, wenn sich die
+ * serialisierbare Config ändert; Änderungen am Code der Remark-Plugins zählen nicht dazu.
+ * Der Hash steht deshalb in den Plugin-Optionen: neuer Code, neue Config, frisch gerenderte Artikel.
+ */
+export function codeStand() {
+	const ordner = path.dirname(fileURLToPath(import.meta.url));
+	const hash = createHash('sha256');
+	for (const datei of fs.readdirSync(ordner).filter((d) => d.endsWith('.js')).sort()) {
+		hash.update(datei).update(fs.readFileSync(path.join(ordner, datei)));
+	}
+	return hash.digest('hex').slice(0, 16);
+}
 
 /** @returns {import('astro').AstroIntegration} */
 export default function affiliate() {
@@ -57,6 +74,7 @@ export default function affiliate() {
 					remarkFaq,
 					remarkPraxisNotiz,
 					remarkProduktkasten,
+					[remarkProduktAbschnitte, { produkte, codeStand: codeStand() }],
 					[remarkProduktLinks, { produkte, tag: site.amazonTag }],
 				];
 				const vorhanden = config.markdown.processor;
