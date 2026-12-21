@@ -30,6 +30,7 @@
     "micromark-extension-gfm": "^3.0.0",
     "micromark-extension-mdxjs": "^3.0.0",
     "unist-util-visit": "^5.2.0",
+    "unist-util-visit-parents": "^6.1.0",
     "yaml": "^2.9.1"
   },
   "peerDependencies": {

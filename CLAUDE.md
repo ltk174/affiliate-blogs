@@ -122,6 +122,10 @@ Regeln aus dem Sheet und dem Leitfaden:
 - **Affiliate-Links früh (Entscheidung des Nutzers, wichtigste Regel: die Blogs sollen Geld verdienen):**
   - Jeder Artikel, auch Ratgeber, verlinkt direkt nach der Einleitung (spätestens in den ersten 150 Wörtern)
     2–4 passende, lieferbare Produkte als Liste: `- **Situation:** [Name](produkt:schluessel). Eckdaten laut Hersteller/Quelle.`
+  - Aus dieser ersten Produktliste baut das Remark-Plugin `remarkProduktkasten` automatisch einen auffälligen Kasten
+    mit Button „Bei Amazon ansehen“ je Produkt (wie der Angebotskasten auf luxus-familienurlaub.de). Ein fetter Absatz
+    direkt davor (z. B. `**Unsere Empfehlungen auf einen Blick:**`) wird zum Titel; sonst heißt er „Unsere Empfehlungen“.
+    Jeder Listenpunkt braucht dafür einen `produkt:`-Link, sonst bleibt es eine normale Liste.
   - Nur freigegebene Produkte mit API-Check „ok“ bzw. heute lieferbar (Creators API); Eckdaten nur aus Quellen,
     die dann auch unter „Quellen“ stehen.
   - Für Ratgeber passende Produkte aus den Kaufberatungen desselben Blogs nehmen; fehlen sie, mit ASIN-Quelle neu
@@ -329,6 +333,9 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
 - **Wir-Form:** Die Blogs sprechen als „wir“ (HinweisBox, Transparenz, Datenschutz). Der Autor erscheint zusätzlich
   namentlich (Byline, Autorenkasten); Artikeltexte bleiben in der Wir-Form, Ich-Erfahrungen nur in der Praxis-Notiz. Amazon-Pflichtsatz:
   „Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.“ (Konstante `AMAZON_PFLICHTSATZ`).
+- **Produktkasten** (`packages/affiliate/src/produktkasten.js`): erste Liste im Artikel, in der jeder Punkt einen
+  `produkt:`-Link hat, wird zu `<aside class="produktkasten" data-produktkasten>`; der Name bleibt fett im Text, der Link
+  wandert in den Button (weiter ein Link je Produkt). Aussehen in `src/styles/global.css` jedes Blogs (Blogfarben).
 - **Strukturierte Daten (JSON-LD):** kommen aus `packages/affiliate/src/schema.js`, nicht von Hand in Artikel schreiben.
   - Artikelseiten: Organization, Person (Autor), BlogPosting (`author` = Person), BreadcrumbList
     (Start › Kategorie › Artikel), FAQPage.
