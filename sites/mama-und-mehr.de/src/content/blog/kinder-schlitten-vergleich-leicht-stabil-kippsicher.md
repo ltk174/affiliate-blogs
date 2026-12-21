@@ -2,7 +2,7 @@
 title: "Kinder-Schlitten Vergleich: leicht, stabil & kippsicher"
 description: "Kinder-Schlitten Vergleich: Drei beliebte Modelle im Test – leicht, stabil, kippsicher. Mit Kaufberatung, Vor- und Nachteilen sowie klarer Empfehlung."
 pubDate: "2026-10-24"
-updatedDate: "2026-10-24"
+updatedDate: "2026-12-21"
 category: "Kinderfahrzeuge & Fahrräder"
 tags: ["Kinderfahrzeuge & Fahrräder"]
 affiliate: true
@@ -22,6 +22,10 @@ heroAlt: "Kinder-Schlitten Vergleich: leicht, stabil & kippsicher"
 | | |
 | FAZIT | |
 | *Der klappbare Davoser von KESSER vereint Stabilität, Kippsicherheit und Familientauglichkeit – mein Allround-Tipp für Piste und Alltag.* | |
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Prosperplast Schlitten Race](produkt:a-b004i9p3jm), mehr dazu unter „Prosperplast Schlitten Race Blau“
 
 ## Warum sich ein Kinder-Schlitten Vergleich lohnt
 

@@ -2,7 +2,7 @@
 title: "UV-Schutz für Kinder: Sonnensegel, Kleidung & Kinderwagen"
 description: "Praktischer UV-Schutz für Kinder leicht gemacht: Sonnensegel richtig nutzen, die beste UV-Kleidung wählen und den Kinderwagen sicher beschatten. Mit vielen Alltagstipps."
 pubDate: "2026-09-07"
-updatedDate: "2026-09-07"
+updatedDate: "2026-12-21"
 category: "Ratgeber"
 tags: ["Ratgeber"]
 affiliate: true
@@ -11,6 +11,10 @@ pfad: "/uv-schutz-fuer-kinder-sonnensegel-kleidung-kinderwagen/"
 heroImage: "./bilder/uv-schutz-fuer-kinder-sonnensegel-kleidung-kinderwagen.jpg"
 heroAlt: "UV-Schutz für Kinder: Sonnensegel, Kleidung & Kinderwagen"
 ---
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [RayShade Sonnensegel/Sonnenschutz für den Buggy](produkt:a-b007u4v2oc), mehr dazu unter „UV-Schutz für Kinder im Alltag“
 
 ## UV-Schutz für Kinder im Alltag: so wird Sonne entspannt
 

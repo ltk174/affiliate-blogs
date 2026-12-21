@@ -2,7 +2,7 @@
 title: "Kindersitze fürs Auto im Vergleich: Sicherheit & Komfort im Alltagstest"
 description: "Kindersitze fürs Auto im Vergleich: Wir testen Sicherheit & Komfort im Familienalltag. Mit Tipps zum Kauf, Vor- & Nachteilen und Testsieger-Empfehlung."
 pubDate: "2026-08-29"
-updatedDate: "2026-08-29"
+updatedDate: "2026-12-21"
 category: "Unterwegs mit Kindern"
 tags: ["Unterwegs mit Kindern"]
 affiliate: true
@@ -13,6 +13,11 @@ heroAlt: "Kindersitze fürs Auto im Vergleich: Sicherheit & Komfort im Alltagste
 ---
 
 | Unsere Empfehlung | |
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Maxi-Cosi Titan S i-Size](produkt:a-b0cz146849), mehr dazu unter „Maxi-Cosi Titan S i-Size“
+
 | --- | --- |
 | | |
 | CYBEX Gold Kinder-Autositz Sirona Gi i-Size Plus | |

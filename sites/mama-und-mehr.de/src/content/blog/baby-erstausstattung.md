@@ -2,7 +2,7 @@
 title: "Baby-Erstausstattung: Was braucht man wirklich? [Checkliste]"
 description: "Was braucht man wirklich an Baby-Erstausstattung? Wo kann man sparen? Außerdem: praktische Checkliste für Babyausstattung."
 pubDate: "2026-09-07"
-updatedDate: "2026-09-07"
+updatedDate: "2026-12-21"
 category: "Alltag & Sicherheit"
 tags: ["Baby-Erstausstattung", "Babyausstattung"]
 affiliate: true
@@ -17,6 +17,10 @@ Bevor der große Tag ansteht und Euer Neugeborenes nach Hause kommt, will alles 
 **Extra-Tipp:** Legt euch bei Amazon eine **Baby-Wunschliste** an und sichert euch **bis zu 15% Rabatt**. Mehr Infos.
 
 Macht euch aber nicht verrückt. **Viele Dinge kann man auch später noch kaufen.** Solange Ihr vor der Geburt die wirklich wichtigen Sachen - also die **Basics der Babyerstausstattung** - besorgt, seid Ihr schon sehr gut vorbereitet. **Welche das sind erfahrt Ihr in diesem Artikel.**
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Philips AVENT Audio Babyphone DECT-Technologie](produkt:a-b07f2czjt2), mehr dazu unter „Die besten Babyphones“
 
 ## Baby-Erstaustattung Basics - Die fünf wichtigsten Dinge
 

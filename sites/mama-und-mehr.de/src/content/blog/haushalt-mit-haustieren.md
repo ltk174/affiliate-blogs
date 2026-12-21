@@ -2,7 +2,7 @@
 title: "Haushalt mit Haustieren: Gerüche, Fell und Allergien effektiv reduzieren"
 description: "Sauber wohnen mit Hund und Katze: So reduzierst du Gerüche, Fell und Allergene. Mit alltagstauglichen Routinen, Produkttipps und Mama-erprobten Hacks."
 pubDate: "2026-09-02"
-updatedDate: "2026-09-02"
+updatedDate: "2026-12-21"
 category: "Haustiere"
 tags: ["Haustiere"]
 affiliate: true
@@ -14,11 +14,13 @@ heroAlt: "Haushalt mit Haustieren: Gerüche, Fell und Allergien effektiv reduzie
 
 Es gibt Tage, da liegen auf unserem Sofa mehr Tierhaare als Kissen. Und doch liebe ich unser wuscheliges Rudel. Ein Hund, eine Katze, zwei Kinder und wir mittendrin. Das ist laut, lebendig und manchmal auch ziemlich pelzig. Die gute Nachricht: Mit den richtigen Routinen bekommst du Gerüche, Fell und Allergene in den Griff. Ohne dass du jeden Tag Stunden putzt. Ich zeige dir hier, was bei uns wirklich funktioniert.
 
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Fellon Anti-Filz Spray für Hunde 1 Liter](produkt:a-b0030tu3yg), mehr dazu unter „Fell im Griff“
+
 Ich schreibe diesen Beitrag aus dem echten Alltag. Mit matschigen Hundepfoten, einer katzenbelegten Fensterbank und einem Staubsauger, der praktisch einen Vornamen hat. Du findest hier hilfreiche Strategien, einfache Gewohnheiten und ein paar Aha-Momente. Und keine Angst: Du musst nicht perfekt sein. 80 Prozent reichen völlig aus.
 
 Gerüche, Fell und Allergien hängen oft zusammen. Ein sauberes Zuhause hilft beim Atmen. Ein gut gepflegtes Tier riecht weniger. Und geschickte Materialwahl spart Nerven. Ich nehme dich mit durch unser Zuhause. Von der Haustür bis zum Kinderzimmer. Schritt für Schritt. Und sehr alltagstauglich.
-
-- **[Fellon Anti-Filz Spray für Hunde 1 Liter](produkt:a-b0030tu3yg)**
 
 ## Gerüche verstehen: Woher sie kommen und was wirklich hilft
 

@@ -2,7 +2,7 @@
 title: "Interview mit Hebamme Daniela Prem"
 description: "Hebamme Daniel Prem gibt uns einen informativen Einblick in den Beruf einer Hebamme und gibt wertvolle Tipps für frische und werdende Eltern."
 pubDate: "2026-09-07"
-updatedDate: "2026-09-07"
+updatedDate: "2026-12-21"
 category: "Ratgeber"
 tags: ["Ratgeber"]
 affiliate: true
@@ -13,6 +13,11 @@ heroAlt: "Interview mit Hebamme Daniela Prem"
 ---
 
 ---
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Guter Hoffnung – Hebammenwissen für Mama und Baby](produkt:a-3466310768), mehr dazu unter „Was gefällt Dir an Deinem Beruf und welche Aspekte gefallen Dir vielleicht nicht so sehr?“
+- [Hast Du besondere Tipps zur Geburt und zur ersten Zeit als Familie?](produkt:a-383381408x), mehr dazu unter „Hast Du besondere Tipps zur Geburt und zur ersten Zeit als Familie?“
 
 #### **Liebe Daniela, erst einmal vielen Dank, dass Du Dir die Zeit genommen hast unsere Fragen zu beantworten. Du bist jetzt seit vielen Jahren als Hebamme tätig. Wie sieht Dein Alltag als Hebamme aus? Oder gibt es so etwas in Deinem Beruf gar nicht?**
 
@@ -30,8 +35,6 @@ Im Gegensatz dazu gefällt mir nicht so sehr, dass der Beruf viel Flexibilität 
 
 Wenn aber das Wunder Leben passiert und ein Neugeborenes das Licht der Welt erblickt weiß ich, dass für mich die Sonnenseiten des Berufs überwiegen.
 
-- **[Guter Hoffnung – Hebammenwissen für Mama und Baby](produkt:a-3466310768)**
-
 #### **Was war die bisher schönste Erfahrung, die Du als Hebamme machen durftest?**
 
 In meinen Augen ist jede Geburt einzigartig und es ist stets schön eine Frau beim Mutterwerden zu begleiten. Ganz besonders bleibt mir aber die Erinnerung, meine große Schwester bei einer Hausgeburt begleitet zu haben. Meine Schwester voller Stolz zu beobachten, wie sie die Herausforderung Geburt mutig und stark meistert und meinen Neffen in seinen ersten Lebensminuten begrüßen zu dürfen, werde ich niemals vergessen.
@@ -43,8 +46,6 @@ In meinen Augen ist jede Geburt einzigartig und es ist stets schön eine Frau be
 Bei einem positiven Schwangerschaftstest ist jede Frau in einer anderen Situation. Manche warten auf dieses Erlebnis schon lange, für andere kommt es überraschend. In welcher Lebenssituation sich die werdende Familie auch befindet, Beratung und Information ist essenziell. Der Weg zum*zur Gynäkolog*in ist meistens der erste Schritt, der getan wird. Ich denke eine medizinische Beratung und Überwachung ist wichtig. Zugleich gebe ich allen Schwangeren den Tipp sich ihre Hebamme zeitnah zu suchen. So kann eine vielseitige Information und eine umfassende Betreuung stattfinden.
 
 Die Vorbereitung in der Schwangerschaft ist ausschlaggebend für die Zeit als frische Familie. Dabei würde ich mir wünschen, dass die Vorbereitung auf Familienzuwachs nicht mehr so materialistisch geleitet ist. Die meisten Familien kaufen Kleidung und andere Dinge in Haufen. Wobei meistens zu viel da ist, denn was Neugeborene wirklich brauchen ist Liebe, Wärme und Nähe. Alle anderen materiellen Dinge sind für Babys nicht von großer Bedeutung. Daher gebe ich allen den Tipp diverse Kurse zu nutzen, sich reichlich Information einzuholen und mit anderen werdenden Eltern auszutauschen, wie das Leben in den ersten Tagen und Wochen mit Neugeborenem aussehen kann. Dann werden junge Familien die Herausforderung und Veränderung durch das Elterndasein gut meistern.
-
-- **[Hebammen-Gesundheitswissen](produkt:a-383381408x)**
 
 **Mit welchen Fragen oder Unsicherheiten kommen frische oder werdende Eltern besonders häufig auf Dich zu?**
 

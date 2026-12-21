@@ -2,7 +2,7 @@
 title: "Das ferdi Holzpferd von kitito: Test und Erfahrungen"
 description: "Wir konnten das Holzpferd ferdi von kitito ausführlich testen. Erfahrt in unserem Testbericht, wie es uns gefallen hat und ob wir es empfehlen können."
 pubDate: "2026-09-04"
-updatedDate: "2026-09-04"
+updatedDate: "2026-12-21"
 category: "Alltag & Sicherheit"
 tags: ["Alltag & Sicherheit"]
 affiliate: true
@@ -18,6 +18,10 @@ heroAlt: "Das ferdi Holzpferd von kitito: Test und Erfahrungen"
 **15% RABATT:** Erhaltet mit dem **Rabattcode*paulundlotte_15* **einen** Rabatt von 15%** auf ferdi!
 
 Was für **Erfahrungen** wir mit ferdi gemacht haben, warum wir und vor allem unsere Kinder so begeistert von ferdi sind und was genau das tolle Spielzeugpferd eigentlich ist, erfahrt Ihr in unserem **Testbericht.**
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Marengos – Holzpferd Sattel Set Beginner](produkt:a-b07bl4q5rv), mehr dazu unter „ferdi ergänzen mit echtem Sattel und Zaumzeug“
 
 ## ferdi - dein Lieblingspferd: Was ist das genau?
 

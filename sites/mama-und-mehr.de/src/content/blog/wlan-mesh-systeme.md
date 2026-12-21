@@ -2,7 +2,7 @@
 title: "WLAN-Mesh-Systeme im Vergleich: Stabiles Internet für Familien"
 description: "WLAN Mesh im Familienalltag: Drei Systeme im Vergleich – Reichweite, Speed, App, Kindersicherung. Mit Kaufberatung, Tipps, Erfahrungen und klarem Testsieger."
 pubDate: "2026-09-03"
-updatedDate: "2026-09-03"
+updatedDate: "2026-12-21"
 category: "Smart Home"
 tags: ["Smart Home"]
 affiliate: true
@@ -13,6 +13,11 @@ heroAlt: "WLAN-Mesh-Systeme im Vergleich: Stabiles Internet für Familien"
 ---
 
 | Unsere Empfehlung | |
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Mercusys AC1900 Whole Home Mesh Wi-Fi System](produkt:a-b09hjldqyx), mehr dazu unter „Mercusys AC1900 Whole Home Mesh Wi‑Fi System“
+
 | --- | --- |
 | | |
 | TP-Link AX3000 Whole Home Mesh Wi-Fi 6 System | |

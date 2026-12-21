@@ -2,7 +2,7 @@
 title: "Babymatratze: Testergebnisse, Größe und Härtegrad"
 description: "Welche Babymatratze passt ins Babybett? Was Stiftung Warentest und ÖKO-TEST zeigen, wie hart sie sein sollte, welche Größe passt und zwei Modelle."
 pubDate: "2026-08-30"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-21"
 category: "Baby- und Kinderbetten"
 tags: ["babymatratze", "Matratze Baby", "Kindermatratze"]
 affiliate: true
@@ -15,6 +15,11 @@ heroAlt: "Weißes Gitterbett mit heller, glatt bezogener Matratze in einem sonni
 Eine gute Babymatratze ist eher fest, passt ohne Lücken ins Babybett und hat einen waschbaren Bezug. Zu weiche Matratzen sind gefährlich: Gerät ein Baby im Schlaf in Bauchlage, kann es auf zu weichen Matratzen ersticken, warnt die [Stiftung Warentest](https://www.test.de/kindermatratzen-matratzen-fuer-babys-und-kleinkinder-im-test-4669392-4669399/). Die Größe richtet sich nach dem Bett, üblich sind 60 × 120 und 70 × 140 Zentimeter.
 
 Hier findest du, was die aktuellen Tests zeigen, woran du eine sichere Babymatratze erkennst und zwei Modelle mit Herstellerangaben. Einen eigenen Test haben wir nicht durchgeführt.
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Träumeland Babymatratze Polarstern](produkt:a-b001axldf2), mehr dazu unter „Träumeland Polarstern“
+- [Ehrenkind Babymatratze Kokos](produkt:a-b07tc3wz8c), mehr dazu unter „Ehrenkind Kokos“
 
 ## Babymatratze im Test: Was Stiftung Warentest und ÖKO-TEST zeigen
 

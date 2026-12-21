@@ -2,7 +2,7 @@
 title: 'Bobby-Car ab wann? Alter, Voraussetzungen und Tipps'
 description: 'Bobby-Car ab wann? Hersteller BIG empfiehlt ab 1 Jahr. Woran du erkennst, dass dein Kind bereit ist, und was für Wohnung, Schuhe und Sicherheit gilt.'
 pubDate: 2026-12-09
-updatedDate: 2026-12-09
+updatedDate: "2026-12-21"
 category: 'Kinderfahrzeuge & Fahrräder'
 tags: ['Bobby-Car', 'Rutschauto', 'Kleinkind']
 affiliate: true
@@ -12,6 +12,10 @@ heroAlt: 'Kleinkind von hinten auf einem roten Rutschauto auf einem hellen Holzb
 ---
 
 Der Hersteller BIG empfiehlt das BIG-Bobby-Car Classic ab 1 Jahr und gibt eine Nutzung bis etwa 5 Jahre an. Entscheidend ist aber nicht der Geburtstag, sondern ob dein Kind sicher allein sitzt und beide Füße im Sitzen flach auf den Boden stellen kann. Viele Kinder stoßen sich erst richtig ab, wenn sie laufen können; vorher hilft eine Schubstange als Lauflernhilfe.
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [BIG-Bobby-Car Classic](produkt:a-b00004yttd), mehr dazu unter „Wann schenkt man ein Bobby-Car?“
 
 ## Ab welchem Alter ist ein Bobby-Car geeignet?
 

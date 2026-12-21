@@ -2,7 +2,7 @@
 title: "Mitwachsende Kinderschreibtische im Vergleich: ergonomisch, durchdacht und familientauglich"
 description: "Mitwachsende Kinderschreibtische im Vergleich: ergonomisch, stabil und alltagstauglich. Test mit HOKO 120x60, moll Champion Front Up, HOKO 100x60 – Kaufberatung & Tipps."
 pubDate: "2026-09-01"
-updatedDate: "2026-09-01"
+updatedDate: "2026-12-21"
 category: "Kindermöbel"
 tags: ["Kindermöbel"]
 affiliate: true
@@ -13,6 +13,12 @@ heroAlt: "Mitwachsende Kinderschreibtische im Vergleich: ergonomisch, durchdacht
 ---
 
 | Unsere Empfehlung | |
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [HOKO Kinderschreibtisch, Höhenverstellbar Kinderschreibtische 120x60 cm, Schreibtisch Kinder ab 6 Jahren, neigbare Tischplatte mit Schubladen, 100kg Belastbarkeit, Verstellbar von 54-76cm (Holz)](produkt:a-b0c49v9jf4), mehr dazu unter „HOKO Kinderschreibtisch“
+- [HOKO Kinderschreibtisch höhenverstellbar](produkt:a-b0dvtchmjs), mehr dazu unter „HOKO Schreibtisch Kinder“
+
 | --- | --- |
 | | |
 | moll Champion Front Up | |

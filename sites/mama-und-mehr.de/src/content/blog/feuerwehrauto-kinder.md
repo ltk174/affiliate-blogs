@@ -2,7 +2,7 @@
 title: "Feuerwehrauto für Kinder - Test und Empfehlungen"
 description: "Entdeckt die besten Feuerwehrautos für Kinder, die sowohl unterhaltsam als auch pädagogisch wertvoll sind."
 pubDate: "2026-09-01"
-updatedDate: "2026-09-01"
+updatedDate: "2026-12-21"
 category: "Kinderfahrzeuge & Fahrräder"
 tags: ["Feuerwehrauto"]
 affiliate: true
@@ -17,6 +17,10 @@ heroAlt: "Feuerwehrauto für Kinder - Test und Empfehlungen"
 | **Unser Testsieger: Feuerwehrauto Bruder Scania R-Serie** |
 | --- |
 | bruder 03590 – Scania R-Serie Feuerwehrleiterwagen |
+
+**Unsere Empfehlungen auf einen Blick:**
+
+- [Lena 02058 – Starke Riesen Feuerwehr Mercedes Benz](produkt:a-b003kz9qiy), mehr dazu unter „Empfehlenswerte Feuerwehrautos für Kinder“
 
 ## Vorteile eines Feuerwehrautos für Kinder
 
