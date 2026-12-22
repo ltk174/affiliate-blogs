@@ -2,7 +2,7 @@
 title: 'Mähroboter Nachteile: Was gegen einen Mähroboter spricht'
 description: 'Mähroboter Nachteile ehrlich erklärt: Rasenkanten, Igel und Nachtfahrverbot, Kinder, Platz, Wartung, Strom und Lautstärke, mit Zahlen aus Tests.'
 pubDate: 2026-12-09
-updatedDate: 2026-12-19
+updatedDate: 2026-12-22
 category: 'Kaufberatung'
 tags: ['Mähroboter', 'Igel', 'Stromverbrauch']
 affiliate: true
@@ -24,6 +24,8 @@ Einen Teil der Einrichtung sparst du dir bei Modellen ohne Begrenzungskabel: Der
 - **Weniger geeignet, wenn:** dein Rasen viele Beete, Mauern und Kanten hat, du nachts mähen lassen willst oder kleine Kinder häufig unbeaufsichtigt im Garten spielen.
 - **Gut geeignet, wenn:** du eine zusammenhängende Rasenfläche hast, der Roboter tagsüber fahren kann und du bereit bist, die Kanten gelegentlich nachzuschneiden.
 - **Entscheidend:** Plane die Nacharbeit ein. Ein Mähroboter ersetzt laut Stiftung Warentest den Rasenmäher oder Trimmer nicht vollständig.
+
+> **Aus der Praxis:** Prüfe den tatsächlichen Restaufwand eine Woche lang mit der Stoppuhr: Rasen freiräumen, Festfahrer beheben, Mähwerk säubern und Kanten schneiden. Den Stromverbrauch kannst du parallel an der Ladestation mit einem für den Einsatzort geeigneten Zwischenzähler messen.
 
 Weitere Modelle mit Daten zu Navigation und Steigung findest du in unserem [Vergleich der Mähroboter ohne Begrenzungskabel](/blog/maehroboter-ohne-begrenzungskabel-test/).
 
