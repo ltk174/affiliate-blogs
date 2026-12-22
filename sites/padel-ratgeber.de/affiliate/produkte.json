@@ -7,5 +7,9 @@
   "head-evo-extreme-2025": {"name": "HEAD Evo Extreme 2025", "asin": "B0FNRMWJF8", "geprueft": "2026-12-07", "keywordId": "K-0083"},
   "wilson-optix-v1": {"name": "Wilson Optix V1", "asin": "B0DX2M3JYY", "geprueft": "2026-12-07", "keywordId": "K-0083"},
   "dunlop-lumina": {"name": "Dunlop Lumina", "asin": "B0F8W5P3F8", "geprueft": "2026-12-07", "keywordId": "K-0083"},
-  "dunlop-megamax": {"name": "Dunlop Megamax", "asin": "B0G2LQD4HN", "geprueft": "2026-12-07", "keywordId": "K-0083"}
+  "dunlop-megamax": {"name": "Dunlop Megamax", "asin": "B0G2LQD4HN", "geprueft": "2026-12-07", "keywordId": "K-0083"},
+  "palbea-padel-griffband": {"name": "Palbea Padel Griffband (6er)", "asin": "B0C71M5GYN", "geprueft": "2026-12-22", "keywordId": "K-0090"},
+  "head-padel-pro-overgrip": {"name": "HEAD Padel Pro Overgrip perforiert (3er)", "asin": "B0F1FX5844", "geprueft": "2026-12-22", "keywordId": "K-0090"},
+  "wilson-padel-pro-overgrip": {"name": "Wilson Padel Pro Overgrip (3er)", "asin": "B09MWK1G13", "geprueft": "2026-12-22", "keywordId": "K-0090"},
+  "bullpadel-overgrip-gb-1200": {"name": "Bullpadel Overgrip GB-1200 (3er)", "asin": "B00OD4WZEI", "geprueft": "2026-12-22", "keywordId": "K-0090"}
 }

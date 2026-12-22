@@ -20,5 +20,9 @@
   "festool-psc-420": {"name": "Festool Carvex PSC 420 Li EB-Basic", "asin": "B01MEE75M7", "geprueft": "2026-12-01", "keywordId": "K-0028"},
   "makita-djv181z": {"name": "Makita DJV181Z", "asin": "B00OBCTSBU", "geprueft": "2026-12-01", "keywordId": "K-0028"},
   "einhell-te-js-18-80-li": {"name": "Einhell TE-JS 18/80 Li-Solo", "asin": "B00T6CBE3U", "geprueft": "2026-12-01", "keywordId": "K-0028"},
-  "metabo-628065000": {"name": "Metabo Sägeblatt cordless cut wood classic 216 x 30 mm Z40 (628065000)", "asin": "B00QFPQ9W2", "geprueft": "2026-12-19", "keywordId": "K-0032"}
+  "metabo-628065000": {"name": "Metabo Sägeblatt cordless cut wood classic 216 x 30 mm Z40 (628065000)", "asin": "B00QFPQ9W2", "geprueft": "2026-12-19", "keywordId": "K-0032"},
+  "bosch-gsa-1300-pce": {"name": "Bosch Professional GSA 1300 PCE", "asin": "B00531AOZM", "geprueft": "2026-12-01", "keywordId": "K-0029"},
+  "bosch-gsa-1100-e": {"name": "Bosch Professional GSA 1100 E", "asin": "B00531AOTS", "geprueft": "2026-12-01", "keywordId": "K-0029"},
+  "ryobi-rrs18bl": {"name": "Ryobi RRS18BL-0", "asin": "B0DDKW33Y4", "geprueft": "2026-12-01", "keywordId": "K-0029"},
+  "bosch-gsa-18v-li-c": {"name": "Bosch Professional GSA 18V-LI C", "asin": "B018YP9896", "geprueft": "2026-12-01", "keywordId": "K-0029"}
 }
