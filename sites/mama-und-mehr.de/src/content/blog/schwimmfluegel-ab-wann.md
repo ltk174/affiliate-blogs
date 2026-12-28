@@ -80,6 +80,8 @@ Schwimmflügel sind eine Übergangshilfe. Laut DLRG können Kinder schon ab fün
 
 Das Seepferdchen ist laut DLRG nur ein Zwischenschritt. Als sicherer Schwimmer gilt, wer das Deutsche Schwimmabzeichen in Bronze hat. Bis dahin gilt laut DLRG: „Nichtschwimmer sollten immer in Armreichweite beaufsichtigt werden, auch beim Tragen von Auftriebshilfen wie Westen und Schwimmflügeln.“
 
+Welche Modelle im Test der Stiftung Warentest gut abschnitten, zeigt unsere Kaufberatung [Schwimmflügel Test](/blog/schwimmfluegel-test/).
+
 ## Für wen eignen sich Schwimmflügel?
 
 - **Gut geeignet** für Kleinkinder ab etwa einem Jahr, die im Gewichtsbereich des Modells liegen und unter Aufsicht im Pool, Planschbecken oder flachen Wasser spielen.
