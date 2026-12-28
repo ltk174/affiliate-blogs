@@ -42,6 +42,8 @@ Der Abstand hängt davon ab, was neben dem Rasen liegt. Gardena erklärt das in 
 - **Ebenerdiger Weg mit Pflaster (höchstens 1 cm Höhenunterschied):** 10 cm Abstand zur Wegkante. Der Mähroboter fährt dann ein Stück über den Weg und schneidet das Gras an der Kante mit.
 - **Gewässer, Abhänge oder Straßen:** Hier reicht das Kabel allein nicht. Gardena empfiehlt zusätzlich einen Zaun oder eine Absperrung von mindestens 15 cm Höhe.
 
+Wie du den Grasstreifen an Mauern und Beeten mit einer bündigen Mähkante verkleinerst, erklärt unser Ratgeber [Mähroboter und Rasenkante](/blog/maehroboter-rasenkante/).
+
 Für ältere Gardena-Modelle (R38 Li bis R80 Li) nennt dieselbe Service-Information kleinere Werte: 30 cm zu hohen Hindernissen, 20 cm zu Beeten und 5 cm zu ebenerdigen Wegen. Andere Hersteller nennen ähnliche Größenordnungen, homeandsmart etwa 35 cm zu Mauern und rund 40 cm zu Teichen. Maßgeblich ist immer die Anleitung deines Geräts.
 
 ![Schaubild: Begrenzungskabel mit 35 cm Abstand zur Mauer, 30 cm zum Beet und 10 cm zum ebenerdigen Weg](./bilder/begrenzungskabel-verlegen-schaubild.jpg)

@@ -30,5 +30,9 @@
   "segway-navimow-x420": { "name": "Segway Navimow X420", "asin": "B0GQ9CF7KV", "geprueft": "2026-12-19", "keywordId": "K-0007" },
   "rasenwerk-begrenzungskabel-150m": { "name": "RASENWERK Begrenzungskabel 150 m", "asin": "B087ZFMZRW", "geprueft": "2026-12-22", "keywordId": "K-0015" },
   "rasenwerk-kabelverbinder-gel": { "name": "RASENWERK Kabelverbinder mit Gel", "asin": "B082X6YPV9", "geprueft": "2026-12-22", "keywordId": "K-0015" },
-  "worx-wa0179": { "name": "Worx WA0179 Heringe 100 Stück", "asin": "B00U0WT9H8", "geprueft": "2026-12-22", "keywordId": "K-0015" }
+  "worx-wa0179": { "name": "Worx WA0179 Heringe 100 Stück", "asin": "B00U0WT9H8", "geprueft": "2026-12-22", "keywordId": "K-0015" },
+  "bosch-easygrasscut-18v-230": { "name": "Bosch EasyGrassCut 18V-230", "asin": "B09LM6WK5M", "geprueft": "2026-12-28", "keywordId": "K-0018" },
+  "gardena-comfortcut-23-18v": { "name": "Gardena ComfortCut 23/18V P4A", "asin": "B08LNQN7J1", "geprueft": "2026-12-28", "keywordId": "K-0018" },
+  "gardena-grasschere-comfortcut-li": { "name": "Gardena Akku-Grasschere ComfortCut Li Set", "asin": "B0BNLM85ZH", "geprueft": "2026-12-28", "keywordId": "K-0018" },
+  "bosch-advancedshear-18v-10": { "name": "Bosch AdvancedShear 18V-10", "asin": "B093WNYHDD", "geprueft": "2026-12-28", "keywordId": "K-0018" }
 }

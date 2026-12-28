@@ -99,6 +99,8 @@ Red Bull fasst es so zusammen: „ein Platz, ein Padel-Schläger, ein Ball, drei
 - **Bälle:** Padelbälle sehen aus wie Tennisbälle, haben aber laut DPV etwas weniger Druck.
 - **Schuhe:** Sportschuhe mit gutem Halt für schnelle Seitwärtsbewegungen. Frag in der Halle nach, welche Sohlen auf dem Belag erlaubt sind.
 
+Was du sonst noch brauchst und was du leihen kannst, steht in unserem Ratgeber [Padel-Ausrüstung](/blog/padel-ausruestung/).
+
 ## Für wen sich Padel eignet
 
 - **Für Einsteiger ohne Rückschlag-Erfahrung:** Der Aufschlag von unten und das Spiel im Doppel machen den Start leichter.
