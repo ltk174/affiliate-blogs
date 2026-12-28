@@ -25,7 +25,7 @@ Eine mobile Wallbox muss genauso wie eine feste Wallbox beim Netzbetreiber gemel
 
 ## Was eine mobile Wallbox ist und wann sie sinnvoll ist
 
-Eine mobile Wallbox ist ein Ladegerät mit Typ-2-Kabel, das du an eine vorhandene Steckdose anschließt, ohne es fest zu installieren. Anders als ein einfaches Notladekabel, das an der Schuko-Steckdose laut ADAC mit 1,8 bis 3 kW lädt, können mobile Wallboxen mit CEE-Adapter dreiphasig mit 11 kW laden, manche sogar mit 22 kW.
+Eine mobile Wallbox ist ein Ladegerät mit Typ-2-Kabel, das du an eine vorhandene Steckdose anschließt, ohne es fest zu installieren. Anders als ein einfaches Notladekabel, das an der Schuko-Steckdose laut ADAC mit 1,8 bis 3 kW lädt, können mobile Wallboxen mit CEE-Adapter dreiphasig mit 11 kW laden, manche sogar mit 22 kW. Wie sich Steckdose, mobile und feste Wallbox für das Laden zu Hause unterscheiden, zeigt unser Ratgeber [Ladestation für das Elektroauto zu Hause](/blog/ladestation-elektroauto-zu-hause/).
 
 Sinnvoll ist sie laut ADAC vor allem:
 

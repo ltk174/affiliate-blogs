@@ -121,6 +121,8 @@ Länger hält dein Schläger, wenn du ihn trocken und vor Sonne geschützt lager
 - **Du kommst vom Tennis und willst etwas mehr Druck:** Dunlop Lumina oder HEAD Evo Extreme. Beide bieten mehr Druck als die runden Modelle, bleiben aber nachsichtig.
 - **Du spielst schon regelmäßig und willst einen Schläger für die nächsten Jahre:** adidas Rx Series 2026 oder einer der Allrounder aus unserem [Padelschläger Test](/blog/padelschlaeger-test/).
 
+Was du außer dem Schläger für den Einstieg brauchst, steht in unserem Ratgeber [Padel-Ausrüstung](/blog/padel-ausruestung/).
+
 ## Häufige Fragen
 
 ### Wie finde ich den richtigen Padelschläger?

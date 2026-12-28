@@ -25,7 +25,7 @@ Wenn dein Schnitt verläuft, gehst du diese Punkte in dieser Reihenfolge durch:
 
 1. **Sägeblatt prüfen:** Ist es stumpf oder für das Material ungeeignet? Laut Stiftung Warentest ist es Zeit für einen Wechsel, sobald die Säge schwergängig sägt.
 2. **Vorschub verringern:** Laut Stiftung Warentest und Bosch drückst du nur leicht in Schnittrichtung und nicht seitlich.
-3. **Pendelhub herunterdrehen:** Für saubere Kanten empfiehlt die Stiftung Warentest, den Pendelhub zu reduzieren oder ganz auszuschalten.
+3. **Pendelhub herunterdrehen:** Für saubere Kanten empfiehlt die Stiftung Warentest, den Pendelhub zu reduzieren oder ganz auszuschalten. Welche Stufe zu welchem Material passt, erklärt unser Ratgeber [Pendelhub bei der Stichsäge](/blog/pendelhub-stichsaege/).
 4. **Fußplatte flach auflegen:** Bosch und der Händler-Ratgeber von RS Components betonen, dass die Fußplatte eben auf dem Werkstück aufliegen muss.
 5. **Führung nutzen:** Eine festgeklemmte Latte oder eine Führungsschiene hält die Säge auf Kurs.
 
