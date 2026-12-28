@@ -76,6 +76,8 @@ Die beste Alternative ist ein Schwimmkurs. Laut [DLRG](https://www.dlrg.de/infor
 - **Norm und Kennzeichnung:** Der [DIN-Verbraucherrat](https://www.din.de/resource/blob/857670/338d5087e67a22d89597e28676774db9/presseinfo-zum-thema-mehr-sicherheit-beim-schwimmenlernen-neue-normenreihe-fuer-auftriebshilfen-veroeffentlicht-data.pdf) rät, nur Schwimmlernhilfen mit Kennzeichnung nach DIN EN 13138 zu kaufen. Aufblasbare Hilfen brauchen danach mindestens zwei getrennte Luftkammern und Rückschlagventile.
 - **Schadstoffe:** Im Test 05/2024 fielen vier von zwölf Schwimmlernhilfen durch, unter anderem wegen Chrom VI und Weichmachern.
 
+Welche Schwimmflügel im Test gut abschnitten, zeigt unser [Schwimmflügel Test](/blog/schwimmfluegel-test/).
+
 ## Für wen passt was?
 
 - **Schwimmflügel:** für Kleinkinder ab etwa einem Jahr, die unter Aufsicht im Pool oder flachen Wasser spielen.
