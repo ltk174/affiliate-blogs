@@ -28,6 +28,8 @@ Weitere Modelle, auch mit Magnetwiderstand, vergleichen wir unter [Rudergerät k
 
 > **Aus der Praxis:** Vergleiche Wasser-, Magnet- und Luftgeräte über das Zuggefühl am Anfang, in der Mitte und am Ende des Ruderschlags. Probiere zunächst ruhige Züge und anschließend eine etwas kräftigere, kontrollierte Beschleunigung. Mein Tipp: Notiere für jedes Modell, wie sich der Widerstand einstellen lässt und ob du ihn direkt am Griff oder nur am Gerät verändern kannst. Eine Stufe 5 ist zwischen verschiedenen Geräten kein einheitlicher Belastungswert; vergleiche deshalb nicht nur die Zahl der Widerstandsstufen.
 
+Wie der Ruderschlag in Auslage, Durchzug, Endzug und Vorrollen abläuft, erklären wir im Ratgeber [Rudergerät Technik](/blog/rudergeraet-technik/).
+
 ## So funktionieren die beiden Widerstandsarten
 
 ### Magnet: Schwungrad mit Wirbelstrombremse
