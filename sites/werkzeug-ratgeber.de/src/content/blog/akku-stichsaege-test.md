@@ -38,7 +38,7 @@ Die fünf Sägen liegen laut Hersteller- und Händlerangaben zwischen 80 mm (Ein
 
 ### Pendelhub und Hubzahl
 
-Beim Pendelhub drückt das Blatt bei der Aufwärtsbewegung zusätzlich nach vorn. Das macht den Schnitt laut Stiftung Warentest schneller, die Kante aber rauer. Bosch und Festool bieten laut Hersteller- bzw. Händlerangaben vier Pendelstufen, Makita drei plus Neutralstellung. Die höchste Hubzahl liegt bei Festool laut Händlerangabe bei 3.800, bei Bosch und Makita laut Hersteller bei 3.500 Hüben pro Minute.
+Beim Pendelhub drückt das Blatt bei der Aufwärtsbewegung zusätzlich nach vorn. Das macht den Schnitt laut Stiftung Warentest schneller, die Kante aber rauer. Bosch und Festool bieten laut Hersteller- bzw. Händlerangaben vier Pendelstufen, Makita drei plus Neutralstellung. Die höchste Hubzahl liegt bei Festool laut Händlerangabe bei 3.800, bei Bosch und Makita laut Hersteller bei 3.500 Hüben pro Minute. Welche Pendelstufe zu welchem Material passt, steht in unserem Ratgeber [Pendelhub bei der Stichsäge](/blog/pendelhub-stichsaege/).
 
 ### Leistung im Vergleich zur Netzsäge
 

@@ -50,7 +50,7 @@ Herstellerangaben in dB findest du selten. Verlass dich deshalb eher auf Messwer
 
 ## Nachteil 3: Die Technik musst du erst lernen
 
-Rudern sieht einfach aus, ist es aber nicht. Fitbook schreibt, die Technik stelle „eine Herausforderung dar“, und empfiehlt eine Einweisung. Als typische Fehler nennt das Magazin hektische Züge und zu schnelles Vorrollen auf der Schiene.
+Rudern sieht einfach aus, ist es aber nicht. Fitbook schreibt, die Technik stelle „eine Herausforderung dar“, und empfiehlt eine Einweisung. Als typische Fehler nennt das Magazin hektische Züge und zu schnelles Vorrollen auf der Schiene. Den ganzen Bewegungsablauf Schritt für Schritt erklärt unser Ratgeber [Rudergerät Technik](/blog/rudergeraet-technik/).
 
 Concept2 beschreibt den Ablauf in drei Phasen:
 
