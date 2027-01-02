@@ -1456,6 +1456,21 @@
    "source": "/stillkissen-vergleich-die-besten-ergonomischen-stuetzenden-waschbaren-stillkissen-im-test",
    "destination": "/stillkissen-im-test/",
    "permanent": true
+  },
+  {
+   "source": "/spielkuechen-vergleich-die-besten-robusten-und-fantasieanregenden-kinderkuechen-im-test",
+   "destination": "/spielkueche/",
+   "permanent": true
+  },
+  {
+   "source": "/matschkueche-wassertisch-altersempfehlung-sicherheit-pflege",
+   "destination": "/matschkueche/",
+   "permanent": true
+  },
+  {
+   "source": "/trinklernbecher-im-vergleich-die-besten-auslaufsicheren-bpa-freien-modelle-fuer-babys-und-kleinkinder",
+   "destination": "/trinklernbecher-fuer-kleinkinder-zahnschonend-auslaufsicher/",
+   "permanent": true
   }
  ]
 }

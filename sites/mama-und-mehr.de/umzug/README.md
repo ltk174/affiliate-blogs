@@ -97,3 +97,7 @@ Ein erneuter Lauf des Konverters überschreibt diese Änderungen; danach von Han
   `stillkissen-vergleich-die-besten-ergonomischen-stuetzenden-waschbaren-stillkissen-im-test` in `/stillkissen-im-test/`.
   Tag-Weiterleitungen auf nicht mehr vorhandene Tag-Seiten (`baby-reisebett`, Babyphone-Tags) zeigen jetzt auf
   `/reisebett/` bzw. `/babyphone/`.
+- 02.01.2027: weitere Duplikate zusammengelegt (gleiches Vorgehen): `spielkuechen-vergleich-die-besten-robusten-und-fantasieanregenden-kinderkuechen-im-test`
+  in `/spielkueche/`; `matschkueche-wassertisch-altersempfehlung-sicherheit-pflege` in `/matschkueche/`;
+  `trinklernbecher-im-vergleich-die-besten-auslaufsicheren-bpa-freien-modelle-fuer-babys-und-kleinkinder` in
+  `/trinklernbecher-fuer-kleinkinder-zahnschonend-auslaufsicher/`.
