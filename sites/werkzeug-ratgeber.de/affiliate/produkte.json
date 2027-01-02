@@ -24,5 +24,9 @@
   "bosch-gsa-1300-pce": {"name": "Bosch Professional GSA 1300 PCE", "asin": "B00531AOZM", "geprueft": "2026-12-01", "keywordId": "K-0029"},
   "bosch-gsa-1100-e": {"name": "Bosch Professional GSA 1100 E", "asin": "B00531AOTS", "geprueft": "2026-12-01", "keywordId": "K-0029"},
   "ryobi-rrs18bl": {"name": "Ryobi RRS18BL-0", "asin": "B0DDKW33Y4", "geprueft": "2026-12-01", "keywordId": "K-0029"},
-  "bosch-gsa-18v-li-c": {"name": "Bosch Professional GSA 18V-LI C", "asin": "B018YP9896", "geprueft": "2026-12-01", "keywordId": "K-0029"}
+  "bosch-gsa-18v-li-c": {"name": "Bosch Professional GSA 18V-LI C", "asin": "B018YP9896", "geprueft": "2026-12-01", "keywordId": "K-0029"},
+  "mafell-mt-55-cc": {"name": "Mafell MT 55 cc MidiMax", "asin": "B004FANM74", "geprueft": "2026-12-01", "keywordId": "K-0030"},
+  "bosch-gkt-18v-52-gc": {"name": "Bosch Professional GKT 18V-52 GC (Solo)", "asin": "B087S1K2XB", "geprueft": "2026-12-01", "keywordId": "K-0030"},
+  "festool-ts-60": {"name": "Festool TS 60 KEBQ-Plus", "asin": "B0BK37S655", "geprueft": "2026-12-01", "keywordId": "K-0030"},
+  "makita-sp6000j1": {"name": "Makita SP6000J1", "asin": "B00IB4TFI0", "geprueft": "2026-12-01", "keywordId": "K-0030"}
 }

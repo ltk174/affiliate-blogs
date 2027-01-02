@@ -63,7 +63,7 @@ Quellen: Stiftung Warentest (test 1/2025), Runner's World, t-online, Decathlon, 
 
 Wenn du abends oder in einer Wohnung mit Nachbarn unter dir trainierst, ist die Lautstärke oft der entscheidende Faktor. Die Stiftung Warentest hebt hervor, dass zwei Modelle mit Magnetwiderstand besonders leise waren. Runner's World und Decathlon beschreiben Magnetgeräte ebenfalls als sehr leise bzw. nahezu geräuschlos.
 
-Beim Wasser-Rudergerät hörst du bei jedem Zug das Wasser rauschen. t-online ordnet es als leiser ein als ein Luft-Rudergerät. Messwerte in Dezibel nennen die Quellen nicht. Den Trittschall, also die Vibrationen über den Boden, beeinflusst vor allem eine Unterlagsmatte. Mehr dazu und zu weiteren Schwächen liest du in unserem Ratgeber [Rudergerät Nachteile](/blog/rudergeraet-nachteile/).
+Beim Wasser-Rudergerät hörst du bei jedem Zug das Wasser rauschen. t-online ordnet es als leiser ein als ein Luft-Rudergerät. Messwerte in Dezibel nennen diese Quellen nicht; konkrete Werte und leise Modelle haben wir im Ratgeber [Rudergerät leise](/blog/rudergeraet-leise/) zusammengestellt. Den Trittschall, also die Vibrationen über den Boden, beeinflusst vor allem eine Unterlagsmatte. Mehr dazu und zu weiteren Schwächen liest du in unserem Ratgeber [Rudergerät Nachteile](/blog/rudergeraet-nachteile/).
 
 ## Platz und Gewicht: Wasser ist schwerer
 

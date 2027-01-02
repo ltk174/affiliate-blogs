@@ -34,5 +34,6 @@
   "bosch-easygrasscut-18v-230": { "name": "Bosch EasyGrassCut 18V-230", "asin": "B09LM6WK5M", "geprueft": "2026-12-28", "keywordId": "K-0018" },
   "gardena-comfortcut-23-18v": { "name": "Gardena ComfortCut 23/18V P4A", "asin": "B08LNQN7J1", "geprueft": "2026-12-28", "keywordId": "K-0018" },
   "gardena-grasschere-comfortcut-li": { "name": "Gardena Akku-Grasschere ComfortCut Li Set", "asin": "B0BNLM85ZH", "geprueft": "2026-12-28", "keywordId": "K-0018" },
-  "bosch-advancedshear-18v-10": { "name": "Bosch AdvancedShear 18V-10", "asin": "B093WNYHDD", "geprueft": "2026-12-28", "keywordId": "K-0018" }
+  "bosch-advancedshear-18v-10": { "name": "Bosch AdvancedShear 18V-10", "asin": "B093WNYHDD", "geprueft": "2026-12-28", "keywordId": "K-0018" },
+  "worx-wa0934": {"name": "Worx WA0934 Find My Landroid GPS-Tracker", "asin": "B0FXLQKCRZ", "geprueft": "2027-01-02", "keywordId": "K-0017"}
 }

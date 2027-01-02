@@ -23,7 +23,7 @@ Worauf es bei der Wahl ankommt, erklärt unser Ratgeber [Padelschläger für Anf
 
 ## Padel in Kürze
 
-- **Spielform:** laut Deutschem Padel Verband (DPV) immer im Doppel, also zwei gegen zwei.
+- **Spielform:** laut Deutschem Padel Verband (DPV) immer im Doppel, also zwei gegen zwei. Wie es trotzdem zu zweit geht, erklärt [Padel zu zweit](/blog/padel-zu-zweit/).
 - **Platz:** 20 × 10 Meter, in der Mitte ein Netz, ringsum Wände aus Glas und Gitter.
 - **Schläger:** kompakt, ohne Saiten, mit Löchern in der Schlagfläche; laut DPV muss die Handschlaufe am Handgelenk befestigt sein.
 - **Ball:** ähnlich einem Tennisball, laut DPV mit etwas weniger Druck.

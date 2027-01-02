@@ -77,7 +77,7 @@ Die Registrierung dauert in der Regel nur wenige Minuten. Laut DGS läuft sie in
 
 ### 1. Vorher: Vermieter oder Eigentümergemeinschaft informieren
 
-Wohnst du zur Miete oder in einer Eigentumswohnung, informierst du vor der Montage die Vermieterin, den Vermieter oder die Eigentümergemeinschaft. Laut Bundeswirtschaftsministerium musst du die Zustimmung weiterhin einholen. Sie darf aber nur in begründeten Ausnahmefällen verweigert werden, weil Steckersolargeräte seit 2024 als privilegierte Maßnahme gelten.
+Wohnst du zur Miete oder in einer Eigentumswohnung, informierst du vor der Montage die Vermieterin, den Vermieter oder die Eigentümergemeinschaft. Laut Bundeswirtschaftsministerium musst du die Zustimmung weiterhin einholen. Sie darf aber nur in begründeten Ausnahmefällen verweigert werden, weil Steckersolargeräte seit 2024 als privilegierte Maßnahme gelten. Wie du die Anfrage formulierst und was der Vermieter verlangen darf, erklärt unser Ratgeber [Balkonkraftwerk als Mieter](/blog/balkonkraftwerk-mieter/).
 
 ### 2. Unterlagen bereitlegen
 

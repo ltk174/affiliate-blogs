@@ -41,6 +41,8 @@ Bei der Tauchsäge sitzt das Blatt in einem Gehäuse und wird mit einer federnde
 
 Die Berufsgenossenschaft Holz und Metall (BGHM) ist hier eindeutig: Für Tauchschnitte soll eine Tauchsäge verwendet werden. Dafür muss bei manchen Geräten der Spaltkeil entfernt und eine Rückschlagsicherung an der Führungsschiene angebracht werden. Nach der Arbeit gehört der Spaltkeil wieder montiert und eingestellt.
 
+Vier konkrete Modelle mit Netz und Akku vergleichen wir im [Tauchsäge Test](/blog/tauchsaege-test/).
+
 ## Führungsschiene: bei der Tauchsäge fast Pflicht
 
 Eine Führungsschiene ist ein Aluprofil, das du auf das Werkstück legst. Die Säge läuft darin wie auf einer Schiene, der Schnitt wird gerade und sauber.

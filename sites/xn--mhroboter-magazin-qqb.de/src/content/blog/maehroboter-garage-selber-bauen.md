@@ -83,7 +83,7 @@ Prüfe vor dem ersten Einsatz die Höhe: Lege eine Wasserwaage auf den Roboter u
 
 ## Variante: geschlossene Garage mit Seitenwänden
 
-Wer mehr Schutz will, baut zusätzlich zwei Seitenwände und eine Rückwand. Der eBay-Ratgeber gibt dafür zwei praktische Tipps:
+Wer mehr Schutz will, baut zusätzlich zwei Seitenwände und eine Rückwand. Gegen Diebstahl hilft eine Garage nur begrenzt; welche Maßnahmen wirklich zählen, steht in unserem Ratgeber [Mähroboter Diebstahlschutz](/blog/maehroboter-diebstahlschutz/). Der eBay-Ratgeber gibt dafür zwei praktische Tipps:
 
 - **Dach nicht festschrauben:** Ein aufgelegtes Dach lässt sich anheben, um an den Roboter oder die Ladestation zu kommen.
 - **Abstand zum Boden:** Gewindestangen unter der Garage halten etwa 2 cm Abstand zu den Gartenplatten, damit Wasser abfließen kann.
