@@ -3440,5 +3440,20 @@
     "asin": "B00GJL7PIE",
     "geprueft": "2027-01-02",
     "keywordId": "K-0111"
+  },
+  "babybjoern-reisebett-light": {
+    "name": "BabyBjörn Reisebett Light",
+    "asin": "B00I06W23Y",
+    "geprueft": "2027-01-02"
+  },
+  "hauck-dream-n-play-plus": {
+    "name": "hauck Dream N Play Plus",
+    "asin": "B0H1D9KDR3",
+    "geprueft": "2027-01-02"
+  },
+  "reer-heatcare-plus": {
+    "name": "reer HeatCare+ Wandgerät",
+    "asin": "B0FQNJLTVT",
+    "geprueft": "2027-01-02"
   }
 }
