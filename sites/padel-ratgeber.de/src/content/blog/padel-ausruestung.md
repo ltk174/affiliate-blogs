@@ -2,7 +2,7 @@
 title: 'Padel-Ausrüstung: Was du für den Einstieg wirklich brauchst'
 description: 'Padel-Ausrüstung für Einsteiger: Schläger, Bälle und Schuhe als Grundausstattung, dazu Overgrip, Tasche und Kleidung. Was du leihen kannst, was sich lohnt.'
 pubDate: 2026-12-28
-updatedDate: 2026-12-28
+updatedDate: 2027-01-02
 category: 'Zubehör'
 tags: ['Ausrüstung', 'Einsteiger', 'Padelbälle', 'Padelschuhe']
 affiliate: true
@@ -18,6 +18,8 @@ Für Padel brauchst du laut der britischen Lawn Tennis Association (LTA) nur dre
 - **Erster Schläger mit viel Kontrolle:** [Wilson Optix V1](produkt:wilson-optix-v1). Laut Wilson rund, 516 cm² Schlagfläche, weicher EVA-Kern, Balance 26,5 cm.
 - **Erster Schläger, besonders leicht:** [HEAD Evo Extreme 2025](produkt:head-evo-extreme-2025). Laut HEAD 350 g, Glasfaserfläche und weicher Schaumkern, ausdrücklich für neue Spieler gedacht.
 - **Griffband für sicheren Halt:** [Palbea Padel Griffband (6er)](produkt:palbea-padel-griffband). Laut Palbea extra klebrig, 120 × 2,5 cm und 0,55 mm dünn, mit Abschlussband.
+
+> **Aus der Praxis:** Kläre vor dem ersten Termin beim gebuchten Anbieter, ob Leihschläger und Padelbälle verfügbar sind und was die Ausleihe kostet. Packe bequeme Sportkleidung ein und verwende Padelbälle statt vorhandener Tennisbälle; Schläger und Bälle sind eigens für diese Sportart ausgelegt. Frage nach dem Courtbelag und den dafür empfohlenen Schuhsohlen, bevor du Schuhe kaufst. Vorhandene Tennisschuhe können für den Einstieg infrage kommen, müssen aber zum Untergrund passen. Mein Tipp: Verschiebe den Kauf von Tasche und zusätzlichen Griffbändern, bis du nach einigen Terminen weißt, was dir tatsächlich fehlt.
 
 ## Die Grundausstattung im Überblick
 
