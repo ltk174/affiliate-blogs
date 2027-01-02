@@ -16,5 +16,7 @@
   "yoleo-hantelbank-klappbar": {"name": "YOLEO Hantelbank klappbar", "asin": "B09V8BNQSZ", "geprueft": "2026-12-22", "keywordId": "K-0050"},
   "pasyou-pa300": {"name": "PASYOU Hantelbank PA300", "asin": "B07S7NRZL4", "geprueft": "2026-12-22", "keywordId": "K-0050"},
   "gorilla-sports-hantelbank-ablage": {"name": "Gorilla Sports Hantelbank mit Ablage", "asin": "B002RY9O6S", "geprueft": "2026-12-22", "keywordId": "K-0050"},
-  "sportstech-srow": {"name": "Sportstech sRow", "asin": "B0DHHG16VD", "geprueft": "2026-12-28", "keywordId": "K-0052"}
+  "sportstech-srow": {"name": "Sportstech sRow", "asin": "B0DHHG16VD", "geprueft": "2026-12-28", "keywordId": "K-0052"},
+  "merach-r21-pro": {"name": "Merach Q3 R21 Pro", "asin": "B0FC6Q7QJG", "geprueft": "2027-01-02", "keywordId": "K-0052"},
+  "sportstech-aquaelite": {"name": "Sportstech AquaElite", "asin": "B0GQZGXVK4", "geprueft": "2027-01-02", "keywordId": "K-0052"}
 }
