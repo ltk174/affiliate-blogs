@@ -101,3 +101,8 @@ Ein erneuter Lauf des Konverters überschreibt diese Änderungen; danach von Han
   in `/spielkueche/`; `matschkueche-wassertisch-altersempfehlung-sicherheit-pflege` in `/matschkueche/`;
   `trinklernbecher-im-vergleich-die-besten-auslaufsicheren-bpa-freien-modelle-fuer-babys-und-kleinkinder` in
   `/trinklernbecher-fuer-kleinkinder-zahnschonend-auslaufsicher/`.
+- 02.01.2027: letzte Duplikate zusammengelegt (gleiches Vorgehen): `sensorik-spielzeug-f0fcr-babys-sichere-auswahl-und-nachhaltige-materialien`
+  und `sensorik-spielzeug-fuer-babys-sichere-auswahl-materialien` in den neuen Artikel `/blog/sensorik-spielzeug-baby/`;
+  die vier Wischroboter-Artikel (`leise-wischroboter-im-vergleich-…`, `wischroboter-im-vergleich-leise-smart-…`,
+  `wischroboter-vergleich-die-leisesten-…`, `wischroboter-vergleich-leise-helfer-…`) in den neuen Artikel `/blog/wischroboter/`;
+  `bester-saugroboter` in `/saugroboter/`.

@@ -1471,6 +1471,41 @@
    "source": "/trinklernbecher-im-vergleich-die-besten-auslaufsicheren-bpa-freien-modelle-fuer-babys-und-kleinkinder",
    "destination": "/trinklernbecher-fuer-kleinkinder-zahnschonend-auslaufsicher/",
    "permanent": true
+  },
+  {
+   "source": "/sensorik-spielzeug-f0fcr-babys-sichere-auswahl-und-nachhaltige-materialien",
+   "destination": "/blog/sensorik-spielzeug-baby/",
+   "permanent": true
+  },
+  {
+   "source": "/sensorik-spielzeug-fuer-babys-sichere-auswahl-materialien",
+   "destination": "/blog/sensorik-spielzeug-baby/",
+   "permanent": true
+  },
+  {
+   "source": "/leise-wischroboter-im-vergleich-die-besten-modelle-mit-starker-navigation-und-smarter-wischfunktion",
+   "destination": "/blog/wischroboter/",
+   "permanent": true
+  },
+  {
+   "source": "/wischroboter-im-vergleich-leise-smart-und-gruendlich-im-alltagstest",
+   "destination": "/blog/wischroboter/",
+   "permanent": true
+  },
+  {
+   "source": "/wischroboter-vergleich-die-leisesten-und-navigationsstaerksten-modelle-fuer-ein-sauberes-zuhause",
+   "destination": "/blog/wischroboter/",
+   "permanent": true
+  },
+  {
+   "source": "/wischroboter-vergleich-leise-helfer-mit-starker-navigation-fuer-ein-entspanntes-zuhause",
+   "destination": "/blog/wischroboter/",
+   "permanent": true
+  },
+  {
+   "source": "/bester-saugroboter",
+   "destination": "/saugroboter/",
+   "permanent": true
   }
  ]
 }

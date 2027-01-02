@@ -2632,7 +2632,7 @@
   "a-b0ctsv7pjl": {
     "name": "ECOVACS DEEBOT T30 Omni Saugroboter mit Wischfunktion",
     "asin": "B0CTSV7PJL",
-    "geprueft": "2026-12-09"
+    "geprueft": "2027-01-02"
   },
   "a-b0ctt6w4bn": {
     "name": "JOYIN 4-Stück Tropfen Sanduhr Flüssig Bewegung Blasen",
@@ -3469,6 +3469,41 @@
   "moonkie-strohhalmbecher": {
     "name": "Moonkie Trinklernbecher mit Strohhalm",
     "asin": "B0D25ZNFQ3",
+    "geprueft": "2027-01-02"
+  },
+  "hape-regenmacher": {
+    "name": "Hape Regenmacher",
+    "asin": "B011IIJUB2",
+    "geprueft": "2027-01-02"
+  },
+  "haba-greifling-magica": {
+    "name": "HABA Greifling Magica",
+    "asin": "B0033M22LM",
+    "geprueft": "2027-01-02"
+  },
+  "infantino-texturbaelle": {
+    "name": "Infantino Texturbälle",
+    "asin": "B01EWU4BIU",
+    "geprueft": "2027-01-02"
+  },
+  "medion-x41-sw": {
+    "name": "Medion X41 SW",
+    "asin": "B0D9KKBNWC",
+    "geprueft": "2027-01-02"
+  },
+  "roborock-q7-l5-plus": {
+    "name": "Roborock Q7 L5+",
+    "asin": "B0DWMPQ337",
+    "geprueft": "2027-01-02"
+  },
+  "roborock-qrevo-s-pro": {
+    "name": "Roborock Qrevo S Pro",
+    "asin": "B0GHMV8ML5",
+    "geprueft": "2027-01-02"
+  },
+  "eufy-c28": {
+    "name": "eufy C28",
+    "asin": "B0FL7GXSCV",
     "geprueft": "2027-01-02"
   }
 }
