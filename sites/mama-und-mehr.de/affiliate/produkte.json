@@ -3404,5 +3404,41 @@
     "asin": "B0083GTQCQ",
     "geprueft": "2026-12-28",
     "keywordId": "K-0101"
+  },
+  "mam-original-schnuller-6-16": {
+    "name": "MAM Original Schnuller 6–16 Monate",
+    "asin": "B0FQPGLVMQ",
+    "geprueft": "2027-01-02",
+    "keywordId": "K-0104"
+  },
+  "philips-avent-ultra-air-6-18": {
+    "name": "Philips Avent ultra air Schnuller 6–18 Monate",
+    "asin": "B0FBWXHQ26",
+    "geprueft": "2027-01-02",
+    "keywordId": "K-0104"
+  },
+  "tommee-tippee-ultra-light-6-18": {
+    "name": "Tommee Tippee Ultra Light StayPut Schnuller 6–18 Monate",
+    "asin": "B0DPN8Y52C",
+    "geprueft": "2027-01-02",
+    "keywordId": "K-0104"
+  },
+  "nuk-space-schnuller-6-18": {
+    "name": "NUK Space Schnuller 6–18 Monate",
+    "asin": "B08CJ1R1QF",
+    "geprueft": "2027-01-02",
+    "keywordId": "K-0104"
+  },
+  "kettler-funtrike-dreirad": {
+    "name": "Kettler Funtrike Waldi",
+    "asin": "B009OM3430",
+    "geprueft": "2027-01-02",
+    "keywordId": "K-0111"
+  },
+  "kettler-startrike-air-dreirad": {
+    "name": "Kettler Startrike Air",
+    "asin": "B00GJL7PIE",
+    "geprueft": "2027-01-02",
+    "keywordId": "K-0111"
   }
 }
