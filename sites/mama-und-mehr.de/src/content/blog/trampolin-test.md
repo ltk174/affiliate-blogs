@@ -147,6 +147,8 @@ Die Stiftung Warentest nennt [fünf Regeln](https://www.test.de/Trampoline-im-Te
 6. **Aufsicht:** Erwachsene behalten die Kinder im Blick.
 7. **Kontrolle:** Rahmen, Schrauben, Federn, Polster und Netz regelmäßig prüfen; laut Öko-Test das Trampolin am besten im Winter abbauen.
 
+Wie ihr Standort, Aufbau und Verankerung richtig angeht, erklärt unser Ratgeber [Trampolin aufbauen](/blog/trampolin-aufbauen/).
+
 ## Häufige Fragen
 
 ### Was ist besser, Trampolin rund oder eckig?

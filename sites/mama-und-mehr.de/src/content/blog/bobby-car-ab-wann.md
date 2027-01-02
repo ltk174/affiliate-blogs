@@ -81,7 +81,7 @@ Bobby-Car-Kinder bremsen mit den Füßen, das sieht man den Schuhen schnell an. 
 
 Laut BIG liegt die Altersempfehlung bei 1 bis 5 Jahren und die Belastbarkeit bei 50 kg.
 
-Der nächste Schritt ist oft ein Rutschrad oder Laufrad. Ein Rutschrad als Vorstufe zum Laufrad kann laut babyartikel.de etwa ab 18 Monaten sinnvoll sein. Welche Modelle wann passen, zeigen unsere Artikel [Laufräder ab 2 Jahren](/blog/laufrad-ab-2-jahre/) und [Kinderfahrrad oder Laufrad?](/blog/kinderfahrrad-oder-laufrad/). Für Kinder, die noch unsicher stehen, ist ein [Lauflernwagen](/blog/lauflernwagen-im-vergleich/) eine Alternative.
+Der nächste Schritt ist oft ein Rutschrad oder Laufrad. Ein Rutschrad als Vorstufe zum Laufrad kann laut babyartikel.de etwa ab 18 Monaten sinnvoll sein. Welche Modelle wann passen, zeigen unsere Artikel [Laufräder ab 2 Jahren](/blog/laufrad-ab-2-jahre/) und [Kinderfahrrad oder Laufrad?](/blog/kinderfahrrad-oder-laufrad/). Für Kinder, die noch unsicher stehen, ist ein [Lauflernwagen](/blog/lauflernwagen-im-vergleich/) eine Alternative. Ab wann ein Dreirad passt, liest du in unserem Ratgeber [Dreirad ab wann?](/blog/dreirad-ab-wann/).
 
 ## Bobby-Car oder Alternative: kurze Entscheidungshilfe
 
