@@ -324,7 +324,7 @@
   },
   {
    "source": "/tag/baby-reisebett/:rest*",
-   "destination": "/tag/baby-reisebett/",
+   "destination": "/reisebett/",
    "permanent": true
   },
   {
@@ -399,17 +399,17 @@
   },
   {
    "source": "/tag/babyphones/:rest*",
-   "destination": "/tag/babyphones/",
+   "destination": "/babyphone/",
    "permanent": true
   },
   {
    "source": "/tag/babyphones-ratgeber/:rest*",
-   "destination": "/tag/babyphones-ratgeber/",
+   "destination": "/babyphone/",
    "permanent": true
   },
   {
    "source": "/tag/babyphones-test/:rest*",
-   "destination": "/tag/babyphones-test/",
+   "destination": "/babyphone/",
    "permanent": true
   },
   {
@@ -529,7 +529,7 @@
   },
   {
    "source": "/tag/die-besten-babyphones/:rest*",
-   "destination": "/tag/die-besten-babyphones/",
+   "destination": "/babyphone/",
    "permanent": true
   },
   {
@@ -1430,6 +1430,31 @@
   {
    "source": "/smoothie-maker-to-go",
    "destination": "/smoothie-maker/",
+   "permanent": true
+  },
+  {
+   "source": "/reisebett-baby-test-2026",
+   "destination": "/reisebett/",
+   "permanent": true
+  },
+  {
+   "source": "/reisebett-baby-im-vergleich",
+   "destination": "/reisebett/",
+   "permanent": true
+  },
+  {
+   "source": "/wickeltisch-heizstrahler-im-vergleich-sicher-waehlen-richtig-montieren-starke-leistung",
+   "destination": "/blog/wickeltisch-heizstrahler/",
+   "permanent": true
+  },
+  {
+   "source": "/wickeltisch-heizstrahler-im-vergleich-sicher-wohlig-warm",
+   "destination": "/blog/wickeltisch-heizstrahler/",
+   "permanent": true
+  },
+  {
+   "source": "/stillkissen-vergleich-die-besten-ergonomischen-stuetzenden-waschbaren-stillkissen-im-test",
+   "destination": "/stillkissen-im-test/",
    "permanent": true
   }
  ]

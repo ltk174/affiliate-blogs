@@ -1,92 +1,170 @@
 ---
-title: "Die besten Reisebetten für Babys und Kleinkinder"
-description: "Welches ist das beste Reisebett? Und worauf müsst ihr beim Kauf achten? Hier findet ihr die besten Babyreisebetten im Test."
+title: "Reisebett Baby: Test, Sicherheit und die richtige Wahl"
+description: "Welches Reisebett fürs Baby? Was der Test der Stiftung Warentest zeigt, worauf du bei Matratze und Sicherheit achtest und drei Modelle im Vergleich."
 pubDate: "2026-08-30"
-updatedDate: "2026-12-21"
+updatedDate: "2027-01-02"
 category: "Baby- und Kinderbetten"
-tags: ["Baby-Reisebett", "Reisebett", "Reisebett baby"]
+tags: ["Reisebett", "Reisebett Baby", "Kinderreisebett"]
 affiliate: true
-keyword: "reisebett"
+keyword: "reisebett baby"
 pfad: "/reisebett/"
-heroImage: "./bilder/vishnu-r-nair-mbxldxebk9u-unsplash-20250708-153609.jpg"
-heroAlt: "Die besten Reisebetten für Babys und Kleinkinder"
+heroImage: "./bilder/reisebett.jpg"
+heroAlt: "Aufgebautes graues Reisebett mit Netzwänden und dünner Matratze in einem hellen Zimmer"
 ---
 
-Wie schön (und zugegeben auch stressig) ist doch die **erste Reise** mit euren Kleinen. Oder steht vielleicht die erste Übernachtung bei den Großeltern an? Wo immer es hingehen soll, **ein Reisebett muss natürlich mit**. In den meisten Hotels und vielen Ferienwohnungen gibt es oft Beistellbetten für Babys. Wenn man aber bei Freunden, bei den Großeltern, Tanten, Onkeln oder z.B. auf einem Campingplatz übernachten, ist es praktisch, wenn man sein eigenes Bett mitnehmen kann.
+Ein gutes Reisebett fürs Baby ist stabil, lässt sich schnell aufbauen und wird nur mit der mitgelieferten, dünnen Matratze benutzt. Die Stiftung Warentest hat im Herbst 2025 dreizehn faltbare Kinderreisebetten geprüft: Zwei waren sehr gut, andere fielen wegen Sicherheitsmängeln und Schadstoffen durch. Für Urlaub und Besuche bei den Großeltern ist ein Reisebett ideal, ein richtiges Kinderbett für jede Nacht ersetzt es aber nicht.
 
 **Unsere Empfehlungen auf einen Blick:**
 
-- [hauck Reisebett Baby mit Tragetasche – Dream N Play](produkt:a-b004ahlmem), mehr dazu unter „Empfehlenswerte Reisebett en bzw. Reisegitterbetten“
-- [Lionelo Sven Plus Reisebett mit Wickelauflage und Zwei](produkt:a-b07sbgb3wm), mehr dazu unter „Empfehlenswerte Reisebett en bzw. Reisegitterbetten“
+- **Leicht und schnell aufgebaut:** [BabyBjörn Reisebett Light](produkt:babybjoern-reisebett-light). Laut Hersteller 6 kg mit Tasche, für Kinder von 0 bis 3 Jahren.
+- **Klassiker mit seitlichem Ausstieg:** [hauck Dream N Play Plus](produkt:hauck-dream-n-play-plus). Laut Hersteller Reisebett und Laufstall, für Kinder bis 15 kg.
+- **Mit Babywiege für die ersten Monate:** [Maxi-Cosi Swift 3-in-1 Reisebett](produkt:a-b0chshwqp1). Laut Produktbeschreibung Wiege, Kleinkindbett und Laufstall in einem, ab Geburt bis 3,5 Jahre.
 
-**Extra-Tipp:** Legt euch bei Amazon eine **Baby-Wunschliste** an und sichert euch **bis zu 15% Rabatt**. Mehr Infos.
+Die Angaben stammen von den Herstellern und den unten genannten Quellen. Einen eigenen Test haben wir nicht durchgeführt.
 
-Auch und gerade für die Kleinsten ist das Reisen und das Übernachten in einer fremden Umgebung aber sehr anstrengend und aufwühlend. Deswegen ist es umso wichtiger, wenn Eurer Baby an einem **fremden Ort** in einem **gemütlichen (und natürlich sicherem) Reisebett** schlafen kann, in dem es sich geborgen fühlt.
+## Reisebett im Test: Was die Stiftung Warentest zeigt
 
-**Unser Tipp vorab:** lasst euer Baby **schon einige Zeit vor der Reise bei euch zuhause statt im normalen [Babybett](/babybett/) im Babyreisebett schlafen.** So gewöhnt Ihr es bereits an das Reisebett und gibt ihm **Sicherheit in der fremden Umgebung** auf Reisen.
+Die Stiftung Warentest hat für die Ausgabe 11/2025 dreizehn faltbare Kinderreisebetten inklusive Matratze und Aufbewahrungstasche geprüft, unter anderem von Babybjörn, Chicco, Hauck, Lionelo, Maxi-Cosi und Nuna ([test.de](https://www.test.de/reisebetten-fuer-babys-kinder-test-5787472-0/)). Die wichtigsten Ergebnisse laut [Pressemitteilung](https://www.test.de/presse/pressemitteilungen/Zwischen-Traum-und-Albtraum-Nicht-alle-Kinderreisebetten-bieten-sicheren-Schlaf-6254665-0/):
 
-Damit ihr euch nicht durch die **riesengroße Auswahl an** Reisebett**en** kämpfen müsst, haben wir das für Euch gemacht, um das **beste Reisebett** für Euch zu finden. Wir geben euch Tipps, worauf ihr beim Kauf achten müsst und was die wichtigsten Kriterien für ein Reisebett sind. Wenn ihr auch noch die passende Matratze sucht, lest doch auch **[unseren Artikel zu den besten Matratzen für Babybetten.](/babymatratze/)**
+- **Zwei Modelle „sehr gut“**, etliche weitere stabil, haltbar und sicher.
+- **Hauck Play N Relax Center:** Von der Wickelauflage kann ein Baby zu leicht herunterfallen.
+- **Kinderkraft Moon Dream:** „Mangelhaft“, die Tester fanden viermal so viel Flammschutzmittel wie erlaubt.
+- **Packmaß:** Es reicht von 25 bis 82 Litern. Wer mit Bahn oder Flugzeug reist, spürt den Unterschied.
+- **Aufbau:** Alle Betten ließen sich schnell aufbauen.
 
-## Reisebett: Checkliste
+Laut der Zusammenfassung von [produkte-im-test.de](https://produkte-im-test.de/kinderreisebett-testsieger-stiftung-warentest/) sind die beiden sehr guten Modelle das Babybjörn Reisebett Light und das Bébéconfort Soft Dreams. Die vollständige Tabelle gibt es kostenpflichtig auf test.de.
 
-**WICHTIG: Achtet unbedingt darauf, dass Ihr das** Reisebett **nicht noch zusätzlich mit Kuscheltieren oder unzähligen Kissen voll stopft! Wichtig ist, dass ihr immer für eine ausreichende Luftzirkulation sorgt und Mund und Nase eures Babys nicht verdeckt werden, auch wenn es den Kopf auf die Seite legt.**
+Geprüft wurde nach einem klaren Schema: Die Handhabung zählte 50 Prozent, Sicherheit und Haltbarkeit 45 Prozent, Schadstoffe 5 Prozent. Für die Stabilität ließen die Tester ein 10-Kilo-Gewicht 5.000 Mal in jedes Bett fallen. Außerdem prüften sie Standsicherheit, Entflammbarkeit, Klemmstellen und Kopffangstellen in Anlehnung an die Norm DIN EN 716.
 
-- **Abmessungen / Größe:** Die meisten Reisebetten haben eine **Standard-Matratzengröße von 120 cm x 60 cm** und sind **bis ca. 15 kg** zugelassen. Das heißt, das ihr die meisten Reisebetten **bis ca. zum 3. Lebensjahr** verwenden könnt. Neben der Matratzengröße ist die **Größe im zusammengeklappten Zustand** wichtig. Ein **guter Wert ist ein Packmaß von ca. 25 cm x 25 cm x 75 cm.** Das sollte auch in die meisten Kofferräume passen.
-- **Sicherheit:** Nichts ist wichtiger, als ein sicherer Schlafplatz für Eure Kleinen. Achtet daher auf **stabilen Stand und feststellbare Rollen** (wenn welche vorhanden sind). Außerdem sollte Euer Reisebett stabil genug sein, damit es nicht gleich zusammenklappt, wenn man sich kurz am Rand abstützt, um z.B. eine Flasche zu geben.
-- **Matratze:** Eigentlich noch wichtiger, als das Babybett selber ist die richtige Matratze. Nicht zu weich und nicht zu hart und am besten mit **OEKOTEX-Zertifizierung**, oder ähnlichem, also **frei von Schadstoffen.**
-- Manche Reisebetten haben eine **zusammenrollbare, dünne Matratze** dabei. Das ist für ein paar Nächte im Jahr vollkommen ausreichend. Wenn das Reisebett regelmäßig für längere Zeit genutzt werden soll, empfehlen wir eine **separate qualitativ hochwertige Matratze.**
-- **Höhenverstellbar:** Komfortabel für Euch sind Reisebetten, bei denen die **Liegefläche in der Höhe verstellt werden kann**. So kann man es in der höheren Position auch für Neugeborene benutzen und muss sich nicht ganz so weit nach unten beugen.
-- **Zubehör / Lieferumfang:** An Zubehör sollte zumindest eine **Tragetasche für den einfachen Transport** mit dabei sein. Zusätzlich ist bei manchen Reisebetten noch eine integrierte Wickelfläche, ein Wickelkorb oder [ein Mobile](/mobile-baby/) dabei.
+## Welches Reisebett passt zu euch?
 
-### Die 3 beliebtesten **Reisebett** en im Vergleich
+Die Bauarten unterscheiden sich vor allem darin, wie ihr reist:
 
-Nachdem wir uns unzählige **Reisebett** en angeschaut haben und uns mit anderen Eltern ausgetauscht haben, können wir euch hier unsere **Top 3 vorstellen**. Diese Produkte können wir euch **mit gutem Gewissen empfehlen.**
+- **Klassisches Klappbett:** fester Rahmen, Netzwände, Transporttasche. Oft mit seitlichem Reißverschluss zum Hineinkrabbeln. Stabil, aber meist schwerer.
+- **Leichtes Reisebett:** wie das BabyBjörn Light, das sich in der Mitte auseinanderklappen lässt. Kleineres Packmaß, oft etwas kleinere Liegefläche.
+- **Pop-up-Reisebett:** wird wie eine Strandmuschel aufgeworfen, wiegt laut [familienleben.ch](https://www.familienleben.ch/baby/austattung/reisebett-baby-welches-modell-passt-und-wie-dein-kind-sicher-schlaeft-10122) oft nur ein bis zwei Kilogramm, die Matratze liegt direkt auf dem Boden. Praktisch für Flug und Camping. Prüfe, ob der Hersteller es ausdrücklich als Kinderbett ausweist.
+- **Kombimodell:** mit Babywiege, Wickelauflage oder Laufstall-Funktion. Jede Zusatzfunktion bringt Gewicht und Aufbauzeit mit.
 
-## **Reisebett**: Unsere Empfehlung
+Faustregel: Fahrt ihr mit dem Auto zu den Großeltern, darf das Bett schwerer sein. Tragt ihr es zu Fuß oder durch den Flughafen, zählen Gewicht und Packmaß.
 
-> Nachdem wir an den Wochenenden sehr gerne unterwegs sind und nicht alle Unterkünfte ein Gitterbett anbieten, haben wir uns bald nach der Geburt ein Reisebett gekauft. Wir haben uns letztlich für das **Hauck Reisebett Dream N Play Plus** entschieden. Nach vielen Einsätzen an unterschiedlichen Orten sind wir immer noch absolut überzeugt. Das Reisebett ist stets stabil, schnell auf- und abgebaut. Zudem ist es auch leicht und klein im Faltmaß. Dadurch passt es auch wunderbar in den Kofferraum.
+## Worauf du beim Kauf achtest
 
-## Empfehlenswerte **Reisebett** en bzw. Reisegitterbetten
+Die Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder nennt in ihrem [Produktratgeber Reisekinderbett](https://www.kindersicherheit.de/kindersicherheit/produktratgeber/reisekinderbett) diese Punkte:
 
-Weitere empfehlenswerte Reisebetten, die von vielen anderen Eltern empfohlen werden findet ihr hier:
+- **Zwei Feststellvorrichtungen**, damit das Bett nicht in sich zusammenklappt.
+- **Abstand nach oben:** Zwischen Matratzenoberfläche und Oberkante des Rahmens sollten 50 cm (tiefste Stellung) bzw. 20 cm (höchste Stellung, falls verstellbar) liegen.
+- **Keine scharfen Kanten** und keine überstehenden Schrauben.
+- **Seitlicher Ausstieg:** Sobald dein Kind allein aus dem Bett klettern kann, gehört es laut [familienleben.ch](https://www.familienleben.ch/baby/austattung/reisebett-baby-welches-modell-passt-und-wie-dein-kind-sicher-schlaeft-10122) nur noch in ein Bett mit seitlichem Ausstieg.
+- **Norm:** Ein Verweis auf EN 716 am Produkt oder in der Anleitung zeigt, dass das Bett nach der Sicherheitsnorm für Kinder- und Reisekinderbetten gebaut ist.
 
-- **[hauck Reisebett Baby mit Tragetasche – Dream N Play](produkt:a-b004ahlmem)**
-- **[Lionelo Sven Plus Reisebett mit Wickelauflage und Zwei](produkt:a-b07sbgb3wm)**
+Dazu kommen die praktischen Fragen: Wie schwer ist das Bett mit Tasche? Passt es in deinen Kofferraum? Welche Liegefläche hat es, und passt dein Spannbetttuch? Bis zu welchem Gewicht ist es freigegeben? Die Obergrenze steht in der Anleitung, meist sind es 15 kg.
 
-## Bestseller: **Reisebett**
+**Rechenbeispiel:** Das BabyBjörn Light hat laut Hersteller eine Matratze von 60 × 105 cm, klassische Reisebetten wie das hauck Dream N Play haben 60 × 120 cm. Ein Spannbetttuch für 60 × 120 cm sitzt auf der kürzeren Matratze nicht straff. Miss deshalb vor dem Kauf von Zubehör nach.
 
-Ein Platz unter den Bestsellern ist eine glaubwürdige Empfehlung. Daher haben wir für euch die **beliebtesten** Reisebett**en** in einer Bestseller-Liste zusammengefasst. Die **Liste wird stündlich aktualisiert.**
+## Die Matratze: hier geht am meisten schief
 
-## **Reisebett**: Darauf sollte man achten
+Reisebett-Matratzen sind dünn. Laut Stiftung Warentest waren die Matratzen im Test knapp einen bis fast drei Zentimeter dick, und das ist in Ordnung. Die Tester warnen ausdrücklich davor, zusätzlich dickere Matratzen einzulegen: Sie können die Atmung von Babys behindern oder dazu führen, dass sich das Kind zwischen Matratze und Netz einklemmt. Kleinkindern erleichtert eine extra Matratze außerdem das Herausklettern ([test.de](https://www.test.de/reisebetten-fuer-babys-kinder-test-5787472-0/)).
 
-### **Abmessungen** / Größe
+Die Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder formuliert es so: „Benutze nie mehr als eine Matratze.“ Verschieben sich zwei Matratzen, könnte dein Kind darunterrutschen. Die Matratze soll fest im Bett liegen, ohne zu verrutschen. Fehlt die Originalmatratze, nimm eine Ersatzmatratze, die genau für dieses Modell gemacht ist, nicht dicker als das Original.
 
-Die **Standard-Matratzengröße für Babyreisebetten ist 120 cm x 60 cm** und die meisten sind **bis ca. 15 kg** zugelassen. Das bedeutet, dass sie ungefähr bis **zum 3. Lebensjahr** verwenden können.
+![Schaubild: sicher schlafen im Reisebett mit einer dünnen Matratze, Schlafsack, Rückenlage und tiefster Liegeposition ab dem Sitzen](./bilder/reisebett-schaubild.jpg)
 
-Entscheidend ist aber vor allem die **Größe im zusammengeklappten Zustand**. Damit ihr Eurer Reisebett halbwegs komfortabel transportieren könnt, achtet unbedingt ein **möglichst kleines Faltmaß.** Ein **guter Wert liegt bei 25 cm x 25 cm x 75 cm.** Damit sollte es dann auch in die meisten Kofferräume passen.
+## Sicher schlafen im Reisebett
 
-Natürlich ist auch das **Gewicht eines Reisebetts ein wichtiges Kaufkriterium.** Auf Reisen mit kleinen Kindern müsst Ihr ja sowieso schon genug mitschleppen. Als Richtwert muss man ca. mit einem Gewicht von **7 kg - 9 kg** rechnen.
+Unterwegs gelten dieselben Regeln wie im Babybett zu Hause. Stephan Scherfenberg von der Stiftung Warentest rät: keine zusätzliche Matratze, kein Kissen, keine Kuscheltiere, dafür ein passender Schlafsack. Sobald dein Kind sitzen oder sich hochziehen kann, stellst du die Liegefläche auf die tiefste Position ([Pressemitteilung test.de](https://www.test.de/presse/pressemitteilungen/Zwischen-Traum-und-Albtraum-Nicht-alle-Kinderreisebetten-bieten-sicheren-Schlaf-6254665-0/)).
 
-### **Sicherheit** / Stabilität
+Außerdem wichtig laut [kindersicherheit.de](https://www.kindersicherheit.de/kindersicherheit/produktratgeber/reisekinderbett):
 
-Sicherheit ist natürlich das A und O bei einem Reisebett. Deswegen solltet Ihr auf einen **stabilen Stand und - wenn vorhanden - feststellbare Rollen achten.**
+- Vor jedem Hineinlegen prüfen, ob alle Feststellmechanismen eingerastet sind.
+- Keine Kordeln, Schnüre oder Mobiles am Bett befestigen (Strangulationsgefahr).
+- Kein Spielzeug ins Bett, es kann als Ausstiegshilfe dienen.
+- Keine losen oder hängenden Schnüre, Vorhänge oder Tücher in Bettnähe.
 
-Der **Rahmen** sollte so **stabil konstruiert** sein, dass er nicht bei der kleinsten Belastung zusammenbricht. Wir geben zuhause immer die letzte Flasche vorm Einschlafen im Bett. Ich sitze dann auf einem Stuhl neben dem Bett und halte die Flasche rein, wenn die Kleinen wieder mal zu müde/faul sind die Flasche selber zu halten. Dabei stütze ich meinen Arm meistens auf dem Bettrand ab. Mehrere Reisebetten, die wir getestet haben, sind genau bei diesem "Manöver" eingeknickt und haben unsere Kleinen ziemlich erschreckt. **Das von uns empfohlene Hauck Reisebett Dream N Play Plus ist standhaft geblieben und aus unserer Sicht ausreichend stabil.**
+Mehr zum Schlafplatz zu Hause liest du in unserem Ratgeber [sicherer Schlaf im Babybett](/babybett-schlafumgebung/).
 
-### **Polsterung** / Matratze
+## Aufbauen ohne Frust
 
-Manche Reisebetten haben eine **zusammenrollbare, dünne Matratze** dabei. Das ist für ein paar Nächte im Jahr vollkommen ausreichend. Die meisten mitgelieferten Matratzen sind aber schon allein aufgrund der Tatsache, dass sie möglichst klein zu transportieren sein sollen, sehr dünn.
+Die meisten Reisebetten funktionieren nach demselben Prinzip: aufklappen, Seiten fixieren, Boden nach unten drücken. Als Eselsbrücke nennt die Stiftung Warentest die KLM-Regel: erst die **k**urzen Seiten fixieren, dann die **l**angen, zum Schluss die **M**itte herunterdrücken.
 
-Wenn ihr also plant Euer Reisebett regelmäßig zu verwenden, dann ist es **sinnvoll in eine qualitativ hochwertige Matratze zu investieren.**
+Rastet das Bett nicht ein, heb den Boden wieder an und beginne noch einmal nach der KLM-Regel von vorn. Die genaue Reihenfolge für dein Modell steht in der Anleitung.
 
-Wir haben die **[besten Matratzen für Babybetten](/babymatratze/)** für Euch **[in diesem Artikel](/babyphone/)** zusammengestellt.
+Tipp der Stiftung Warentest: Mach dein Kind schon vor der Reise mit dem Bett vertraut, etwa mit einem Mittagsschlaf darin.
 
-Achtet auch unbedingt auf ein **Zertifikat, wie z.B. OEKO-TEX** an dem ihr erkennt, dass die Matratze **keine Schadstoffe** enthält.
+## Drei Reisebetten im Vergleich
 
-## Häufige Fragen zu **Reisebett**
+| Modell | Typ | Kinder | Besonderheit laut Hersteller/Quelle |
+|---|---|---|---|
+| BabyBjörn Reisebett Light | leichtes Klappbett | 0–3 Jahre | 6 kg mit Tasche, Matratze 60 × 105 × 3 cm |
+| hauck Dream N Play Plus | klassisches Klappbett | bis 15 kg | seitlicher Durchschlupf, auch als Laufstall |
+| Maxi-Cosi Swift 3-in-1 | Kombimodell | ab Geburt bis 3,5 Jahre, max. 15 kg | Wiege, Kleinkindbett und Laufstall, rund 7 kg |
 
-### 1. Worauf muss man beim Kauf eines Reisebetts achten?
+![Vergleichsgrafik: drei Reisebetten mit Typ, Alter und Besonderheit](./bilder/reisebett-vergleich.jpg)
 
-Achtet für einen sicheren Schlaf unbedingt auf ausreichende Stabilität eine **schadstofffreie und eine ausreichend harte Matratze**.
+### BabyBjörn Reisebett Light
 
-Wichtig bei einem Babybett ist außerdem, dass man es möglichst klein verpacken kann. Ein **Packmaß von ca. 25 cm x 25 cm x 75 cm** ist hier ein guter Richtwert.
+Laut [BabyBjörn](https://www.babybjorn.de/products/wiege-und-reisebett/reisebett-light/) wiegt das Reisebett Light 6 kg mit Tasche und ist für Kinder von 0 bis 3 Jahren gedacht. Aufgebaut misst es 82 × 112 × 64 cm, zusammengeklappt in der Tasche 49 × 60 × 14 cm, die Matratze ist 60 × 105 × 3 cm groß. Der Rahmen ist aus lackiertem Stahl, eine Matratze ist dabei. Die Stiftung Warentest hatte es im Test.
+
+- **Pro:** leicht, kleines Packmaß, Matratze inklusive
+- **Contra:** kleinere Liegefläche als 60 × 120 cm, kein seitlicher Einstieg
+
+[BabyBjörn Reisebett Light](produkt:babybjoern-reisebett-light)
+
+### hauck Dream N Play Plus
+
+Laut Herstellerbeschreibung (bei [Lidl](https://www.lidl.de/p/hauck-reisebett-dream-n-play-faltbar/p100412037)) ist das Dream N Play Plus Reisebett und Laufstall für Kinder bis 15 kg. Es hat einen großen Durchschlupf mit Reißverschluss, durch den dein Kind selbstständig hinauskrabbeln kann, zwei große Netzeinsätze und eine Transporttasche. Aufgebaut misst es 125 × 65 × 76 cm. Auch die Stiftung Warentest hatte es im Test.
+
+- **Pro:** seitlicher Ausstieg für ältere Kinder, auch als Laufstall nutzbar
+- **Contra:** größer und schwerer als das BabyBjörn
+
+[hauck Dream N Play Plus](produkt:hauck-dream-n-play-plus)
+
+### Maxi-Cosi Swift 3-in-1 Reisebett
+
+Laut Produktbeschreibung beim Händler [ANWB](https://www.anwb.nl/webwinkel/p/145031/swift-3in1-reiswieg-campingbedje-maxi-cosi) ist das Swift Babywiege, Kleinkindbett und Laufstall in einem, geeignet ab Geburt bis 3,5 Jahre und bis 15 kg. Es wiegt rund 7 kg, lässt sich in einer Sekunde zusammenfalten und hat eine zweiteilige Matratze.
+
+- **Pro:** erhöhte Wiege für die ersten Monate, schnell gefaltet
+- **Contra:** die Wiege nur so lange nutzen, wie die Anleitung erlaubt
+
+[Maxi-Cosi Swift 3-in-1 Reisebett](produkt:a-b0chshwqp1)
+
+## Für wen eignet sich welches Reisebett?
+
+- **Oft unterwegs, viel zu Fuß oder mit der Bahn:** ein leichtes Modell mit kleinem Packmaß wie das BabyBjörn Light.
+- **Reisebett steht bei den Großeltern oder wird auch als Laufstall genutzt:** ein klassisches Klappbett mit seitlichem Ausstieg wie das hauck Dream N Play Plus.
+- **Neugeborenes, erste Reise:** ein Kombimodell mit Babywiege wie das Maxi-Cosi Swift, später als normales Reisebett.
+- **Nur eine Woche Urlaub im Jahr:** Viele Hotels und Ferienwohnungen stellen auf Anfrage ein Kinderbett bereit. Frag vorher nach, dann brauchst du eventuell kein eigenes.
+
+Fliegt ihr? Tipps für den Flug findest du in [Fliegen mit Baby](/fliegen_mit_baby/). Für zu Hause vergleichen wir [Babybetten](/babybett/) und [Beistellbetten](/beistellbett-hoehenverstellbar/).
+
+## Häufige Fragen
+
+### Ab welchem Alter darf ein Baby im Reisebett schlafen?
+
+Viele Reisebetten sind ab Geburt zugelassen, etwa das BabyBjörn Light (0 bis 3 Jahre) oder das Maxi-Cosi Swift (ab Geburt). Entscheidend ist, was die Anleitung deines Modells angibt. Für Neugeborene gelten dieselben Regeln wie zu Hause: Rückenlage, Schlafsack, keine Kissen, keine zusätzliche Matratze.
+
+### Kann ein Baby dauerhaft im Reisebett schlafen?
+
+Für begrenzte Zeiträume wie Urlaub oder Besuche bei den Großeltern sind Reisekinderbetten laut Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder gut geeignet. Ein richtiges Kinderbett ersetzen sie aber nicht. Für jede Nacht zu Hause braucht dein Kind ein Babybett mit stabilem Rahmen und passender Matratze.
+
+### Wie viel Kilo hält ein Reisebett aus?
+
+Die meisten Reisebetten sind bis 15 kg Körpergewicht des Kindes freigegeben, so auch das hauck Dream N Play Plus und das Maxi-Cosi Swift. Die genaue Grenze steht in der Anleitung. Ist sie erreicht oder klettert dein Kind über den Rand, hat das Reisebett ausgedient.
+
+### Brauche ich eine zusätzliche Matratze für das Reisebett?
+
+Nein. Die Stiftung Warentest rät davon ab: Die mitgelieferten Matratzen sind dünn, aber ausreichend. Dickere Zusatzmatratzen können die Atmung behindern oder dazu führen, dass sich das Kind zwischen Matratze und Netz einklemmt. Nur wenn die Originalmatratze fehlt, nimm eine passende Ersatzmatratze für genau dieses Modell.
+
+### Warum rastet mein Reisebett nicht ein?
+
+Beim Aufbau hilft die KLM-Regel der Stiftung Warentest: erst die kurzen Seiten fixieren, dann die langen, zum Schluss die Mitte herunterdrücken. Rastet das Bett trotzdem nicht ein, den Boden wieder anheben und von vorn beginnen. Die genaue Reihenfolge für dein Modell steht in der Anleitung.
+
+## Quellen
+
+- Stiftung Warentest: [Reisebetten für Kinder im Test](https://www.test.de/reisebetten-fuer-babys-kinder-test-5787472-0/) (test 11/2025)
+- Stiftung Warentest: [Pressemitteilung „Zwischen Traum und Albtraum“](https://www.test.de/presse/pressemitteilungen/Zwischen-Traum-und-Albtraum-Nicht-alle-Kinderreisebetten-bieten-sicheren-Schlaf-6254665-0/) (22.10.2025)
+- produkte-im-test.de: [Kinderreisebett-Testsieger der Stiftung Warentest](https://produkte-im-test.de/kinderreisebett-testsieger-stiftung-warentest/)
+- Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder: [Produktratgeber Reisekinderbett](https://www.kindersicherheit.de/kindersicherheit/produktratgeber/reisekinderbett)
+- familienleben.ch: [Reisebett fürs Baby: Welches Modell passt](https://www.familienleben.ch/baby/austattung/reisebett-baby-welches-modell-passt-und-wie-dein-kind-sicher-schlaeft-10122)
+- BabyBjörn: [Reisebett Light](https://www.babybjorn.de/products/wiege-und-reisebett/reisebett-light/)
+- Lidl: [HAUCK Reisebett Dream N Play Plus](https://www.lidl.de/p/hauck-reisebett-dream-n-play-faltbar/p100412037) (Herstellerbeschreibung)
+- ANWB: [Maxi-Cosi Swift 3-in-1](https://www.anwb.nl/webwinkel/p/145031/swift-3in1-reiswieg-campingbedje-maxi-cosi) (Produktbeschreibung)

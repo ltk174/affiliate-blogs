@@ -90,3 +90,10 @@ Ein erneuter Lauf des Konverters überschreibt diese Änderungen; danach von Han
   in `/wickelrucksack-und-wickeltaschen/`, `tiptoi-buecher-2` (`/tiptoi_buecher/`) in `/tiptoi-buecher/`,
   `babymatratze-auswaehlen-haertegrad-materialien-sicherheit-worauf-es-ankommt` in `/babymatratze/`,
   `smoothie-maker-to-go` in `/smoothie-maker/`.
+- 02.01.2027: Duplikate zusammengelegt (neu geschrieben mit Quellen, neue Canva-Bilder; alte Artikel, ungenutzte
+  Bilder und Amazon-Produktbilder gelöscht, 301 in `vercel.json`): `reisebett-baby-test-2026` und
+  `reisebett-baby-im-vergleich` in `/reisebett/`; `wickeltisch-heizstrahler-im-vergleich-sicher-waehlen-richtig-montieren-starke-leistung`
+  und `wickeltisch-heizstrahler-im-vergleich-sicher-wohlig-warm` in den neuen Artikel `/blog/wickeltisch-heizstrahler/`;
+  `stillkissen-vergleich-die-besten-ergonomischen-stuetzenden-waschbaren-stillkissen-im-test` in `/stillkissen-im-test/`.
+  Tag-Weiterleitungen auf nicht mehr vorhandene Tag-Seiten (`baby-reisebett`, Babyphone-Tags) zeigen jetzt auf
+  `/reisebett/` bzw. `/babyphone/`.
